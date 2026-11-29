@@ -3,6 +3,82 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "playmobil-city-action-polizei-hubschrauber",
+      "asin": "B08KTNQT5D",
+      "brand": "PLAYMOBIL",
+      "cat": "toys",
+      "now": 21.78,
+      "was": 34.99,
+      "title": {
+        "de": "PLAYMOBIL City Action Polizei-Hubschrauber",
+        "en": "PLAYMOBIL City Action police helicopter"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
+      },
+      "added": "2026-11-29T12:30:00Z",
+      "checked": "2026-11-29T12:30:00Z",
+      "validUntil": "2026-11-30"
+    },
+    {
+      "id": "playmobil-71499-meerjungfrauen-tierpflege",
+      "asin": "B0CK2DD6R6",
+      "brand": "PLAYMOBIL",
+      "cat": "toys",
+      "now": 24.44,
+      "was": 39.99,
+      "title": {
+        "de": "PLAYMOBIL Princess Magic 71499 Unterwasser-Tierpflege der Meerestiere",
+        "en": "PLAYMOBIL Princess Magic 71499 underwater animal care"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
+      },
+      "added": "2026-11-29T12:30:00Z",
+      "checked": "2026-11-29T12:30:00Z",
+      "validUntil": "2026-11-30"
+    },
+    {
+      "id": "lego-batman-vermaechtnis-switch-2",
+      "asin": "B0G6SQP1CB",
+      "brand": "Warner Bros",
+      "cat": "toys",
+      "now": 42.99,
+      "was": 69.99,
+      "title": {
+        "de": "LEGO Batman: Das Vermächtnis des Dunklen Ritters (Switch 2)",
+        "en": "LEGO Batman: Legacy of the Dark Knight (Switch 2)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
+      },
+      "added": "2026-11-29T12:30:00Z",
+      "checked": "2026-11-29T12:30:00Z",
+      "validUntil": "2026-12-06"
+    },
+    {
+      "id": "panasonic-er-sb40-bartschneider",
+      "asin": "B074F32LFP",
+      "brand": "Panasonic",
+      "cat": "beauty",
+      "now": 79,
+      "was": 139,
+      "title": {
+        "de": "Panasonic ER-SB40 Bartschneider mit 19 Längen",
+        "en": "Panasonic ER-SB40 beard trimmer"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
+      },
+      "added": "2026-11-29T12:30:00Z",
+      "checked": "2026-11-29T12:30:00Z",
+      "validUntil": "2026-11-30"
+    },
+    {
       "id": "logitech-mk295-silent-tastatur-maus-set",
       "asin": "B07W4DGZ54",
       "brand": "Logitech",
