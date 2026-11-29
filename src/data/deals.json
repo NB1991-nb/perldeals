@@ -3,6 +3,137 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "logitech-mk295-silent-tastatur-maus-set",
+      "asin": "B07W4DGZ54",
+      "brand": "Logitech",
+      "cat": "computer",
+      "now": 21.59,
+      "was": 34.99,
+      "title": {
+        "de": "Logitech MK295 Silent kabelloses Tastatur-Maus-Set (QWERTZ)",
+        "en": "Logitech MK295 Silent wireless keyboard and mouse set"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
+      },
+      "added": "2026-11-29T07:15:00Z",
+      "checked": "2026-11-29T07:15:00Z"
+    },
+    {
+      "id": "playmobil-71328-anbau-turnhalle",
+      "asin": "B0BT8BTF6C",
+      "brand": "PLAYMOBIL",
+      "cat": "toys",
+      "now": 27.77,
+      "was": 44.99,
+      "title": {
+        "de": "PLAYMOBIL City Life 71328 Anbau Turnhalle",
+        "en": "PLAYMOBIL City Life 71328 gym extension"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
+      },
+      "added": "2026-11-29T07:15:00Z",
+      "checked": "2026-11-29T07:15:00Z",
+      "validUntil": "2026-11-30"
+    },
+    {
+      "id": "wer-ist-es-pokemon-edition",
+      "asin": "B0H45K3CV2",
+      "brand": "Hasbro Gaming",
+      "cat": "toys",
+      "now": 15.99,
+      "was": 25.99,
+      "title": {
+        "de": "Wer ist es? Pokémon Edition (Hasbro)",
+        "en": "Guess Who? Pokémon Edition (Hasbro)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
+      },
+      "added": "2026-11-29T07:15:00Z",
+      "checked": "2026-11-29T07:15:00Z",
+      "validUntil": "2026-11-30"
+    },
+    {
+      "id": "hisense-40e4ds-full-hd-smart-tv",
+      "asin": "B0GTB317ZL",
+      "brand": "Hisense",
+      "cat": "tv",
+      "now": 199,
+      "was": 349,
+      "title": {
+        "de": "Hisense 40E4DS Full-HD Smart-TV",
+        "en": "Hisense 40E4DS Full HD smart TV"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
+      },
+      "added": "2026-11-29T07:15:00Z",
+      "checked": "2026-11-29T07:15:00Z"
+    },
+    {
+      "id": "playmobil-esa-mars-forschungsrakete",
+      "asin": "B0G671HMMC",
+      "brand": "PLAYMOBIL",
+      "cat": "toys",
+      "now": 36.09,
+      "was": 59.99,
+      "title": {
+        "de": "PLAYMOBIL Space ESA Mars-Forschungsrakete",
+        "en": "PLAYMOBIL Space ESA Mars research rocket"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
+      },
+      "added": "2026-11-29T07:15:00Z",
+      "checked": "2026-11-29T07:15:00Z",
+      "validUntil": "2026-11-30"
+    },
+    {
+      "id": "logitech-g535-lightspeed-headset",
+      "asin": "B07W6FQ659",
+      "brand": "Logitech G",
+      "cat": "headphones",
+      "now": 59.99,
+      "was": 99.99,
+      "title": {
+        "de": "Logitech G535 LIGHTSPEED Wireless Gaming-Headset",
+        "en": "Logitech G535 LIGHTSPEED wireless gaming headset"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
+      },
+      "added": "2026-11-29T07:15:00Z",
+      "checked": "2026-11-29T07:15:00Z",
+      "validUntil": "2026-11-30"
+    },
+    {
+      "id": "kindle-colorsoft-kids-16gb-2024",
+      "asin": "B0DZ8SF1WN",
+      "brand": "Amazon",
+      "cat": "computer",
+      "now": 179.99,
+      "was": 309.99,
+      "title": {
+        "de": "Amazon Kindle Colorsoft Kids 16 GB (Version 2024)",
+        "en": "Amazon Kindle Colorsoft Kids 16 GB (2024)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
+      },
+      "added": "2026-11-29T07:15:00Z",
+      "checked": "2026-11-29T07:15:00Z",
+      "validUntil": "2026-11-30"
+    },
+    {
       "id": "carrera-first-spidey-its-spidey-time",
       "asin": "B0CVSFQXGR",
       "brand": "Carrera",
