@@ -2328,5 +2328,106 @@
    "Für Gaming auf HDMI 2.1 bzw. 120 Hz achten – das haben bei 43 Zoll nur wenige Geräte.",
    "Kleine Fernseher klingen oft dünn – eine Soundbar hilft."
   ]
+ },
+ {
+  "slug": "fernseher-50-zoll",
+  "kw": "Fernseher 50 Zoll Angebot",
+  "h": "50-Zoll-Fernseher im Angebot",
+  "re": "50 ?Zoll|50-Zoll|50\"|50T6C",
+  "cat": "tv",
+  "group": "tv",
+  "intro": "50-Zoll-Fernseher von TCL, Amazon, Samsung und anderen mit geprüftem Rabatt – die günstigste Größe für ein großes Bild im Wohnzimmer.",
+  "tips": [
+   "Für 50 Zoll passt ein Sitzabstand von etwa 1,5 bis 2,2 Metern.",
+   "QLED-Modelle zeigen kräftigere Farben als einfache LED-Panels zum ähnlichen Preis.",
+   "Fire-TV-Modelle haben die Apps schon eingebaut – kein Stick nötig.",
+   "Wir vergleichen jeden Preis mit idealo und dem Preisverlauf, nicht nur mit der UVP."
+  ]
+ },
+ {
+  "slug": "fernseher-32-zoll",
+  "kw": "Fernseher 32 Zoll Angebot",
+  "h": "32-Zoll-Fernseher im Angebot",
+  "re": "32 ?Zoll|32-Zoll|32\"|TV F Pro 32",
+  "cat": "tv",
+  "group": "tv",
+  "intro": "Kleine 32-Zoll-Fernseher für Küche, Kinder- oder Schlafzimmer mit geprüftem Rabatt.",
+  "tips": [
+   "Bei 32 Zoll reicht meist HD bzw. Full HD – 4K bringt auf diese Größe wenig.",
+   "Smart-TV-Modelle mit Fire TV oder Google TV sparen den Streaming-Stick.",
+   "Für die Wandmontage auf den VESA-Standard achten."
+  ]
+ },
+ {
+  "slug": "fernseher-40-zoll",
+  "kw": "Fernseher 40 Zoll Angebot",
+  "h": "40-Zoll-Fernseher im Angebot",
+  "re": "40 ?Zoll|40-Zoll|40\"|40E4|40PFS",
+  "cat": "tv",
+  "group": "tv",
+  "intro": "40-Zoll-Fernseher mit geprüftem Rabatt – der Mittelweg zwischen Zweitgerät und Wohnzimmer-TV.",
+  "tips": [
+   "Viele 40-Zoll-Geräte sind Full HD; für 4K lohnt sich eher ein 43-Zoll-Modell.",
+   "Auf das Betriebssystem achten, davon hängen die Apps ab.",
+   "Lieferkosten und Rückgaberecht des Shops beachten."
+  ]
+ },
+ {
+  "slug": "fernseher-unter-300-euro",
+  "kw": "Fernseher unter 300 Euro",
+  "h": "Fernseher unter 300 Euro",
+  "re": "Fernseher|Smart-TV|Smart TV|QLED|Ember \\d|\\d\\d ?Zoll",
+  "max": 300,
+  "cat": "tv",
+  "group": "preis",
+  "price": true,
+  "intro": "Günstige Fernseher bis 300 Euro mit geprüftem Rabatt – von 32 bis 50 Zoll.",
+  "tips": [
+   "Bis 300 Euro bekommst du im Angebot schon 50 Zoll mit 4K, wenn du auf Aktionen wartest.",
+   "Wir vergleichen mit dem Preisverlauf und idealo, nicht nur mit der UVP.",
+   "Setz einen Preisalarm, wenn dein Wunschmodell noch nicht günstig genug ist."
+  ]
+ },
+ {
+  "slug": "fire-tv-fernseher",
+  "kw": "Fire TV Fernseher Angebot",
+  "h": "Fire-TV-Fernseher im Angebot (Amazon Ember, TCL, Xiaomi)",
+  "re": "Ember|QLED.*Fire TV|Fire TV, \\d|\\d\" QLED 4K Fire TV|TV F Pro",
+  "cat": "tv",
+  "group": "tv",
+  "intro": "Fernseher mit eingebautem Fire TV – Amazon Ember, TCL, Xiaomi und mehr – mit geprüftem Rabatt.",
+  "tips": [
+   "Fire-TV-Fernseher haben Alexa und alle großen Streaming-Apps direkt eingebaut.",
+   "Amazon-Ember-Geräte sind vor allem an Aktionstagen deutlich reduziert.",
+   "Für einen älteren Fernseher reicht oft ein Fire TV Stick statt eines neuen Geräts."
+  ]
+ },
+ {
+  "slug": "tcl-fernseher",
+  "kw": "TCL Fernseher Angebot",
+  "h": "TCL-Fernseher im Angebot",
+  "re": "^TCL \\d|TCL \\d\\dT6C",
+  "cat": "tv",
+  "group": "tv",
+  "intro": "TCL-Fernseher (z. B. T6C mit QLED und Fire TV) mit geprüftem Rabatt in allen Größen.",
+  "tips": [
+   "Die T6C-Serie gibt es in 43, 50, 55, 65 und 75 Zoll – größer ist im Verhältnis oft günstiger.",
+   "QLED sorgt für kräftigere Farben als einfache LED-Panels.",
+   "Wir vergleichen jeden TCL-Preis mit idealo und dem Preisverlauf."
+  ]
+ },
+ {
+  "slug": "samsung-fernseher",
+  "kw": "Samsung Fernseher Angebot",
+  "h": "Samsung-Fernseher im Angebot",
+  "re": "Samsung.*(Zoll|OLED-Fern|QLED)",
+  "cat": "tv",
+  "group": "tv",
+  "intro": "Samsung-Fernseher von Crystal UHD über Neo QLED bis OLED mit geprüftem Rabatt.",
+  "tips": [
+   "Crystal UHD ist die Einstiegsserie, Neo QLED (Mini-LED) und OLED sind heller bzw. kontrastreicher.",
+   "Samsung nutzt Tizen als Betriebssystem mit allen großen Streaming-Apps.",
+   "Ältere Modelljahre werden zum Jahresende oft stark reduziert."
+  ]
  }
 ]
