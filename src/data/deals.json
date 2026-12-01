@@ -3,82 +3,6 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
-      "id": "echo-show-8-ring-aussenkamera-2k-bundle",
-      "asin": "B0HLQ6NN4G",
-      "brand": "Amazon",
-      "cat": "smarthome",
-      "now": 139.99,
-      "was": 319.98,
-      "title": {
-        "de": "Amazon Echo Show 8 (neueste Gen.) + Ring Außenkamera 2K (Akku) im Bundle",
-        "en": "Amazon Echo Show 8 (latest gen) + Ring Outdoor Camera 2K (battery) bundle"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 30.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 30 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-30T12:40:00Z",
-      "checked": "2026-11-30T12:40:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "cherry-kc-200-mx-mechanische-tastatur",
-      "asin": "B0CLV2FF29",
-      "brand": "CHERRY",
-      "cat": "computer",
-      "now": 40.99,
-      "was": 89.99,
-      "title": {
-        "de": "CHERRY KC 200 MX mechanische Tastatur (MX2A Brown, DE-Layout)",
-        "en": "CHERRY KC 200 MX mechanical keyboard (MX2A Brown, German layout)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 30.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 30 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-30T12:40:00Z",
-      "checked": "2026-11-30T12:40:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "playmobil-city-action-polizei-hubschrauber",
-      "asin": "B08KTNQT5D",
-      "brand": "PLAYMOBIL",
-      "cat": "toys",
-      "now": 21.78,
-      "was": 34.99,
-      "title": {
-        "de": "PLAYMOBIL City Action Polizei-Hubschrauber",
-        "en": "PLAYMOBIL City Action police helicopter"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-29T12:30:00Z",
-      "checked": "2026-11-29T12:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "playmobil-71499-meerjungfrauen-tierpflege",
-      "asin": "B0CK2DD6R6",
-      "brand": "PLAYMOBIL",
-      "cat": "toys",
-      "now": 24.44,
-      "was": 39.99,
-      "title": {
-        "de": "PLAYMOBIL Princess Magic 71499 Unterwasser-Tierpflege der Meerestiere",
-        "en": "PLAYMOBIL Princess Magic 71499 underwater animal care"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-29T12:30:00Z",
-      "checked": "2026-11-29T12:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
       "id": "lego-batman-vermaechtnis-switch-2",
       "asin": "B0G6SQP1CB",
       "brand": "Warner Bros",
@@ -96,25 +20,6 @@
       "added": "2026-11-29T12:30:00Z",
       "checked": "2026-11-29T12:30:00Z",
       "validUntil": "2026-12-06"
-    },
-    {
-      "id": "panasonic-er-sb40-bartschneider",
-      "asin": "B074F32LFP",
-      "brand": "Panasonic",
-      "cat": "beauty",
-      "now": 79,
-      "was": 139,
-      "title": {
-        "de": "Panasonic ER-SB40 Bartschneider mit 20 Längen",
-        "en": "Panasonic ER-SB40 beard trimmer"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-29T12:30:00Z",
-      "checked": "2026-11-29T12:30:00Z",
-      "validUntil": "2026-11-30"
     },
     {
       "id": "logitech-mk295-silent-tastatur-maus-set",
@@ -135,44 +40,6 @@
       "checked": "2026-11-29T07:15:00Z"
     },
     {
-      "id": "playmobil-71328-anbau-turnhalle",
-      "asin": "B0BT8BTF6C",
-      "brand": "PLAYMOBIL",
-      "cat": "toys",
-      "now": 27.77,
-      "was": 44.99,
-      "title": {
-        "de": "PLAYMOBIL City Life 71328 Anbau Turnhalle",
-        "en": "PLAYMOBIL City Life 71328 gym extension"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-29T07:15:00Z",
-      "checked": "2026-11-29T07:15:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "wer-ist-es-pokemon-edition",
-      "asin": "B0H45K3CV2",
-      "brand": "Hasbro Gaming",
-      "cat": "toys",
-      "now": 15.99,
-      "was": 25.99,
-      "title": {
-        "de": "Wer ist es? Pokémon Edition (Hasbro)",
-        "en": "Guess Who? Pokémon Edition (Hasbro)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-29T07:15:00Z",
-      "checked": "2026-11-29T07:15:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
       "id": "hisense-40e4ds-full-hd-smart-tv",
       "asin": "B0GTB317ZL",
       "brand": "Hisense",
@@ -191,234 +58,6 @@
       "checked": "2026-11-29T07:15:00Z"
     },
     {
-      "id": "playmobil-esa-mars-forschungsrakete",
-      "asin": "B0G671HMMC",
-      "brand": "PLAYMOBIL",
-      "cat": "toys",
-      "now": 36.09,
-      "was": 59.99,
-      "title": {
-        "de": "PLAYMOBIL Space ESA Mars-Forschungsrakete",
-        "en": "PLAYMOBIL Space ESA Mars research rocket"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-29T07:15:00Z",
-      "checked": "2026-11-29T07:15:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "logitech-g535-lightspeed-headset",
-      "asin": "B07W6FQ659",
-      "brand": "Logitech G",
-      "cat": "headphones",
-      "now": 59.99,
-      "was": 99.99,
-      "title": {
-        "de": "Logitech G535 LIGHTSPEED Wireless Gaming-Headset",
-        "en": "Logitech G535 LIGHTSPEED wireless gaming headset"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-29T07:15:00Z",
-      "checked": "2026-11-29T07:15:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "kindle-colorsoft-kids-16gb-2024",
-      "asin": "B0DZ8SF1WN",
-      "brand": "Amazon",
-      "cat": "computer",
-      "now": 179.99,
-      "was": 309.99,
-      "title": {
-        "de": "Amazon Kindle Colorsoft Kids 16 GB (Version 2024)",
-        "en": "Amazon Kindle Colorsoft Kids 16 GB (2024)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-29T07:15:00Z",
-      "checked": "2026-11-29T07:15:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "carrera-first-spidey-its-spidey-time",
-      "asin": "B0CVSFQXGR",
-      "brand": "Carrera",
-      "cat": "toys",
-      "now": 19.99,
-      "was": 27.99,
-      "title": {
-        "de": "Carrera FIRST Spidey „It's Spidey Time!“ Autorennbahn 2,4 m",
-        "en": "Carrera FIRST Spidey \"It's Spidey Time!\" race track 2.4 m"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-26T16:35:00Z",
-      "checked": "2026-11-26T16:35:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "hot-wheels-ultimate-garage-t-rex-gjl14",
-      "asin": "B07Y94W69D",
-      "brand": "Hot Wheels",
-      "cat": "toys",
-      "now": 72.99,
-      "was": 118.9,
-      "title": {
-        "de": "Hot Wheels Ultimate Garage mit Robo-T-Rex und 2 Autos (GJL14)",
-        "en": "Hot Wheels Ultimate Garage with robo T-Rex and 2 cars (GJL14)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-26T16:35:00Z",
-      "checked": "2026-11-26T16:35:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "acer-nitro-xv272uw2-27-wqhd-240hz",
-      "asin": "B0DM6CD8NG",
-      "brand": "Acer",
-      "cat": "computer",
-      "now": 159.9,
-      "was": 249.9,
-      "title": {
-        "de": "Acer Nitro XV272U W2 Gaming-Monitor 27 Zoll WQHD, 240 Hz",
-        "en": "Acer Nitro XV272U W2 gaming monitor 27 inch WQHD, 240 Hz"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-26T16:35:00Z",
-      "checked": "2026-11-26T16:35:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "kindle-paperwhite-kids-16gb-2024",
-      "asin": "B0CFPHTP6Y",
-      "brand": "Amazon",
-      "cat": "computer",
-      "now": 144.99,
-      "was": 234.99,
-      "title": {
-        "de": "Amazon Kindle Paperwhite Kids 16 GB (Version 2024)",
-        "en": "Amazon Kindle Paperwhite Kids 16 GB (2024)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-26T12:35:00Z",
-      "checked": "2026-11-26T12:35:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "tp-link-archer-ax18-wifi-6-router",
-      "asin": "B0CFYJSQ62",
-      "brand": "TP-Link",
-      "cat": "computer",
-      "now": 39.9,
-      "was": 59.9,
-      "title": {
-        "de": "TP-Link Archer AX18 Wi-Fi 6 WLAN-Router (AX1500, 4 Gigabit-Ports)",
-        "en": "TP-Link Archer AX18 Wi-Fi 6 router (AX1500, 4 gigabit ports)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-26T12:35:00Z",
-      "checked": "2026-11-26T12:35:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "amazon-ember-2-fire-tv-32-zoll",
-      "asin": "B0F75D5GTM",
-      "brand": "Amazon",
-      "cat": "tv",
-      "now": 144.99,
-      "was": 279.99,
-      "title": {
-        "de": "Amazon Ember 2-Serie mit Fire TV, 32 Zoll (neueste Generation)",
-        "en": "Amazon Ember 2-Series Fire TV, 32 inch (latest generation)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-26T12:35:00Z",
-      "checked": "2026-11-26T12:35:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "hot-wheels-track-builder-deluxe",
-      "asin": "B07P5PQN7S",
-      "brand": "Hot Wheels",
-      "cat": "toys",
-      "now": 45.12,
-      "was": 58.99,
-      "title": {
-        "de": "Hot Wheels Track Builder Unlimited Deluxe Autorennbahn-Bauset",
-        "en": "Hot Wheels Track Builder Unlimited Deluxe track set"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-26T07:30:00Z",
-      "checked": "2026-11-26T07:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "pampers-sensitive-feuchttuecher-15x80",
-      "asin": "B07P7KJ1QS",
-      "brand": "Pampers",
-      "cat": "home",
-      "now": 16.42,
-      "was": 23.49,
-      "title": {
-        "de": "Pampers Sensitive Baby-Feuchttücher, 15 Packungen à 80 Tücher",
-        "en": "Pampers Sensitive baby wipes, 15 packs of 80"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-26T07:30:00Z",
-      "checked": "2026-11-26T07:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "outsmarted-quizshow-brettspiel",
-      "asin": "B0DC6TS51V",
-      "brand": "OUTSMARTED!",
-      "cat": "toys",
-      "now": 22.49,
-      "was": 39.99,
-      "title": {
-        "de": "Outsmarted! Interaktives Quizshow-Brettspiel (deutsche Ausgabe)",
-        "en": "Outsmarted! interactive quiz show board game (German edition)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-26T07:30:00Z",
-      "checked": "2026-11-26T07:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
       "id": "hot-wheels-adventskalender-2026",
       "asin": "B0G1TZTY5K",
       "brand": "Hot Wheels",
@@ -434,46 +73,7 @@
         "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-26T07:30:00Z",
-      "checked": "2026-11-26T07:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "anker-zolo-powerbank-20000-45w",
-      "asin": "B0DSZKKJTK",
-      "brand": "Anker",
-      "cat": "phone",
-      "now": 28.49,
-      "was": 39.99,
-      "title": {
-        "de": "Anker Zolo Powerbank 20.000 mAh 45 W mit 2 integrierten USB-C-Kabeln",
-        "en": "Anker Zolo power bank 20,000 mAh 45 W with 2 built-in USB-C cables"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-26T06:30:00Z",
-      "checked": "2026-11-26T06:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "einhell-pxc-akku-18v-4ah",
-      "asin": "B01AB2KSYE",
-      "brand": "Einhell",
-      "cat": "tools",
-      "now": 30.99,
-      "was": 45.95,
-      "title": {
-        "de": "Einhell Power X-Change PXC Akku 18 V 4,0 Ah",
-        "en": "Einhell Power X-Change PXC battery 18 V 4.0 Ah"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-26T06:30:00Z",
-      "checked": "2026-11-26T06:30:00Z",
-      "validUntil": "2026-11-27"
+      "checked": "2026-11-26T07:30:00Z"
     },
     {
       "id": "lego-43298-disney-princess-adventskalender-2026",
@@ -567,44 +167,6 @@
       "validUntil": "2026-12-03"
     },
     {
-      "id": "amazon-echo-show-8-ring-battery-doorbell-bundle",
-      "asin": "B0GX78HHRM",
-      "brand": "Amazon",
-      "cat": "smarthome",
-      "now": 139.99,
-      "was": 319.98,
-      "title": {
-        "de": "Amazon Echo Show 8 (neueste Gen.) + Ring Akku-Videotürklingel im Bundle",
-        "en": "Amazon Echo Show 8 (latest gen) + Ring Battery Video Doorbell bundle"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 26.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 26 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-26T06:30:00Z",
-      "checked": "2026-11-26T06:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "kaercher-hd-6-13-cx-plus",
-      "asin": "B072KHBZ4J",
-      "brand": "KÄRCHER",
-      "cat": "tools",
-      "now": 734.99,
-      "was": 1191.85,
-      "title": {
-        "de": "Kärcher Professional HD 6/13 CX Plus Hochdruckreiniger (190 bar)",
-        "en": "Kärcher Professional HD 6/13 CX Plus pressure washer (190 bar)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 25.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 25 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-25T16:30:00Z",
-      "checked": "2026-11-25T16:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
       "id": "hot-wheels-track-creator-dreifach-looping",
       "asin": "B0DMW8ZPK5",
       "brand": "Hot Wheels",
@@ -623,101 +185,6 @@
       "checked": "2026-11-25T16:30:00Z"
     },
     {
-      "id": "coway-airmega-50",
-      "asin": "B0DZD4X7F1",
-      "brand": "Coway",
-      "cat": "home",
-      "now": 49.99,
-      "was": 79.99,
-      "title": {
-        "de": "Coway Airmega 50 Luftreiniger (HEPA, Auto-Modus, 18,4 dB)",
-        "en": "Coway Airmega 50 air purifier (HEPA, auto mode, 18.4 dB)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 25.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 25 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-25T16:30:00Z",
-      "checked": "2026-11-25T16:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "coway-airmega-100",
-      "asin": "B0CRDT4F7F",
-      "brand": "Coway",
-      "cat": "home",
-      "now": 83.99,
-      "was": 149.99,
-      "title": {
-        "de": "Coway Airmega 100 Luftreiniger mit HEPA-Filter und Schlafmodus",
-        "en": "Coway Airmega 100 air purifier with HEPA filter and sleep mode"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 25.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 25 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-25T16:30:00Z",
-      "checked": "2026-11-25T16:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "foreo-issa-4-blue",
-      "asin": "B0FCFYKZNT",
-      "brand": "FOREO",
-      "cat": "beauty",
-      "now": 49.9,
-      "was": 99,
-      "title": {
-        "de": "FOREO ISSA 4 Schallzahnbürste (4-in-1, Blue)",
-        "en": "FOREO ISSA 4 sonic toothbrush (4-in-1, blue)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 25.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 25 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-25T16:30:00Z",
-      "checked": "2026-11-25T16:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "ravensburger-labyrinth-chronicles",
-      "asin": "B0GHN74S5F",
-      "brand": "Ravensburger",
-      "cat": "toys",
-      "now": 90.19,
-      "was": 149,
-      "title": {
-        "de": "Ravensburger 25014 Labyrinth Chronicles – kooperatives Brettspiel",
-        "en": "Ravensburger 25014 Labyrinth Chronicles – cooperative board game"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 25.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 25 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-25T14:30:00Z",
-      "checked": "2026-11-25T14:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "hp-envy-6120",
-      "asin": "B0H6B938PQ",
-      "brand": "HP",
-      "cat": "computer",
-      "now": 57.84,
-      "was": 109.9,
-      "title": {
-        "de": "HP Envy 6120 Multifunktionsdrucker (Tinte, WLAN)",
-        "en": "HP Envy 6120 all-in-one printer (inkjet, Wi-Fi)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 25.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 25 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-25T14:30:00Z",
-      "checked": "2026-11-25T14:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
       "id": "xiaomi-redmi-watch-6",
       "asin": "B0GQL9JZS7",
       "brand": "Xiaomi",
@@ -733,65 +200,7 @@
         "en": "Amazon price via Amazon API on 25 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-25T14:30:00Z",
-      "checked": "2026-11-25T14:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "playmobil-mylife-71611-badezimmer",
-      "asin": "B0D1Y1WBY3",
-      "brand": "PLAYMOBIL",
-      "cat": "toys",
-      "now": 11.96,
-      "was": 24.99,
-      "title": {
-        "de": "PLAYMOBIL myLife 71611 Badezimmer mit zwei Figuren",
-        "en": "PLAYMOBIL myLife 71611 bathroom with two figures"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 25.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 25 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-25T14:30:00Z",
-      "checked": "2026-11-25T14:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "schmidt-spiele-spielesammlung-100",
-      "asin": "B0007Z2OQ6",
-      "brand": "Schmidt",
-      "cat": "toys",
-      "now": 13.99,
-      "was": 27.99,
-      "title": {
-        "de": "Schmidt Spiele 49147 Spielesammlung mit 100 Spielmöglichkeiten",
-        "en": "Schmidt Spiele 49147 game collection with 100 games"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 25.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 25 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-25T13:30:00Z",
-      "checked": "2026-11-25T13:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "amazon-fire-tv-soundbar-2-0",
-      "asin": "B0CWVZRMCX",
-      "brand": "Amazon",
-      "cat": "tv",
-      "now": 71.99,
-      "was": 139.99,
-      "title": {
-        "de": "Amazon Fire TV Soundbar (2.0, DTS Virtual:X, Dolby Audio)",
-        "en": "Amazon Fire TV Soundbar (2.0, DTS Virtual:X, Dolby Audio)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 25.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 25 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-25T13:30:00Z",
-      "checked": "2026-11-25T13:30:00Z",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-25T14:30:00Z"
     },
     {
       "id": "logitech-combo-touch-ipad-air-11",
@@ -809,141 +218,7 @@
         "en": "Amazon price via Amazon API on 25 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-25T13:30:00Z",
-      "checked": "2026-11-25T13:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "endless-ocean-luminous-switch",
-      "asin": "B0CWP9V73C",
-      "brand": "Nintendo",
-      "cat": "toys",
-      "now": 18.4,
-      "was": 49.99,
-      "title": {
-        "de": "Endless Ocean Luminous (Nintendo Switch)",
-        "en": "Endless Ocean Luminous (Nintendo Switch)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 25.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 25 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-25T13:30:00Z",
-      "checked": "2026-11-25T13:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "soundcore-boom-3i",
-      "asin": "B0F6315R3J",
-      "brand": "Soundcore",
-      "cat": "speaker",
-      "now": 58.99,
-      "was": 129.99,
-      "title": {
-        "de": "soundcore by Anker Boom 3i Outdoor-Bluetooth-Lautsprecher (IP68, schwimmfähig)",
-        "en": "soundcore by Anker Boom 3i outdoor Bluetooth speaker (IP68, floats)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 25.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 25 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-25T13:30:00Z",
-      "checked": "2026-11-25T13:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "amazon-basics-werkzeugset-131-teilig",
-      "asin": "B07V4TFJC9",
-      "brand": "Amazon Basics",
-      "cat": "tools",
-      "now": 27.98,
-      "was": 37.32,
-      "title": {
-        "de": "Amazon Basics Handwerkzeug-Set, 131-teilig",
-        "en": "Amazon Basics household tool set, 131 pcs"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 24.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-25T10:30:00Z",
-      "checked": "2026-11-25T10:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "kyocera-ecosys-pa4000x",
-      "asin": "B0DDY9HDWP",
-      "brand": "Kyocera",
-      "cat": "computer",
-      "now": 155,
-      "was": 209.54,
-      "title": {
-        "de": "Kyocera Ecosys PA4000x Laserdrucker (S/W, Duplex)",
-        "en": "Kyocera Ecosys PA4000x laser printer (mono, duplex)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 24.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-25T10:30:00Z",
-      "checked": "2026-11-25T10:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "soundcore-p42i",
-      "asin": "B0GZYT981J",
-      "brand": "Soundcore",
-      "cat": "headphones",
-      "now": 59.99,
-      "was": 79.99,
-      "title": {
-        "de": "soundcore by Anker P42i In-Ear-Kopfhörer mit Noise Cancelling",
-        "en": "soundcore by Anker P42i ANC earbuds"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 24.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-25T10:30:00Z",
-      "checked": "2026-11-25T10:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "playmobil-city-action-feuerwehrboot-aqua-scooter",
-      "asin": "B0CK1V4XZR",
-      "brand": "PLAYMOBIL",
-      "cat": "toys",
-      "now": 14.25,
-      "was": 29.99,
-      "title": {
-        "de": "PLAYMOBIL City Action Feuerwehrboot mit Aqua Scooter",
-        "en": "PLAYMOBIL City Action fire boat with aqua scooter"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 24.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-25T10:30:00Z",
-      "checked": "2026-11-25T10:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "playmobil-animals-friends-geburtstagsparty",
-      "asin": "B0DYG2PQLZ",
-      "brand": "PLAYMOBIL",
-      "cat": "toys",
-      "now": 9.67,
-      "was": 29.99,
-      "title": {
-        "de": "PLAYMOBIL Animals & Friends Lustige Geburtstagsparty",
-        "en": "PLAYMOBIL Animals & Friends birthday party"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 24.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-25T10:30:00Z",
-      "checked": "2026-11-25T10:30:00Z",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-25T13:30:00Z"
     },
     {
       "id": "gillette-contourplus-10-klingen",
@@ -964,63 +239,6 @@
       "checked": "2026-11-25T09:30:00Z"
     },
     {
-      "id": "logitech-g203-lightsync-gaming-maus",
-      "asin": "B07W6JN8N7",
-      "brand": "Logitech G",
-      "cat": "computer",
-      "now": 19.74,
-      "was": 39.99,
-      "title": {
-        "de": "Logitech G203 LIGHTSYNC Gaming-Maus (RGB, 6 Tasten)",
-        "en": "Logitech G203 LIGHTSYNC gaming mouse (RGB, 6 buttons)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 24.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-25T09:30:00Z",
-      "checked": "2026-11-25T09:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "playmobil-70985-mitnehm-puppenhaus",
-      "asin": "B09KHF5YJ1",
-      "brand": "PLAYMOBIL",
-      "cat": "toys",
-      "now": 26.99,
-      "was": 39.99,
-      "title": {
-        "de": "PLAYMOBIL Dollhouse 70985 Mitnehm-Puppenhaus",
-        "en": "PLAYMOBIL Dollhouse 70985 take-along dollhouse"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 24.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-25T08:30:00Z",
-      "checked": "2026-11-25T08:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "playmobil-71425-family-fun-zelten",
-      "asin": "B0C2H6YG7M",
-      "brand": "PLAYMOBIL",
-      "cat": "toys",
-      "now": 12.29,
-      "was": 24.99,
-      "title": {
-        "de": "PLAYMOBIL Family Fun 71425 Zelten (Naturabenteuer am Zeltplatz)",
-        "en": "PLAYMOBIL Family Fun 71425 camping adventure"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 24.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-25T08:30:00Z",
-      "checked": "2026-11-25T08:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
       "id": "gillette-fusion5-power-rasierer-metall",
       "asin": "B0DT496747",
       "brand": "Gillette",
@@ -1036,8 +254,7 @@
         "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-25T07:30:00Z",
-      "checked": "2026-11-25T07:30:00Z",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-25T07:30:00Z"
     },
     {
       "id": "lego-75379-star-wars-r2-d2",
@@ -1055,65 +272,7 @@
         "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-25T07:30:00Z",
-      "checked": "2026-11-25T07:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "ravensburger-3d-puzzle-allianz-arena-licht",
-      "asin": "B0DSZZRSSB",
-      "brand": "Ravensburger",
-      "cat": "toys",
-      "now": 34.18,
-      "was": 69.99,
-      "title": {
-        "de": "Ravensburger 3D Puzzle Allianz Arena mit Licht (216 Teile)",
-        "en": "Ravensburger 3D puzzle Allianz Arena with light (216 pcs)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 24.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-25T07:30:00Z",
-      "checked": "2026-11-25T07:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "russell-hobbs-colours-plus-wasserkocher-1l-rot",
-      "asin": "B07ND8MYKY",
-      "brand": "Russell Hobbs",
-      "cat": "kitchen",
-      "now": 23.74,
-      "was": 41.25,
-      "title": {
-        "de": "Russell Hobbs Colours+ Wasserkocher 1 l, Rot",
-        "en": "Russell Hobbs Colours+ kettle 1 l, red"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 24.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-25T07:30:00Z",
-      "checked": "2026-11-25T07:30:00Z",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "braun-multigroom-aio3545-series-3",
-      "asin": "B0DQWHNRH6",
-      "brand": "Braun",
-      "cat": "home",
-      "now": 24.99,
-      "was": 44.99,
-      "title": {
-        "de": "Braun Multigroom All-in-One Series 3 AIO3545 (8-in-1 Trimmer)",
-        "en": "Braun Multigroom All-in-One Series 3 AIO3545 (8-in-1 trimmer)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 24.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-25T07:30:00Z",
-      "checked": "2026-11-25T07:30:00Z",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-25T07:30:00Z"
     },
     {
       "id": "lenovo-loq-24-10-gaming-monitor",
@@ -1131,8 +290,7 @@
         "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-24T20:30:00+01:00",
-      "checked": "2026-11-24T20:30:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-24T20:30:00+01:00"
     },
     {
       "id": "corsair-k55-rgb-pro-tastatur",
@@ -1150,8 +308,7 @@
         "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-24T20:30:00+01:00",
-      "checked": "2026-11-24T20:30:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-24T20:30:00+01:00"
     },
     {
       "id": "lego-60511-city-dampfzug",
@@ -1169,46 +326,7 @@
         "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-24T20:30:00+01:00",
-      "checked": "2026-11-24T20:30:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "lenovo-legion-27q-10-oled",
-      "asin": "B0G529L1KN",
-      "brand": "Lenovo",
-      "cat": "computer",
-      "now": 299,
-      "was": 499,
-      "title": {
-        "de": "Lenovo Legion 27Q-10 OLED 26,5\" QHD Gaming-Monitor (240 Hz)",
-        "en": "Lenovo Legion 27Q-10 OLED 26.5\" QHD gaming monitor (240 Hz)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 24.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-24T19:25:00+01:00",
-      "checked": "2026-11-24T19:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "carrera-go-super-hump-extension",
-      "asin": "B0F9WXFNBZ",
-      "brand": "Carrera",
-      "cat": "toys",
-      "now": 19.79,
-      "was": 27.04,
-      "title": {
-        "de": "Carrera GO!!! Extension Pack Super Hump (Schienenerweiterung)",
-        "en": "Carrera GO!!! Super Hump extension pack"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 24.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-24T19:25:00+01:00",
-      "checked": "2026-11-24T19:25:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-24T20:30:00+01:00"
     },
     {
       "id": "bluey-das-videospiel-switch",
@@ -1230,25 +348,6 @@
       "validUntil": "2026-12-03"
     },
     {
-      "id": "russell-hobbs-inspire-wasserkocher-grau",
-      "asin": "B084866NXN",
-      "brand": "Russell Hobbs",
-      "cat": "kitchen",
-      "now": 24.99,
-      "was": 39.99,
-      "title": {
-        "de": "Russell Hobbs Inspire Wasserkocher 1,7 l, Grau",
-        "en": "Russell Hobbs Inspire kettle 1.7 l, grey"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 24.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-24T19:25:00+01:00",
-      "checked": "2026-11-24T19:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
       "id": "samsung-9100-pro-2tb-ssd",
       "asin": "B0DWFLPMM5",
       "brand": "Samsung",
@@ -1267,44 +366,6 @@
       "checked": "2026-11-24T19:25:00+01:00"
     },
     {
-      "id": "pampers-premium-protection-gr5-186",
-      "asin": "B0GKV2ZDMR",
-      "brand": "Pampers",
-      "cat": "home",
-      "now": 50.5,
-      "was": 69.99,
-      "title": {
-        "de": "Pampers Premium Protection Größe 5, 186 Windeln",
-        "en": "Pampers Premium Protection size 5, 186 diapers"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 24.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-24T15:25:00+01:00",
-      "checked": "2026-11-24T15:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "lego-71515-dreamzzz-tigerhai",
-      "asin": "B0FPXG554X",
-      "brand": "LEGO",
-      "cat": "toys",
-      "now": 93.99,
-      "was": 139.99,
-      "title": {
-        "de": "LEGO DREAMZzz 71515 2-in-1 Tigerhai-Fahrzeug",
-        "en": "LEGO DREAMZzz 71515 2-in-1 Tiger Shark vehicle"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 24.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-24T15:25:00+01:00",
-      "checked": "2026-11-24T15:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
       "id": "tcl-50t6c-50-zoll",
       "asin": "B0DW9792RH",
       "brand": "TCL",
@@ -1320,8 +381,7 @@
         "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-24T15:25:00+01:00",
-      "checked": "2026-11-24T15:25:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-24T15:25:00+01:00"
     },
     {
       "id": "sony-ht-s40r-soundbar-5-1",
@@ -1339,84 +399,7 @@
         "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-24T15:25:00+01:00",
-      "checked": "2026-11-24T15:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "msi-forge-gm320-gaming-maus",
-      "asin": "B096Y3NQ57",
-      "brand": "MSI",
-      "cat": "computer",
-      "now": 8.99,
-      "was": 19.9,
-      "title": {
-        "de": "MSI Forge GM320 Gaming-Maus (12.800 DPI)",
-        "en": "MSI Forge GM320 gaming mouse (12,800 DPI)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 24.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-24T15:25:00+01:00",
-      "checked": "2026-11-24T15:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "carrera-boxengasse-doppelgarage",
-      "asin": "B0002GTEW2",
-      "brand": "Carrera",
-      "cat": "toys",
-      "now": 12.89,
-      "was": 19.95,
-      "title": {
-        "de": "Carrera Boxengasse – Doppelgarage mit Brüstung (Rennbahn-Zubehör 1:32/1:24)",
-        "en": "Carrera pit lane double garage (slot car accessory 1:32/1:24)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 24.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-24T10:30:00+01:00",
-      "checked": "2026-11-24T10:30:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "pampers-premium-protection-gr7-156",
-      "asin": "B0GKV5RBSS",
-      "brand": "Pampers",
-      "cat": "home",
-      "now": 49.27,
-      "was": 69.99,
-      "title": {
-        "de": "Pampers Premium Protection Größe 7, 156 Windeln",
-        "en": "Pampers Premium Protection size 7, 156 nappies"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 24.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-24T09:40:00+01:00",
-      "checked": "2026-11-24T09:40:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "lg-27us50z-w-4k-monitor",
-      "asin": "B0GXZQH1G6",
-      "brand": "LG",
-      "cat": "computer",
-      "now": 154.99,
-      "was": 219,
-      "title": {
-        "de": "LG UltraFine 27US50Z-W 27-Zoll-4K-Monitor",
-        "en": "LG UltraFine 27US50Z-W 27-inch 4K monitor"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 24.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-24T09:40:00+01:00",
-      "checked": "2026-11-24T09:40:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-24T15:25:00+01:00"
     },
     {
       "id": "tcl-s45he-soundbar",
@@ -1434,84 +417,7 @@
         "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-24T09:40:00+01:00",
-      "checked": "2026-11-24T09:40:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "gillette-labs-10-klingen",
-      "asin": "B0DTTMQVK4",
-      "brand": "Gillette",
-      "cat": "home",
-      "now": 28.03,
-      "was": 45.99,
-      "title": {
-        "de": "Gillette Labs Rasierklingen, 10 Ersatzklingen",
-        "en": "Gillette Labs razor blades, 10 refills"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 24.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-24T09:40:00+01:00",
-      "checked": "2026-11-24T09:40:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "kosmos-anno-1800-brettspiel",
-      "asin": "B08BWCKYYQ",
-      "brand": "Kosmos",
-      "cat": "toys",
-      "now": 30.38,
-      "was": 49.99,
-      "title": {
-        "de": "KOSMOS Anno 1800 – Das Brettspiel",
-        "en": "KOSMOS Anno 1800 board game"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 24.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-24T09:40:00+01:00",
-      "checked": "2026-11-24T09:40:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "remington-d1500-on-the-go",
-      "asin": "B01N39SZ87",
-      "brand": "Remington",
-      "cat": "home",
-      "now": 11.9,
-      "was": 37.99,
-      "title": {
-        "de": "Remington D1500 On The Go Reisehaartrockner (klappbar)",
-        "en": "Remington D1500 On The Go travel hair dryer (foldable)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 24.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-24T09:40:00+01:00",
-      "checked": "2026-11-24T09:40:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "corsair-hs80-rgb-wireless",
-      "asin": "B09B836TTQ",
-      "brand": "Corsair",
-      "cat": "headphones",
-      "now": 79.99,
-      "was": 109.99,
-      "title": {
-        "de": "Corsair HS80 RGB Wireless Gaming-Headset",
-        "en": "Corsair HS80 RGB Wireless gaming headset"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 24.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-24T07:35:00+01:00",
-      "checked": "2026-11-24T07:35:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-24T09:40:00+01:00"
     },
     {
       "id": "zewa-bewaehrt-48-rollen",
@@ -1547,8 +453,7 @@
         "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-24T07:35:00+01:00",
-      "checked": "2026-11-24T07:35:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-24T07:35:00+01:00"
     },
     {
       "id": "samsung-gu85u7099h-85-zoll",
@@ -1566,8 +471,7 @@
         "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-24T07:35:00+01:00",
-      "checked": "2026-11-24T07:35:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-24T07:35:00+01:00"
     },
     {
       "id": "canon-pixma-g650",
@@ -1585,8 +489,7 @@
         "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-24T07:35:00+01:00",
-      "checked": "2026-11-24T07:35:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-24T07:35:00+01:00"
     },
     {
       "id": "ecovacs-deebot-t50-omni-gen3",
@@ -1607,139 +510,6 @@
       "checked": "2026-11-24T07:35:00+01:00"
     },
     {
-      "id": "ravensburger-mycelia-27489",
-      "asin": "B0B6KR4BDC",
-      "brand": "Ravensburger",
-      "cat": "toys",
-      "now": 18.99,
-      "was": 39.99,
-      "title": {
-        "de": "Ravensburger Mycelia 27489 – Deckbuilding-Familienspiel",
-        "en": "Ravensburger Mycelia 27489 deck-building family game"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 24.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 24 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-24T07:35:00+01:00",
-      "checked": "2026-11-24T07:35:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "pampers-baby-dry-pants-gr5-180",
-      "asin": "B0GHXR964K",
-      "brand": "Pampers",
-      "cat": "home",
-      "now": 38.51,
-      "was": 55.02,
-      "title": {
-        "de": "Pampers Baby-Dry Pants Größe 5, 180 Windeln",
-        "en": "Pampers Baby-Dry Pants size 5, 180 nappies"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T21:30:00+01:00",
-      "checked": "2026-11-23T21:30:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "pampers-baby-dry-pants-gr6-176",
-      "asin": "B0GHXDLVH6",
-      "brand": "Pampers",
-      "cat": "home",
-      "now": 49.99,
-      "was": 69.99,
-      "title": {
-        "de": "Pampers Baby-Dry Pants Größe 6, 176 Windeln",
-        "en": "Pampers Baby-Dry Pants size 6, 176 nappies"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T20:30:00+01:00",
-      "checked": "2026-11-23T20:30:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "lenovo-l27-41-monitor",
-      "asin": "B0FHKY7ZKB",
-      "brand": "Lenovo",
-      "cat": "computer",
-      "now": 79,
-      "was": 119,
-      "title": {
-        "de": "Lenovo L27-41 27-Zoll-Monitor (Full HD, 100 Hz, IPS)",
-        "en": "Lenovo L27-41 27-inch monitor (Full HD, 100 Hz, IPS)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T20:30:00+01:00",
-      "checked": "2026-11-23T20:30:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "rowenta-x-pert-6-60-essential",
-      "asin": "B09C6J3Z9F",
-      "brand": "Rowenta",
-      "cat": "home",
-      "now": 89.99,
-      "was": 129.99,
-      "title": {
-        "de": "Rowenta X-Pert 6.60 Essential Akku-Staubsauger",
-        "en": "Rowenta X-Pert 6.60 Essential cordless vacuum"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T19:40:00+01:00",
-      "checked": "2026-11-23T19:40:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "noco-boost-gb50",
-      "asin": "B07MVY7K43",
-      "brand": "NOCO",
-      "cat": "tools",
-      "now": 99.36,
-      "was": 179.95,
-      "title": {
-        "de": "NOCO Boost XL GB50 Starthilfe-Powerbank 1500 A",
-        "en": "NOCO Boost XL GB50 1500A jump starter"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T19:40:00+01:00",
-      "checked": "2026-11-23T19:40:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "carrera-rc-nerf-blasting-car",
-      "asin": "B0CVRQY7YR",
-      "brand": "Carrera",
-      "cat": "toys",
-      "now": 26.49,
-      "was": 49.99,
-      "title": {
-        "de": "Carrera RC Nerf Blasting Car 2,4 GHz (370240020)",
-        "en": "Carrera RC Nerf Blasting Car 2.4 GHz (370240020)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T19:40:00+01:00",
-      "checked": "2026-11-23T19:40:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
       "id": "jbl-quantum-100m2",
       "asin": "B0D6NLHV8N",
       "brand": "JBL",
@@ -1758,44 +528,6 @@
       "checked": "2026-11-23T18:35:00+01:00"
     },
     {
-      "id": "gillette-fusion5-16-klingen",
-      "asin": "B0BS1H1Z2R",
-      "brand": "Gillette",
-      "cat": "home",
-      "now": 38.99,
-      "was": 58.99,
-      "title": {
-        "de": "Gillette Fusion5 Rasierklingen, 16 Stück",
-        "en": "Gillette Fusion5 razor blades, 16 pack"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T18:35:00+01:00",
-      "checked": "2026-11-23T18:35:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "hot-wheels-mega-loop-garage-jlc55",
-      "asin": "B0DR3ZFQC6",
-      "brand": "Hot Wheels",
-      "cat": "toys",
-      "now": 44.98,
-      "was": 79.99,
-      "title": {
-        "de": "Hot Wheels Mega Loop Garage mit Auto und Hubschrauber",
-        "en": "Hot Wheels Mega Loop Garage with car and helicopter"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T18:35:00+01:00",
-      "checked": "2026-11-23T18:35:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
       "id": "philips-haartrockner-5000-bhd510",
       "asin": "B0C9V91171",
       "brand": "PHILIPS",
@@ -1812,253 +544,6 @@
       },
       "added": "2026-11-23T17:35:00+01:00",
       "checked": "2026-11-23T17:35:00+01:00"
-    },
-    {
-      "id": "pampers-premium-protection-gr4-186",
-      "asin": "B0GKVBB85B",
-      "brand": "Pampers",
-      "cat": "home",
-      "now": 40.75,
-      "was": 59.81,
-      "title": {
-        "de": "Pampers Premium Protection Größe 4, 186 Windeln",
-        "en": "Pampers Premium Protection size 4, 186 nappies"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T17:35:00+01:00",
-      "checked": "2026-11-23T17:35:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "amazon-echo-show-11",
-      "asin": "B0DTQCWJBR",
-      "brand": "Amazon",
-      "cat": "smarthome",
-      "now": 179.99,
-      "was": 269.99,
-      "title": {
-        "de": "Amazon Echo Show 11 (neueste Generation)",
-        "en": "Amazon Echo Show 11 (latest generation)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T17:35:00+01:00",
-      "checked": "2026-11-23T17:35:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "kosmos-karak",
-      "asin": "B0916YHDY1",
-      "brand": "Thames & Kosmos",
-      "cat": "toys",
-      "now": 17.29,
-      "was": 29.99,
-      "title": {
-        "de": "KOSMOS Karak – Das Abenteuer beginnt (Brettspiel)",
-        "en": "KOSMOS Karak board game"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T17:35:00+01:00",
-      "checked": "2026-11-23T17:35:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "lego-31168-ritterburg",
-      "asin": "B0DWDT5BQ9",
-      "brand": "LEGO",
-      "cat": "toys",
-      "now": 78.79,
-      "was": 119.99,
-      "title": {
-        "de": "LEGO Creator 3in1 31168 Ritterburg im Mittelalter",
-        "en": "LEGO Creator 3in1 31168 Medieval Castle"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T17:35:00+01:00",
-      "checked": "2026-11-23T17:35:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "playmobil-71466-feuerwehrmotorrad",
-      "asin": "B0CK1V24GW",
-      "brand": "PLAYMOBIL",
-      "cat": "toys",
-      "now": 6.79,
-      "was": 12.99,
-      "title": {
-        "de": "PLAYMOBIL 71466 Feuerwehrmotorrad am Unfallort",
-        "en": "PLAYMOBIL 71466 Fire motorcycle at the accident scene"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T17:35:00+01:00",
-      "checked": "2026-11-23T17:35:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "playmobil-71202-rettungswagen",
-      "asin": "B0BKQP7DSS",
-      "brand": "PLAYMOBIL",
-      "cat": "toys",
-      "now": 35.09,
-      "was": 59.99,
-      "title": {
-        "de": "PLAYMOBIL 71202 Rettungswagen mit Licht und Sound",
-        "en": "PLAYMOBIL 71202 Ambulance with lights and sound"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T17:35:00+01:00",
-      "checked": "2026-11-23T17:35:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "playmobil-71615-krankenhaus",
-      "asin": "B0D1XZL4NF",
-      "brand": "PLAYMOBIL",
-      "cat": "toys",
-      "now": 56.99,
-      "was": 99.99,
-      "title": {
-        "de": "PLAYMOBIL 71615 Modernes Krankenhaus",
-        "en": "PLAYMOBIL 71615 Modern Hospital"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T17:35:00+01:00",
-      "checked": "2026-11-23T17:35:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "hot-wheels-city-t-rex-garage",
-      "asin": "B0G43R2F1C",
-      "brand": "Hot Wheels",
-      "cat": "toys",
-      "now": 78.99,
-      "was": 154.99,
-      "title": {
-        "de": "Hot Wheels City Ultimative T-Rex Garage mit 2 Autos",
-        "en": "Hot Wheels City Ultimate T-Rex Garage with 2 cars"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T15:35:00+01:00",
-      "checked": "2026-11-23T15:35:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "amazon-kindle-paperwhite-kids-2024",
-      "asin": "B0CFPBQXGP",
-      "brand": "Amazon",
-      "cat": "computer",
-      "now": 144.99,
-      "was": 234.99,
-      "title": {
-        "de": "Amazon Kindle Paperwhite Kids 16 GB (Version 2024)",
-        "en": "Amazon Kindle Paperwhite Kids 16 GB (2024)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T15:35:00+01:00",
-      "checked": "2026-11-23T15:35:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "logitech-mk270-set",
-      "asin": "B00BCE30RS",
-      "brand": "Logitech",
-      "cat": "computer",
-      "now": 17.09,
-      "was": 29.99,
-      "title": {
-        "de": "Logitech MK270 kabelloses Tastatur-Maus-Set",
-        "en": "Logitech MK270 wireless keyboard and mouse combo"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T15:35:00+01:00",
-      "checked": "2026-11-23T15:35:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "bosch-multitalent-3-mcm3631m",
-      "asin": "B0HF8SMV7T",
-      "brand": "Bosch",
-      "cat": "kitchen",
-      "now": 79,
-      "was": 139.99,
-      "title": {
-        "de": "Bosch MultiTalent 3 MCM3631M Küchenmaschine, 800 W",
-        "en": "Bosch MultiTalent 3 MCM3631M food processor, 800 W"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T15:35:00+01:00",
-      "checked": "2026-11-23T15:35:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "amazon-echo-show-5-3gen",
-      "asin": "B09B2S8WKD",
-      "brand": "Amazon",
-      "cat": "smarthome",
-      "now": 64.99,
-      "was": 119.99,
-      "title": {
-        "de": "Amazon Echo Show 5 (3. Generation), kompaktes Smart Display",
-        "en": "Amazon Echo Show 5 (3rd gen), compact smart display"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T15:35:00+01:00",
-      "checked": "2026-11-23T15:35:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "amazon-echo-dot-5-2022",
-      "asin": "B09B8RF4PY",
-      "brand": "Amazon",
-      "cat": "smarthome",
-      "now": 34.99,
-      "was": 89.99,
-      "title": {
-        "de": "Amazon Echo Dot (5. Generation, 2022), smarter Lautsprecher mit Alexa",
-        "en": "Amazon Echo Dot (5th gen, 2022), smart speaker with Alexa"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T15:35:00+01:00",
-      "checked": "2026-11-23T15:35:00+01:00",
-      "validUntil": "2026-11-30"
     },
     {
       "id": "zewa-wisch-weg-sparblatt-mega-pack",
@@ -2112,8 +597,7 @@
         "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-23T10:10:00+01:00",
-      "checked": "2026-11-23T10:10:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-23T10:10:00+01:00"
     },
     {
       "id": "samsung-gu65u7099hu-65-zoll",
@@ -2131,65 +615,7 @@
         "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-23T10:10:00+01:00",
-      "checked": "2026-11-23T10:10:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "dyson-v8-origin",
-      "asin": "B0GVP7XY36",
-      "brand": "Dyson",
-      "cat": "home",
-      "now": 229,
-      "was": 379,
-      "title": {
-        "de": "Dyson V8 Origin Akku-Staubsauger",
-        "en": "Dyson V8 Origin cordless vacuum"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T10:10:00+01:00",
-      "checked": "2026-11-23T10:10:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "fitbit-versa-4",
-      "asin": "B0B6WRRCM3",
-      "brand": "Fitbit",
-      "cat": "watch",
-      "now": 99,
-      "was": 229.95,
-      "title": {
-        "de": "Fitbit Versa 4 Smartwatch (Sandrosa/Kupferrosé)",
-        "en": "Fitbit Versa 4 smartwatch (pink sand/copper rose)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T10:10:00+01:00",
-      "checked": "2026-11-23T10:10:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "amazon-echo-show-15-2024",
-      "asin": "B0C7XHY6YS",
-      "brand": "Amazon",
-      "cat": "smarthome",
-      "now": 219.99,
-      "was": 379.99,
-      "title": {
-        "de": "Amazon Echo Show 15 (neueste Generation), 15,6-Zoll-Smart-Display",
-        "en": "Amazon Echo Show 15 (latest generation), 15.6-inch smart display"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T10:10:00+01:00",
-      "checked": "2026-11-23T10:10:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-23T10:10:00+01:00"
     },
     {
       "id": "amazon-kindle-kids-2024",
@@ -2207,103 +633,7 @@
         "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-23T10:10:00+01:00",
-      "checked": "2026-11-23T10:10:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "amazon-echo-spot-2024",
-      "asin": "B0C2S2J7JP",
-      "brand": "Amazon",
-      "cat": "smarthome",
-      "now": 49.99,
-      "was": 119.99,
-      "title": {
-        "de": "Amazon Echo Spot (neueste Generation), smarter Wecker mit Alexa",
-        "en": "Amazon Echo Spot (latest generation), smart alarm clock with Alexa"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T10:10:00+01:00",
-      "checked": "2026-11-23T10:10:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "hakle-traumweich-16-rollen",
-      "asin": "B01G8I0ELM",
-      "brand": "Hakle",
-      "cat": "home",
-      "now": 5.99,
-      "was": 9.98,
-      "title": {
-        "de": "Hakle Traumweich Toilettenpapier 4-lagig, 16 Rollen",
-        "en": "Hakle Traumweich toilet paper 4-ply, 16 rolls"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T09:55:00+01:00",
-      "checked": "2026-11-23T09:55:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "pampers-premium-protection-gr1-248",
-      "asin": "B0GKVFHQ84",
-      "brand": "Pampers",
-      "cat": "home",
-      "now": 36.19,
-      "was": 54.19,
-      "title": {
-        "de": "Pampers Premium Protection Größe 1 (2–5 kg), 248 Windeln",
-        "en": "Pampers Premium Protection size 1 (2–5 kg), 248 nappies"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T09:55:00+01:00",
-      "checked": "2026-11-23T09:55:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "gillette-fusion5-24-klingen",
-      "asin": "B09D7R2YX7",
-      "brand": "Gillette",
-      "cat": "beauty",
-      "now": 49.99,
-      "was": 77.99,
-      "title": {
-        "de": "Gillette Fusion5 Rasierklingen, 24 Stück",
-        "en": "Gillette Fusion5 razor blades, 24 pack"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T09:55:00+01:00",
-      "checked": "2026-11-23T09:55:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "philips-oneblade-360-ersatzklingen",
-      "asin": "B0GMHCMVCP",
-      "brand": "PHILIPS",
-      "cat": "beauty",
-      "now": 34.99,
-      "was": 57.99,
-      "title": {
-        "de": "Philips OneBlade 360 Original-Ersatzklingen",
-        "en": "Philips OneBlade 360 original replacement blades"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T09:55:00+01:00",
-      "checked": "2026-11-23T09:55:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-23T10:10:00+01:00"
     },
     {
       "id": "brita-maxtra-pro-extra-kalkschutz-6er",
@@ -2321,238 +651,7 @@
         "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-23T09:55:00+01:00",
-      "checked": "2026-11-23T09:55:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "ravensburger-26888-weltreise",
-      "asin": "B087SDMLQ4",
-      "brand": "Ravensburger",
-      "cat": "toys",
-      "now": 24.99,
-      "was": 49.99,
-      "title": {
-        "de": "Ravensburger Familienspiel 26888 Weltreise",
-        "en": "Ravensburger family game 26888 Weltreise (World Tour)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T08:35:00+01:00",
-      "checked": "2026-11-23T08:35:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "playmobil-71144-swat-gelaendefahrzeug",
-      "asin": "B0BT8BY881",
-      "brand": "PLAYMOBIL",
-      "cat": "toys",
-      "now": 35.99,
-      "was": 69.99,
-      "title": {
-        "de": "PLAYMOBIL City Action 71144 SWAT-Geländefahrzeug mit Licht und Sound",
-        "en": "PLAYMOBIL City Action 71144 SWAT off-road vehicle with light and sound"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T08:35:00+01:00",
-      "checked": "2026-11-23T08:35:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "lego-75421-darth-vaders-tie-fighter-smart-play",
-      "asin": "B0FPXVHD1Y",
-      "brand": "LEGO",
-      "cat": "toys",
-      "now": 39.89,
-      "was": 69.99,
-      "title": {
-        "de": "LEGO Star Wars SMART Play 75421 Darth Vaders TIE Fighter",
-        "en": "LEGO Star Wars SMART Play 75421 Darth Vader's TIE Fighter"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T08:35:00+01:00",
-      "checked": "2026-11-23T08:35:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "lego-71868-wyldfyres-drachenmech",
-      "asin": "B0FPXGXPWD",
-      "brand": "LEGO",
-      "cat": "toys",
-      "now": 49.7,
-      "was": 89.99,
-      "title": {
-        "de": "LEGO Ninjago 71868 Wyldfyres Drachenmech",
-        "en": "LEGO Ninjago 71868 Wyldfyre's Dragon Mech"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T08:35:00+01:00",
-      "checked": "2026-11-23T08:35:00+01:00",
-      "validUntil": "2026-11-28"
-    },
-    {
-      "id": "playmobil-71418-piratenschiff",
-      "asin": "B0CJ34B965",
-      "brand": "PLAYMOBIL",
-      "cat": "toys",
-      "now": 28.86,
-      "was": 49.99,
-      "title": {
-        "de": "PLAYMOBIL Pirates 71418 Piratenschiff",
-        "en": "PLAYMOBIL Pirates 71418 Pirate Ship"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T05:10:00+01:00",
-      "checked": "2026-11-23T05:10:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "carrera-rc-mario-kart-pipe-kart-bowser",
-      "asin": "B0F5X9PYCW",
-      "brand": "Carrera",
-      "cat": "toys",
-      "now": 35.09,
-      "was": 45.48,
-      "title": {
-        "de": "Carrera RC Mario Kart Pipe Kart Bowser (1:18, 2,4 GHz)",
-        "en": "Carrera RC Mario Kart Pipe Kart Bowser (1:18, 2.4 GHz)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T05:10:00+01:00",
-      "checked": "2026-11-23T05:10:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "carrera-rc-factory-racing-21-buggy",
-      "asin": "B0CVRTTRLB",
-      "brand": "Carrera",
-      "cat": "toys",
-      "now": 25.79,
-      "was": 39.99,
-      "title": {
-        "de": "Carrera RC Factory Racing 21 Elektro-Buggy 1:20 (2,4 GHz)",
-        "en": "Carrera RC Factory Racing 21 electric buggy 1:20 (2.4 GHz)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T05:10:00+01:00",
-      "checked": "2026-11-23T05:10:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "carrera-first-mario-kart-mario-vs-yoshi",
-      "asin": "B07PQGP8B7",
-      "brand": "Carrera",
-      "cat": "toys",
-      "now": 20.09,
-      "was": 26.7,
-      "title": {
-        "de": "Carrera FIRST Mario Kart – Mario vs. Yoshi Rennbahn (1:50, 2,4 m)",
-        "en": "Carrera FIRST Mario Kart – Mario vs. Yoshi race track (1:50, 2.4 m)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 23 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-23T05:10:00+01:00",
-      "checked": "2026-11-23T05:10:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "playmobil-71743-welpenhaus",
-      "asin": "B0DPJ8FHX6",
-      "brand": "PLAYMOBIL",
-      "cat": "toys",
-      "now": 15.06,
-      "was": 39.99,
-      "title": {
-        "de": "PLAYMOBIL My Life 71743 Welpenhaus",
-        "en": "PLAYMOBIL My Life 71743 Puppy House"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 22.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 22 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-22T21:10:00+01:00",
-      "checked": "2026-11-22T21:10:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "playmobil-71532-riesenkrabbe",
-      "asin": "B0CK2JTPW5",
-      "brand": "PLAYMOBIL",
-      "cat": "toys",
-      "now": 9.83,
-      "was": 24.99,
-      "title": {
-        "de": "PLAYMOBIL Pirates 71532 Kampf gegen die Riesenkrabbe",
-        "en": "PLAYMOBIL Pirates 71532 Battle against the Giant Crab"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 22.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 22 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-22T20:30:00+01:00",
-      "checked": "2026-11-22T20:30:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "amazon-echo-dot-max-graphit",
-      "asin": "B0DKLFHZDH",
-      "brand": "Amazon",
-      "cat": "smarthome",
-      "now": 54.99,
-      "was": 129.99,
-      "title": {
-        "de": "Amazon Echo Dot Max (neueste Generation, Graphit)",
-        "en": "Amazon Echo Dot Max (latest generation, graphite)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 22.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 22 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-22T20:30:00+01:00",
-      "checked": "2026-11-22T20:30:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "alternate-tefal-easy-fry-oven-grill-fw5018",
-      "shop": "alternate",
-      "shopName": "Alternate",
-      "link": "https://www.awin1.com/cread.php?awinmid=11731&awinaffid=2721610&clickref=perldeals&ued=https%3A%2F%2Fwww.alternate.de%2FTefal%2FEasy-Fry-Oven-Grill-Mini-Backofen%2Fhtml%2Fproduct%2F1756316&platform=pl",
-      "brand": "Tefal",
-      "cat": "kitchen",
-      "now": 99.9,
-      "was": 159.99,
-      "added": "2026-11-22T18:30:00+01:00",
-      "checked": "2026-11-22T18:30:00+01:00",
-      "validUntil": "2026-11-26",
-      "title": {
-        "de": "Tefal Easy Fry Oven & Grill FW5018 Heißluftfritteuse 11 l",
-        "en": "Tefal Easy Fry Oven & Grill FW5018 air fryer 11 l"
-      },
-      "note": {
-        "de": "Alternate-Wochendeal am 22.11.2026 für 99,90 € (günstigstes Angebot bei idealo); nächstes Händlerangebot bei idealo 159,99 € (Vergleichspreis), geprüft am 22.11.2026.",
-        "en": "Alternate weekly deal on 22 Nov 2026 for €99.90 (lowest offer on idealo); next retailer offer on idealo €159.99 (reference), checked 22 Nov 2026."
-      }
+      "checked": "2026-11-23T09:55:00+01:00"
     },
     {
       "id": "lego-40820-grosse-weihnachtsmann-minifigur",
@@ -2726,25 +825,6 @@
       "validUntil": "2026-12-01"
     },
     {
-      "id": "bosch-readyy-y-serie-2-akkusauger",
-      "asin": "B0HJ97RRL9",
-      "brand": "Bosch",
-      "cat": "home",
-      "now": 89.99,
-      "was": 159.99,
-      "title": {
-        "de": "Bosch 2-in-1 Akku-Staubsauger Readyy'y Serie 2",
-        "en": "Bosch 2-in-1 cordless vacuum Readyy'y Series 2"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 22.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 22 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-22T12:25:00+01:00",
-      "checked": "2026-11-22T12:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
       "id": "pokemon-wm-deck-2024-sakuya-ota",
       "asin": "B0FF4RQLDW",
       "brand": "Pokémon",
@@ -2760,103 +840,7 @@
         "en": "Amazon price via Amazon API on 22 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-22T10:40:00+01:00",
-      "checked": "2026-11-22T10:40:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "philips-luftreiniger-600-serie",
-      "asin": "B0CCF2NKCW",
-      "brand": "PHILIPS",
-      "cat": "home",
-      "now": 79.99,
-      "was": 99.99,
-      "title": {
-        "de": "Philips Luftreiniger 600 Serie mit SmartSensor",
-        "en": "Philips Air Purifier 600 Series with SmartSensor"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 22.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 22 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-22T10:40:00+01:00",
-      "checked": "2026-11-22T10:40:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "grundig-vch-9832-handstaubsauger",
-      "asin": "B07S5WCS1N",
-      "brand": "GRUNDIG",
-      "cat": "home",
-      "now": 69,
-      "was": 89.99,
-      "title": {
-        "de": "GRUNDIG VCH 9832 2-in-1 Akku-Handstaubsauger",
-        "en": "GRUNDIG VCH 9832 2-in-1 cordless handheld vacuum"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 22.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 22 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-22T10:40:00+01:00",
-      "checked": "2026-11-22T10:40:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "hp-smart-tank-7007",
-      "asin": "B0FG84ZZ78",
-      "brand": "HP",
-      "cat": "computer",
-      "now": 195.99,
-      "was": 259.98,
-      "title": {
-        "de": "HP Smart Tank 7007 Multifunktionsdrucker (WLAN, Duplex)",
-        "en": "HP Smart Tank 7007 all-in-one printer (Wi-Fi, duplex)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 22.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 22 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-22T10:40:00+01:00",
-      "checked": "2026-11-22T10:40:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "bosch-easyaquatak-120-premium-kit",
-      "asin": "B086XYFJ3J",
-      "brand": "Bosch",
-      "cat": "garden",
-      "now": 68.82,
-      "was": 97.95,
-      "title": {
-        "de": "Bosch Hochdruckreiniger EasyAquatak 120 Premium Kit",
-        "en": "Bosch EasyAquatak 120 pressure washer premium kit"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 22.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 22 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-22T10:40:00+01:00",
-      "checked": "2026-11-22T10:40:00+01:00",
-      "validUntil": "2026-11-27"
-    },
-    {
-      "id": "motorola-am24-babyphone",
-      "asin": "B0000YVP00",
-      "brand": "Motorola Nursery",
-      "cat": "home",
-      "now": 22.94,
-      "was": 34.06,
-      "title": {
-        "de": "Motorola Nursery AM24 Audio-Babyphone (DECT)",
-        "en": "Motorola Nursery AM24 audio baby monitor (DECT)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 22.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 22 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-22T10:40:00+01:00",
-      "checked": "2026-11-22T10:40:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-22T10:40:00+01:00"
     },
     {
       "id": "wwe-2k26-ps5",
@@ -2874,8 +858,7 @@
         "en": "Amazon price via Amazon API on 22 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-22T10:40:00+01:00",
-      "checked": "2026-11-22T10:40:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-22T10:40:00+01:00"
     },
     {
       "id": "mafia-the-old-country-ps5",
@@ -2893,27 +876,7 @@
         "en": "Amazon price via Amazon API on 22 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-22T10:40:00+01:00",
-      "checked": "2026-11-22T10:40:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "shark-powerdetect-clean-empty-ip3225eut",
-      "asin": "B0F6PQQZVT",
-      "brand": "Shark",
-      "cat": "home",
-      "now": 289.99,
-      "was": 499.99,
-      "title": {
-        "de": "Shark PowerDetect Clean & Empty Akkusauger IP3225EUT mit Absaugstation",
-        "en": "Shark PowerDetect Clean & Empty cordless vacuum IP3225EUT with empty station"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 22.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 22 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-22T10:40:00+01:00",
-      "checked": "2026-11-22T10:40:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-22T10:40:00+01:00"
     },
     {
       "id": "koorui-27-zoll-curved-qhd-180hz",
@@ -2931,141 +894,7 @@
         "en": "Amazon price via Amazon API on 19 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-19T17:25:00+01:00",
-      "checked": "2026-11-19T17:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "playmobil-abenteuerspielplatz-city-life",
-      "asin": "B082PGNDBV",
-      "brand": "PLAYMOBIL",
-      "cat": "toys",
-      "now": 23.99,
-      "was": 34.99,
-      "title": {
-        "de": "PLAYMOBIL City Life Abenteuerspielplatz",
-        "en": "PLAYMOBIL City Life adventure playground"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 19.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 19 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-19T16:25:00+01:00",
-      "checked": "2026-11-19T16:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "russell-hobbs-filterkaffeemaschine-5-tassen",
-      "asin": "B07NDCM7NB",
-      "brand": "Russell Hobbs",
-      "cat": "kitchen",
-      "now": 25.49,
-      "was": 33,
-      "title": {
-        "de": "Russell Hobbs Filterkaffeemaschine 0,6 l (5 Tassen)",
-        "en": "Russell Hobbs filter coffee maker 0.6 l (5 cups)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 19.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 19 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-19T15:25:00+01:00",
-      "checked": "2026-11-19T15:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "hyperx-cloud-iii-headset",
-      "asin": "B0C3BSZ56D",
-      "brand": "HyperX",
-      "cat": "computer",
-      "now": 49.99,
-      "was": 63.48,
-      "title": {
-        "de": "HyperX Cloud III Gaming-Headset (kabelgebunden)",
-        "en": "HyperX Cloud III gaming headset (wired)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 19.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 19 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-19T15:25:00+01:00",
-      "checked": "2026-11-19T15:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "dell-15-i5-1334u-8gb-512gb",
-      "asin": "B0H5CRTBQY",
-      "brand": "Dell",
-      "cat": "computer",
-      "now": 449,
-      "was": 579,
-      "title": {
-        "de": "Dell 15 Laptop (Core i5-1334U, 8 GB, 512 GB SSD, 15\" FHD)",
-        "en": "Dell 15 laptop (Core i5-1334U, 8 GB, 512 GB SSD, 15\" FHD)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 19.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 19 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-19T14:25:00+01:00",
-      "checked": "2026-11-19T14:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "tcl-43t6c-43-zoll",
-      "asin": "B0DW98NN53",
-      "brand": "TCL",
-      "cat": "tv",
-      "now": 207,
-      "was": 259,
-      "title": {
-        "de": "TCL 43T6C 43\" QLED 4K Fire TV",
-        "en": "TCL 43T6C 43\" QLED 4K Fire TV"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 19.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 19 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-19T12:30:00+01:00",
-      "checked": "2026-11-19T12:30:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "philips-luftreiniger-pureprotect-lite-700",
-      "asin": "B0H6JF1PC8",
-      "brand": "Philips",
-      "cat": "home",
-      "now": 94.98,
-      "was": 119.99,
-      "title": {
-        "de": "Philips Luftreiniger PureProtect Lite 700 (bis 75 m²)",
-        "en": "Philips air purifier PureProtect Lite 700 (up to 75 m²)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 19.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 19 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-19T11:25:00+01:00",
-      "checked": "2026-11-19T11:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "brueder-mannesmann-werkzeugkoffer-87-teilig",
-      "asin": "B01M8G4JVD",
-      "brand": "Brüder Mannesmann",
-      "cat": "tools",
-      "now": 39.99,
-      "was": 52.35,
-      "title": {
-        "de": "Brüder Mannesmann Werkzeugkoffer 87-teilig",
-        "en": "Brüder Mannesmann tool case 87 pieces"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 19.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 19 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-19T11:25:00+01:00",
-      "checked": "2026-11-19T11:25:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-19T17:25:00+01:00"
     },
     {
       "id": "pokemon-deluxe-kampfdeck-zapdos-ex",
@@ -3083,46 +912,7 @@
         "en": "Amazon price via Amazon API on 19 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-19T10:25:00+01:00",
-      "checked": "2026-11-19T10:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "hp-deskjet-4320",
-      "asin": "B0FCSVV6X7",
-      "brand": "HP",
-      "cat": "computer",
-      "now": 45.99,
-      "was": 57.9,
-      "title": {
-        "de": "HP DeskJet 4320 Multifunktionsdrucker",
-        "en": "HP DeskJet 4320 all-in-one printer"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 19.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 19 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-19T10:25:00+01:00",
-      "checked": "2026-11-19T10:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "worx-wa3644-akku-20v-4ah",
-      "asin": "B0CLYQH7TJ",
-      "brand": "WORX",
-      "cat": "tools",
-      "now": 32.27,
-      "was": 42.95,
-      "title": {
-        "de": "WORX WA3644 PowerShare Pro Akku 20 V 4,0 Ah",
-        "en": "WORX WA3644 PowerShare Pro battery 20 V 4.0 Ah"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 19.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 19 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-19T10:25:00+01:00",
-      "checked": "2026-11-19T10:25:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-19T10:25:00+01:00"
     },
     {
       "id": "grundig-wk-4420-wasserkocher",
@@ -3140,8 +930,7 @@
         "en": "Amazon price via Amazon API on 19 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-19T10:25:00+01:00",
-      "checked": "2026-11-19T10:25:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-19T10:25:00+01:00"
     },
     {
       "id": "remington-proluxe-midnight-ac9140b",
@@ -3159,46 +948,7 @@
         "en": "Amazon price via Amazon API on 19 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-19T10:25:00+01:00",
-      "checked": "2026-11-19T10:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "motorola-am21-babyphone",
-      "asin": "B08BG3DJJ3",
-      "brand": "Motorola",
-      "cat": "home",
-      "now": 19.94,
-      "was": 26.99,
-      "title": {
-        "de": "Motorola Nursery AM21 Audio-Babyphone (DECT)",
-        "en": "Motorola Nursery AM21 audio baby monitor (DECT)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 19.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 19 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-19T07:25:00+01:00",
-      "checked": "2026-11-19T07:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "segway-navimow-i105-garage",
-      "asin": "B0FJL5RFPQ",
-      "brand": "Segway",
-      "cat": "garden",
-      "now": 599,
-      "was": 799,
-      "title": {
-        "de": "Segway Navimow i105 Mähroboter mit Garage (ohne Begrenzungskabel, 500 m²)",
-        "en": "Segway Navimow i105 robot mower with garage (wire-free, 500 m²)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 19.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Navimow EU Official Store.",
-        "en": "Amazon price via Amazon API on 19 Nov 2026; reference = Amazon \"was\" price. Sold by Navimow EU Official Store."
-      },
-      "added": "2026-11-19T07:25:00+01:00",
-      "checked": "2026-11-19T07:25:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-19T10:25:00+01:00"
     },
     {
       "id": "pocketbook-inkpad-eo-64gb",
@@ -3234,8 +984,7 @@
         "en": "Amazon price via Amazon API on 19 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-19T07:25:00+01:00",
-      "checked": "2026-11-19T07:25:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-19T07:25:00+01:00"
     },
     {
       "id": "pokemon-wm-deck-2024-crushing-thorn",
@@ -3253,141 +1002,7 @@
         "en": "Amazon price via Amazon API on 19 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-19T07:25:00+01:00",
-      "checked": "2026-11-19T07:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "canon-pixma-tr7650",
-      "asin": "B0CZP8X9H5",
-      "brand": "Canon",
-      "cat": "computer",
-      "now": 130.9,
-      "was": 168.01,
-      "title": {
-        "de": "Canon PIXMA TR7650 Multifunktionsdrucker (4-in-1, WLAN)",
-        "en": "Canon PIXMA TR7650 all-in-one printer (4-in-1, Wi-Fi)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 19.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 19 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-19T07:25:00+01:00",
-      "checked": "2026-11-19T07:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "hp-laserjet-m209d",
-      "asin": "B0DBRCW7C5",
-      "brand": "HP",
-      "cat": "computer",
-      "now": 69.99,
-      "was": 95,
-      "title": {
-        "de": "HP LaserJet M209d Laserdrucker (s/w, Duplex)",
-        "en": "HP LaserJet M209d laser printer (mono, duplex)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 19.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 19 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-19T07:25:00+01:00",
-      "checked": "2026-11-19T07:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "bosch-mum5x720-kuechenmaschine",
-      "asin": "B0B9XZ4N87",
-      "brand": "Bosch",
-      "cat": "kitchen",
-      "now": 198.99,
-      "was": 289.99,
-      "title": {
-        "de": "Bosch MUM5X720 Küchenmaschine mit integrierter Waage (3,9 l)",
-        "en": "Bosch MUM5X720 stand mixer with built-in scale (3.9 l)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 19.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 19 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-19T07:25:00+01:00",
-      "checked": "2026-11-19T07:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "russell-hobbs-wasserkocher-retro-21671-70",
-      "asin": "B01J1RJH7Y",
-      "brand": "Russell Hobbs",
-      "cat": "kitchen",
-      "now": 30.04,
-      "was": 48.59,
-      "title": {
-        "de": "Russell Hobbs Retro Wasserkocher 21671-70 (1,7 l, Edelstahl, Schwarz)",
-        "en": "Russell Hobbs Retro kettle 21671-70 (1.7 l, stainless steel, black)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 18.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 18 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-18T19:25:00+01:00",
-      "checked": "2026-11-18T19:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "cecotec-cremmaet-latte-touch",
-      "asin": "B0FKT11RN6",
-      "brand": "Cecotec",
-      "cat": "kitchen",
-      "now": 193.99,
-      "was": 299,
-      "title": {
-        "de": "Cecotec Cremmaet Latte Touch Kaffeevollautomat",
-        "en": "Cecotec Cremmaet Latte Touch bean-to-cup coffee machine"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 18.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 18 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-18T17:25:00+01:00",
-      "checked": "2026-11-18T17:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "bosch-universalimpact-18v-1-akku",
-      "asin": "B09877WFM6",
-      "brand": "Bosch",
-      "cat": "tools",
-      "now": 78.69,
-      "was": 104.99,
-      "title": {
-        "de": "Bosch UniversalImpact 18V Akku-Schlagbohrschrauber (1 Akku)",
-        "en": "Bosch UniversalImpact 18V cordless impact drill (1 battery)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 18.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 18 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-18T17:25:00+01:00",
-      "checked": "2026-11-18T17:25:00+01:00",
-      "validUntil": "2026-11-27"
-    },
-    {
-      "id": "razer-deathadder-v3-hyperspeed",
-      "asin": "B0D384K6L9",
-      "brand": "Razer",
-      "cat": "computer",
-      "now": 55.49,
-      "was": 70.35,
-      "title": {
-        "de": "Razer DeathAdder V3 HyperSpeed kabellose Gaming-Maus",
-        "en": "Razer DeathAdder V3 HyperSpeed wireless gaming mouse"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 18.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 18 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-18T17:25:00+01:00",
-      "checked": "2026-11-18T17:25:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-19T07:25:00+01:00"
     },
     {
       "id": "tcl-65t6c-65-zoll",
@@ -3405,27 +1020,7 @@
         "en": "Amazon price via Amazon API on 18 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-18T17:25:00+01:00",
-      "checked": "2026-11-18T17:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "tcl-75t6c-75-zoll",
-      "asin": "B0DW996637",
-      "brand": "TCL",
-      "cat": "tv",
-      "now": 479,
-      "was": 599,
-      "title": {
-        "de": "TCL 75T6C 75\" QLED 4K Fire TV",
-        "en": "TCL 75T6C 75\" QLED 4K Fire TV"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 18.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 18 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-18T08:25:00+01:00",
-      "checked": "2026-11-18T08:25:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-18T17:25:00+01:00"
     },
     {
       "id": "playmobil-feuerwehrflugzeug-loeschfunktion",
@@ -3446,44 +1041,6 @@
       "checked": "2026-11-18T08:25:00+01:00"
     },
     {
-      "id": "microsoft-surface-laptop-snapdragon-x2-elite",
-      "asin": "B0GWDRX83G",
-      "brand": "Microsoft",
-      "cat": "computer",
-      "now": 1169,
-      "was": 1799,
-      "title": {
-        "de": "Microsoft Surface Laptop 13,8\" Snapdragon X2 Elite, 16 GB",
-        "en": "Microsoft Surface Laptop 13.8\" Snapdragon X2 Elite, 16 GB"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 18.11.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 18 Nov 2026; reference = Amazon list price. Sold by Amazon."
-      },
-      "added": "2026-11-18T07:40:00+01:00",
-      "checked": "2026-11-18T07:40:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "zwilling-core-pfannenset-3tlg",
-      "asin": "B0845DNMH3",
-      "brand": "Zwilling",
-      "cat": "kitchen",
-      "now": 107.99,
-      "was": 169,
-      "title": {
-        "de": "ZWILLING Core Bratpfannen-Set, 3-teilig, Keramik",
-        "en": "ZWILLING Core frying pan set, 3 pieces, ceramic"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 18.11.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 18 Nov 2026; reference = Amazon list price. Sold by Amazon."
-      },
-      "added": "2026-11-18T07:40:00+01:00",
-      "checked": "2026-11-18T07:40:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
       "id": "lenovo-legion-27qd-10",
       "asin": "B0FHKZ9ZTS",
       "brand": "Lenovo",
@@ -3499,84 +1056,7 @@
         "en": "Amazon price via Amazon API on 18 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-18T07:40:00+01:00",
-      "checked": "2026-11-18T07:40:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "samsung-microsd-t7-512gb",
-      "asin": "B0GMRHHCHC",
-      "brand": "Samsung",
-      "cat": "computer",
-      "now": 89.99,
-      "was": 149.99,
-      "title": {
-        "de": "Samsung microSD T7 512 GB",
-        "en": "Samsung microSD T7 512 GB"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 18.11.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 18 Nov 2026; reference = Amazon list price. Sold by Amazon."
-      },
-      "added": "2026-11-18T07:40:00+01:00",
-      "checked": "2026-11-18T07:40:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "dreame-l40-ultra-a",
-      "asin": "B0GSRVQB6D",
-      "brand": "Dreame",
-      "cat": "smarthome",
-      "now": 299,
-      "was": 499,
-      "title": {
-        "de": "Dreame L40 Ultra A Saug- und Wischroboter",
-        "en": "Dreame L40 Ultra A robot vacuum and mop"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 18.11.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 18 Nov 2026; reference = Amazon list price. Sold by Amazon."
-      },
-      "added": "2026-11-18T07:40:00+01:00",
-      "checked": "2026-11-18T07:40:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "cmf-buds-pro-2",
-      "asin": "B0F5B56X84",
-      "brand": "CMF by Nothing",
-      "cat": "headphones",
-      "now": 36.95,
-      "was": 64.95,
-      "title": {
-        "de": "CMF by Nothing Buds Pro 2",
-        "en": "CMF by Nothing Buds Pro 2"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 18.11.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 18 Nov 2026; reference = Amazon list price. Sold by Amazon."
-      },
-      "added": "2026-11-18T07:40:00+01:00",
-      "checked": "2026-11-18T07:40:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "cosori-airfryer-6-2l-sichtfenster",
-      "asin": "B0CBC78NGX",
-      "brand": "Cosori",
-      "cat": "kitchen",
-      "now": 59.99,
-      "was": 109.99,
-      "title": {
-        "de": "Cosori Airfryer 6,2 L mit Sichtfenster, 12-in-1",
-        "en": "Cosori air fryer 6.2 L with window, 12-in-1"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 18.11.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 18 Nov 2026; reference = Amazon list price. Sold by Amazon."
-      },
-      "added": "2026-11-18T07:40:00+01:00",
-      "checked": "2026-11-18T07:40:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-18T07:40:00+01:00"
     },
     {
       "id": "philips-senseo-original-plus",
@@ -3594,8 +1074,7 @@
         "en": "Amazon price via Amazon API on 18 Nov 2026; reference = Amazon list price. Sold by Amazon."
       },
       "added": "2026-11-18T07:40:00+01:00",
-      "checked": "2026-11-18T07:40:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-18T07:40:00+01:00"
     },
     {
       "id": "witcher-3-complete-ps5",
@@ -3616,25 +1095,6 @@
       "checked": "2026-11-18T07:40:00+01:00"
     },
     {
-      "id": "amazon-ember-4-55-zoll",
-      "asin": "B0DFNM3XZ9",
-      "brand": "Amazon",
-      "cat": "tv",
-      "now": 349.99,
-      "was": 699.99,
-      "title": {
-        "de": "Amazon Ember 4-Serie 55 Zoll 4K Fire TV",
-        "en": "Amazon Ember 4-Series 55\" 4K Fire TV"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 17.11.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 17 Nov 2026; reference = Amazon list price. Sold by Amazon."
-      },
-      "added": "2026-11-17T20:25:00+01:00",
-      "checked": "2026-11-17T20:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
       "id": "playmobil-71327-grosse-schule",
       "asin": "B0BT89K8TV",
       "brand": "PLAYMOBIL",
@@ -3651,25 +1111,6 @@
       },
       "added": "2026-11-17T19:25:00+01:00",
       "checked": "2026-11-17T19:25:00+01:00"
-    },
-    {
-      "id": "tcl-a65k-soundbar",
-      "asin": "B0H32W1VGZ",
-      "brand": "TCL",
-      "cat": "tv",
-      "now": 179.55,
-      "was": 289,
-      "title": {
-        "de": "TCL A65K 3.1.2-Soundbar mit Subwoofer, Dolby Atmos",
-        "en": "TCL A65K 3.1.2 soundbar with subwoofer, Dolby Atmos"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 17.11.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 17 Nov 2026; reference = Amazon list price. Sold by Amazon."
-      },
-      "added": "2026-11-17T19:25:00+01:00",
-      "checked": "2026-11-17T19:25:00+01:00",
-      "validUntil": "2026-11-30"
     },
     {
       "id": "samsung-microsd-t9-128gb",
@@ -3705,84 +1146,7 @@
         "en": "Amazon price via Amazon API on 17 Nov 2026; reference = Amazon list price. Sold by Amazon."
       },
       "added": "2026-11-17T17:25:00+01:00",
-      "checked": "2026-11-17T17:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "anker-nano-10000-30w",
-      "asin": "B0C9CJKCH3",
-      "brand": "Anker",
-      "cat": "phone",
-      "now": 33.23,
-      "was": 49.99,
-      "title": {
-        "de": "Anker Nano Powerbank 10.000 mAh, 30 W, integriertes USB-C-Kabel",
-        "en": "Anker Nano power bank 10,000 mAh, 30 W, built-in USB-C cable"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 17.11.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch AnkerDirect (offizieller Markenshop).",
-        "en": "Amazon price via Amazon API on 17 Nov 2026; reference = Amazon list price. Sold by AnkerDirect brand store."
-      },
-      "added": "2026-11-17T16:25:00+01:00",
-      "checked": "2026-11-17T16:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "philips-pureprotect-500",
-      "asin": "B0H6JH1B5F",
-      "brand": "Philips",
-      "cat": "home",
-      "now": 49.99,
-      "was": 79.99,
-      "title": {
-        "de": "Philips Luftreiniger PureProtect 500 Serie",
-        "en": "Philips PureProtect 500 series air purifier"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 17.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 17 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-17T16:25:00+01:00",
-      "checked": "2026-11-17T16:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "steelseries-apex-3",
-      "asin": "B083M9CBD5",
-      "brand": "SteelSeries",
-      "cat": "computer",
-      "now": 49.99,
-      "was": 79.99,
-      "title": {
-        "de": "SteelSeries Apex 3 Gaming-Tastatur",
-        "en": "SteelSeries Apex 3 gaming keyboard"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 17.11.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 17 Nov 2026; reference = Amazon list price. Sold by Amazon."
-      },
-      "added": "2026-11-17T16:25:00+01:00",
-      "checked": "2026-11-17T16:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "echo-dot-kids-2022",
-      "asin": "B0FD44RDQV",
-      "brand": "Amazon",
-      "cat": "smarthome",
-      "now": 45.99,
-      "was": 99.99,
-      "title": {
-        "de": "Amazon Echo Dot Kids (Version 2022)",
-        "en": "Amazon Echo Dot Kids (2022)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 17.11.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 17 Nov 2026; reference = Amazon list price. Sold by Amazon."
-      },
-      "added": "2026-11-17T16:25:00+01:00",
-      "checked": "2026-11-17T16:25:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-17T17:25:00+01:00"
     },
     {
       "id": "turtle-beach-rematch-switch",
@@ -3839,63 +1203,6 @@
       "checked": "2026-11-17T15:25:00+01:00"
     },
     {
-      "id": "aoc-24g4zr-260hz",
-      "asin": "B0FR4VXQMV",
-      "brand": "AOC",
-      "cat": "computer",
-      "now": 99,
-      "was": 159,
-      "title": {
-        "de": "AOC 24G4ZR 24\" FHD Gaming-Monitor 260 Hz",
-        "en": "AOC 24G4ZR 24\" FHD gaming monitor 260 Hz"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 17.11.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 17 Nov 2026; reference = Amazon list price. Sold by Amazon."
-      },
-      "added": "2026-11-17T15:25:00+01:00",
-      "checked": "2026-11-17T15:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "xiaomi-tv-f-pro-32-2026",
-      "asin": "B0H7BF91XG",
-      "brand": "Xiaomi",
-      "cat": "tv",
-      "now": 140,
-      "was": 229,
-      "title": {
-        "de": "Xiaomi TV F Pro 32 (2026) QLED Fire TV",
-        "en": "Xiaomi TV F Pro 32 (2026) QLED Fire TV"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 17.11.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 17 Nov 2026; reference = Amazon list price. Sold by Amazon."
-      },
-      "added": "2026-11-17T15:25:00+01:00",
-      "checked": "2026-11-17T15:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "jbl-quantum-250",
-      "asin": "B0FKV9146V",
-      "brand": "JBL",
-      "cat": "headphones",
-      "now": 33.99,
-      "was": 59.99,
-      "title": {
-        "de": "JBL Quantum 250 Gaming-Headset",
-        "en": "JBL Quantum 250 gaming headset"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 17.11.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 17 Nov 2026; reference = Amazon list price. Sold by Amazon."
-      },
-      "added": "2026-11-17T15:25:00+01:00",
-      "checked": "2026-11-17T15:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
       "id": "battlefield-6-ps5",
       "asin": "B0FJY2LKZV",
       "brand": "Electronic Arts",
@@ -3915,25 +1222,6 @@
       "validUntil": "2026-12-06"
     },
     {
-      "id": "petkit-pura-max-2",
-      "asin": "B0D9QJZ7FG",
-      "brand": "PETKIT",
-      "cat": "pets",
-      "now": 389.97,
-      "was": 599,
-      "title": {
-        "de": "PETKIT Pura Max 2 selbstreinigende Katzentoilette",
-        "en": "PETKIT Pura Max 2 self-cleaning litter box"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 17.11.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch PETKIT (offizieller Markenshop).",
-        "en": "Amazon price via Amazon API on 17 Nov 2026; reference = Amazon list price. Sold by PETKIT brand store."
-      },
-      "added": "2026-11-17T14:25:00+01:00",
-      "checked": "2026-11-17T14:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
       "id": "ninja-perfect-temperature-wasserkocher",
       "asin": "B0FLKJSFY4",
       "brand": "Ninja",
@@ -3949,8 +1237,7 @@
         "en": "Amazon price via Amazon API on 17 Nov 2026; reference = Amazon list price. Sold by Amazon."
       },
       "added": "2026-11-17T14:25:00+01:00",
-      "checked": "2026-11-17T14:25:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-17T14:25:00+01:00"
     },
     {
       "id": "lego-72423-shrek",
@@ -3971,25 +1258,6 @@
       "checked": "2026-11-17T13:25:00+01:00"
     },
     {
-      "id": "dell-15-core3-8gb-512gb",
-      "asin": "B0H2NGQNY4",
-      "brand": "Dell",
-      "cat": "computer",
-      "now": 429,
-      "was": 644.58,
-      "title": {
-        "de": "Dell 15 Laptop, Intel Core 3 100U, 8 GB RAM, 512 GB SSD",
-        "en": "Dell 15 laptop, Intel Core 3 100U, 8 GB RAM, 512 GB SSD"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 17.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 17 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-17T13:25:00+01:00",
-      "checked": "2026-11-17T13:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
       "id": "lego-10374-rosa-rosenstrauss",
       "asin": "B01NAET89S",
       "brand": "LEGO",
@@ -4008,63 +1276,6 @@
       "checked": "2026-11-17T13:25:00+01:00"
     },
     {
-      "id": "krups-t8-filterkaffeemaschine",
-      "asin": "B00PHCDIFA",
-      "brand": "Krups",
-      "cat": "kitchen",
-      "now": 94.7,
-      "was": 150,
-      "title": {
-        "de": "Krups T8 Filterkaffeemaschine",
-        "en": "Krups T8 filter coffee maker"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 17.11.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 17 Nov 2026; reference = Amazon list price. Sold by Amazon."
-      },
-      "added": "2026-11-17T13:25:00+01:00",
-      "checked": "2026-11-17T13:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "oppo-enco-air5-pro",
-      "asin": "B0GVJYX9G6",
-      "brand": "OPPO",
-      "cat": "headphones",
-      "now": 55.99,
-      "was": 89.9,
-      "title": {
-        "de": "OPPO Enco Air5 Pro In-Ear-Kopfhörer mit ANC",
-        "en": "OPPO Enco Air5 Pro earbuds with ANC"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 17.11.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 17 Nov 2026; reference = Amazon list price. Sold by Amazon."
-      },
-      "added": "2026-11-17T13:25:00+01:00",
-      "checked": "2026-11-17T13:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "levoit-core-300-luftreiniger",
-      "asin": "B0FDGQLLYL",
-      "brand": "Levoit",
-      "cat": "home",
-      "now": 94.99,
-      "was": 159,
-      "title": {
-        "de": "Levoit Core 300 Luftreiniger",
-        "en": "Levoit Core 300 air purifier"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 17.11.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 17 Nov 2026; reference = Amazon list price. Sold by Amazon."
-      },
-      "added": "2026-11-17T13:25:00+01:00",
-      "checked": "2026-11-17T13:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
       "id": "ninja-foodi-flexdrawer-10-4l",
       "asin": "B0CJVNGMFL",
       "brand": "Ninja",
@@ -4080,8 +1291,7 @@
         "en": "Amazon price via Amazon API on 17 Nov 2026; reference = Amazon list price. Sold by Amazon."
       },
       "added": "2026-11-17T13:25:00+01:00",
-      "checked": "2026-11-17T13:25:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-17T13:25:00+01:00"
     },
     {
       "id": "sony-inzone-h3",
@@ -4099,27 +1309,7 @@
         "en": "Amazon price via Amazon API on 17 Nov 2026; reference = Amazon list price. Sold by Amazon."
       },
       "added": "2026-11-17T13:25:00+01:00",
-      "checked": "2026-11-17T13:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "hp-laptop-15-ryzen5-16gb-512gb",
-      "asin": "B0GMRL7Q32",
-      "brand": "HP",
-      "cat": "computer",
-      "now": 569,
-      "was": 819,
-      "title": {
-        "de": "HP Laptop 15,6\" FHD, Ryzen 5, 16 GB RAM, 512 GB SSD",
-        "en": "HP laptop 15.6\" FHD, Ryzen 5, 16 GB RAM, 512 GB SSD"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 17.11.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 17 Nov 2026; reference = Amazon list price. Sold by Amazon."
-      },
-      "added": "2026-11-17T12:25:00+01:00",
-      "checked": "2026-11-17T12:25:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-17T13:25:00+01:00"
     },
     {
       "id": "playmobil-71607-wohnhaus-wintergarten",
@@ -4176,25 +1366,6 @@
       "checked": "2026-11-17T10:25:00+01:00"
     },
     {
-      "id": "cosori-mini-airfryer-2l",
-      "asin": "B0DJH83G29",
-      "brand": "Cosori",
-      "cat": "kitchen",
-      "now": 47.48,
-      "was": 109.9,
-      "title": {
-        "de": "COSORI Mini-Airfryer 2 L",
-        "en": "COSORI mini air fryer 2 L"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 17.11.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 17 Nov 2026; reference = Amazon list price. Sold by Amazon."
-      },
-      "added": "2026-11-17T10:25:00+01:00",
-      "checked": "2026-11-17T10:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
       "id": "razer-basilisk-v3-35k",
       "asin": "B0DDC8WYTM",
       "brand": "Razer",
@@ -4210,8 +1381,7 @@
         "en": "Amazon price via Amazon API on 17 Nov 2026; reference = Amazon list price. Sold by Amazon."
       },
       "added": "2026-11-17T08:40:00+01:00",
-      "checked": "2026-11-17T08:40:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-17T08:40:00+01:00"
     },
     {
       "id": "cosori-airfryer-dual-2-koerbe",
@@ -4229,8 +1399,7 @@
         "en": "Amazon price via Amazon API on 17 Nov 2026; reference = Amazon list price. Sold by Amazon."
       },
       "added": "2026-11-17T08:40:00+01:00",
-      "checked": "2026-11-17T08:40:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-17T08:40:00+01:00"
     },
     {
       "id": "logitech-c920-hd-pro",
@@ -4248,65 +1417,7 @@
         "en": "Amazon price via Amazon API on 17 Nov 2026; reference = Amazon list price. Sold by Amazon."
       },
       "added": "2026-11-17T08:40:00+01:00",
-      "checked": "2026-11-17T08:40:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "amazon-fire-tv-stick-4k-max",
-      "asin": "B0CW4HD359",
-      "brand": "Amazon",
-      "cat": "tv",
-      "now": 51.99,
-      "was": 114.99,
-      "title": {
-        "de": "Amazon Fire TV Stick 4K Max (neueste Generation)",
-        "en": "Amazon Fire TV Stick 4K Max (latest generation)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 17.11.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 17 Nov 2026; reference = Amazon list price. Sold by Amazon."
-      },
-      "added": "2026-11-17T08:40:00+01:00",
-      "checked": "2026-11-17T08:40:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "amazon-fire-tv-stick-4k-2026",
-      "asin": "B0GSH6FCBN",
-      "brand": "Amazon",
-      "cat": "tv",
-      "now": 31.99,
-      "was": 74.99,
-      "title": {
-        "de": "Amazon Fire TV Stick 4K (neueste Generation)",
-        "en": "Amazon Fire TV Stick 4K (latest generation)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 17.11.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 17 Nov 2026; reference = Amazon list price. Sold by Amazon."
-      },
-      "added": "2026-11-17T08:40:00+01:00",
-      "checked": "2026-11-17T08:40:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "bosch-kuechenmaschine-serie-4-edelstahl",
-      "asin": "B0FNDKZ925",
-      "brand": "Bosch",
-      "cat": "kitchen",
-      "now": 179,
-      "was": 329,
-      "title": {
-        "de": "Bosch Küchenmaschine Serie 4 mit Durchlaufschnitzler",
-        "en": "Bosch Serie 4 food processor with continuous slicer"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 16.11.2026; Vergleichspreis = von Amazon angegebener Listenpreis (UVP). Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 16 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Amazon."
-      },
-      "added": "2026-11-16T14:30:00+01:00",
-      "checked": "2026-11-16T14:30:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-17T08:40:00+01:00"
     },
     {
       "id": "bosch-kuechenmaschine-serie-4",
@@ -4324,8 +1435,7 @@
         "en": "Amazon price via Amazon API on 16 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Amazon."
       },
       "added": "2026-11-16T14:30:00+01:00",
-      "checked": "2026-11-16T14:30:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-16T14:30:00+01:00"
     },
     {
       "id": "playmobil-71610-kinderzimmer",
@@ -4361,46 +1471,7 @@
         "en": "Amazon price via Amazon API on 16 Nov 2026; reference = Amazon's \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-16T12:25:00+01:00",
-      "checked": "2026-11-16T12:25:00+01:00",
-      "validUntil": "2026-11-20"
-    },
-    {
-      "id": "russell-hobbs-kaffeemaschine-digitaler-timer",
-      "asin": "B01B0YQV66",
-      "brand": "Russell Hobbs",
-      "cat": "kitchen",
-      "now": 27.3,
-      "was": 59.99,
-      "title": {
-        "de": "Russell Hobbs Filterkaffeemaschine mit digitalem Timer",
-        "en": "Russell Hobbs filter coffee maker with digital timer"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 16.11.2026; Vergleichspreis = von Amazon angegebener Listenpreis (UVP). Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 16 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Amazon."
-      },
-      "added": "2026-11-16T12:25:00+01:00",
-      "checked": "2026-11-16T12:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "krups-km3210-pro-aroma-plus",
-      "asin": "B01CSMCD1Q",
-      "brand": "Krups",
-      "cat": "kitchen",
-      "now": 34.99,
-      "was": 57.99,
-      "title": {
-        "de": "Krups KM3210 Pro Aroma Plus Filterkaffeemaschine",
-        "en": "Krups KM3210 Pro Aroma Plus filter coffee maker"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 16.11.2026; Vergleichspreis = von Amazon angegebener Listenpreis (UVP). Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 16 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Amazon."
-      },
-      "added": "2026-11-16T11:30:00+01:00",
-      "checked": "2026-11-16T11:30:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-16T12:25:00+01:00"
     },
     {
       "id": "amazon-fire-tv-soundbar-plus",
@@ -4421,63 +1492,6 @@
       "checked": "2026-11-16T11:30:00+01:00"
     },
     {
-      "id": "tefal-jamie-oliver-cooks-direct-on-24-28",
-      "asin": "B08GHD3JWQ",
-      "brand": "Tefal",
-      "cat": "kitchen",
-      "now": 59.99,
-      "was": 112.17,
-      "title": {
-        "de": "Tefal Jamie Oliver Cook's Direct On Pfannenset 24/28 cm",
-        "en": "Tefal Jamie Oliver Cook's Direct On frying pan set 24/28 cm"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 16.11.2026; Vergleichspreis = von Amazon angegebener Listenpreis (UVP). Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 16 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Amazon."
-      },
-      "added": "2026-11-16T11:30:00+01:00",
-      "checked": "2026-11-16T11:30:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "delonghi-magnifica-evo-silber",
-      "asin": "B09CGSCBK5",
-      "brand": "De'Longhi",
-      "cat": "kitchen",
-      "now": 299.96,
-      "was": 399.99,
-      "title": {
-        "de": "De'Longhi Magnifica Evo Kaffeevollautomat (Silber)",
-        "en": "De'Longhi Magnifica Evo bean-to-cup coffee machine (silver)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 16.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 16 Nov 2026; reference = Amazon's \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-16T11:30:00+01:00",
-      "checked": "2026-11-16T11:30:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "kaercher-k3-fj",
-      "asin": "B0DQ84SBK3",
-      "brand": "Kärcher",
-      "cat": "garden",
-      "now": 101.59,
-      "was": 149.99,
-      "title": {
-        "de": "Kärcher Hochdruckreiniger K 3 FJ",
-        "en": "Kärcher K 3 FJ pressure washer"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 16.11.2026; Vergleichspreis = von Amazon angegebener Listenpreis (UVP). Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 16 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Amazon."
-      },
-      "added": "2026-11-16T11:30:00+01:00",
-      "checked": "2026-11-16T11:30:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
       "id": "aeg-ergorapido-2in1",
       "asin": "B0748MM3ZM",
       "brand": "AEG",
@@ -4493,8 +1507,7 @@
         "en": "Amazon price via Amazon API on 16 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Amazon."
       },
       "added": "2026-11-16T11:30:00+01:00",
-      "checked": "2026-11-16T11:30:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-16T11:30:00+01:00"
     },
     {
       "id": "kindle-kids-16gb-2024",
@@ -4512,84 +1525,7 @@
         "en": "Amazon price via Amazon API on 16 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Amazon."
       },
       "added": "2026-11-16T11:30:00+01:00",
-      "checked": "2026-11-16T11:30:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "tapo-l530e",
-      "asin": "B08GDC99PX",
-      "brand": "Tapo",
-      "cat": "smarthome",
-      "now": 7.2,
-      "was": 14.9,
-      "title": {
-        "de": "Tapo L530E smarte LED-Lampe E27 (mehrfarbig)",
-        "en": "Tapo L530E smart LED bulb E27 (multicolour)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 16.11.2026; Vergleichspreis = von Amazon angegebener Listenpreis (UVP). Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 16 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Amazon."
-      },
-      "added": "2026-11-16T11:30:00+01:00",
-      "checked": "2026-11-16T11:30:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "amazon-fire-tv-cube-3",
-      "asin": "B09BZWZS6S",
-      "brand": "Amazon",
-      "cat": "tv",
-      "now": 119,
-      "was": 229.99,
-      "title": {
-        "de": "Amazon Fire TV Cube (neueste Generation)",
-        "en": "Amazon Fire TV Cube (latest generation)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 16.11.2026; Vergleichspreis = von Amazon angegebener Listenpreis (UVP). Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 16 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Amazon."
-      },
-      "added": "2026-11-16T11:30:00+01:00",
-      "checked": "2026-11-16T11:30:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "russell-hobbs-satisfry-xxl-8-3l",
-      "asin": "B0DWSLJ7HQ",
-      "brand": "Russell Hobbs",
-      "cat": "kitchen",
-      "now": 52.79,
-      "was": 139.99,
-      "title": {
-        "de": "Russell Hobbs Satisfry Heißluftfritteuse XXL 8,3 L",
-        "en": "Russell Hobbs Satisfry XXL air fryer 8.3 L"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 16.11.2026; Vergleichspreis = von Amazon angegebener Listenpreis (UVP). Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 16 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Amazon."
-      },
-      "added": "2026-11-16T11:30:00+01:00",
-      "checked": "2026-11-16T11:30:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "melitta-aromafresh-pro-x",
-      "asin": "B0CF1SPBVC",
-      "brand": "Melitta",
-      "cat": "kitchen",
-      "now": 151,
-      "was": 249.99,
-      "title": {
-        "de": "Melitta AromaFresh Pro X Filterkaffeemaschine mit Mahlwerk",
-        "en": "Melitta AromaFresh Pro X filter coffee maker with grinder"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 16.11.2026; Vergleichspreis = von Amazon angegebener Listenpreis (UVP). Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 16 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Amazon."
-      },
-      "added": "2026-11-16T08:35:00+01:00",
-      "checked": "2026-11-16T08:35:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-16T11:30:00+01:00"
     },
     {
       "id": "lego-77244-mercedes-amg-f1-w15",
@@ -4625,46 +1561,7 @@
         "en": "Amazon price via Amazon API on 16 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Amazon."
       },
       "added": "2026-11-16T08:35:00+01:00",
-      "checked": "2026-11-16T08:35:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "ninja-max-pro-af180eu",
-      "asin": "B0CZXXVKS7",
-      "brand": "Ninja",
-      "cat": "kitchen",
-      "now": 89.99,
-      "was": 149.99,
-      "title": {
-        "de": "Ninja Heißluftfritteuse MAX PRO 6,2 L",
-        "en": "Ninja Air Fryer MAX PRO 6.2 L"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 16.11.2026; Vergleichspreis = von Amazon angegebener Listenpreis (UVP). Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 16 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Amazon."
-      },
-      "added": "2026-11-16T08:35:00+01:00",
-      "checked": "2026-11-16T08:35:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "denon-dht-s218",
-      "asin": "B0CYTGQR74",
-      "brand": "Denon",
-      "cat": "speaker",
-      "now": 190,
-      "was": 279,
-      "title": {
-        "de": "Denon DHT-S218 Dolby-Atmos-Soundbar",
-        "en": "Denon DHT-S218 Dolby Atmos soundbar"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 16.11.2026; Vergleichspreis = von Amazon angegebener Listenpreis (UVP). Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 16 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Amazon."
-      },
-      "added": "2026-11-16T08:35:00+01:00",
-      "checked": "2026-11-16T08:35:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-16T08:35:00+01:00"
     },
     {
       "id": "logitech-g502-x-plus",
@@ -4682,27 +1579,7 @@
         "en": "Amazon price via Amazon API on 16 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Amazon."
       },
       "added": "2026-11-16T08:35:00+01:00",
-      "checked": "2026-11-16T08:35:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "logitech-g-pro-x-2-lightspeed",
-      "asin": "B07W6H7PY2",
-      "brand": "Logitech G",
-      "cat": "headphones",
-      "now": 139.99,
-      "was": 239.99,
-      "title": {
-        "de": "Logitech G PRO X 2 Lightspeed Gaming-Headset",
-        "en": "Logitech G PRO X 2 Lightspeed gaming headset"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 16.11.2026; Vergleichspreis = von Amazon angegebener Listenpreis (UVP). Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 16 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Amazon."
-      },
-      "added": "2026-11-16T08:35:00+01:00",
-      "checked": "2026-11-16T08:35:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-16T08:35:00+01:00"
     },
     {
       "id": "samsung-portable-ssd-t9-1tb",
@@ -4720,179 +1597,7 @@
         "en": "Amazon price via Amazon API on 16 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Amazon."
       },
       "added": "2026-11-16T08:35:00+01:00",
-      "checked": "2026-11-16T08:35:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "segway-navimow-i205-awd",
-      "asin": "B0GDZ3W3PZ",
-      "brand": "Segway",
-      "cat": "garden",
-      "now": 699,
-      "was": 1199,
-      "title": {
-        "de": "Segway Navimow i205 AWD Mähroboter mit Garage",
-        "en": "Segway Navimow i205 AWD robot mower with garage"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 16.11.2026; Vergleichspreis = von Amazon angegebener Listenpreis (UVP). Verkauf durch Navimow EU Official Store.",
-        "en": "Amazon price via Amazon API on 16 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Navimow EU Official Store."
-      },
-      "added": "2026-11-16T08:35:00+01:00",
-      "checked": "2026-11-16T08:35:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "roborock-qrevo-edge-2",
-      "asin": "B0GMGT447Q",
-      "brand": "roborock",
-      "cat": "home",
-      "now": 499.99,
-      "was": 889.99,
-      "title": {
-        "de": "roborock Qrevo Edge 2 Saug- und Wischroboter mit Station",
-        "en": "roborock Qrevo Edge 2 robot vacuum and mop with dock"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 16.11.2026; Vergleichspreis = von Amazon angegebener Listenpreis (UVP). Verkauf durch Roborock Official EU.",
-        "en": "Amazon price via Amazon API on 16 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Roborock Official EU."
-      },
-      "added": "2026-11-16T08:35:00+01:00",
-      "checked": "2026-11-16T08:35:00+01:00",
-      "validUntil": "2026-11-18"
-    },
-    {
-      "id": "philips-sonicare-diamondclean-9000",
-      "asin": "B0B722CTNL",
-      "brand": "Philips",
-      "cat": "beauty",
-      "now": 169.99,
-      "was": 499.99,
-      "title": {
-        "de": "Philips Sonicare DiamondClean 9000 elektrische Zahnbürste",
-        "en": "Philips Sonicare DiamondClean 9000 electric toothbrush"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 16.11.2026; Vergleichspreis = von Amazon angegebener Listenpreis (UVP). Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 16 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Amazon."
-      },
-      "added": "2026-11-16T08:35:00+01:00",
-      "checked": "2026-11-16T08:35:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "tefal-comfort-max-2-tlg-pfannen-set",
-      "asin": "B092VZL9WH",
-      "brand": "Tefal",
-      "cat": "kitchen",
-      "now": 42.74,
-      "was": 74.99,
-      "title": {
-        "de": "Tefal Comfort Max 2-tlg. Pfannen-Set",
-        "en": "Tefal Comfort Max 2-tlg. Pfannen-Set"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 15.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 15 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-15T20:50:00+01:00",
-      "checked": "2026-11-15T20:50:00+01:00",
-      "validUntil": "2026-11-22"
-    },
-    {
-      "id": "soundcore-p20i",
-      "asin": "B0D5HN8B1F",
-      "brand": "Soundcore",
-      "cat": "headphones",
-      "now": 19.99,
-      "was": 27.99,
-      "title": {
-        "de": "soundcore by Anker P20i In-Ear-Kopfhörer",
-        "en": "soundcore by Anker P20i In-Ear-Kopfhörer"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 15.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch AnkerDirect DE.",
-        "en": "Amazon price via Amazon API on 15 Nov 2026; reference = Amazon \"was\" price. Sold by AnkerDirect DE."
-      },
-      "added": "2026-11-15T20:50:00+01:00",
-      "checked": "2026-11-15T20:50:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "delonghi-magnifica-evo",
-      "asin": "B09CGRQ965",
-      "brand": "De'Longhi",
-      "cat": "kitchen",
-      "now": 349.99,
-      "was": 479.9,
-      "title": {
-        "de": "De'Longhi Magnifica Evo",
-        "en": "De'Longhi Magnifica Evo"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 15.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 15 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-15T20:50:00+01:00",
-      "checked": "2026-11-15T20:50:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "ecovacs-goat-a1600-lidar-pro-care-kit",
-      "asin": "B0G632KXYD",
-      "brand": "ECOVACS",
-      "cat": "garden",
-      "now": 799,
-      "was": 1049,
-      "title": {
-        "de": "ECOVACS GOAT A1600 LiDAR PRO Care Kit Mähroboter",
-        "en": "ECOVACS GOAT A1600 LiDAR PRO Care Kit Mähroboter"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 15.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch ECOVACS ROBOTICS DEUTSCHLAND.",
-        "en": "Amazon price via Amazon API on 15 Nov 2026; reference = Amazon \"was\" price. Sold by ECOVACS ROBOTICS DEUTSCHLAND."
-      },
-      "added": "2026-11-15T20:50:00+01:00",
-      "checked": "2026-11-15T20:50:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "soundcore-2-lautsprecher",
-      "asin": "B01MTB55WH",
-      "brand": "Anker",
-      "cat": "speaker",
-      "now": 23.99,
-      "was": 30.99,
-      "title": {
-        "de": "soundcore 2 by Anker Bluetooth-Lautsprecher",
-        "en": "soundcore 2 by Anker Bluetooth-Lautsprecher"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 15.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch AnkerDirect DE.",
-        "en": "Amazon price via Amazon API on 15 Nov 2026; reference = Amazon \"was\" price. Sold by AnkerDirect DE."
-      },
-      "added": "2026-11-15T20:50:00+01:00",
-      "checked": "2026-11-15T20:50:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "hp-smart-tank-6006",
-      "asin": "B0G1MSQFWY",
-      "brand": "HP",
-      "cat": "computer",
-      "now": 189.99,
-      "was": 247.19,
-      "title": {
-        "de": "HP Smart Tank 6006 3-in-1 Multifunktionsdrucker",
-        "en": "HP Smart Tank 6006 3-in-1 Multifunktionsdrucker"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 15.11.2026; Vergleichspreis = „Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 15 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
-      },
-      "added": "2026-11-15T20:50:00+01:00",
-      "checked": "2026-11-15T20:50:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-16T08:35:00+01:00"
     },
     {
       "id": "steelseries-apex-3-tkl-gaming-tastatur",
@@ -4910,8 +1615,7 @@
         "en": "Amazon price via Amazon API on 15 Nov 2026; reference = Amazon \"was\" price. Sold by Amazon."
       },
       "added": "2026-11-15T20:50:00+01:00",
-      "checked": "2026-11-15T20:50:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-15T20:50:00+01:00"
     },
     {
       "id": "samsung-galaxy-watch8-amz",
@@ -4929,8 +1633,7 @@
         "en": "Amazon price via Amazon API on 15 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Amazon."
       },
       "added": "2026-11-15T20:50:00+01:00",
-      "checked": "2026-11-15T20:50:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-15T20:50:00+01:00"
     },
     {
       "id": "jbl-wave-beam-2",
@@ -4966,46 +1669,7 @@
         "en": "Amazon price via Amazon API on 15 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by AnkerDirect DE."
       },
       "added": "2026-11-15T20:50:00+01:00",
-      "checked": "2026-11-15T20:50:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "roborock-q7-m5-set",
-      "asin": "B0DT4CT26H",
-      "brand": "roborock",
-      "cat": "home",
-      "now": 132.99,
-      "was": 249.99,
-      "title": {
-        "de": "roborock Q7 M5 Set Saugroboter mit Wischfunktion",
-        "en": "roborock Q7 M5 Set Saugroboter mit Wischfunktion"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 15.11.2026; Vergleichspreis = von Amazon angegebener Listenpreis (UVP). Verkauf durch Roborock Official EU.",
-        "en": "Amazon price via Amazon API on 15 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Roborock Official EU."
-      },
-      "added": "2026-11-15T20:50:00+01:00",
-      "checked": "2026-11-15T20:50:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "samsung-crystal-u7099h-55-zoll",
-      "asin": "B0GXZGQTGX",
-      "brand": "Samsung",
-      "cat": "tv",
-      "now": 349,
-      "was": 640,
-      "title": {
-        "de": "Samsung Crystal U7099H 4K 55 Zoll",
-        "en": "Samsung Crystal U7099H 4K 55 Zoll"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 15.11.2026; Vergleichspreis = von Amazon angegebener Listenpreis (UVP). Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 15 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Amazon."
-      },
-      "added": "2026-11-15T20:50:00+01:00",
-      "checked": "2026-11-15T20:50:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-15T20:50:00+01:00"
     },
     {
       "id": "samsung-crystal-u7099h-75-zoll",
@@ -5023,8 +1687,7 @@
         "en": "Amazon price via Amazon API on 15 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Amazon."
       },
       "added": "2026-11-15T20:50:00+01:00",
-      "checked": "2026-11-15T20:50:00+01:00",
-      "validUntil": "2026-11-30"
+      "checked": "2026-11-15T20:50:00+01:00"
     },
     {
       "id": "logitech-g502-hero",
@@ -5117,82 +1780,6 @@
       "checked": "2026-11-15T20:50:00+01:00"
     },
     {
-      "id": "turtle-beach-stealth-600",
-      "asin": "B0CYWD9PSM",
-      "brand": "Turtle Beach",
-      "cat": "headphones",
-      "now": 59.99,
-      "was": 109.99,
-      "title": {
-        "de": "Turtle Beach Stealth 600 kabelloses Gaming-Headset",
-        "en": "Turtle Beach Stealth 600 kabelloses Gaming-Headset"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 15.11.2026; Vergleichspreis = von Amazon angegebener Listenpreis (UVP). Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 15 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Amazon."
-      },
-      "added": "2026-11-15T20:50:00+01:00",
-      "checked": "2026-11-15T20:50:00+01:00",
-      "validUntil": "2026-11-20"
-    },
-    {
-      "id": "delonghi-magnifica-s",
-      "asin": "B0BWSFGQ49",
-      "brand": "De'Longhi",
-      "cat": "kitchen",
-      "now": 239,
-      "was": 397.98,
-      "title": {
-        "de": "De'Longhi Magnifica S",
-        "en": "De'Longhi Magnifica S"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 15.11.2026; Vergleichspreis = von Amazon angegebener Listenpreis (UVP). Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 15 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Amazon."
-      },
-      "added": "2026-11-15T20:50:00+01:00",
-      "checked": "2026-11-15T20:50:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "delonghi-magnifica-evo-next",
-      "asin": "B0D4ZNSQ6L",
-      "brand": "De'Longhi",
-      "cat": "kitchen",
-      "now": 425.99,
-      "was": 698.99,
-      "title": {
-        "de": "De'Longhi Magnifica Evo Next",
-        "en": "De'Longhi Magnifica Evo Next"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 15.11.2026; Vergleichspreis = von Amazon angegebener Listenpreis (UVP). Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 15 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Amazon."
-      },
-      "added": "2026-11-15T20:50:00+01:00",
-      "checked": "2026-11-15T20:50:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "philips-kaffeevollautomat-lattego-5500-serie",
-      "asin": "B0CTCQKJ1B",
-      "brand": "PHILIPS",
-      "cat": "kitchen",
-      "now": 499,
-      "was": 799.99,
-      "title": {
-        "de": "Philips Kaffeevollautomat LatteGo 5500 Serie",
-        "en": "Philips Kaffeevollautomat LatteGo 5500 Serie"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 15.11.2026; Vergleichspreis = von Amazon angegebener Listenpreis (UVP). Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 15 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Amazon."
-      },
-      "added": "2026-11-15T20:50:00+01:00",
-      "checked": "2026-11-15T20:50:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
       "id": "jbl-grip",
       "asin": "B0FMGXH38Q",
       "brand": "JBL",
@@ -5211,25 +1798,6 @@
       "checked": "2026-11-15T20:50:00+01:00"
     },
     {
-      "id": "samsung-galaxy-a17-5g",
-      "asin": "B0FJSDJFLH",
-      "brand": "Samsung",
-      "cat": "phone",
-      "now": 179,
-      "was": 299,
-      "title": {
-        "de": "Samsung Galaxy A17 5G Smartphone",
-        "en": "Samsung Galaxy A17 5G Smartphone"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 15.11.2026; Vergleichspreis = von Amazon angegebener Listenpreis (UVP). Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 15 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Amazon."
-      },
-      "added": "2026-11-15T20:50:00+01:00",
-      "checked": "2026-11-15T20:50:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
       "id": "sandisk-extreme-portable-ssd-4-tb",
       "asin": "B0C59FBGG1",
       "brand": "SANDISK",
@@ -5246,25 +1814,6 @@
       },
       "added": "2026-11-15T20:50:00+01:00",
       "checked": "2026-11-15T20:50:00+01:00"
-    },
-    {
-      "id": "soundcore-by-anker-liberty-5",
-      "asin": "B0DT4F2NM9",
-      "brand": "Soundcore",
-      "cat": "headphones",
-      "now": 65,
-      "was": 99.99,
-      "title": {
-        "de": "soundcore by Anker Liberty 5",
-        "en": "soundcore by Anker Liberty 5"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 15.11.2026; Vergleichspreis = von Amazon angegebener Listenpreis (UVP). Verkauf durch AnkerDirect DE.",
-        "en": "Amazon price via Amazon API on 15 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by AnkerDirect DE."
-      },
-      "added": "2026-11-15T20:50:00+01:00",
-      "checked": "2026-11-15T20:50:00+01:00",
-      "validUntil": "2026-11-30"
     },
     {
       "id": "logitech-mx-keys-s-kabellose-tastatur",
@@ -5375,63 +1924,6 @@
       "checked": "2026-11-15T20:50:00+01:00"
     },
     {
-      "id": "anker-165w-25000mah-laptop-powerbank",
-      "asin": "B0DCBB2YTR",
-      "brand": "Anker",
-      "cat": "phone",
-      "now": 74.23,
-      "was": 99.99,
-      "title": {
-        "de": "Anker 165W 25000mAh Laptop-Powerbank",
-        "en": "Anker 165W 25000mAh Laptop-Powerbank"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 15.11.2026; Vergleichspreis = von Amazon angegebener Listenpreis (UVP). Verkauf durch AnkerDirect DE.",
-        "en": "Amazon price via Amazon API on 15 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by AnkerDirect DE."
-      },
-      "added": "2026-11-15T20:50:00+01:00",
-      "checked": "2026-11-15T20:50:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "huawei-freebuds-se-5-max",
-      "asin": "B0HJWNKM3S",
-      "brand": "HUAWEI",
-      "cat": "headphones",
-      "now": 49,
-      "was": 79,
-      "title": {
-        "de": "HUAWEI FreeBuds SE 5 MAX",
-        "en": "HUAWEI FreeBuds SE 5 MAX"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 15.11.2026; Vergleichspreis = von Amazon angegebener Listenpreis (UVP). Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 15 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Amazon."
-      },
-      "added": "2026-11-15T20:50:00+01:00",
-      "checked": "2026-11-15T20:50:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "roborock-q7-l5-set",
-      "asin": "B0DWMPQ337",
-      "brand": "roborock",
-      "cat": "home",
-      "now": 169.99,
-      "was": 259.99,
-      "title": {
-        "de": "roborock Q7 L5+ Set Saugroboter mit Absaugstation",
-        "en": "roborock Q7 L5+ Set Saugroboter mit Absaugstation"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 15.11.2026; Vergleichspreis = von Amazon angegebener Listenpreis (UVP). Verkauf durch Roborock Official EU.",
-        "en": "Amazon price via Amazon API on 15 Nov 2026; reference = list price (RRP) stated by Amazon. Sold by Roborock Official EU."
-      },
-      "added": "2026-11-15T20:50:00+01:00",
-      "checked": "2026-11-15T20:50:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
       "id": "pokemon-top-trainer-box-wachsendes-chaos",
       "asin": "B0GSWW3VTB",
       "brand": "Pokémon",
@@ -5448,138 +1940,6 @@
         "en": "Price on Amazon.de on 15 Nov 2026; reference = Amazon strike-through price. For comparison, recent eBay sales were mostly €60–63."
       },
       "added": "2026-11-15T18:30:00+01:00"
-    },
-    {
-      "id": "alternate-lego-75417",
-      "shop": "alternate",
-      "shopName": "Alternate",
-      "link": "https://www.awin1.com/cread.php?awinmid=11731&awinaffid=2721610&clickref=perldeals&ued=https%3A%2F%2Fwww.alternate.de%2FLEGO%2F75417-Star-Wars-AT-ST-Kampfl%C3%A4ufer-Konstruktionsspielzeug%2Fhtml%2Fproduct%2F100123506&platform=pl",
-      "brand": "LEGO",
-      "cat": "toys",
-      "now": 114.68,
-      "was": 142.98,
-      "added": "2026-11-14T15:35:00+01:00",
-      "codePct": 25,
-      "code": "BlackNovember15",
-      "validUntil": "2026-11-30",
-      "title": {
-        "de": "LEGO Star Wars 75417 AT-ST Kampfläufer",
-        "en": "LEGO Star Wars 75417 AT-ST Walker"
-      },
-      "note": {
-        "de": "Listenpreis bei Alternate am 14.11.2026 152,90 €, mit Black-November-Gutschein (−25 %, Code BlackNovember15 im Warenkorb) 114,68 €. Vergleichspreis = idealo-Median der letzten 30 Tage (142,98 €, 3-Monats-Tief 127,99 €), geprüft am 14.11.2026.",
-        "en": "Alternate list price on 14 Nov 2026 €152.90, with Black November voucher (−25%, code BlackNovember15 in cart) €114.68. Reference = idealo median of the last 30 days (€142.98, 3-month low €127.99), checked 14 Nov 2026."
-      }
-    },
-    {
-      "id": "alternate-lego-60414",
-      "shop": "alternate",
-      "shopName": "Alternate",
-      "link": "https://www.awin1.com/cread.php?awinmid=11731&awinaffid=2721610&clickref=perldeals&ued=https%3A%2F%2Fwww.alternate.de%2FLEGO%2F60414-City-Feuerwehrstation-mit-Drehleiterfahrzeug-Konstruktionsspielzeug%2Fhtml%2Fproduct%2F100012298&platform=pl",
-      "brand": "LEGO",
-      "cat": "toys",
-      "now": 43.43,
-      "was": 53.99,
-      "added": "2026-11-14T12:45:00+01:00",
-      "title": {
-        "de": "LEGO City 60414 Feuerwehrstation mit Drehleiterfahrzeug",
-        "en": "LEGO City 60414 Fire Station with Fire Truck"
-      },
-      "note": {
-        "de": "Listenpreis bei Alternate am 14.11.2026 57,90 €, mit Black-November-Gutschein (−25 %, Code BlackNovember15 im Warenkorb) 43,43 €. Vergleichspreis = idealo-Median der letzten 30 Tage (53,99 €, 3-Monats-Tief 50,30 €), geprüft am 14.11.2026.",
-        "en": "Alternate list price on 14 Nov 2026 €57.90, with Black November voucher (−25%, code BlackNovember15 in cart) €43.43. Reference = idealo median of the last 30 days (€53.99, 3-month low €50.30), checked 14 Nov 2026."
-      },
-      "codePct": 25,
-      "code": "BlackNovember15",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "alternate-lego-76451",
-      "shop": "alternate",
-      "shopName": "Alternate",
-      "link": "https://www.awin1.com/cread.php?awinmid=11731&awinaffid=2721610&clickref=perldeals&ued=https%3A%2F%2Fwww.alternate.de%2FLEGO%2F76451-Harry-Potter-Ligusterweg-Tante-Magdas-Besuch-Konstruktionsspielzeug%2Fhtml%2Fproduct%2F100123608&platform=pl",
-      "brand": "LEGO",
-      "cat": "toys",
-      "now": 49.43,
-      "was": 64.03,
-      "added": "2026-11-14T12:45:00+01:00",
-      "title": {
-        "de": "LEGO Harry Potter 76451 Ligusterweg: Tante Magdas Besuch",
-        "en": "LEGO Harry Potter 76451 Privet Drive: Aunt Marge’s Visit"
-      },
-      "note": {
-        "de": "Listenpreis bei Alternate am 14.11.2026 65,90 €, mit Black-November-Gutschein (−25 %, Code BlackNovember15 im Warenkorb) 49,43 €. Vergleichspreis = idealo-Median der letzten 30 Tage (64,03 €, 3-Monats-Tief 56,99 €), geprüft am 14.11.2026.",
-        "en": "Alternate list price on 14 Nov 2026 €65.90, with Black November voucher (−25%, code BlackNovember15 in cart) €49.43. Reference = idealo median of the last 30 days (€64.03, 3-month low €56.99), checked 14 Nov 2026."
-      },
-      "codePct": 25,
-      "code": "BlackNovember15",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "alternate-lego-60316",
-      "shop": "alternate",
-      "shopName": "Alternate",
-      "link": "https://www.awin1.com/cread.php?awinmid=11731&awinaffid=2721610&clickref=perldeals&ued=https%3A%2F%2Fwww.alternate.de%2FLEGO%2F60316-City-Polizeistation-Konstruktionsspielzeug%2Fhtml%2Fproduct%2F1787784&platform=pl",
-      "brand": "LEGO",
-      "cat": "toys",
-      "now": 34.87,
-      "was": 44.86,
-      "added": "2026-11-14T12:45:00+01:00",
-      "title": {
-        "de": "LEGO City 60316 Polizeistation",
-        "en": "LEGO City 60316 Police Station"
-      },
-      "note": {
-        "de": "Listenpreis bei Alternate am 14.11.2026 46,49 €, mit Black-November-Gutschein (−25 %, Code BlackNovember15 im Warenkorb) 34,87 €. Vergleichspreis = idealo-Median der letzten 30 Tage (44,86 €, 3-Monats-Tief 38,24 €), geprüft am 14.11.2026.",
-        "en": "Alternate list price on 14 Nov 2026 €46.49, with Black November voucher (−25%, code BlackNovember15 in cart) €34.87. Reference = idealo median of the last 30 days (€44.86, 3-month low €38.24), checked 14 Nov 2026."
-      },
-      "codePct": 25,
-      "code": "BlackNovember15",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "alternate-lego-10315",
-      "shop": "alternate",
-      "shopName": "Alternate",
-      "link": "https://www.awin1.com/cread.php?awinmid=11731&awinaffid=2721610&clickref=perldeals&ued=https%3A%2F%2Fwww.alternate.de%2FLEGO%2F10315-Icons-Garten-der-Stille-Konstruktionsspielzeug%2Fhtml%2Fproduct%2F1904710&platform=pl",
-      "brand": "LEGO",
-      "cat": "toys",
-      "now": 57.68,
-      "was": 69.61,
-      "added": "2026-11-14T12:45:00+01:00",
-      "title": {
-        "de": "LEGO Icons 10315 Garten der Stille",
-        "en": "LEGO Icons 10315 Tranquil Garden"
-      },
-      "note": {
-        "de": "Listenpreis bei Alternate am 14.11.2026 76,90 €, mit Black-November-Gutschein (−25 %, Code BlackNovember15 im Warenkorb) 57,68 €. Vergleichspreis = idealo-Median der letzten 30 Tage (69,61 €, 3-Monats-Tief 68,99 €), geprüft am 14.11.2026.",
-        "en": "Alternate list price on 14 Nov 2026 €76.90, with Black November voucher (−25%, code BlackNovember15 in cart) €57.68. Reference = idealo median of the last 30 days (€69.61, 3-month low €68.99), checked 14 Nov 2026."
-      },
-      "codePct": 25,
-      "code": "BlackNovember15",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "alternate-lego-43267",
-      "shop": "alternate",
-      "shopName": "Alternate",
-      "link": "https://www.awin1.com/cread.php?awinmid=11731&awinaffid=2721610&clickref=perldeals&ued=https%3A%2F%2Fwww.alternate.de%2FLEGO%2F43267-Disney-Princess-Prinzessinnenschloss-mit-Haustieren-Konstruktionsspielzeug%2Fhtml%2Fproduct%2F100123579&platform=pl",
-      "brand": "LEGO",
-      "cat": "toys",
-      "now": 68.93,
-      "was": 87.59,
-      "added": "2026-11-14T12:45:00+01:00",
-      "title": {
-        "de": "LEGO Disney Princess 43267 Prinzessinnenschloss mit Haustieren",
-        "en": "LEGO Disney Princess 43267 Princess Castle with Pets"
-      },
-      "note": {
-        "de": "Listenpreis bei Alternate am 14.11.2026 91,90 €, mit Black-November-Gutschein (−25 %, Code BlackNovember15 im Warenkorb) 68,93 €. Vergleichspreis = idealo-Median der letzten 30 Tage (87,59 €, 3-Monats-Tief 83,69 €), geprüft am 14.11.2026.",
-        "en": "Alternate list price on 14 Nov 2026 €91.90, with Black November voucher (−25%, code BlackNovember15 in cart) €68.93. Reference = idealo median of the last 30 days (€87.59, 3-month low €83.69), checked 14 Nov 2026."
-      },
-      "codePct": 25,
-      "code": "BlackNovember15",
-      "validUntil": "2026-11-30"
     },
     {
       "id": "xiaomi-robot-vacuum-s40",
@@ -5600,50 +1960,6 @@
         "en": "Price in the Xiaomi store on 14 Nov 2026 (Awin feed). Reference = idealo median of the last 30 days; €119.99 matches the 3-month low."
       },
       "imageSrc": "https://i05.appmifile.com/187_item_de/21/10/2025/7956dd3b70f78d6c7d30c63743aef909.png"
-    },
-    {
-      "id": "alternate-lego-75689",
-      "shop": "alternate",
-      "shopName": "Alternate",
-      "link": "https://www.awin1.com/cread.php?awinmid=11731&awinaffid=2721610&clickref=perldeals&ued=https%3A%2F%2Fwww.alternate.de%2FLEGO%2F75689-Wicked-Emerald-City-Kiamo-Ko-Castle-Konstruktionsspielzeug%2Fhtml%2Fproduct%2F100123551&platform=pl",
-      "brand": "LEGO",
-      "cat": "toys",
-      "now": 44.18,
-      "was": 53.99,
-      "added": "2026-11-14T10:15:00+01:00",
-      "title": {
-        "de": "LEGO Wicked 75689 Emerald City & Kiamo Ko Castle",
-        "en": "LEGO Wicked 75689 Emerald City & Kiamo Ko Castle"
-      },
-      "note": {
-        "de": "Listenpreis bei Alternate am 14.11.2026 58,90 €, mit Black-November-Gutschein (−25 %, Code BlackNovember15 im Warenkorb) 44,18 €. Vergleichspreis = idealo-Median der letzten 30 Tage (53,99 €, 3-Monats-Tief 46,85 €), geprüft am 14.11.2026.",
-        "en": "Alternate list price on 14 Nov 2026 €58.90, with Black November voucher (−25%, code BlackNovember15 in cart) €44.18. Reference = idealo median of the last 30 days (€53.99, 3-month low €46.85), checked 14 Nov 2026."
-      },
-      "codePct": 25,
-      "code": "BlackNovember15",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "alternate-lego-21362",
-      "shop": "alternate",
-      "shopName": "Alternate",
-      "link": "https://www.awin1.com/cread.php?awinmid=11731&awinaffid=2721610&clickref=perldeals&ued=https%3A%2F%2Fwww.alternate.de%2FLEGO%2F21362-Ideas-Mineraliensammlung-Konstruktionsspielzeug%2Fhtml%2Fproduct%2F100123557&platform=pl",
-      "brand": "LEGO",
-      "cat": "toys",
-      "now": 32.84,
-      "was": 42.82,
-      "added": "2026-11-14T10:15:00+01:00",
-      "title": {
-        "de": "LEGO Ideas 21362 Mineraliensammlung",
-        "en": "LEGO Ideas 21362 Mineral Collection"
-      },
-      "note": {
-        "de": "Listenpreis bei Alternate am 14.11.2026 43,79 €, mit Black-November-Gutschein (−25 %, Code BlackNovember15 im Warenkorb) 32,84 €. Vergleichspreis = idealo-Median der letzten 30 Tage (42,82 €, 3-Monats-Tief 38,99 €), geprüft am 14.11.2026.",
-        "en": "Alternate list price on 14 Nov 2026 €43.79, with Black November voucher (−25%, code BlackNovember15 in cart) €32.84. Reference = idealo median of the last 30 days (€42.82, 3-month low €38.99), checked 14 Nov 2026."
-      },
-      "codePct": 25,
-      "code": "BlackNovember15",
-      "validUntil": "2026-11-30"
     },
     {
       "id": "nbb-homey-bridge",
@@ -5778,26 +2094,6 @@
       }
     },
     {
-      "id": "ecovacs-goat-o600-rtk",
-      "asin": "B0G5WQ1N37",
-      "brand": "ECOVACS",
-      "cat": "garden",
-      "now": 349,
-      "was": 438.99,
-      "title": {
-        "de": "ECOVACS GOAT O600 RTK Mähroboter ohne Begrenzungskabel (600 m²)",
-        "en": "ECOVACS GOAT O600 RTK robot lawn mower without boundary wire (600 m²)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 10.11.2026; Vergleichspreis = mittlerer Preis der letzten 30 Tage laut idealo (438,99 €). Bei idealo aktuell ab 339 € bei einem anderen Händler.",
-        "en": "Amazon price via Amazon API on 10 Nov 2026; reference = median price of the last 30 days per idealo (€438.99). Currently from €339 at another retailer on idealo."
-      },
-      "validUntil": "2026-11-30",
-      "added": "2026-11-10T15:28:00+01:00",
-      "checked": "2026-11-10T15:28:00+01:00",
-      "idealoMedian": 438.99
-    },
-    {
       "id": "ecovacs-goat-a1600-lidar-pro",
       "asin": "B0G62SN141",
       "brand": "ECOVACS",
@@ -5812,50 +2108,9 @@
         "de": "Amazon-Preis laut Amazon-API am 10.11.2026; Vergleichspreis = mittlerer Preis der letzten 30 Tage laut idealo (951 €), 799 € ist der Tiefstpreis der letzten 3 Monate.",
         "en": "Amazon price via Amazon API on 10 Nov 2026; reference = median price of the last 30 days per idealo (€951), €799 is the lowest price in 3 months."
       },
-      "validUntil": "2026-11-30",
       "added": "2026-11-10T12:25:00+01:00",
       "checked": "2026-11-10T12:25:00+01:00",
       "idealoMedian": 951
-    },
-    {
-      "id": "ninja-foodi-max-dual-zone-af400eu",
-      "asin": "B09ZYLM43B",
-      "brand": "Ninja",
-      "cat": "kitchen",
-      "now": 139.99,
-      "was": 176.25,
-      "title": {
-        "de": "Ninja Foodi MAX Dual Zone Heißluftfritteuse AF400EU (9,5 l)",
-        "en": "Ninja Foodi MAX Dual Zone air fryer AF400EU (9.5 l)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 10.11.2026; Vergleichspreis = mittlerer Preis der letzten 30 Tage laut idealo (176,25 €). Tiefstpreis der letzten 3 Monate: 123,99 €.",
-        "en": "Amazon price via Amazon API on 10 Nov 2026; reference = median price of the last 30 days per idealo (€176.25). Lowest price in 3 months: €123.99."
-      },
-      "validUntil": "2026-11-30",
-      "added": "2026-11-10T12:25:00+01:00",
-      "checked": "2026-11-10T12:25:00+01:00",
-      "idealoMedian": 176.25
-    },
-    {
-      "id": "soundcore-v20i-open-ear",
-      "asin": "B0D2XRXNGY",
-      "brand": "Soundcore",
-      "cat": "headphones",
-      "now": 27.06,
-      "was": 32.57,
-      "title": {
-        "de": "soundcore by Anker V20i Open-Ear-Kopfhörer",
-        "en": "soundcore by Anker V20i open-ear headphones"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 10.11.2026; Vergleichspreis = mittlerer Preis der letzten 30 Tage laut idealo (32,57 €). Tiefstpreis der letzten 3 Monate: 25,82 €.",
-        "en": "Amazon price via Amazon API on 10 Nov 2026; reference = median price of the last 30 days per idealo (€32.57). Lowest price in 3 months: €25.82."
-      },
-      "validUntil": "2026-11-30",
-      "added": "2026-11-10T12:25:00+01:00",
-      "checked": "2026-11-10T12:25:00+01:00",
-      "idealoMedian": 32.57
     },
     {
       "id": "medion-life-e50-xl-heissluftfritteuse-md10532",
@@ -5914,7 +2169,6 @@
         "de": "Amazon-Preis laut Amazon-API am 08.11.2026 (Amazon-Vorpreis 119 €); laut idealo lag der Preis in den letzten 30 Tagen meist um 126 €, Angebot bis 15.11.2026.",
         "en": "Amazon price via Amazon API on 8 Nov 2026 (Amazon was-price €119); per idealo mostly around €126 in the last 30 days, offer until 15 Nov 2026."
       },
-      "validUntil": "2026-11-15",
       "added": "2026-11-08T09:35:00+01:00",
       "checked": "2026-11-08T09:35:00+01:00"
     },
@@ -5951,7 +2205,6 @@
         "de": "Amazon-Preis laut Amazon-API am 08.11.2026; idealo-Tiefstpreis der letzten 3 Monate lag bei 99,99 €, in den letzten 30 Tagen meist 109,99 €.",
         "en": "Amazon price via Amazon API on 8 Nov 2026; idealo 3-month low was €99.99, mostly €109.99 in the last 30 days."
       },
-      "validUntil": "2026-11-18",
       "added": "2026-11-08T09:35:00+01:00",
       "checked": "2026-11-08T09:35:00+01:00"
     },
@@ -6028,7 +2281,6 @@
       "now": 449,
       "was": 626.96,
       "added": "2026-11-07T19:10:00+01:00",
-      "validUntil": "2026-11-12",
       "title": {
         "de": "Hisense WD3S9043BW3 Waschtrockner (9 kg waschen / 6 kg trocknen, 1.400 U/min, WLAN)",
         "en": "Hisense WD3S9043BW3 washer-dryer (9 kg wash / 6 kg dry, 1,400 rpm, Wi-Fi)"
@@ -6039,25 +2291,6 @@
       },
       "imageSrc": "https://www.alternate.de/p/600x600/8/8/Hisense_WD3S9043BW3__Waschtrockner@@100220188.jpg",
       "checked": "2026-11-13T16:45:00+01:00"
-    },
-    {
-      "id": "dreame-l10s-ultra-gen-3",
-      "asin": "B0H2FPG8NY",
-      "brand": "Dreame",
-      "cat": "home",
-      "now": 349,
-      "was": 499,
-      "title": {
-        "de": "Dreame L10s Ultra Gen 3 Saug- und Wischroboter mit Station",
-        "en": "Dreame L10s Ultra Gen 3 robot vacuum and mop with station"
-      },
-      "note": {
-        "de": "Laut GIGA (06.11.2026): 349 € statt 499 € bei Amazon, Angebot bis 12.11.2026; Cyberport zum gleichen Preis.",
-        "en": "Per GIGA (6 Nov 2026): €349 instead of €499 at Amazon, offer until 12 Nov 2026; same price at Cyberport."
-      },
-      "validUntil": "2026-11-12",
-      "added": "2026-11-07T19:00:00+01:00",
-      "checked": "2026-11-07T19:00:00+01:00"
     },
     {
       "id": "sharkninja-ninja-kt200eu",
@@ -7553,8 +3786,7 @@
         "de": "Halloween Sale 12.–30.10.2026, Preis „ab“, kein Code nötig.",
         "en": "Halloween Sale Oct 12–30, 2026, \"from\" price, no code needed."
       },
-      "imageSrc": "https://de.anthbot.com/cdn/shop/files/02-RTK.png?v=1766631501&width=800",
-      "validUntil": "2026-10-30"
+      "imageSrc": "https://de.anthbot.com/cdn/shop/files/02-RTK.png?v=1766631501&width=800"
     },
     {
       "id": "anthbot-m9-maehroboter",
@@ -7575,7 +3807,6 @@
         "en": "Halloween Sale Oct 12–30, 2026, \"from\" price, no code needed."
       },
       "imageSrc": "https://de.anthbot.com/cdn/shop/files/02-RTK_800x800_020e26a4-1fb9-4850-87c1-e6d5c1fb5f0d.png?v=1767585019&width=800",
-      "validUntil": "2026-10-30",
       "checked": "2026-11-01T17:21:57+01:00"
     },
     {
@@ -7607,7 +3838,6 @@
       "was": 549,
       "added": "2026-10-20T18:00:00+02:00",
       "low": true,
-      "validUntil": "2026-10-31",
       "title": {
         "de": "Google Pixel Watch 4 LTE, 45 mm, Matte Black",
         "en": "Google Pixel Watch 4 LTE, 45 mm, Matte Black"
@@ -10911,28 +7141,6 @@
       "checked": "2026-10-28T12:50:00+01:00"
     },
     {
-      "id": "nbb-corsair-icue-link-rx140-rgb-2er-schwarz",
-      "shop": "notebooksbilliger",
-      "shopName": "notebooksbilliger.de",
-      "link": "https://www.awin1.com/cread.php?awinmid=11348&awinaffid=2721610&clickref=perldeals&ued=https%3A%2F%2Fwww.notebooksbilliger.de%2Fcorsair%2Bicue%2Blink%2Brx140%2Brgb%2Bschwarz%2B842705&platform=pl",
-      "brand": "Corsair",
-      "cat": "computer",
-      "now": 49.9,
-      "was": 81.6,
-      "added": "2026-11-01T13:24:45+01:00",
-      "checked": "2026-11-01T13:24:45+01:00",
-      "title": {
-        "de": "Corsair iCUE LINK RX140 RGB Gehäuselüfter, 2er-Pack schwarz",
-        "en": "Corsair iCUE LINK RX140 RGB case fans, 2-pack black"
-      },
-      "imageSrc": "https://media2.nbb-cdn.de/images/products/CO-9051020-WW_01_c1b9.jpg",
-      "validUntil": "2026-11-04",
-      "note": {
-        "de": "Bei notebooksbilliger in den letzten Tagen noch zum Vergleichspreis verkauft, jetzt deutlich günstiger.",
-        "en": "Sold at the comparison price at notebooksbilliger in recent days, now clearly cheaper."
-      }
-    },
-    {
       "id": "nbb-vale-micathermic-heater-weiss",
       "shop": "notebooksbilliger",
       "shopName": "notebooksbilliger.de",
@@ -10948,29 +7156,6 @@
         "en": "VALE micathermic heater, white"
       },
       "imageSrc": "https://media2.nbb-cdn.de/images/products/VALEMICATHERMICHEATERHY200B2000WWHITE1_5fa9.png",
-      "validUntil": "2026-11-04",
-      "note": {
-        "de": "Bei notebooksbilliger in den letzten Tagen noch zum Vergleichspreis verkauft, jetzt deutlich günstiger.",
-        "en": "Sold at the comparison price at notebooksbilliger in recent days, now clearly cheaper."
-      }
-    },
-    {
-      "id": "nbb-corsair-icue-link-rx120-rgb-3er-schwarz",
-      "shop": "notebooksbilliger",
-      "shopName": "notebooksbilliger.de",
-      "link": "https://www.awin1.com/cread.php?awinmid=11348&awinaffid=2721610&clickref=perldeals&ued=https%3A%2F%2Fwww.notebooksbilliger.de%2Fcorsair%2Bicue%2Blink%2Brx120%2Brgb%2Bschwarz%2B842688&platform=pl",
-      "brand": "Corsair",
-      "cat": "computer",
-      "now": 64.9,
-      "was": 97.47,
-      "added": "2026-11-01T13:24:45+01:00",
-      "checked": "2026-11-01T13:24:45+01:00",
-      "title": {
-        "de": "Corsair iCUE LINK RX120 RGB Gehäuselüfter, 3er-Pack schwarz",
-        "en": "Corsair iCUE LINK RX120 RGB case fans, 3-pack black"
-      },
-      "imageSrc": "https://media2.nbb-cdn.de/images/products/RX120_RGB_BLACK_RENDER_11_03ef.jpg",
-      "validUntil": "2026-11-04",
       "note": {
         "de": "Bei notebooksbilliger in den letzten Tagen noch zum Vergleichspreis verkauft, jetzt deutlich günstiger.",
         "en": "Sold at the comparison price at notebooksbilliger in recent days, now clearly cheaper."
@@ -10992,7 +7177,6 @@
         "en": "Acer Nitro VG0 VG270X1 27\" Full HD gaming monitor (IPS, 200 Hz)"
       },
       "imageSrc": "https://media2.nbb-cdn.de/images/products/VG240YU_M_01_wp_abbe.jpg",
-      "validUntil": "2026-11-04",
       "note": {
         "de": "Bei notebooksbilliger in den letzten Tagen noch zum Vergleichspreis verkauft, jetzt deutlich günstiger.",
         "en": "Sold at the comparison price at notebooksbilliger in recent days, now clearly cheaper."
@@ -11014,7 +7198,6 @@
         "en": "LED calendar candle, gold"
       },
       "imageSrc": "https://cdn.shopify.com/s/files/1/0612/2599/2348/files/Still6-1x1-CLEAN.jpg",
-      "validUntil": "2026-11-08",
       "note": {
         "de": "Reduziert im offiziellen DeluxeHomeart-Shop, Vergleich mit dem Streichpreis des Shops; flammenlose LED-Kerzen.",
         "en": "Reduced in the official DeluxeHomeart shop, compared with the shop's strike price; flameless LED candles."
@@ -11036,7 +7219,6 @@
         "en": "Christmas LED pillar candle set, gold"
       },
       "imageSrc": "https://cdn.shopify.com/s/files/1/0612/2599/2348/files/IMG_3986.jpg",
-      "validUntil": "2026-11-08",
       "note": {
         "de": "Reduziert im offiziellen DeluxeHomeart-Shop, Vergleich mit dem Streichpreis des Shops; flammenlose LED-Kerzen.",
         "en": "Reduced in the official DeluxeHomeart shop, compared with the shop's strike price; flameless LED candles."
@@ -11058,7 +7240,6 @@
         "en": "Romantic LED taper candles, pack of 10, white"
       },
       "imageSrc": "https://cdn.shopify.com/s/files/1/0612/2599/2348/files/AutumnNORA_1.jpg",
-      "validUntil": "2026-11-08",
       "note": {
         "de": "Reduziert im offiziellen DeluxeHomeart-Shop, Vergleich mit dem Streichpreis des Shops; flammenlose LED-Kerzen.",
         "en": "Reduced in the official DeluxeHomeart shop, compared with the shop's strike price; flameless LED candles."
@@ -11170,25 +7351,6 @@
       }
     },
     {
-      "id": "amazon-kindle-scribe-16gb",
-      "asin": "B09W8KQ782",
-      "brand": "Amazon",
-      "cat": "computer",
-      "now": 187.98,
-      "was": 359.99,
-      "low": false,
-      "title": {
-        "de": "Amazon Kindle Scribe (16 GB) mit Stift",
-        "en": "Amazon Kindle Scribe (16 GB) with pen"
-      },
-      "note": {
-        "de": "Laut WinFuture-Amazon-Angebotsseite (04.11.); Vergleichspreis laut Amazon-Angebot. Aktion bis 13.11.",
-        "en": "Per WinFuture Amazon deals page (4 Nov); reference price per Amazon offer. Deal until 2026-11-13."
-      },
-      "added": "2026-11-04T08:40:13+01:00",
-      "validUntil": "2026-11-13"
-    },
-    {
       "id": "amazon-fire-tv-stick-4k-plus",
       "asin": "B0FB6NWCXF",
       "brand": "Amazon",
@@ -11204,8 +7366,7 @@
         "de": "Laut WinFuture-Amazon-Angebotsseite (04.11.); Vergleichspreis laut Amazon-Angebot. Aktion bis 13.11.",
         "en": "Per WinFuture Amazon deals page (4 Nov); reference price per Amazon offer. Deal until 2026-11-13."
       },
-      "added": "2026-11-04T08:40:13+01:00",
-      "validUntil": "2026-11-13"
+      "added": "2026-11-04T08:40:13+01:00"
     },
     {
       "id": "netgear-gs316p-poe-switch",
@@ -11223,27 +7384,7 @@
         "de": "Laut WinFuture-Amazon-Angebotsseite (04.11.); Vergleichspreis laut Amazon-Angebot. Aktion bis 08.11.",
         "en": "Per WinFuture Amazon deals page (4 Nov); reference price per Amazon offer. Deal until 2026-11-08."
       },
-      "added": "2026-11-04T08:40:13+01:00",
-      "validUntil": "2026-11-08"
-    },
-    {
-      "id": "ugreen-24-port-lan-switch",
-      "asin": "B0G442LF3B",
-      "brand": "UGREEN",
-      "cat": "computer",
-      "now": 62.99,
-      "was": 89.99,
-      "low": false,
-      "title": {
-        "de": "UGREEN 24-Port-Gigabit-Switch",
-        "en": "UGREEN 24-port gigabit switch"
-      },
-      "note": {
-        "de": "Laut WinFuture-Amazon-Angebotsseite (04.11.); Vergleichspreis laut Amazon-Angebot. Aktion bis 08.11.",
-        "en": "Per WinFuture Amazon deals page (4 Nov); reference price per Amazon offer. Deal until 2026-11-08."
-      },
-      "added": "2026-11-04T08:40:13+01:00",
-      "validUntil": "2026-11-08"
+      "added": "2026-11-04T08:40:13+01:00"
     },
     {
       "id": "ezviz-hb90-dual-kamera",
@@ -11261,8 +7402,7 @@
         "de": "Laut WinFuture-Amazon-Angebotsseite (04.11.); Vergleichspreis laut Amazon-Angebot. Aktion bis 08.11.",
         "en": "Per WinFuture Amazon deals page (4 Nov); reference price per Amazon offer. Deal until 2026-11-08."
       },
-      "added": "2026-11-04T08:40:13+01:00",
-      "validUntil": "2026-11-08"
+      "added": "2026-11-04T08:40:13+01:00"
     },
     {
       "id": "kindle-paperwhite-16gb-refurbished",
@@ -11280,8 +7420,7 @@
         "de": "Laut WinFuture-Amazon-Angebotsseite (04.11.); Vergleichspreis laut Amazon-Angebot. Aktion bis 13.11.",
         "en": "Per WinFuture Amazon deals page (4 Nov); reference price per Amazon offer. Deal until 2026-11-13."
       },
-      "added": "2026-11-04T08:40:13+01:00",
-      "validUntil": "2026-11-13"
+      "added": "2026-11-04T08:40:13+01:00"
     },
     {
       "id": "alternate-bequiet-pure-loop-3-360",
@@ -11294,7 +7433,6 @@
       "was": 104.9,
       "added": "2026-11-04T08:40:54+01:00",
       "checked": "2026-11-04T08:40:54+01:00",
-      "validUntil": "2026-11-06",
       "title": {
         "de": "be quiet! Pure Loop 3 360 mm AiO-Wasserkühlung",
         "en": "be quiet! Pure Loop 3 360mm AIO cooler"
@@ -11304,28 +7442,6 @@
         "en": "ALTERNATE deal of the week until 6 Nov (while stocks last), compared with the shop's previous price."
       },
       "imageSrc": "https://www.alternate.de/p/600x600/1/2/be_quiet__Pure_Loop_3_360mm__Wasserk_hlung@@100152621.jpg"
-    },
-    {
-      "id": "alternate-nzxt-kraken-plus-rgb-240",
-      "shop": "alternate",
-      "shopName": "ALTERNATE",
-      "link": "https://www.awin1.com/cread.php?awinmid=11731&awinaffid=2721610&clickref=perldeals&ued=https%3A%2F%2Fwww.alternate.de%2FNZXT%2FKraken-Plus-RGB-240-Wasserk%C3%BChlung%2Fhtml%2Fproduct%2F100124864&platform=pl",
-      "brand": "NZXT",
-      "cat": "computer",
-      "now": 119.9,
-      "was": 189.99,
-      "added": "2026-11-04T08:40:54+01:00",
-      "checked": "2026-11-04T08:40:54+01:00",
-      "validUntil": "2026-11-06",
-      "title": {
-        "de": "NZXT Kraken Plus RGB 240 AiO-Wasserkühlung",
-        "en": "NZXT Kraken Plus RGB 240 AIO cooler"
-      },
-      "note": {
-        "de": "ALTERNATE-Wochendeal bis 06.11. (solange Vorrat), Vergleich mit dem Streichpreis des Shops.",
-        "en": "ALTERNATE deal of the week until 6 Nov (while stocks last), compared with the shop's previous price."
-      },
-      "imageSrc": "https://www.alternate.de/p/600x600/4/6/NZXT_Kraken_Plus_RGB_240__Wasserk_hlung@@100124864.jpg"
     },
     {
       "id": "alternate-nzxt-h6-flow",
@@ -11338,7 +7454,6 @@
       "was": 119.99,
       "added": "2026-11-04T08:40:54+01:00",
       "checked": "2026-11-04T08:40:54+01:00",
-      "validUntil": "2026-11-06",
       "title": {
         "de": "NZXT H6 Flow PC-Gehäuse, schwarz",
         "en": "NZXT H6 Flow PC case, black"
@@ -11360,7 +7475,6 @@
       "was": 89.9,
       "added": "2026-11-12T15:25:00+01:00",
       "checked": "2026-11-12T15:25:00+01:00",
-      "validUntil": "2026-11-06",
       "title": {
         "de": "be quiet! Pure Base 501 PC-Gehäuse",
         "en": "be quiet! Pure Base 501 PC case"
@@ -11382,7 +7496,6 @@
       "was": 1699,
       "added": "2026-11-04T08:41:36+01:00",
       "checked": "2026-11-04T08:41:36+01:00",
-      "validUntil": "2026-11-06",
       "title": {
         "de": "Google Pixel 10 Pro Fold 5G 256 GB, grau",
         "en": "Google Pixel 10 Pro Fold 5G 256GB, grey"
@@ -11392,69 +7505,6 @@
         "en": "eBay WOW deal (4 Nov), condition: Neu. Reference = RRP or previous price as shown on eBay."
       },
       "imageSrc": "https://i.ebayimg.com/images/g/a1sAAeSw0F5p-Eiq/s-l800.jpg"
-    },
-    {
-      "id": "ebay-roborock-qrevo-s",
-      "shop": "ebay",
-      "shopName": "eBay",
-      "ebayUrl": "https://www.ebay.de/itm/327403062259",
-      "brand": "Roborock",
-      "cat": "smarthome",
-      "now": 239,
-      "was": 799,
-      "added": "2026-11-04T08:41:36+01:00",
-      "checked": "2026-11-04T08:41:36+01:00",
-      "validUntil": "2026-11-06",
-      "title": {
-        "de": "Roborock Qrevo S Saug-Wisch-Roboter (7.000 Pa)",
-        "en": "Roborock Qrevo S robot vacuum and mop (7,000 Pa)"
-      },
-      "note": {
-        "de": "eBay-WOW-Angebot (04.11.), Zustand: laut eBay-Angebot. Vergleichspreis = UVP bzw. bisheriger Preis laut eBay.",
-        "en": "eBay WOW deal (4 Nov), condition: laut eBay-Angebot. Reference = RRP or previous price as shown on eBay."
-      }
-    },
-    {
-      "id": "ebay-dyson-v10-absolute-refurbished",
-      "shop": "ebay",
-      "shopName": "eBay",
-      "ebayUrl": "https://www.ebay.de/itm/205876069442",
-      "brand": "Dyson",
-      "cat": "home",
-      "now": 349,
-      "was": 499,
-      "added": "2026-11-04T08:41:36+01:00",
-      "checked": "2026-11-04T08:41:36+01:00",
-      "validUntil": "2026-11-06",
-      "title": {
-        "de": "Dyson V10 Absolute Akku-Staubsauger (generalüberholt)",
-        "en": "Dyson V10 Absolute cordless vacuum (refurbished)"
-      },
-      "note": {
-        "de": "eBay-WOW-Angebot (04.11.), Zustand: Generalüberholt. Vergleichspreis = UVP bzw. bisheriger Preis laut eBay.",
-        "en": "eBay WOW deal (4 Nov), condition: Generalüberholt. Reference = RRP or previous price as shown on eBay."
-      }
-    },
-    {
-      "id": "ebay-makita-dhp482rfx9-b-ware",
-      "shop": "ebay",
-      "shopName": "eBay",
-      "ebayUrl": "https://www.ebay.de/itm/307239165292",
-      "brand": "Makita",
-      "cat": "tools",
-      "now": 279.99,
-      "was": 417.69,
-      "added": "2026-11-04T08:41:36+01:00",
-      "checked": "2026-11-04T08:41:36+01:00",
-      "validUntil": "2026-11-06",
-      "title": {
-        "de": "Makita DHP482RFX9 Akku-Schlagbohrschrauber 18 V mit 3 Akkus (B-Ware)",
-        "en": "Makita DHP482RFX9 18V cordless combi drill with 3 batteries (B-stock)"
-      },
-      "note": {
-        "de": "eBay-WOW-Angebot (04.11.), Zustand: B-Ware. Vergleichspreis = UVP bzw. bisheriger Preis laut eBay.",
-        "en": "eBay WOW deal (4 Nov), condition: B-Ware. Reference = RRP or previous price as shown on eBay."
-      }
     },
     {
       "id": "ebay-revell-adventskalender-vw-t2",
@@ -11467,7 +7517,6 @@
       "was": 49.99,
       "added": "2026-11-04T08:41:36+01:00",
       "checked": "2026-11-04T08:41:36+01:00",
-      "validUntil": "2026-11-06",
       "title": {
         "de": "Revell Adventskalender VW T2 Bus 1:24 (easy-click)",
         "en": "Revell advent calendar VW T2 bus 1:24 (easy-click)"
@@ -12641,25 +8690,6 @@
       }
     },
     {
-      "id": "amazon-fire-tv-stick-hd-2026",
-      "asin": "B0DJGCX6Q2",
-      "brand": "Amazon",
-      "cat": "tv",
-      "now": 21.99,
-      "was": 64.99,
-      "title": {
-        "de": "Amazon Fire TV Stick HD (neueste Generation)",
-        "en": "Amazon Fire TV Stick HD (latest generation)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 18.11.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 18 Nov 2026; reference = list price per Amazon. Sold by Amazon."
-      },
-      "added": "2026-11-18T09:30:00+01:00",
-      "checked": "2026-11-18T09:30:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
       "id": "logitech-mk540-advanced",
       "asin": "B0797FYB3K",
       "brand": "Logitech",
@@ -12678,25 +8708,6 @@
       "checked": "2026-11-18T09:30:00+01:00"
     },
     {
-      "id": "amazon-ember-4-43-zoll",
-      "asin": "B0DFNT93NY",
-      "brand": "Amazon",
-      "cat": "tv",
-      "now": 239.99,
-      "was": 499.99,
-      "title": {
-        "de": "Amazon Ember 4-Serie 43 Zoll 4K Fire TV",
-        "en": "Amazon Ember 4-Series 43\" 4K Fire TV"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 18.11.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 18 Nov 2026; reference = list price per Amazon. Sold by Amazon."
-      },
-      "added": "2026-11-18T09:30:00+01:00",
-      "checked": "2026-11-18T09:30:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
       "id": "sandisk-microsd-express-256gb-switch-2",
       "asin": "B0DFQGVLYF",
       "brand": "SanDisk",
@@ -12713,82 +8724,6 @@
       },
       "added": "2026-11-18T10:25:00+01:00",
       "checked": "2026-11-18T10:25:00+01:00"
-    },
-    {
-      "id": "amazon-echo-dot-max",
-      "asin": "B0DKLVWZPF",
-      "brand": "Amazon",
-      "cat": "smarthome",
-      "now": 74.99,
-      "was": 129.99,
-      "title": {
-        "de": "Amazon Echo Dot Max (neueste Generation)",
-        "en": "Amazon Echo Dot Max (latest generation)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 18.11.2026; Vergleichspreis = UVP/„Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 18 Nov 2026; reference = list/was price per Amazon. Sold by Amazon."
-      },
-      "added": "2026-11-18T10:25:00+01:00",
-      "checked": "2026-11-18T10:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "amazon-echo-show-8-2025",
-      "asin": "B0DTQF1MQT",
-      "brand": "Amazon",
-      "cat": "smarthome",
-      "now": 129.99,
-      "was": 219.99,
-      "title": {
-        "de": "Amazon Echo Show 8 (neueste Generation)",
-        "en": "Amazon Echo Show 8 (latest generation)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 18.11.2026; Vergleichspreis = UVP/„Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 18 Nov 2026; reference = list/was price per Amazon. Sold by Amazon."
-      },
-      "added": "2026-11-18T10:25:00+01:00",
-      "checked": "2026-11-18T10:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "amazon-ember-qled-55-zoll",
-      "asin": "B0DD1PZMTZ",
-      "brand": "Amazon",
-      "cat": "tv",
-      "now": 429.99,
-      "was": 799.99,
-      "title": {
-        "de": "Amazon Ember QLED-Serie 55 Zoll 4K Fire TV",
-        "en": "Amazon Ember QLED Series 55\" 4K Fire TV"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 18.11.2026; Vergleichspreis = UVP/„Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 18 Nov 2026; reference = list/was price per Amazon. Sold by Amazon."
-      },
-      "added": "2026-11-18T10:25:00+01:00",
-      "checked": "2026-11-18T10:25:00+01:00",
-      "validUntil": "2026-11-30"
-    },
-    {
-      "id": "amazon-ember-4-50-zoll",
-      "asin": "B0DFNWC8PW",
-      "brand": "Amazon",
-      "cat": "tv",
-      "now": 299.99,
-      "was": 599.99,
-      "title": {
-        "de": "Amazon Ember 4-Serie 50 Zoll 4K Fire TV",
-        "en": "Amazon Ember 4-Series 50\" 4K Fire TV"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 18.11.2026; Vergleichspreis = UVP/„Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 18 Nov 2026; reference = list/was price per Amazon. Sold by Amazon."
-      },
-      "added": "2026-11-18T10:25:00+01:00",
-      "checked": "2026-11-18T10:25:00+01:00",
-      "validUntil": "2026-11-30"
     },
     {
       "id": "samsung-crystal-u7099h-43-zoll",
@@ -12861,25 +8796,6 @@
       },
       "added": "2026-11-18T10:25:00+01:00",
       "checked": "2026-11-18T10:25:00+01:00"
-    },
-    {
-      "id": "logitech-c270-webcam",
-      "asin": "B01BGBJ8Y0",
-      "brand": "Logitech",
-      "cat": "computer",
-      "now": 13.9,
-      "was": 34.99,
-      "title": {
-        "de": "Logitech C270 USB-Webcam 720p mit Mikrofon",
-        "en": "Logitech C270 USB webcam 720p with mic"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 18.11.2026; Vergleichspreis = UVP/„Statt“-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 18 Nov 2026; reference = list/was price per Amazon. Sold by Amazon."
-      },
-      "added": "2026-11-18T10:25:00+01:00",
-      "checked": "2026-11-18T10:25:00+01:00",
-      "validUntil": "2026-11-30"
     },
     {
       "id": "remington-pro-air-d5210",
