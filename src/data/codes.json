@@ -8,13 +8,13 @@
    "en": "€10 off orders over €50 for new customers"
   },
   "conditions": {
-   "de": "Erstbestellung, nur ohne bestehendes OTTO-Kundenkonto; MBW 50 €; nur Artikel von OTTO als Verkäufer; ausgenommen Multimedia und Spielwaren; Aktivierung über die OTTO-Gutscheinseite; 1 Aktionsgutschein pro Bestellung.",
-   "en": "First order only, no existing OTTO account; minimum order €50; items sold by OTTO only; excludes multimedia and toys; activate via OTTO's voucher page; one promo voucher per order."
+   "de": "Nur Neukunden ohne bestehendes OTTO-Kundenkonto, einmalig bei der ersten Bestellung; MBW 50 €; nur Artikel des Verkäufers OTTO; ausgenommen Multimedia- und Spielwarenartikel, Geschenkgutscheine, Lieferaufschläge sowie Aufbau- und Serviceleistungen; Aktivierung über die OTTO-Vorteilsseite (kein Code); 1 Aktionsgutschein pro Bestellung; gültig bis 31.12.2026.",
+   "en": "New customers only (no existing OTTO account), first order only; minimum order €50; items sold by OTTO only; excludes multimedia and toys, gift cards, delivery surcharges and assembly/services; activate on OTTO's offer page (no code); one promo voucher per order; valid until 31 Dec 2026."
   },
-  "validUntil": "2026-11-05",
-  "landing": "https://www.otto.de/shoppages/gutscheine",
-  "source": "https://www.otto.de/shoppages/gutscheine",
-  "checked": "2026-10-22"
+  "validUntil": "2026-12-31",
+  "landing": "https://www.otto.de/gutscheine/",
+  "source": "https://www.otto.de/gutscheine/",
+  "checked": "2026-12-02"
  },
  {
   "shop": "otto",
