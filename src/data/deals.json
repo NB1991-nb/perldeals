@@ -3,6 +3,79 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "samsung-micro-rgb-r85h-65-zoll",
+      "asin": "B0GXZRGM8X",
+      "brand": "Samsung",
+      "cat": "tv",
+      "now": 929,
+      "was": 1887,
+      "title": {
+        "de": "Samsung Micro RGB R85H 65 Zoll 4K-Smart-TV (144 Hz)",
+        "en": "Samsung Micro RGB R85H 65-inch 4K smart TV (144 Hz)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 02.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 02.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 2 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 2 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-02T07:30:00Z",
+      "checked": "2026-12-02T07:30:00Z"
+    },
+    {
+      "id": "fitbit-versa-4",
+      "asin": "B0B6WRRCM3",
+      "brand": "Fitbit",
+      "cat": "watch",
+      "now": 109,
+      "was": 229.95,
+      "title": {
+        "de": "Fitbit Versa 4 Smartwatch (Sandrosa/Kupferrosé, inkl. 3 Monate Premium)",
+        "en": "Fitbit Versa 4 smartwatch (pink sand/copper rose, incl. 3 months Premium)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 02.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 02.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 2 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 2 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-02T07:30:00Z",
+      "checked": "2026-12-02T07:30:00Z"
+    },
+    {
+      "id": "logitech-c270-webcam",
+      "asin": "B01BGBJ8Y0",
+      "brand": "Logitech",
+      "cat": "computer",
+      "now": 15.63,
+      "was": 34.99,
+      "title": {
+        "de": "Logitech C270 USB-Webcam mit Mikrofon (720p)",
+        "en": "Logitech C270 USB webcam with microphone (720p)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 02.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 02.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 2 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 2 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-02T07:30:00Z",
+      "checked": "2026-12-02T07:30:00Z"
+    },
+    {
+      "id": "death-stranding-2-on-the-beach-ps5",
+      "asin": "B0F1DLJYJ1",
+      "brand": "Playstation",
+      "cat": "gaming",
+      "now": 19.99,
+      "was": 79.99,
+      "title": {
+        "de": "Death Stranding 2: On the Beach (PS5)",
+        "en": "Death Stranding 2: On the Beach (PS5)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 02.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 02.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 2 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 2 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-02T07:30:00Z",
+      "checked": "2026-12-02T07:30:00Z",
+      "validUntil": "2026-12-23"
+    },
+    {
       "id": "lego-batman-vermaechtnis-switch-2",
       "asin": "B0G6SQP1CB",
       "brand": "Warner Bros",
