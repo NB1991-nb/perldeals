@@ -3,6 +3,44 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "delonghi-magnifica-s",
+      "asin": "B0BWSFGQ49",
+      "brand": "De'Longhi",
+      "cat": "kitchen",
+      "now": 279,
+      "was": 397.98,
+      "title": {
+        "de": "De'Longhi Magnifica S Kaffeevollautomat ECAM 11.112 (Schwarz, Milchaufschäumer)",
+        "en": "De'Longhi Magnifica S bean-to-cup coffee machine ECAM 11.112 (black, milk frother)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 03.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 03.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 3 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 3 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-03T15:30:00Z",
+      "checked": "2026-12-03T15:30:00Z",
+      "validUntil": "2026-12-06"
+    },
+    {
+      "id": "bluey-das-videospiel-ps5",
+      "asin": "B0CHVSJFSM",
+      "brand": "Outright Games",
+      "cat": "computer",
+      "now": 14.99,
+      "was": 29.99,
+      "title": {
+        "de": "Bluey: Das Videospiel (PS5)",
+        "en": "Bluey: The Videogame (PS5)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 03.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 03.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 3 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 3 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-03T15:30:00Z",
+      "checked": "2026-12-03T15:30:00Z",
+      "validUntil": "2026-12-03"
+    },
+    {
       "id": "caso-folienrollen-30x600-2er",
       "asin": "B000OXME9S",
       "brand": "Caso",
