@@ -3,6 +3,24 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "marshall-emberton-iii",
+      "asin": "B0DDCJMDJC",
+      "brand": "Marshall",
+      "cat": "speaker",
+      "now": 119,
+      "was": 179,
+      "title": {
+        "de": "Marshall Emberton III Bluetooth-Lautsprecher (Schwarz/Messing, IP67)",
+        "en": "Marshall Emberton III Bluetooth speaker (black/brass, IP67)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 03.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 03.12. gleich. Verkauf durch Optimizon Retail (Amazon-Marktplatz).",
+        "en": "Amazon price via Amazon API on 3 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 3 Dec equal. Sold by Optimizon Retail (Amazon marketplace)."
+      },
+      "added": "2026-12-03T18:30:00Z",
+      "checked": "2026-12-03T18:30:00Z"
+    },
+    {
       "id": "delonghi-magnifica-s",
       "asin": "B0BWSFGQ49",
       "brand": "De'Longhi",
