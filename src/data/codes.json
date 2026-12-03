@@ -1001,5 +1001,22 @@
   "landing": "https://www.alternate.de/BlackNovember/Lego",
   "source": "https://www.stonewars.de/angebote/lego-angebote-bei-alternate-november-26/",
   "checked": "2026-11-14"
+ },
+ {
+  "shop": "myprotein",
+  "shopName": "Myprotein",
+  "code": "PROTEINE",
+  "title": {
+   "de": "Flash-Angebot: 10 % extra auf Proteine",
+   "en": "Flash deal: extra 10% off protein"
+  },
+  "conditions": {
+   "de": "Laut Myprotein-Banner nur heute (endet am 03.12.2026); ein Code pro Bestellung. Gratis Versand ab 30 €.",
+   "en": "Per the Myprotein banner today only (ends 3 Dec 2026); one code per order. Free shipping from €30."
+  },
+  "validUntil": "2026-12-03",
+  "landing": "https://de.myprotein.com/c/nutrition/protein/",
+  "source": "https://de.myprotein.com/c/voucher-codes/",
+  "checked": "2026-12-03"
  }
 ]
