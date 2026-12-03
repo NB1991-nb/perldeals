@@ -3,6 +3,42 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "caso-folienrollen-30x600-2er",
+      "asin": "B000OXME9S",
+      "brand": "Caso",
+      "cat": "kitchen",
+      "now": 13.46,
+      "was": 19.99,
+      "title": {
+        "de": "CASO Profi-Folienrollen 30 × 600 cm, 2 Rollen (Vakuumierbeutel)",
+        "en": "CASO pro vacuum sealer rolls 30 × 600 cm, 2 rolls"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 03.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 03.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 3 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 3 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-03T09:30:00Z",
+      "checked": "2026-12-03T09:30:00Z"
+    },
+    {
+      "id": "star-wars-outlaws-gold-edition-switch-2",
+      "asin": "B0F7HKTH4H",
+      "brand": "Ubisoft",
+      "cat": "computer",
+      "now": 29.99,
+      "was": 59.99,
+      "title": {
+        "de": "Star Wars Outlaws Gold Edition inkl. Season Pass (Nintendo Switch 2, Key Card)",
+        "en": "Star Wars Outlaws Gold Edition incl. Season Pass (Nintendo Switch 2, key card)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 03.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 03.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 3 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 3 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-03T09:30:00Z",
+      "checked": "2026-12-03T09:30:00Z"
+    },
+    {
       "id": "samsung-micro-rgb-r85h-65-zoll",
       "asin": "B0GXZRGM8X",
       "brand": "Samsung",
