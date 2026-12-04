@@ -3,6 +3,24 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "severin-wasserkocher-wk-4325",
+      "asin": "B0CSJQX9D9",
+      "brand": "SEVERIN",
+      "cat": "kitchen",
+      "now": 19.99,
+      "was": 34.99,
+      "title": {
+        "de": "SEVERIN Wasserkocher WK 4325 (1,7 l, 2200 W, Kalkfilter, weiß)",
+        "en": "SEVERIN kettle WK 4325 (1.7 l, 2200 W, limescale filter, white)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 04.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 04.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 4 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 4 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-04T14:30:00Z",
+      "checked": "2026-12-04T14:30:00Z"
+    },
+    {
       "id": "marshall-emberton-iii",
       "asin": "B0DDCJMDJC",
       "brand": "Marshall",
