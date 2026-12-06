@@ -3,6 +3,118 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "lenovo-l24-4r-monitor",
+      "asin": "B0HGBMM8B2",
+      "brand": "Lenovo",
+      "cat": "computer",
+      "now": 89.99,
+      "was": 129,
+      "title": {
+        "de": "Lenovo L24-4r Monitor 23,8 Zoll Full HD, 165 Hz",
+        "en": "Lenovo L24-4r 23.8-inch Full HD 165 Hz monitor"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 06.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 06.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 6 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 6 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-06T06:15:00Z",
+      "checked": "2026-12-06T06:15:00Z"
+    },
+    {
+      "id": "philips-drycare-pro-bhd274",
+      "asin": "B07VGS3QVB",
+      "brand": "PHILIPS",
+      "cat": "beauty",
+      "now": 34.66,
+      "was": 49.99,
+      "title": {
+        "de": "Philips DryCare Pro Haartrockner BHD274/00 (2200 W, AC-Motor)",
+        "en": "Philips DryCare Pro hair dryer BHD274/00 (2200 W, AC motor)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 06.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 06.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 6 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 6 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-06T06:15:00Z",
+      "checked": "2026-12-06T06:15:00Z",
+      "validUntil": "2026-12-08"
+    },
+    {
+      "id": "acer-nitro-xv272uw2-27-wqhd-240hz",
+      "asin": "B0DM6CD8NG",
+      "brand": "Acer",
+      "cat": "computer",
+      "now": 168.2,
+      "was": 249.9,
+      "title": {
+        "de": "Acer Nitro XV272UW2 Gaming-Monitor 27 Zoll WQHD, 240 Hz",
+        "en": "Acer Nitro XV272UW2 27-inch WQHD 240 Hz gaming monitor"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 06.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 06.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 6 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 6 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-06T06:15:00Z",
+      "checked": "2026-12-06T06:15:00Z"
+    },
+    {
+      "id": "ecovacs-deebot-t90-omni",
+      "asin": "B0GHR9NGT7",
+      "brand": "ECOVACS",
+      "cat": "smarthome",
+      "now": 349,
+      "was": 699,
+      "title": {
+        "de": "ECOVACS DEEBOT T90 OMNI Saug- und Wischroboter (30.000 Pa)",
+        "en": "ECOVACS DEEBOT T90 OMNI robot vacuum and mop (30,000 Pa)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 06.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 06.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 6 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 6 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-06T06:15:00Z",
+      "checked": "2026-12-06T06:15:00Z",
+      "validUntil": "2026-12-07"
+    },
+    {
+      "id": "braun-series-9-pro-9477cc",
+      "asin": "B098K41CVJ",
+      "brand": "Braun",
+      "cat": "beauty",
+      "now": 279.99,
+      "was": 579.99,
+      "title": {
+        "de": "Braun Series 9 Pro 9477cc Elektrorasierer mit Reinigungsstation",
+        "en": "Braun Series 9 Pro 9477cc electric shaver with cleaning station"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 06.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 06.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 6 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 6 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-06T06:15:00Z",
+      "checked": "2026-12-06T06:15:00Z",
+      "validUntil": "2026-12-08"
+    },
+    {
+      "id": "ea-sports-fc-27-switch-2",
+      "asin": "B0H7K1CY77",
+      "brand": "Electronic Arts",
+      "cat": "computer",
+      "now": 27.99,
+      "was": 69.99,
+      "title": {
+        "de": "EA Sports FC 27 Standard Edition (Nintendo Switch 2)",
+        "en": "EA Sports FC 27 Standard Edition (Nintendo Switch 2)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 06.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 06.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 6 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 6 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-06T06:15:00Z",
+      "checked": "2026-12-06T06:15:00Z",
+      "validUntil": "2026-12-06"
+    },
+    {
       "id": "severin-wasserkocher-wk-4325",
       "asin": "B0CSJQX9D9",
       "brand": "SEVERIN",
