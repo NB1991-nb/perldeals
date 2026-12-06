@@ -788,3 +788,9 @@ html[data-mode="reseller"] .nav-dd-rs>summary{background:var(--accent-soft);colo
 .dd-sh-l a:active,.dd-sh-l a:hover{background:var(--surface-2)}
 html.dd-lock,html.dd-lock body{overflow:hidden}
 @media (max-width:640px){.nav-dd .nav-panel{display:none!important}}
+/* 06.12.: Schnellfilter + "Mehr laden" auf der Startseite */
+.quick-f{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 14px}
+.quick-f button{border:1px solid var(--line, rgba(0,0,0,.12));background:var(--surface);color:var(--ink);font:600 13px var(--f-body);padding:7px 12px;border-radius:999px;cursor:pointer;min-height:36px}
+.quick-f button[aria-pressed="true"]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.more-wrap{text-align:center;margin:18px 0 8px}
+@media (max-width:640px){.quick-f{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.quick-f button{flex:none}}

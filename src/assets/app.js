@@ -49,16 +49,43 @@
   var ranked = null; // ordered deal ids from the smart search (search.js), null = no search
   function smart(){
     var term = q ? q.value.trim() : "";
+    if (term && feedState !== 2) { loadAll(smart); return; }
     if (!term || !window.PDS) { ranked = null; apply(); return; }
     window.PDS.searchAll(term, 999).then(function(r){ ranked = r.allDeals.map(function(d){ return d.id; }); apply(); });
   }
+  // 06.12.: Startseite lädt nur die ersten Karten; Rest per "Mehr laden" bzw. automatisch bei Suche/Filter/Sortierung
+  var feedUrl = grid.getAttribute("data-feed"), feedState = feedUrl ? 0 : 2, moreBtn = document.getElementById("more-deals"), qf = "all";
+  function loadAll(cb){
+    if (feedState === 2) { if (cb) cb(); return; }
+    if (feedState === 1) { if (cb) setTimeout(function(){ loadAll(cb); }, 120); return; }
+    feedState = 1; if (moreBtn) moreBtn.disabled = true;
+    fetch(feedUrl).then(function(r){ return r.text(); }).then(function(h){
+      var t = document.createElement("template"); t.innerHTML = h;
+      grid.insertBefore(t.content, empty || null);
+      cards = Array.prototype.slice.call(grid.querySelectorAll(".card"));
+      feedState = 2; if (moreBtn) moreBtn.parentNode.hidden = true;
+      if (cb) cb(); else apply();
+    }).catch(function(){ feedState = 0; if (moreBtn) moreBtn.disabled = false; if (cb) cb(); });
+  }
+  if (moreBtn) moreBtn.addEventListener("click", function(){ loadAll(); });
+  function qfHit(c){
+    var d = +c.dataset.disc, p = +c.dataset.price;
+    switch (qf) { case "d50": return d >= 50; case "d30": return d >= 30; case "p20": return p > 0 && p <= 20; case "p50": return p > 0 && p <= 50; case "p100": return p > 0 && p <= 100; case "low": return c.dataset.low === "1"; default: return true; }
+  }
+  document.querySelectorAll("[data-qf]").forEach(function(b){
+    b.addEventListener("click", function(){
+      qf = b.dataset.qf;
+      document.querySelectorAll("[data-qf]").forEach(function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+      if (qf === "all") apply(); else loadAll(apply);
+    });
+  });
   function apply(){
     var term = q ? q.value.trim().toLowerCase() : "";
     var shown = 0;
     var pos = {};
     if (ranked) ranked.forEach(function(id, i){ pos[id] = i; });
     cards.forEach(function(c){
-      var hit = !term || (ranked ? pos[c.dataset.id] !== undefined : c.getAttribute("data-text").indexOf(term) !== -1);
+      var hit = (!term || (ranked ? pos[c.dataset.id] !== undefined : c.getAttribute("data-text").indexOf(term) !== -1)) && qfHit(c);
       c.hidden = !hit; if (hit) shown++;
     });
     var cmp = {
@@ -71,19 +98,20 @@
     if (ranked && term) list.sort(function(a,b){ return (pos[a.dataset.id] === undefined ? 1e9 : pos[a.dataset.id]) - (pos[b.dataset.id] === undefined ? 1e9 : pos[b.dataset.id]); });
     list.forEach(function(c){ grid.appendChild(c); });
     if (empty) { grid.appendChild(empty); empty.hidden = shown !== 0; }
-    if (count) count.textContent = T.deals(shown);
+    if (count) count.textContent = T.deals(feedState === 2 || term || qf !== "all" ? shown : +grid.getAttribute("data-total") || shown);
     document.querySelectorAll("[data-sort]").forEach(function(b){ b.setAttribute("aria-pressed", b.dataset.sort === sortKey ? "true" : "false"); });
   }
   document.querySelectorAll("[data-sort]").forEach(function(b){
     b.addEventListener("click", function(){
       sortKey = b.dataset.sort;
       try { localStorage.setItem("pd-sort2", sortKey); } catch (e) {}
-      apply();
+      if (sortKey === "top") apply(); else loadAll(apply);
     });
   });
   var st = null;
   if (q) q.addEventListener("input", function(){ clearTimeout(st); st = setTimeout(smart, 150); });
   apply();
+  if (sortKey !== "top" && feedState === 0) loadAll(apply);
   if (q && q.value.trim()) { var tries = 0; (function wait(){ if (window.PDS) smart(); else if (tries++ < 40) setTimeout(wait, 50); })(); }
 })();
 

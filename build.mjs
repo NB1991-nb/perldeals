@@ -504,11 +504,17 @@ function rail(lang, activeCat){
   </div></div>`;
 }
 
-function grid(list, lang, headingTag, heading){
-  const u = UI[lang];
+function grid(list, lang, headingTag, heading, opt = {}){
+  const u = UI[lang], de = lang === "de";
+  // 06.12. (Nico): Startseite schlank – nur die ersten opt.limit Karten im HTML, der Rest als Fragment in opt.feed (wird per "Mehr laden" bzw. bei Suche/Filter nachgeladen)
+  const lim = opt.limit && list.length > opt.limit ? opt.limit : 0, shownList = lim ? list.slice(0, lim) : list;
+  if (lim) { const f = path.join(OUT, opt.feed); fs.mkdirSync(path.dirname(f), {recursive:true}); fs.writeFileSync(f, list.slice(lim).map(d => card(d, lang)).join("")); }
+  const quick = opt.quick ? `<div class="quick-f" role="group" aria-label="${de?"Schnellfilter":"Quick filters"}">${[["all",de?"Alle":"All"],["d50",de?"ab 50 %":"50 %+"],["d30",de?"ab 30 %":"30 %+"],["p20",de?"bis 20 €":"up to €20"],["p50",de?"bis 50 €":"up to €50"],["p100",de?"bis 100 €":"up to €100"],["low",de?"Bestpreis":"Best price"]].map(([k,l],i)=>`<button type="button" data-qf="${k}" aria-pressed="${i?"false":"true"}">${l}</button>`).join("")}</div>` : "";
   return `<section class="wrap" aria-labelledby="feed-title">
-    <div class="feed-head"><${headingTag} id="feed-title">${esc(heading)}</${headingTag}><span class="count" id="count">${list.length} ${list.length===1?"Deal":(lang==="de"?"Deals":"deals")}</span></div>
-    <ul class="grid" id="grid">${list.map(d => card(d, lang)).join("")}<li class="empty" id="empty" hidden>${u.empty}</li></ul>
+    <div class="feed-head"><${headingTag} id="feed-title">${esc(heading)}</${headingTag}><span class="count" id="count">${list.length} ${list.length===1?"Deal":(de?"Deals":"deals")}</span></div>
+    ${quick}
+    <ul class="grid" id="grid"${lim?` data-feed="/${opt.feed}" data-total="${list.length}"`:""}>${shownList.map(d => card(d, lang)).join("")}<li class="empty" id="empty" hidden>${u.empty}</li></ul>
+    ${lim ? `<p class="more-wrap"><button type="button" class="btn btn-primary" id="more-deals">${de?`Alle ${list.length} Deals anzeigen`:`Show all ${list.length} deals`}</button></p>` : ""}
   </section>`;
 }
 
@@ -549,7 +555,7 @@ function buildHome(lang){
   }[lang];
   const ld = [
     {"@context":"https://schema.org","@graph":[ORG,{"@type":"WebSite","@id":`${BASE}/#website`,"url":BASE+R.home[lang],"name":"perldeals","inLanguage":lang,"publisher":{"@id":`${BASE}/#org`},"potentialAction":{"@type":"SearchAction","target":`${BASE}${R.home[lang]}?q={search_term_string}`,"query-input":"required name=search_term_string"}}]},
-    {"@context":"https://schema.org","@type":"ItemList","name":u.current,"itemListElement":sorted.map((d,i)=>({"@type":"ListItem","position":i+1,"url":BASE+R.deal[lang](d.id),"name":d.title[lang]}))}
+    {"@context":"https://schema.org","@type":"ItemList","name":u.current,"itemListElement":sorted.slice(0, 36).map((d,i)=>({"@type":"ListItem","position":i+1,"url":BASE+R.deal[lang](d.id),"name":d.title[lang]}))}
   ];
   const bfDays = Math.ceil((new Date("2026-11-27T00:00:00+01:00") - new Date(DATA.updated)) / 864e5);
   const bfStrip = bfDays >= 0 ? `<div class="wrap"><div class="bf-strip"><strong>${lang==="de"?`🖤 Black Friday in <span class="bf-days" data-bf-days>${bfDays}</span> Tagen`:`🖤 Black Friday in <span class="bf-days" data-bf-days>${bfDays}</span> days`}</strong><span>${lang==="de"?"Die echten Deals per E-Mail, WhatsApp oder Telegram":"The real deals by email, WhatsApp or Telegram"}</span><a class="btn btn-primary" href="#deal-alarm">${lang==="de"?"Deal-Alarm aktivieren":"Activate deal alarm"}</a></div></div>` : "";
@@ -577,7 +583,8 @@ function buildHome(lang){
   </div></section>
   <div class="wrap" id="deal-alarm">${subBox(lang, "home")}${followBox(lang, true)}</div>
   ${rail(lang, null)}
-  ${grid(sorted, lang, "h2", u.current)}
+  ${grid(sorted, lang, "h2", u.current, {limit:36, feed:`data/feed-${lang}.html`, quick:true})}
+  ${lang==="de" ? `<section class="wrap section home-guides"><h2>Beliebte Ratgeber &amp; Gutscheine</h2><ul class="link-list">${[["/gutscheine/amazon/","Amazon-Gutscheine &amp; Aktionen"],["/geschenke/","Geschenkideen nach Budget"],["/bestenliste/","Bestenlisten 2026"],["/rabatte/","Alle Rabattcodes"]].map(([h,t])=>`<li><a href="${h}">${t}</a></li>`).join("")}${WISSEN.items.slice(-16).reverse().map(w=>`<li><a href="/wissen/${w.slug}/">${esc(w.title)}</a></li>`).join("")}</ul></section>` : `<section class="wrap section home-guides"><h2>Popular guides</h2><ul class="link-list">${[["/en/best/","Best lists 2026"],["/en/gifts/","Gift ideas by budget"],["/en/coupons/","Coupons"]].map(([h,t])=>`<li><a href="${h}">${t}</a></li>`).join("")}</ul></section>`}
   <section class="band"><div class="wrap">
     <div>
       <div class="eyebrow">${C.bandEyebrow}</div>
@@ -783,6 +790,13 @@ const AUTO_ARCH = fs.existsSync(`${SRC}/data/auto-archive.json`) ? JSON.parse(fs
   for (const a of Object.values(AUTO_ARCH)) { if (liveIds.has(a.id)) delete a.ended; else if (!a.ended) a.ended = today; if (!ARCHIVE[a.id]) ARCHIVE[a.id] = a; }}
 const LIVE = new Set(DATA.deals.map(d => d.id));
 const EXPIRED = Object.values(ARCHIVE).filter(a => !LIVE.has(a.id) && CATS[a.cat] && a.title);
+/* 06.12. (Nico: „mach alles so wie vorgeschlagen“): dünne Seiten nicht mehr indexieren, bleiben aber online.
+   - automatische Partner-Feed-Deals (auto-…), die seit mehr als 30 Tagen abgelaufen sind -> noindex
+   - englische Deal-Seiten ohne eigenen Inhalt (Auto-Deals und alle abgelaufenen) -> noindex; die deutsche Seite verweist dann nicht mehr per hreflang darauf */
+const DAY30 = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10);
+const thinDe = a => /^auto-/.test(a.id) && !!a.ended && a.ended < DAY30;
+const thinEnExpired = () => true;
+const thinEnLive = d => /^auto-/.test(d.id) && !GUIDES[d.id];
 function buildExpired(lang, a){
   const de = lang==="de", u = UI[lang], t = a.title[lang] || a.title.de, cat = CATS[a.cat][lang][0];
   const alts = sorted.filter(x => x.cat === a.cat).slice(0, 6);
@@ -804,7 +818,7 @@ function buildExpired(lang, a){
     ${followBox(lang)}
     ${alts.length?`<section class="section"><h2>${de?`Aktuelle ${esc(cat)}-Deals`:`Current ${esc(cat)} deals`}</h2><ul class="grid">${alts.map(x=>card(x, lang)).join("")}</ul><p class="prose"><a class="more" href="${R.cat[lang](a.cat)}">${de?"Alle Deals dieser Kategorie":"All deals in this category"}</a></p></section>`:""}
   </div>`;
-  layout({lang, pathFor:l=>R.deal[l](a.id), title:`${de?"Abgelaufen":"Expired"}: ${t.split(",")[0]} · perldeals`, description:de?`Der Deal für ${t} ist abgelaufen. Aktuelle ${cat}-Deals und Preisalarm, damit du den nächsten nicht verpasst.`:`The deal on ${t} has ended. Current ${cat} deals and a price alert so you don't miss the next one.`, body});
+  layout({lang, single: de, noindex: de ? thinDe(a) : thinEnExpired(a), pathFor:l=>R.deal[l](a.id), title:`${de?"Abgelaufen":"Expired"}: ${t.split(",")[0]} · perldeals`, description:de?`Der Deal für ${t} ist abgelaufen. Aktuelle ${cat}-Deals und Preisalarm, damit du den nächsten nicht verpasst.`:`The deal on ${t} has ended. Current ${cat} deals and a price alert so you don't miss the next one.`, body});
 }
 
 /* Übersicht abgelaufener Deals (Nico 04.11.): zeigt, welche Perlen wir schon gefunden haben */
@@ -931,7 +945,7 @@ function buildDeal(lang, d){
     ${related.length?`<section class="section"><h2>${u.related}</h2><ul class="grid">${related.map(x=>card(x, lang)).join("")}</ul></section>`:""}
   </div>
   <div class="mobile-cta">${NP(d) ? "" : `<span class="now">${eur(d.now, lang)}</span>`}<a class="btn btn-primary" href="${dealLink(d)}" ${AFF}>${u.atShop(shopName(d))} <span class="ad-tag">${u.ad}</span></a></div>`;
-  layout({lang, pathFor:l=>R.deal[l](d.id), title:`${seoTitle} · perldeals`, description:summary, body, ld:[...(product?[product]:[]), ...(dfaq.length?[faqLd(dfaq)]:[]), {"@context":"https://schema.org", ...cr.ld}], bodyClass:"has-cta", type:"product", image: fs.existsSync(`${SRC}/assets/og/deal/${d.id}.jpg`) ? `/assets/og/deal/${d.id}.jpg` : d.img && d.img.src.startsWith("/assets/products/") ? d.img.src : d.asin && d.img && /^https:\/\/m\.media-amazon\.com\//.test(d.img.src) ? d.img.src : (fs.existsSync(`${SRC}/assets/og/${d.id}.jpg`) ? `/assets/og/${d.id}.jpg` : `/assets/og/cat-${d.cat}.jpg`)});
+  layout({lang, single: lang==="de" && thinEnLive(d), noindex: lang==="en" && thinEnLive(d), pathFor:l=>R.deal[l](d.id), title:`${seoTitle} · perldeals`, description:summary, body, ld:[...(product?[product]:[]), ...(dfaq.length?[faqLd(dfaq)]:[]), {"@context":"https://schema.org", ...cr.ld}], bodyClass:"has-cta", type:"product", image: fs.existsSync(`${SRC}/assets/og/deal/${d.id}.jpg`) ? `/assets/og/deal/${d.id}.jpg` : d.img && d.img.src.startsWith("/assets/products/") ? d.img.src : d.asin && d.img && /^https:\/\/m\.media-amazon\.com\//.test(d.img.src) ? d.img.src : (fs.existsSync(`${SRC}/assets/og/${d.id}.jpg`) ? `/assets/og/${d.id}.jpg` : `/assets/og/cat-${d.cat}.jpg`)});
 }
 
 function buildGuide(lang, id){
