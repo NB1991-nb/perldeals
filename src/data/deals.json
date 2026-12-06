@@ -3,6 +3,24 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "jbl-wave-flex-2",
+      "asin": "B0DHL6RJ7H",
+      "brand": "JBL",
+      "cat": "headphones",
+      "now": 39.99,
+      "was": 79.99,
+      "title": {
+        "de": "JBL Wave Flex 2 In-Ear-Kopfhörer mit ANC (schwarz)",
+        "en": "JBL Wave Flex 2 in-ear headphones with ANC (black)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 06.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 06.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 6 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 6 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-06T15:25:00Z",
+      "checked": "2026-12-06T15:25:00Z"
+    },
+    {
       "id": "sony-ps5-medienfernbedienung",
       "asin": "B08H96W864",
       "brand": "Playstation",
