@@ -5,7 +5,7 @@ on:
     branches: [main]
   workflow_dispatch:
   schedule:
-    - cron: "17 5-20/3 * * *"   # alle 3 Stunden 06–21 Uhr (Actions-Minuten sparen; Amazon-API noch nicht freigeschaltet)
+    - cron: "17 4-20/2 * * *"   # alle 2 Stunden 05–21 Uhr (06.12.: mehr Abrufe für Amazon-Kandidaten; Repo öffentlich = Actions kostenlos)
 
 concurrency:
   group: deploy
