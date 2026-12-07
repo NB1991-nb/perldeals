@@ -3,6 +3,81 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "bosch-mymoment-filterkaffeemaschine-tka6m273",
+      "asin": "B0CF2QMW86",
+      "brand": "Bosch",
+      "cat": "kitchen",
+      "now": 59.99,
+      "was": 89.99,
+      "title": {
+        "de": "Bosch Filterkaffeemaschine MyMoment TKA6M273 mit Thermokanne (schwarz matt)",
+        "en": "Bosch MyMoment filter coffee maker TKA6M273 with thermal jug (matt black)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 07.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 07.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 7 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 7 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-07T06:40:00Z",
+      "checked": "2026-12-07T06:40:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "bosch-mymoment-wasserkocher-twk2m161",
+      "asin": "B0CF2S646P",
+      "brand": "Bosch",
+      "cat": "kitchen",
+      "now": 27.99,
+      "was": 42.99,
+      "title": {
+        "de": "Bosch Wasserkocher MyMoment TWK2M161 (1,7 l, 2400 W, weiß matt)",
+        "en": "Bosch MyMoment kettle TWK2M161 (1.7 l, 2400 W, matt white)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 07.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 07.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 7 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 7 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-07T06:40:00Z",
+      "checked": "2026-12-07T06:40:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "russell-hobbs-eden-wasserkocher-27361-70",
+      "asin": "B0DG97MQ2P",
+      "brand": "Russell Hobbs",
+      "cat": "kitchen",
+      "now": 20.99,
+      "was": 39.99,
+      "title": {
+        "de": "Russell Hobbs Wasserkocher Eden 27361-70 (1,7 l, 2400 W, schwarz)",
+        "en": "Russell Hobbs Eden kettle 27361-70 (1.7 l, 2400 W, black)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 07.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 07.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 7 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 7 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-07T06:40:00Z",
+      "checked": "2026-12-07T06:40:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "amazon-echo-spot-2024",
+      "asin": "B0C2S2J7JP",
+      "brand": "Amazon",
+      "cat": "smarthome",
+      "now": 44.99,
+      "was": 119.99,
+      "title": {
+        "de": "Amazon Echo Spot (2024) smarter Wecker mit Alexa, schwarz",
+        "en": "Amazon Echo Spot (2024) smart alarm clock with Alexa, black"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 07.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 07.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 7 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 7 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-07T06:40:00Z",
+      "checked": "2026-12-07T06:40:00Z"
+    },
+    {
       "id": "jbl-wave-flex-2",
       "asin": "B0DHL6RJ7H",
       "brand": "JBL",
