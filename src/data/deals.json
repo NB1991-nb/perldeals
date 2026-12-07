@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "yankee-candle-christmas-cookie-gross",
+      "asin": "B0155OG8LK",
+      "brand": "Yankee Candle",
+      "cat": "home",
+      "now": 18.99,
+      "was": 34.99,
+      "title": {
+        "de": "Yankee Candle Duftkerze im Glas groß Christmas Cookie (623 g)",
+        "en": "Yankee Candle large jar scented candle Christmas Cookie (623 g)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 07.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 07.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 7 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 7 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-07T11:30:00Z",
+      "checked": "2026-12-07T11:30:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
       "id": "amazon-echo-show-11",
       "asin": "B0DTQCWJBR",
       "brand": "Amazon",
