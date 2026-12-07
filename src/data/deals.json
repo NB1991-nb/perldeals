@@ -3,6 +3,101 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "amazon-echo-show-11",
+      "asin": "B0DTQCWJBR",
+      "brand": "Amazon",
+      "cat": "smarthome",
+      "now": 179.99,
+      "was": 269.99,
+      "title": {
+        "de": "Amazon Echo Show 11 (2025) 11-Zoll-Full-HD-Smart-Display, Graphit",
+        "en": "Amazon Echo Show 11 (2025) 11-inch Full HD smart display, graphite"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 07.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 07.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 7 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 7 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-07T08:35:00Z",
+      "checked": "2026-12-07T08:35:00Z",
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "amazon-echo-show-5-3gen",
+      "asin": "B09B2S8WKD",
+      "brand": "Amazon",
+      "cat": "smarthome",
+      "now": 64.99,
+      "was": 119.99,
+      "title": {
+        "de": "Amazon Echo Show 5 (3. Generation) Smart Display, Anthrazit",
+        "en": "Amazon Echo Show 5 (3rd gen) smart display, charcoal"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 07.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 07.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 7 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 7 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-07T08:35:00Z",
+      "checked": "2026-12-07T08:35:00Z",
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "amazon-echo-show-8-2025",
+      "asin": "B0DTQF1MQT",
+      "brand": "Amazon",
+      "cat": "smarthome",
+      "now": 109.99,
+      "was": 219.99,
+      "title": {
+        "de": "Amazon Echo Show 8 (2025) 8,7-Zoll-Smart-Display, Graphit",
+        "en": "Amazon Echo Show 8 (2025) 8.7-inch smart display, graphite"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 07.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 07.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 7 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 7 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-07T08:35:00Z",
+      "checked": "2026-12-07T08:35:00Z",
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "amazon-echo-dot-max-graphit",
+      "asin": "B0DKLFHZDH",
+      "brand": "Amazon",
+      "cat": "smarthome",
+      "now": 54.99,
+      "was": 129.99,
+      "title": {
+        "de": "Amazon Echo Dot Max mit Smart-Home-Hub, Graphit",
+        "en": "Amazon Echo Dot Max with smart home hub, graphite"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 07.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 07.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 7 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 7 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-07T08:35:00Z",
+      "checked": "2026-12-07T08:35:00Z",
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "amazon-echo-dot-5-2022",
+      "asin": "B09B8X9RGM",
+      "brand": "Amazon",
+      "cat": "smarthome",
+      "now": 34.99,
+      "was": 89.99,
+      "title": {
+        "de": "Amazon Echo Dot (5. Generation, 2022) mit Alexa, Anthrazit",
+        "en": "Amazon Echo Dot (5th gen, 2022) with Alexa, charcoal"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 07.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 07.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 7 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 7 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-07T08:35:00Z",
+      "checked": "2026-12-07T08:35:00Z",
+      "validUntil": "2027-01-01"
+    },
+    {
       "id": "bosch-mymoment-filterkaffeemaschine-tka6m273",
       "asin": "B0CF2QMW86",
       "brand": "Bosch",
