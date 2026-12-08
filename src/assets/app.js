@@ -398,3 +398,31 @@ document.querySelectorAll("a[data-job]").forEach(a => a.addEventListener("click"
   document.querySelectorAll("a[href*='amazon.de']").forEach(fix);
   document.addEventListener("click", function(e){ var a = e.target.closest && e.target.closest("a[href*='amazon.de']"); if (a) fix(a); }, true);
 })();
+
+/* „Guter Deal“-Daumen (Nico 08.12.): Zähler laden, einmal pro Gerät abstimmen (Merker nur lokal) */
+(function(){
+  var btns = document.querySelectorAll("[data-vote]");
+  if (!btns.length || !window.fetch) return;
+  var ids = Array.prototype.map.call(btns, function(b){ return b.getAttribute("data-vote"); });
+  function done(id){ try { return localStorage.getItem("pd_vote_" + id) === "1"; } catch (e) { return false; } }
+  function mark(id){ try { localStorage.setItem("pd_vote_" + id, "1"); } catch (e) {} }
+  function show(id, n){ document.querySelectorAll('[data-vote-n="' + id + '"]').forEach(function(el){ el.textContent = n > 0 ? String(n) : ""; }); }
+  btns.forEach(function(b){ var id = b.getAttribute("data-vote"); if (done(id)) { b.setAttribute("aria-pressed", "true"); b.classList.add("voted"); } });
+  fetch("/api/vote.php?ids=" + encodeURIComponent(ids.join(","))).then(function(r){ return r.json(); }).then(function(j){ ids.forEach(function(id){ show(id, +j[id] || 0); }); }).catch(function(){});
+  document.addEventListener("click", function(e){
+    var b = e.target.closest && e.target.closest("[data-vote]"); if (!b) return;
+    var id = b.getAttribute("data-vote"); if (done(id)) return;
+    b.setAttribute("aria-pressed", "true"); b.classList.add("voted"); mark(id);
+    fetch("/api/vote.php", {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({id:id})}).then(function(r){ return r.json(); }).then(function(j){ if (j && j.votes != null) show(id, j.votes); }).catch(function(){});
+  });
+})();
+
+/* Geschenk-Finder (Nico 08.12.): Person + Budget filtern */
+(function(){
+  var box = document.querySelector("[data-gf-map]"); if (!box) return;
+  var M = {}; try { M = JSON.parse(box.getAttribute("data-gf-map")); } catch (e) {}
+  var p = "alle", b = 50, g = document.getElementById("gf-grid"), c = document.getElementById("gf-count");
+  function run(){ var n = 0; g.querySelectorAll("li.card").forEach(function(li){ var ok = (!M[p] || M[p].indexOf(li.getAttribute("data-cat")) >= 0) && (!b || +li.getAttribute("data-price") <= b) && n < 24; li.hidden = !ok; if (ok) n++; }); c.textContent = n ? n + " passende Angebote" : "Keine passenden Angebote – wähle ein höheres Budget oder eine andere Person."; }
+  box.querySelectorAll("[data-gf-p],[data-gf-b]").forEach(function(btn){ btn.addEventListener("click", function(){ var k = btn.hasAttribute("data-gf-p") ? "data-gf-p" : "data-gf-b"; box.querySelectorAll("[" + k + "]").forEach(function(x){ x.setAttribute("aria-pressed", "false"); }); btn.setAttribute("aria-pressed", "true"); if (k === "data-gf-p") p = btn.getAttribute(k); else b = +btn.getAttribute(k); run(); }); });
+  run();
+})();

@@ -794,3 +794,17 @@ html.dd-lock,html.dd-lock body{overflow:hidden}
 .quick-f button[aria-pressed="true"]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
 .more-wrap{text-align:center;margin:18px 0 8px}
 @media (max-width:640px){.quick-f{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.quick-f button{flex:none}}
+
+/* Interaktion 08.12.: Daumen, WhatsApp-Teilen, Live-Preisbox, Alternativen */
+.deal-acts{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.deal-acts .btn{flex:1 1 auto;justify-content:center}
+.vote-btn.voted{border-color:var(--accent, #0a7);color:var(--accent, #0a7)}
+.vote-n:empty{display:none}
+.vote-n{font-variant-numeric:tabular-nums}
+.wa-share{color:#128c4a}
+.live-box h2 .small,.alt-box h2 .small{font-weight:400}
+.alt-box{margin-top:12px}
+.pk-buy .lp-cta{display:flex;flex-wrap:wrap;gap:8px}
+.gf-filters{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.gf-filters button{border:1px solid var(--line, #ccc);background:var(--bg, #fff);color:inherit;border-radius:999px;padding:6px 12px;cursor:pointer}
+.gf-filters button[aria-pressed=true]{background:var(--ink, #111);color:var(--bg, #fff)}

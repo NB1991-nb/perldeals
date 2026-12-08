@@ -467,11 +467,14 @@ const veganTag = (d, lang) => isVegan(d) ? ` <span class="vegan-tag" title="${la
 const SHARE_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.3 10.8l7.4-4.4M8.3 13.2l7.4 4.4"/></svg>';
 const shareBtn = (d, lang, big) => { const de = lang === "de", t = NP(d) ? `${d.title[lang]} bei Amazon, zuletzt gemeldet −${pct(d)} %` : `${d.title[lang]} für ${eur(d.now, lang)} statt ${eur(d.was, lang)} (−${pct(d)} %)`; const te = NP(d) ? `${d.title[lang]} at Amazon, last reported −${pct(d)}%` : `${d.title[lang]} for ${eur(d.now, lang)} instead of ${eur(d.was, lang)} (−${pct(d)}%)`;
   return `<button class="share-btn${big?" btn btn-ghost":""}" type="button" data-share="https://perldeals.com${R.deal[lang](d.id)}" data-share-text="${esc(de ? t : te)}" aria-label="${de?"Deal teilen":"Share deal"}" title="${de?"Teilen":"Share"}">${SHARE_SVG}${big?`<span>${de?"Teilen":"Share"}</span>`:""}</button>`; };
+/* Interaktion (Nico 08.12.): WhatsApp-Teilen + „Guter Deal“-Daumen mit Zähler (/api/vote.php) */
+const waShare = (url, text, lang) => `<a class="btn btn-ghost wa-share" href="https://wa.me/?text=${encodeURIComponent(text + " " + url + "?utm_source=share")}" target="_blank" rel="noopener" data-wa>${lang === "de" ? "Per WhatsApp teilen" : "Share on WhatsApp"}</a>`;
+const voteBtn = (id, lang) => `<button class="btn btn-ghost vote-btn" type="button" data-vote="${id}" aria-pressed="false" title="${lang === "de" ? "Guter Deal" : "Good deal"}">👍 <span>${lang === "de" ? "Guter Deal" : "Good deal"}</span> <b class="vote-n" data-vote-n="${id}"></b></button>`;
 function card(d, lang){
   const u = UI[lang], t = d.title[lang];
   const text = `${t} ${d.brand} ${CATS[d.cat][lang][0]}`.toLowerCase();
   const rsHit = /pok[eé]mon|one piece|\blego\b|playstation|\bps5\b|nintendo switch|xbox|steam deck|spielkonsole|sammelkarte|booster|\btcg\b|top-trainer/i.test(`${d.title.de} ${d.brand||""}`);
-  return `<li class="card" data-id="${d.id}"${rsHit?' data-rs="1"':""} data-added="${d.added}" data-disc="${pct(d)}" data-low="${d.low?1:0}" data-price="${d.now}" data-text="${esc(text)}">
+  return `<li class="card" data-id="${d.id}" data-cat="${d.cat}"${rsHit?' data-rs="1"':""} data-added="${d.added}" data-disc="${pct(d)}" data-low="${d.low?1:0}" data-price="${d.now}" data-text="${esc(text)}">
     <a class="visual" href="${R.deal[lang](d.id)}" tabindex="-1" aria-hidden="true">${pic(d,64)}<span class="brand">${esc(d.brand)}</span>${discBadge(d)}${d.low?`<span class="low">${u.best}</span>`:""}</a>
     <div class="card-body">
       <div class="meta"><span>${esc(CATS[d.cat][lang][0])}</span><span>·</span><span>${esc(shopName(d))}</span><span>·</span><time datetime="${d.added}">${fmtDate(d.added, lang)}</time></div>
@@ -799,7 +802,7 @@ const thinEnExpired = () => true;
 const thinEnLive = d => /^auto-/.test(d.id) && !GUIDES[d.id];
 function buildExpired(lang, a){
   const de = lang==="de", u = UI[lang], t = a.title[lang] || a.title.de, cat = CATS[a.cat][lang][0];
-  const alts = sorted.filter(x => x.cat === a.cat).slice(0, 6);
+  const alts = sorted.filter(x => x.cat === a.cat && !NP(x)).slice(3, 9);
   const shop = a.shopName || "Amazon.de";
   const body = `<div class="wrap">
     <div class="expired">
@@ -809,6 +812,7 @@ function buildExpired(lang, a){
       ${PRICEUP[a.id] ? `<p class="note xp-up">${de?`Der Preis ist wieder gestiegen: aktuell ${eur(PRICEUP[a.id].price,"de")} (Stand ${fmtDate(PRICEUP[a.id].ts,"de")}). Mit dem Preisalarm erfährst du, wenn er wieder fällt.`:`The price has gone up again: currently ${eur(PRICEUP[a.id].price,"en")} (as of ${fmtDate(PRICEUP[a.id].ts,"en")}). Set a price alert to know when it drops again.`}</p>` : ""}
       ${SHOPS[a.shop] ? `<p><a class="btn btn-ghost" href="${R.shop[lang](a.shop)}">${de?`Aktuelle ${esc(SHOPS[a.shop].name)}-Angebote`:`Current ${esc(SHOPS[a.shop].name)} deals`}</a></p>` : ""}
       ${!NP(a) && (HIST[a.id]||[]).length >= 2 ? historyBox(a, lang) : ""}
+      ${altBox(a, lang)}
       <p class="note"><a href="${de?"/abgelaufene-deals/":"/en/expired-deals/"}">${de?"Alle abgelaufenen Deals ansehen":"See all expired deals"}</a></p>
       <div class="expired-cta">
         <strong>${de?"Verpasst? Beim nächsten Mal bekommst du ihn sofort.":"Missed it? Next time you get it instantly."}</strong>
@@ -898,6 +902,8 @@ function dealFaq(d, lang, tShort){
   out.push([`Kostet mich der Kauf über perldeals mehr?`, `Nein. Wir erhalten bei einem Kauf über unseren Link ggf. eine Provision vom Shop, der Preis bleibt für dich gleich.`]);
   return out;
 }
+/* Klick-Box (Nico 08.12.): bei abgelaufenen oder nicht mehr bestätigten Deals sofort 3 geprüfte Alternativen oben zeigen */
+const altBox = (d, lang, cls = "") => { const de = lang === "de"; const alts = sorted.filter(x => x.cat === d.cat && x.id !== d.id && !NP(x)).slice(0, 3); if (!alts.length) return ""; const cat = CATS[d.cat][lang][0]; return `<section class="section alt-box${cls}"><h2>${de ? `Stattdessen: aktuelle ${esc(cat)}-Deals` : `Instead: current ${esc(cat)} deals`}</h2><ul class="grid">${alts.map(x => card(x, lang)).join("")}</ul></section>`; };
 function buildDeal(lang, d){
   const u = UI[lang], t = d.title[lang], cat = CATS[d.cat][lang][0];
   const related = sorted.filter(x => x.cat === d.cat && x.id !== d.id).slice(0, 3);
@@ -932,12 +938,14 @@ function buildDeal(lang, d){
           ${NP(d) ? npPrice(d, lang) : `<div class="price"><span class="now">${eur(d.now, lang)}</span><span class="was">${eur(d.was, lang)}</span></div>
           <div class="save">${eur(d.was-d.now, lang)} ${u.saved}</div>${idealoLine(d, lang)}`}
           <a class="btn btn-primary" href="${dealLink(d)}" ${AFF}>${u.atShop(shopName(d))} <span class="ad-tag">${u.ad}</span></a>${shareBtn(d, lang, true)}
+          <div class="deal-acts">${voteBtn(d.id, lang)}${waShare(BASE + R.deal[lang](d.id), lang === "de" ? `${d.title.de} – ${NP(d) ? "zuletzt" : "jetzt"} −${pct(d)} % bei ${shopName(d)}:` : `${d.title.en} – ${NP(d) ? "last" : "now"} −${pct(d)}% at ${shopName(d)}:`, lang)}</div>
           <div class="stamp">${u.priceAt} ${DSTAMP(d, lang)}. ${u.priceNote} <a href="${R.money[lang]}">${u.more}</a>.</div>
           ${dealCodes(d, lang)}
           ${alertBox(lang, d)}
         </div>
       </aside>
     </div>
+    ${NP(d) ? altBox(d, lang) : ""}
     ${followBox(lang)}
     ${NP(d) ? "" : `<section class="section">${historyBox(d, lang)}</section>`}
     ${dfaq.length ? faqBlock(lang, dfaq).replace("<h2>Häufige Fragen</h2>", `<h2>Häufige Fragen: ${esc(tShort)}</h2>`) : ""}
@@ -1418,7 +1426,7 @@ function buildCoupon(lang, k, name){
     ${faqBlock(lang, faq)}
     <section class="section"><h2>${de?"Gutscheine anderer Shops":"Vouchers for other shops"}</h2><div class="chips">${others}</div></section>
   </div>`;
-  const ld = [faqLd(faq), {"@context":"https://schema.org", ...cr.ld}];
+  const ld = [faqLd(faq), {"@context":"https://schema.org", ...cr.ld}, {"@context":"https://schema.org","@type":"WebPage","name":h1,"inLanguage":lang,"dateModified":DATA.updated,"url":BASE+R.coupon[lang](k)}];
   layout({lang, pathFor:l=>R.coupon[l](k), title:`${h1} · perldeals`, description: de ? `${name} Gutschein ${month}: ${codes.length} geprüfte Codes und Aktionen${deals.length?`, ${deals.length} Angebote mit bis zu ${best} % Rabatt`:""}. Mit Bedingungen und Prüfdatum.` : `${name} voucher ${month}: ${codes.length} checked codes and offers${deals.length?`, ${deals.length} deals with up to ${best}% off`:""}. With conditions and check date.`, body, ld});
 }
 
@@ -1490,6 +1498,18 @@ function buildCodes(lang){
   layout({lang, pathFor:l=>R.codes[l], title:`${de?"Rabattcodes & Gutscheine":"Discount codes & vouchers"} · perldeals`, description: de ? `${list.length} geprüfte Rabattcodes und Aktionen von ${shops.slice(0,5).join(", ")} und mehr. Mit Bedingungen, Enddatum und Quelle.` : `${list.length} checked discount codes and offers from ${shops.slice(0,5).join(", ")} and more, with conditions, end date and source.`, body, ld});
 }
 
+/* Geschenk-Finder (Nico 08.12.): Budget + Person filtern, nur geprüfte Deals mit Preis */
+const GF_PERS = {alle:["Alle",null], frauen:["Für Frauen",["beauty","home","kitchen","headphones","smarthome","speaker","watch","vegan"]], maenner:["Für Männer",["tools","computer","headphones","tv","sport","kitchen","speaker","watch","garden"]], kinder:["Für Kinder",["toys","pokemon"]], gamer:["Für Gamer",["computer","headphones","pokemon"]], technik:["Technik",["phone","watch","headphones","speaker","tv","computer","smarthome"]], haushalt:["Küche & Haushalt",["kitchen","home","smarthome","garden","tools"]], tiere:["Haustiere",["pets"]]};
+function giftFinder(){
+  const list = sorted.filter(d => !NP(d) && d.now > 0).slice(0, 160);
+  const pers = Object.entries(GF_PERS).map(([k, [l]]) => `<button type="button" data-gf-p="${k}" aria-pressed="${k === "alle"}">${esc(l)}</button>`).join("");
+  const bud = [["25","bis 25 €"],["50","bis 50 €"],["100","bis 100 €"],["0","Jedes Budget"]].map(([v, l]) => `<button type="button" data-gf-b="${v}" aria-pressed="${v === "50"}">${l}</button>`).join("");
+  const map = JSON.stringify(Object.fromEntries(Object.entries(GF_PERS).map(([k, [, c]]) => [k, c])));
+  return `<section class="section gift-finder" id="finder" data-gf-map='${map}'><h2>🎁 Geschenk-Finder</h2><p class="prose">Wähle Person und Budget – wir zeigen passende, geprüfte Angebote (Stand ${fmtDay(DATA.updated, "de")}).</p>
+    <div class="gf-filters" role="group" aria-label="Für wen?">${pers}</div><div class="gf-filters" role="group" aria-label="Budget">${bud}</div>
+    <p class="small" id="gf-count" aria-live="polite"></p><ul class="grid" id="gf-grid">${list.map(d => card(d, "de")).join("")}</ul>
+    </section>`;
+}
 function buildGifts(lang){
   const G = HUBS.gifts, h = G.hub[lang], u = UI[lang], de = lang==="de";
   const cr = crumbs(lang, [[u.home, R.home[lang]], [de?"Geschenke":"Gifts"]]);
@@ -1498,6 +1518,7 @@ function buildGifts(lang){
   const body = `<div class="wrap">${cr.html}
     <div class="article-head"><div class="eyebrow">${esc(h.eyebrow)}</div><h1>${esc(h.h1)}</h1>
       <div class="answer"><h2>${de?"Kurze Antwort":"Short answer"}</h2><p>${esc(h.answer)}</p></div><p class="prose">${esc(h.intro)}</p></div>
+    ${de ? giftFinder() : ""}
     <section class="section"><h2>${de?"Geschenke finden nach Budget und Person":"Find gifts by budget and person"}</h2><ul class="gift-tiles">${tiles}</ul></section>
     <section class="section"><h2>${de?"Beliebte Geschenk-Deals":"Popular gift deals"}</h2><ul class="grid">${giftList("geschenke-unter-50-euro").slice(0,6).map(d=>card(d, lang)).join("")}</ul></section>
     ${faqBlock(lang, h.faq)}
@@ -1720,16 +1741,22 @@ const linkify = t => esc(t)
 /* Amazon-Prämien-/Partner-Buttons in Wissen-Seiten (Nico 29.11.: Prime, Audible, Kindle Unlimited usw.) – cta = [[Label, URL, Hinweis?]] */
 const amzTag = u => /(^|\.)amazon\.de$/.test((()=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch(e){return ""}})()) && !/[?&]tag=/.test(u) ? u + (u.includes("?") ? "&" : "?") + "tag=boeketv-21" : u;
 const wCta = w => (w.cta||[]).length ? `<div class="ak-box wcta"><p class="lp-cta">${w.cta.map(([l, u]) => `<a class="btn btn-primary" href="${esc(amzTag(u))}" ${AFF}>${esc(l)} <span class="ad-tag">Anzeige</span></a>`).join(" ")}</p>${w.cta.some(c => c[2]) ? `<p class="small">${w.cta.filter(c => c[2]).map(c => esc(c[2])).join(" · ")}</p>` : ""}</div>` : "";
+/* Aktualität (Nico 08.12.): Ratgeber mit Deal-Links bekommen eine Live-Preisbox aus dem aktuellen Build; Datum = Build-Stand bzw. "Stand"-Datum aus dem Text */
+const WDEAL = new Map(DATA.deals.map(d => [d.id, d]));
+const wDeals = w => { const ids = new Set(w.deals || []); for (const [, ps] of w.sections) for (const p of ps) for (const m of String(p).matchAll(/\/deals\/([a-z0-9-]+)\//g)) ids.add(m[1]); return [...ids].map(i => WDEAL.get(i)).filter(Boolean); };
+const wStand = w => { const m = String(w.lead || "").match(/(\d{2})\.(\d{2})\.(20\d{2})/); return m ? `${m[3]}-${m[2]}-${m[1]}` : WISSEN.updated; };
+const wLive = (w, lang = "de") => { const ds = wDeals(w); if (!ds.length) return ""; const de = lang === "de"; return `<section class="section live-box"><h2>${de ? "Aktuelle Preise" : "Current prices"} <span class="small">(${de ? "Stand" : "as of"} ${fmtDay(DATA.updated, lang)})</span></h2><ul class="grid">${ds.map(d => card(d, lang)).join("")}</ul><p class="small">${de ? "Preise und Verfügbarkeit werden bei jedem Update der Seite neu abgerufen; der Text oben nennt den Stand beim Schreiben." : "Prices are refreshed on every site update; the text above reflects the time of writing."}</p></section>`; };
+const wMod = w => wDeals(w).length ? DATA.updated.slice(0, 10) : wStand(w);
 function buildWissen(w){
   const cr = crumbs("de", [["Start", R.home.de], ["Wissen", "/wissen/"], [w.title.split(":")[0]]]);
   const others = WISSEN.items.filter(x => x.slug !== w.slug);
-  const body = `<div class="wrap legal wissen">${cr.html}<div class="eyebrow">Wissen · aktualisiert ${fmtDay(WISSEN.updated + "T12:00:00", "de")}</div><h1>${esc(w.title)}</h1><p class="lead">${esc(w.lead)}</p>
-    ${wCta(w)}${w.sections.map(([h, ps], i) => `<h2>${esc(h)}</h2>${ps.map(p => `<p>${linkify(p)}</p>`).join("")}${figs(w, i)}`).join("")}
+  const body = `<div class="wrap legal wissen">${cr.html}<div class="eyebrow">Wissen · aktualisiert ${fmtDay(wMod(w) + "T12:00:00", "de")}</div><h1>${esc(w.title)}</h1><p class="lead">${esc(w.lead)}</p>
+    ${wCta(w)}${wLive(w)}<p class="deal-acts">${waShare(BASE + `/wissen/${w.slug}/`, w.title.split(":")[0] + ":", "de")}</p>${w.sections.map(([h, ps], i) => `<h2>${esc(h)}</h2>${ps.map(p => `<p>${linkify(p)}</p>`).join("")}${figs(w, i)}`).join("")}
     <section class="section faq"><h2>Häufige Fragen</h2>${w.faq.map(f => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</section>
     ${(w.sources||[]).length ? `<section class="section"><h2>Quellen</h2>${srcList2(w.sources)}</section>` : ""}
-    <section class="section"><h2>Weiterlesen</h2><ul class="link-list">${(w.links||[]).map(l => { const T = TOPICS.find(x => TOPIC_PATH(x.slug) === l); const W = WISSEN.items.find(x => `/wissen/${x.slug}/` === l); const name = T ? T.h : W ? W.title : ({"/rabatte/":"Rabattcodes und Gutscheine","/konto/":"Preisalarme verwalten","/whatsapp/":"Deals auf WhatsApp","/black-friday/":"Black Friday 2026","/reseller/karten-ankauf/":"Karten verkaufen: Ankauf per WhatsApp","/reseller/pokemon-haendler/":"Pokémon für Händler: Deals & Leitfaden","/reseller/pokemon-haendler/verkaufen-gebuehren/":"Pokémon-Karten verkaufen: Gebühren im Vergleich","/reseller/rechner/":"Reseller-Rechner: Verkaufspreis nach Gebühren","/reseller/lego-eol/":"LEGO-Sets kurz vor EOL","/reseller/ankauf/retro-konsolen/":"Retro-Konsolen verkaufen: Ankauf","/reseller/ankauf/videospiele/":"Videospiele verkaufen: Ankauf","/reseller/ankauf/yugioh-karten/":"Yu-Gi-Oh-Karten verkaufen: Ankauf","/reseller/ankauf/lego/":"LEGO verkaufen: Ankauf","/reseller/ankauf/pokemon-karten/":"Pokémon-Karten verkaufen: Ankauf","/reseller/ankauf/one-piece-karten/":"One-Piece-Karten verkaufen: Ankauf","/reseller/release-kalender/":"Release-Kalender Pokémon & One Piece","/reseller/termine/":"Erscheinungstermine","/bestenliste/":"Alle Bestenlisten","/reseller/ebay-shop/":"Unser eBay-Shop & Live-Auktionen","/gutschein-alarm/":"Gutschein-Alarm: neue Codes per Mail","/abgelaufene-deals/":"Verpasste Deals","/kategorie/vegan/":"Vegane Deals","/vegan-ratgeber/":"Vegan-Ratgeber: alle Artikel","/geschenke/vegane-geschenke/":"Vegane Geschenke","/gutscheine/myprotein/":"Myprotein Gutschein","/gutscheine/otto/":"OTTO Gutschein","/gutscheine/100percentpure/":"100% Pure Gutschein","/wasserdicht/":"Ist das wasserdicht? Alle Modelle","/reseller/lego-eol/":"LEGO EOL-Liste 2026/2027","/reseller/ratgeber/sammelkarten-zubehoer/":"Sammelkarten-Zubehör: Hüllen, Toploader, Ordner","/reseller/ratgeber/reseller-ausruestung/":"Reseller-Ausrüstung: Versand, Waage, Fotos"}[l] || l); return `<li><a href="${l}">${esc(name)}</a></li>`; }).join("")}${others.slice(0,4).map(x => `<li><a href="/wissen/${x.slug}/">${esc(x.title)}</a></li>`).join("")}</ul></section>
+    <section class="section"><h2>Weiterlesen</h2><ul class="link-list">${(w.links||[]).map(lx => { const l = Array.isArray(lx) ? lx[0] : lx, lab = Array.isArray(lx) ? lx[1] : null; const T = TOPICS.find(x => TOPIC_PATH(x.slug) === l); const W = WISSEN.items.find(x => `/wissen/${x.slug}/` === l); const name = T ? T.h : W ? W.title : ({"/rabatte/":"Rabattcodes und Gutscheine","/konto/":"Preisalarme verwalten","/whatsapp/":"Deals auf WhatsApp","/black-friday/":"Black Friday 2026","/reseller/karten-ankauf/":"Karten verkaufen: Ankauf per WhatsApp","/reseller/pokemon-haendler/":"Pokémon für Händler: Deals & Leitfaden","/reseller/pokemon-haendler/verkaufen-gebuehren/":"Pokémon-Karten verkaufen: Gebühren im Vergleich","/reseller/rechner/":"Reseller-Rechner: Verkaufspreis nach Gebühren","/reseller/lego-eol/":"LEGO-Sets kurz vor EOL","/reseller/ankauf/retro-konsolen/":"Retro-Konsolen verkaufen: Ankauf","/reseller/ankauf/videospiele/":"Videospiele verkaufen: Ankauf","/reseller/ankauf/yugioh-karten/":"Yu-Gi-Oh-Karten verkaufen: Ankauf","/reseller/ankauf/lego/":"LEGO verkaufen: Ankauf","/reseller/ankauf/pokemon-karten/":"Pokémon-Karten verkaufen: Ankauf","/reseller/ankauf/one-piece-karten/":"One-Piece-Karten verkaufen: Ankauf","/reseller/release-kalender/":"Release-Kalender Pokémon & One Piece","/reseller/termine/":"Erscheinungstermine","/bestenliste/":"Alle Bestenlisten","/reseller/ebay-shop/":"Unser eBay-Shop & Live-Auktionen","/gutschein-alarm/":"Gutschein-Alarm: neue Codes per Mail","/abgelaufene-deals/":"Verpasste Deals","/kategorie/vegan/":"Vegane Deals","/vegan-ratgeber/":"Vegan-Ratgeber: alle Artikel","/geschenke/vegane-geschenke/":"Vegane Geschenke","/gutscheine/myprotein/":"Myprotein Gutschein","/gutscheine/otto/":"OTTO Gutschein","/gutscheine/100percentpure/":"100% Pure Gutschein","/wasserdicht/":"Ist das wasserdicht? Alle Modelle","/reseller/lego-eol/":"LEGO EOL-Liste 2026/2027","/reseller/ratgeber/sammelkarten-zubehoer/":"Sammelkarten-Zubehör: Hüllen, Toploader, Ordner","/reseller/ratgeber/reseller-ausruestung/":"Reseller-Ausrüstung: Versand, Waage, Fotos"}[l] || lab || l); return `<li><a href="${l}">${esc(name)}</a></li>`; }).join("")}${others.slice(0,4).map(x => `<li><a href="/wissen/${x.slug}/">${esc(x.title)}</a></li>`).join("")}</ul></section>
     ${followBox("de")}</div>`;
-  const ld = [{"@context":"https://schema.org", ...cr.ld}, faqLd(w.faq), {"@context":"https://schema.org","@type":"Article","headline":w.title,"description":w.desc,"inLanguage":"de","dateModified":WISSEN.updated,"datePublished":WISSEN.updated,"author":{"@type":"Organization","name":"perldeals","url":BASE+"/"},"publisher":{"@id":`${BASE}/#org`},"mainEntityOfPage":BASE+`/wissen/${w.slug}/`}];
+  const ld = [{"@context":"https://schema.org", ...cr.ld}, faqLd(w.faq), {"@context":"https://schema.org","@type":"Article","headline":w.title,"description":w.desc,"inLanguage":"de","dateModified":wMod(w),"datePublished":wStand(w),"author":{"@type":"Organization","name":"perldeals","url":BASE+"/"},"publisher":{"@id":`${BASE}/#org`},"mainEntityOfPage":BASE+`/wissen/${w.slug}/`}];
   layout({lang:"de", single:!WISSEN_EN[w.slug], pathFor:l => l === "en" && WISSEN_EN[w.slug] ? WISSEN_EN_PATH(w.slug) : `/wissen/${w.slug}/`, title:`${w.title} · perldeals`, description:w.desc, body, ld, type:"article"});
 }
 function buildWissenIndex(){
@@ -2000,10 +2027,13 @@ const akForm = (catSel) => { const cats = ["Pokémon-Karten","Yu-Gi-Oh-Karten","
     <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
     <button class="btn btn-primary" type="submit">Anfrage kostenlos senden</button>
   </form></section>`; };
+/* Klick-Box Pokémon (Nico 08.12.): Preisindex-Seiten hatten viele Aufrufe ohne Klick – Kaufwege zu Boostern/Zubehör + Ankauf */
+const AMZS = q => `https://www.amazon.de/s?k=${encodeURIComponent(q)}&tag=boeketv-21`;
+const pkBuyBox = () => { const live = sorted.filter(x => x.cat === "pokemon" && !NP(x)).slice(0, 3); return `<section class="wrap section pk-buy"><h2>Pokémon-Karten kaufen oder verkaufen</h2>${live.length ? `<ul class="grid">${live.map(x => card(x, "de")).join("")}</ul>` : ""}<p class="lp-cta"><a class="btn btn-primary" href="${AMZS("Pokemon Karten Display deutsch")}" ${AFF}>Displays bei Amazon <span class="ad-tag">Anzeige</span></a> <a class="btn btn-primary" href="${AMZS("Pokemon Top Trainer Box deutsch")}" ${AFF}>Top-Trainer-Boxen <span class="ad-tag">Anzeige</span></a> <a class="btn btn-ghost" href="${AMZS("Toploader Kartenhüllen Sammelkarten")}" ${AFF}>Hüllen &amp; Toploader <span class="ad-tag">Anzeige</span></a></p><p class="small">Amazon-Preise ändern sich laufend – vor dem Kauf mit dem <a href="/reseller/pokemon-display-kaufen/">Display-Ratgeber</a> vergleichen. Karten loswerden? <a href="/reseller/karten-ankauf/"><strong>Ankauf per WhatsApp</strong></a>.</p></section>`; };
 function rsPage({path, active, crumb, trail, eyebrow, h1, lead, body, faq = [], title, desc, ld = [], scripts = [], noindex = false}){
   const cr = crumbs("de", trail ? [["Start", R.home.de], ["Reseller", "/reseller/"], ...trail] : crumb ? [["Start", R.home.de], ["Reseller", "/reseller/"], [crumb]] : [["Start", R.home.de], ["Reseller & Sammler"]]);
   const html = `<div class="wrap rs">${cr.html}<div class="feed-head" style="display:block"><div class="eyebrow">${esc(eyebrow)}</div><h1>${esc(h1)}</h1><p class="lead">${lead}</p></div>${rsNav(active)}</div>
-    ${body}
+    ${body}${path.startsWith("/reseller/pokemon-preisindex/") ? pkBuyBox() : ""}
     <div class="wrap">${faq.length ? `<section class="section faq"><h2>Häufige Fragen</h2>${faq.map(f => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</section>` : ""}${RS_NOTE}</div>`;
   layout({lang:"de", single:true, pathFor:()=>path, title, description:desc, body:html, scripts, noindex, ld:[{"@context":"https://schema.org", ...cr.ld}, ...(faq.length ? [faqLd(faq)] : []), ...ld]});
 }
