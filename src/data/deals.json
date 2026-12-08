@@ -3,6 +3,43 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "msi-forge-gm320-gaming-maus",
+      "asin": "B096Y3NQ57",
+      "brand": "MSI",
+      "cat": "computer",
+      "now": 11.99,
+      "was": 19.9,
+      "title": {
+        "de": "MSI Forge GM320 Gaming-Maus (12.800 DPI)",
+        "en": "MSI Forge GM320 gaming mouse (12,800 DPI)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 08.12.2026; Vergleichspreis = UVP laut Amazon; idealo sonst ab 17,65 € (08.12.). Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 8 Dec 2026; reference = list price (RRP) per Amazon; idealo otherwise from €17.65 (8 Dec). Sold by Amazon."
+      },
+      "added": "2026-12-08T13:25:00Z",
+      "checked": "2026-12-08T13:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "trust-gxt-928-helox-gaming-maus-schwarz",
+      "asin": "B0D7CKS3CG",
+      "brand": "Trust Gaming",
+      "cat": "computer",
+      "now": 7.9,
+      "was": 14.99,
+      "title": {
+        "de": "Trust GXT 928 Helox ultraleichte Gaming-Maus (65 g, schwarz)",
+        "en": "Trust GXT 928 Helox ultralight gaming mouse (65 g, black)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 08.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 08.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 8 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 8 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-08T13:25:00Z",
+      "checked": "2026-12-08T13:25:00Z"
+    },
+    {
       "id": "acer-nitro-vg270up6-27-wqhd-144hz",
       "asin": "B082KV7S69",
       "brand": "Acer",
