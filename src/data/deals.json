@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "acer-nitro-vg270up6-27-wqhd-144hz",
+      "asin": "B082KV7S69",
+      "brand": "Acer",
+      "cat": "computer",
+      "now": 115,
+      "was": 168,
+      "title": {
+        "de": "Acer Nitro VG270UP6 27-Zoll-Gaming-Monitor (WQHD, 144 Hz)",
+        "en": "Acer Nitro VG270UP6 27-inch gaming monitor (WQHD, 144 Hz)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 08.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 08.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 8 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 8 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-08T08:30:00Z",
+      "checked": "2026-12-08T08:30:00Z",
+      "validUntil": "2026-12-31"
+    },
+    {
       "id": "delonghi-magnifica-s-ecam11112b",
       "asin": "B00400OMU0",
       "brand": "De'Longhi",
