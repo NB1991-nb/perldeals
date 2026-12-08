@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "delonghi-magnifica-s-ecam11112b",
+      "asin": "B00400OMU0",
+      "brand": "De'Longhi",
+      "cat": "kitchen",
+      "now": 269,
+      "was": 399,
+      "title": {
+        "de": "De'Longhi Magnifica S ECAM 11.112.B Kaffeevollautomat (schwarz)",
+        "en": "De'Longhi Magnifica S ECAM 11.112.B bean-to-cup coffee machine (black)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 08.12.2026; Vergleichspreis = UVP laut Amazon; idealo sonst ab 279,00 € (08.12.). Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 8 Dec 2026; reference = list price (RRP) per Amazon; idealo otherwise from €279.00 (8 Dec). Sold by Amazon."
+      },
+      "added": "2026-12-08T06:30:00Z",
+      "checked": "2026-12-08T06:30:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
       "id": "yankee-candle-christmas-cookie-gross",
       "asin": "B0155OG8LK",
       "brand": "Yankee Candle",
