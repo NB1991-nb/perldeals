@@ -3,6 +3,43 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "bra-premiere-pfannenset-20-24-cm",
+      "asin": "B07NGGR9J4",
+      "brand": "BRA",
+      "cat": "kitchen",
+      "now": 30.79,
+      "was": 65.4,
+      "title": {
+        "de": "BRA Premiere Bratpfannen-Set 20 und 24 cm (Aluguss, Antihaft)",
+        "en": "BRA Premiere frying pan set 20 and 24 cm (cast aluminium, non-stick)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 08.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 08.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 8 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 8 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-08T15:30:00Z",
+      "checked": "2026-12-08T15:30:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "logitech-mx-keys-s-plus-palm-rest",
+      "asin": "B07W6GM6Q2",
+      "brand": "Logitech",
+      "cat": "computer",
+      "now": 82.99,
+      "was": 129.99,
+      "title": {
+        "de": "Logitech MX Keys S mit Handballenauflage (kabellose Tastatur, DE, Grafit)",
+        "en": "Logitech MX Keys S with palm rest (wireless keyboard, German layout, graphite)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 08.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 08.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 8 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 8 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-08T15:30:00Z",
+      "checked": "2026-12-08T15:30:00Z"
+    },
+    {
       "id": "msi-forge-gm320-gaming-maus",
       "asin": "B096Y3NQ57",
       "brand": "MSI",
