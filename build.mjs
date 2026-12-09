@@ -3438,6 +3438,8 @@ RewriteEngine On
 RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\\. [NC]
 RewriteRule ^ https://perldeals.com%{REQUEST_URI} [L,R=301]
+# 09.12.2026: Feuerwerk-Kaufseite entfernt (perldeals ist gegen Feuerwerk)
+RewriteRule ^wissen/silvester-feuerwerk-kaufen-2026-ab-wann/?$ /wissen/silvester-ohne-feuerwerk-tiere-2026/ [L,R=301]
 # API internals are never reachable over the web
 RewriteRule ^(api/lib/|private(/|$)) - [F]
 # Never serve dotfiles
