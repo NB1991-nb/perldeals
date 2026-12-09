@@ -3,6 +3,44 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "amazon-fire-tv-stick-4k-max-2-gen",
+      "asin": "B0CW4HD359",
+      "brand": "Amazon",
+      "cat": "tv",
+      "now": 54.99,
+      "was": 114.99,
+      "title": {
+        "de": "Amazon Fire TV Stick 4K Max (2. Gen.)",
+        "en": "Amazon Fire TV Stick 4K Max (2nd gen)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 09.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 09.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 9 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 9 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-09T08:25:00Z",
+      "checked": "2026-12-09T08:25:00Z",
+      "validUntil": "2026-12-29"
+    },
+    {
+      "id": "amazon-fire-tv-stick-4k-2026",
+      "asin": "B0GSH6FCBN",
+      "brand": "Amazon",
+      "cat": "tv",
+      "now": 29.99,
+      "was": 74.99,
+      "title": {
+        "de": "Amazon Fire TV Stick 4K (2026)",
+        "en": "Amazon Fire TV Stick 4K (2026)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 09.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 09.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 9 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 9 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-09T08:25:00Z",
+      "checked": "2026-12-09T08:25:00Z",
+      "validUntil": "2026-12-29"
+    },
+    {
       "id": "philips-hc5630-haarschneider-series-5000",
       "asin": "B07TPW789G",
       "brand": "PHILIPS",
