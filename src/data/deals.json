@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "ghost-of-yotei-ps5",
+      "asin": "B0F6YX4DJS",
+      "brand": "Playstation",
+      "cat": "computer",
+      "now": 24.99,
+      "was": 64.99,
+      "title": {
+        "de": "Ghost of Yōtei (PS5)",
+        "en": "Ghost of Yōtei (PS5)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 09.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 09.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 9 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 9 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-09T19:25:00Z",
+      "checked": "2026-12-09T19:25:00Z",
+      "validUntil": "2026-12-23"
+    },
+    {
       "id": "sandisk-microsdxc-nintendo-switch-256gb",
       "asin": "B07QD6R5L7",
       "brand": "SANDISK",
