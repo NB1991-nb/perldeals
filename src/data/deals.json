@@ -3,6 +3,120 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "philips-hc5630-haarschneider-series-5000",
+      "asin": "B07TPW789G",
+      "brand": "PHILIPS",
+      "cat": "beauty",
+      "now": 31.99,
+      "was": 49.99,
+      "title": {
+        "de": "Philips Series 5000 Haarschneider HC5630/15",
+        "en": "Philips Series 5000 Hair Clipper HC5630/15"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 09.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 09.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 9 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 9 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-09T06:30:00Z",
+      "checked": "2026-12-09T06:30:00Z",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "panasonic-er-sb40-haarschneider",
+      "asin": "B074F32LFP",
+      "brand": "Panasonic",
+      "cat": "beauty",
+      "now": 79.99,
+      "was": 139,
+      "title": {
+        "de": "Panasonic ER-SB40 Haar- und Bartschneider",
+        "en": "Panasonic ER-SB40 Hair and Beard Trimmer"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 09.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 09.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 9 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 9 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-09T06:30:00Z",
+      "checked": "2026-12-09T06:30:00Z",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "braun-multigroom-aio3545",
+      "asin": "B0DQWHNRH6",
+      "brand": "Braun",
+      "cat": "beauty",
+      "now": 24.99,
+      "was": 44.99,
+      "title": {
+        "de": "Braun All-in-One Series 3 Trimmer AIO3545",
+        "en": "Braun All-in-One Series 3 Trimmer AIO3545"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 09.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 09.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 9 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 9 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-09T06:30:00Z",
+      "checked": "2026-12-09T06:30:00Z",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "braun-multigroom-aio7545",
+      "asin": "B0DQWLG36G",
+      "brand": "Braun",
+      "cat": "beauty",
+      "now": 59.99,
+      "was": 109.99,
+      "title": {
+        "de": "Braun All-in-One Series 7 Trimmer AIO7545",
+        "en": "Braun All-in-One Series 7 Trimmer AIO7545"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 09.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 09.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 9 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 9 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-09T06:30:00Z",
+      "checked": "2026-12-09T06:30:00Z",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "braun-multigroom-aio5545",
+      "asin": "B0DQWLT6HY",
+      "brand": "Braun",
+      "cat": "beauty",
+      "now": 39.99,
+      "was": 74.99,
+      "title": {
+        "de": "Braun All-in-One Series 5 Trimmer AIO5545",
+        "en": "Braun All-in-One Series 5 Trimmer AIO5545"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 09.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 09.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 9 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 9 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-09T06:30:00Z",
+      "checked": "2026-12-09T06:30:00Z",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "braun-series-7-haarschneider-hc7590",
+      "asin": "B0DQWWHXH1",
+      "brand": "Braun",
+      "cat": "beauty",
+      "now": 41.99,
+      "was": 99.99,
+      "title": {
+        "de": "Braun Series 7 Haarschneider HC7590",
+        "en": "Braun Series 7 Hair Clipper HC7590"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 09.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 09.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 9 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 9 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-09T06:30:00Z",
+      "checked": "2026-12-09T06:30:00Z",
+      "validUntil": "2026-12-22"
+    },
+    {
       "id": "bra-premiere-pfannenset-20-24-cm",
       "asin": "B07NGGR9J4",
       "brand": "BRA",
