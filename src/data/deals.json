@@ -3,6 +3,42 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "sandisk-microsdxc-nintendo-switch-256gb",
+      "asin": "B07QD6R5L7",
+      "brand": "SANDISK",
+      "cat": "computer",
+      "now": 46.99,
+      "was": 74.99,
+      "title": {
+        "de": "SanDisk microSDXC für Nintendo Switch 256 GB",
+        "en": "SanDisk microSDXC for Nintendo Switch 256 GB"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 09.12.2026; Vergleichspreis = UVP laut Amazon; idealo sonst ab 52,90 € (09.12.). Verkauf durch Amazon. Hinweis: normale microSDXC-Karte – für Spiele auf der Switch 2 braucht man eine microSD-Express-Karte.",
+        "en": "Amazon price via Amazon API on 9 Dec 2026; reference = list price (RRP) per Amazon; idealo otherwise from €52.90 (9 Dec). Sold by Amazon. Note: regular microSDXC – Switch 2 games need a microSD Express card."
+      },
+      "added": "2026-12-09T18:30:00Z",
+      "checked": "2026-12-09T18:30:00Z"
+    },
+    {
+      "id": "logitech-mk950-signature-slim-combo",
+      "asin": "B0CTQNQSB5",
+      "brand": "Logitech",
+      "cat": "computer",
+      "now": 59.49,
+      "was": 99.99,
+      "title": {
+        "de": "Logitech MK950 Signature Slim Tastatur-Maus-Set (kabellos)",
+        "en": "Logitech MK950 Signature Slim keyboard and mouse combo"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 09.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 09.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 9 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 9 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-09T18:30:00Z",
+      "checked": "2026-12-09T18:30:00Z"
+    },
+    {
       "id": "yankee-candle-calm-quiet-place-gross",
       "asin": "B077SF2TN5",
       "brand": "Yankee Candle",
