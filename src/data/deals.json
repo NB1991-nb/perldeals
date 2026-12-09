@@ -3,6 +3,44 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "yankee-candle-calm-quiet-place-gross",
+      "asin": "B077SF2TN5",
+      "brand": "Yankee Candle",
+      "cat": "home",
+      "now": 19.94,
+      "was": 34.99,
+      "title": {
+        "de": "Yankee Candle Duftkerze groß A Calm & Quiet Place (623 g)",
+        "en": "Yankee Candle large jar A Calm & Quiet Place (623 g)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 09.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 09.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 9 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 9 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-09T14:45:00Z",
+      "checked": "2026-12-09T14:45:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "playmobil-sky-trails-starter-kit-71969",
+      "asin": "B0F2MR4ZYG",
+      "brand": "Sky Trails",
+      "cat": "toys",
+      "now": 28.95,
+      "was": 79.99,
+      "title": {
+        "de": "Playmobil Sky Trails Starter Kit (71969)",
+        "en": "Playmobil Sky Trails Starter Kit (71969)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 09.12.2026; Vergleichspreis = UVP laut Amazon; idealo sonst ab 31,99 € (09.12.). Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 9 Dec 2026; reference = list price (RRP) per Amazon; idealo otherwise from €31.99 (9 Dec). Sold by Amazon."
+      },
+      "added": "2026-12-09T14:45:00Z",
+      "checked": "2026-12-09T14:45:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
       "id": "amazon-fire-tv-stick-4k-max-2-gen",
       "asin": "B0CW4HD359",
       "brand": "Amazon",
