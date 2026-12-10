@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "samsung-galaxy-book6-14-core5-512gb",
+      "asin": "B0HHRR7YK1",
+      "brand": "Samsung",
+      "cat": "computer",
+      "now": 599,
+      "was": 849,
+      "title": {
+        "de": "Samsung Galaxy Book6 14 Zoll (Intel Core 5, 8 GB, 512 GB)",
+        "en": "Samsung Galaxy Book6 14-inch (Intel Core 5, 8 GB, 512 GB)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 10.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 10.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 10 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 10 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-10T09:30:00Z",
+      "checked": "2026-12-10T09:30:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
       "id": "lego-43305-disney-ferkels-geburtstagsspass",
       "asin": "B0FPXDYG89",
       "brand": "LEGO",
