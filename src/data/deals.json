@@ -3,6 +3,43 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "lego-43305-disney-ferkels-geburtstagsspass",
+      "asin": "B0FPXDYG89",
+      "brand": "LEGO",
+      "cat": "toys",
+      "now": 31.99,
+      "was": 39.99,
+      "title": {
+        "de": "LEGO Disney 43305 Ferkels Geburtstagsspaß",
+        "en": "LEGO Disney 43305 Piglet's Birthday Fun"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 10.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 10.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 10 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 10 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-10T08:30:00Z",
+      "checked": "2026-12-10T08:30:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "minecraft-nintendo-switch",
+      "asin": "B06Y5VBFNB",
+      "brand": "Nintendo",
+      "cat": "computer",
+      "now": 15.81,
+      "was": 23.99,
+      "title": {
+        "de": "Minecraft (Nintendo Switch)",
+        "en": "Minecraft (Nintendo Switch)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 10.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 10.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 10 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 10 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-10T08:30:00Z",
+      "checked": "2026-12-10T08:30:00Z"
+    },
+    {
       "id": "ghost-of-yotei-ps5",
       "asin": "B0F6YX4DJS",
       "brand": "Playstation",
