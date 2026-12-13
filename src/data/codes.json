@@ -1035,5 +1035,22 @@
   "landing": "https://www.amazon.de/",
   "source": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/gutscheine-rabatte/10e-rabatt-auf-euren-ersten-einkauf-in-der-amazon-app/1460437",
   "checked": "2026-12-13"
+ },
+ {
+  "shop": "amazon",
+  "shopName": "Amazon.de",
+  "code": null,
+  "title": {
+   "de": "5 € für den Prime-Video-Shop (ausgewählte Prime-Kunden)",
+   "en": "€5 for the Prime Video store (selected Prime members)"
+  },
+  "conditions": {
+   "de": "Nur mit persönlichem Aktionslink per E-Mail/Push; nach Aktivierung 30 Tage gültig; nur Leihfilme und digitale Käufe im Prime-Video-Shop; 1-Click muss aktiv sein. Laut Amazon bis 31.12.2026 (via netzwelt).",
+   "en": "Only with a personal promo link by email/push; valid 30 days after activation; only Prime Video store rentals and purchases; 1-Click must be enabled. Per Amazon until 31 Dec 2026 (via netzwelt)."
+  },
+  "validUntil": "2026-12-31",
+  "landing": "https://www.amazon.de/",
+  "source": "https://www.netzwelt.de/schnaeppchen/254228-amazon-verschenkt-5-euro-so-sichert-euch-prime-video-gutschein.html",
+  "checked": "2026-12-13"
  }
 ]
