@@ -808,3 +808,10 @@ html.dd-lock,html.dd-lock body{overflow:hidden}
 .gf-filters{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
 .gf-filters button{border:1px solid var(--line, #ccc);background:var(--bg, #fff);color:inherit;border-radius:999px;padding:6px 12px;cursor:pointer}
 .gf-filters button[aria-pressed=true]{background:var(--ink, #111);color:var(--bg, #fff)}
+
+.wa-top{display:flex;align-items:center;gap:.75rem;margin:.5rem 0 1rem;padding:.7rem .9rem;border-radius:12px;background:#e7f8ee;border:1px solid #25d36655;color:#0b3d22;text-decoration:none;font-size:.95rem;line-height:1.35}
+.wa-top:hover{background:#d9f4e4}
+.wa-top-i{font-size:1.4rem}
+.wa-top-b{margin-left:auto;flex:none;background:#25d366;color:#fff;font-weight:700;padding:.4rem .85rem;border-radius:999px}
+@media (prefers-color-scheme:dark){.wa-top{background:#12301f;color:#d7f5e3;border-color:#25d36666}.wa-top:hover{background:#173a27}}
+@media (max-width:520px){.wa-top{font-size:.88rem}.wa-top-b{padding:.35rem .7rem}}

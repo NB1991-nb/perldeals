@@ -155,6 +155,7 @@ const bfTopBox = lang => {
   <p class="sub-legal">${de?`Mit Bestätigungs-E-Mail (Double-Opt-in). Danach erhältst du unseren Newsletter mit Deals und Partnerlinks, Abmeldung jederzeit. <a href="${R.privacy.de}">Datenschutz</a>`:`With confirmation email (double opt-in). You will then get our newsletter with deals and affiliate links, unsubscribe anytime. <a href="${R.privacy.en}">Privacy</a>`}</p>
   <p class="sub-msg" role="status" aria-live="polite"></p></form></div>`;
 };
+const waTop = lang => lang==="de" ? `<a class="wa-top" href="${SOCIAL.wa}" target="_blank" rel="noopener"><span class="wa-top-i">📲</span><span><strong>Neue Deals & Gutscheine direkt aufs Handy</strong> – folge unserem WhatsApp-Kanal, kostenlos und ohne Spam.</span><span class="wa-top-b">Folgen</span></a>` : "";
 const followBox = (lang, noBf) => (BF_SEASON && !noBf ? subBox(lang, "follow-bf") : "") + `<aside class="follow" aria-label="${lang==="de"?"Deals aufs Handy":"Deals on your phone"}">
   <div><strong>${lang==="de"?"Keine Perle mehr verpassen":"Never miss a pearl"}</strong><span>${lang==="de"?"Die besten Deals kostenlos aufs Handy, ohne Spam.":"The best deals on your phone for free, no spam."}</span></div>
   <div class="follow-btns"><a class="btn follow-wa" href="${SOCIAL.wa}" target="_blank" rel="noopener">WhatsApp-Kanal</a><a class="btn follow-tg" href="${SOCIAL.tg}" target="_blank" rel="noopener">Telegram</a><a class="btn follow-fb" href="${SOCIAL.fb}" target="_blank" rel="noopener">${lang==="de"?"Facebook-Gruppe":"Facebook group"}</a></div>
@@ -1413,7 +1414,7 @@ function buildCoupon(lang, k, name){
     [`Is ${name} worth it without a voucher?`, deals.length ? `Often yes: ${deals.length} offers are discounted right now, the best one by ${best}%. They are listed below with price and previous price.` : `We have no checked ${name} deals right now. Check back soon or set a price alert.`]
   ];
   const others = couponShops().filter(x => x.k !== k).map(x => `<a class="chip" href="${R.coupon[lang](x.k)}">${esc(x.name)}</a>`).join("");
-  const body = `<div class="wrap">${cr.html}
+  const body = `<div class="wrap">${cr.html}${waTop(lang)}
     <div class="article-head"><div class="eyebrow">${de?"Gutscheine · geprüft":"Vouchers · checked"}</div><h1>${esc(h1)}</h1>
       <div class="updated"><span>${codes.length} ${de?"Codes und Aktionen":"codes and offers"}</span><span>${deals.length} ${de?"Angebote":"deals"}</span><span>${de?"Stand":"As of"} ${fmtDay(DATA.updated, lang)}</span></div>
       ${de ? `<div class="answer"><h2>Kurze Antwort</h2><p>${esc(codes.length ? `Ja, für ${name} gibt es gerade ${codes.length === 1 ? "einen geprüften Gutschein bzw. eine Aktion" : codes.length + " geprüfte Gutscheine und Aktionen"}: ${codes.slice(0, 2).map(c => c.title.de).join(" · ")}. Bedingungen und Enddatum stehen beim jeweiligen Code.` : `Gerade gibt es keinen gültigen ${name}-Gutscheincode, den wir geprüft haben.${deals.length ? ` Dafür sind ${deals.length} Angebote reduziert, bis zu ${best} %.` : ""} Mit dem Gutschein-Alarm bekommst du neue Codes per E-Mail.`)}</p></div>` : ""}
@@ -1680,7 +1681,7 @@ function buildTopic(T){
     T.art && ARTICLES[T.art] ? `<li><a href="${R.article.de(T.art)}">Ratgeber: ${esc(ARTICLES[T.art].de.h1 || ARTICLES[T.art].de.title)}</a></li>` : ""
   ].join("");
   const ld = [{"@context":"https://schema.org", ...cr.ld}, faqLd(faq), {"@context":"https://schema.org","@type":"ItemList","name":T.h,"numberOfItems":live.length,"itemListElement":live.slice(0,20).map((d,i)=>({"@type":"ListItem","position":i+1,"url":BASE+R.deal.de(d.id),"name":d.title.de}))}];
-  const body = `<div class="wrap">${cr.html}<div class="feed-head topic-head" style="display:block"><div class="eyebrow">Angebote · ${esc(MONTH_DE)}</div><h1>${esc(h1)}</h1>
+  const body = `<div class="wrap">${cr.html}${waTop("de")}<div class="feed-head topic-head" style="display:block"><div class="eyebrow">Angebote · ${esc(MONTH_DE)}</div><h1>${esc(h1)}</h1>
     <p class="lead">${esc(T.intro)}</p>
     <p class="topic-facts">${live.length ? `<strong>${live.length} ${live.length===1?"Deal":"Deals"}</strong>${maxPct?` · bis −${maxPct} %`:""}${minPrice?` · ab ${eur(minPrice,"de")}`:""}${shops.length?` · bei ${esc(shops.join(", "))}`:""} · Stand ${STAMP("de")} Uhr` : `Gerade kein geprüfter Deal. Stell dir einen Preisalarm, dann verpasst du den nächsten nicht.`}</p></div></div>
     ${live.length ? grid(live, "de", "h2", `Aktuelle ${T.kw}-Deals`) : ""}
@@ -1748,13 +1749,13 @@ const wCta = w => (w.cta||[]).length ? `<div class="ak-box wcta"><p class="lp-ct
 /* Aktualität (Nico 08.12.): Ratgeber mit Deal-Links bekommen eine Live-Preisbox aus dem aktuellen Build; Datum = Build-Stand bzw. "Stand"-Datum aus dem Text */
 const WDEAL = new Map(DATA.deals.map(d => [d.id, d]));
 const wDeals = w => { const ids = new Set(w.deals || []); for (const [, ps] of w.sections) for (const p of ps) for (const m of String(p).matchAll(/\/deals\/([a-z0-9-]+)\//g)) ids.add(m[1]); return [...ids].map(i => WDEAL.get(i)).filter(Boolean); };
-const wStand = w => { const m = String(w.lead || "").match(/(\d{2})\.(\d{2})\.(20\d{2})/); return m ? `${m[3]}-${m[2]}-${m[1]}` : WISSEN.updated; };
+const wStand = w => { const today = DATA.updated.slice(0, 10); const ds = [...String(w.lead || "").matchAll(/(\d{2})\.(\d{2})\.(20\d{2})/g)].map(m => `${m[3]}-${m[2]}-${m[1]}`).filter(d => d <= today).sort(); return ds.length ? ds[ds.length - 1] : WISSEN.updated; };
 const wLive = (w, lang = "de") => { const ds = wDeals(w); if (!ds.length) return ""; const de = lang === "de"; return `<section class="section live-box"><h2>${de ? "Aktuelle Preise" : "Current prices"} <span class="small">(${de ? "Stand" : "as of"} ${fmtDay(DATA.updated, lang)})</span></h2><ul class="grid">${ds.map(d => card(d, lang)).join("")}</ul><p class="small">${de ? "Preise und Verfügbarkeit werden bei jedem Update der Seite neu abgerufen; der Text oben nennt den Stand beim Schreiben." : "Prices are refreshed on every site update; the text above reflects the time of writing."}</p></section>`; };
 const wMod = w => wDeals(w).length ? DATA.updated.slice(0, 10) : wStand(w);
 function buildWissen(w){
   const cr = crumbs("de", [["Start", R.home.de], ["Wissen", "/wissen/"], [w.title.split(":")[0]]]);
   const others = WISSEN.items.filter(x => x.slug !== w.slug);
-  const body = `<div class="wrap legal wissen">${cr.html}<div class="eyebrow">Wissen · aktualisiert ${fmtDay(wMod(w) + "T12:00:00", "de")}</div><h1>${esc(w.title)}</h1><p class="lead">${esc(w.lead)}</p>
+  const body = `<div class="wrap legal wissen">${cr.html}${waTop("de")}<div class="eyebrow">Wissen · aktualisiert ${fmtDay(wMod(w) + "T12:00:00", "de")}</div><h1>${esc(w.title)}</h1><p class="lead">${esc(w.lead)}</p>
     ${wCta(w)}${wLive(w)}<p class="deal-acts">${waShare(BASE + `/wissen/${w.slug}/`, w.title.split(":")[0] + ":", "de")}</p>${w.sections.map(([h, ps], i) => `<h2>${esc(h)}</h2>${ps.map(p => `<p>${linkify(p)}</p>`).join("")}${figs(w, i)}`).join("")}
     <section class="section faq"><h2>Häufige Fragen</h2>${w.faq.map(f => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</section>
     ${(w.sources||[]).length ? `<section class="section"><h2>Quellen</h2>${srcList2(w.sources)}</section>` : ""}
