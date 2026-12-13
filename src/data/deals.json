@@ -3,6 +3,437 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "lego-75421-smart-play-darth-vader-tie-fighter",
+      "asin": "B0FPXVHD1Y",
+      "brand": "LEGO",
+      "cat": "toys",
+      "now": 44.99,
+      "was": 69.99,
+      "title": {
+        "de": "LEGO Star Wars 75421 SMART Play Darth Vaders TIE Fighter",
+        "en": "LEGO Star Wars 75421 SMART Play Darth Vader's TIE Fighter"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 13.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 13 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-13T09:50:00Z",
+      "checked": "2026-12-13T09:50:00Z"
+    },
+    {
+      "id": "pegasus-bomb-busters-spiel-des-jahres-2025",
+      "asin": "B0D9NPCHT5",
+      "brand": "Pegasus Spiele",
+      "cat": "toys",
+      "now": 20.92,
+      "was": 34.99,
+      "title": {
+        "de": "Bomb Busters – Spiel des Jahres 2025 (Pegasus)",
+        "en": "Bomb Busters – German Game of the Year 2025 (Pegasus)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 13.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 13 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-13T09:50:00Z",
+      "checked": "2026-12-13T09:50:00Z"
+    },
+    {
+      "id": "cmf-buds-pro-2",
+      "asin": "B0F5B56X84",
+      "brand": "CMF BY NOTHING",
+      "cat": "headphones",
+      "now": 36.95,
+      "was": 64.95,
+      "title": {
+        "de": "CMF by Nothing Buds Pro 2 (ANC)",
+        "en": "CMF by Nothing Buds Pro 2 (ANC)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo sonst ab 55,88 € (13.12.). Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo otherwise from €55.88 (13 Dec). Sold by Amazon."
+      },
+      "added": "2026-12-13T09:50:00Z",
+      "checked": "2026-12-13T09:50:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "bosch-multitalent-3-mcm3631m",
+      "asin": "B0HF8SMV7T",
+      "brand": "Bosch",
+      "cat": "kitchen",
+      "now": 79,
+      "was": 99,
+      "title": {
+        "de": "Bosch MultiTalent 3 Küchenmaschine MCM3631M",
+        "en": "Bosch MultiTalent 3 food processor MCM3631M"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 13.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 13 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-13T09:50:00Z",
+      "checked": "2026-12-13T09:50:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "tcl-s65k-soundbar-dolby-atmos",
+      "asin": "B0HDC7ST1G",
+      "brand": "TCL",
+      "cat": "tv",
+      "now": 199.2,
+      "was": 249,
+      "title": {
+        "de": "TCL S65K 5.1-Soundbar mit Dolby Atmos",
+        "en": "TCL S65K 5.1 soundbar with Dolby Atmos"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo sonst ab 259 € (13.12.). Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo otherwise from €259 (13 Dec). Sold by Amazon."
+      },
+      "added": "2026-12-13T09:50:00Z",
+      "checked": "2026-12-13T09:50:00Z",
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "levoit-core-300s-luftreiniger",
+      "asin": "B08L73QL1V",
+      "brand": "Levoit",
+      "cat": "home",
+      "now": 117.97,
+      "was": 149.99,
+      "title": {
+        "de": "Levoit Core 300S Luftreiniger mit App",
+        "en": "Levoit Core 300S air purifier with app"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 13.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 13 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-13T09:50:00Z",
+      "checked": "2026-12-13T09:50:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "bosch-airfryer-serie-4-maf462b0",
+      "asin": "B0DYK9SXY5",
+      "brand": "Bosch",
+      "cat": "kitchen",
+      "now": 79,
+      "was": 99.9,
+      "title": {
+        "de": "Bosch Heißluftfritteuse Serie 4 XL MAF462B0",
+        "en": "Bosch air fryer Series 4 XL MAF462B0"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 13.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 13 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-13T09:50:00Z",
+      "checked": "2026-12-13T09:50:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "msi-pro-mp251a-e14l-monitor",
+      "asin": "B0G5Q7465Y",
+      "brand": "MSI",
+      "cat": "computer",
+      "now": 79,
+      "was": 99.99,
+      "title": {
+        "de": "MSI PRO MP251A E14L Monitor 24,5 Zoll (144 Hz)",
+        "en": "MSI PRO MP251A E14L 24.5-inch monitor (144 Hz)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 13.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 13 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-13T09:50:00Z",
+      "checked": "2026-12-13T09:50:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "lg-ultrafine-27us50z-4k-monitor",
+      "asin": "B0GXZQH1G6",
+      "brand": "LG",
+      "cat": "computer",
+      "now": 165.99,
+      "was": 219,
+      "title": {
+        "de": "LG UltraFine 27US50Z-W 27-Zoll-4K-Monitor",
+        "en": "LG UltraFine 27US50Z-W 27-inch 4K monitor"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo sonst ab 225,75 € (13.12.). Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo otherwise from €225.75 (13 Dec). Sold by Amazon."
+      },
+      "added": "2026-12-13T09:50:00Z",
+      "checked": "2026-12-13T09:50:00Z",
+      "validUntil": "2026-12-23"
+    },
+    {
+      "id": "melitta-aromafresh-pro-x",
+      "asin": "B0CF1SPBVC",
+      "brand": "Melitta",
+      "cat": "kitchen",
+      "now": 176.34,
+      "was": 249.99,
+      "title": {
+        "de": "Melitta AromaFresh Pro X Filterkaffeemaschine mit Mahlwerk",
+        "en": "Melitta AromaFresh Pro X filter coffee maker with grinder"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 13.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 13 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-13T09:50:00Z",
+      "checked": "2026-12-13T09:50:00Z"
+    },
+    {
+      "id": "dreame-l10s-ultra-gen3",
+      "asin": "B0H2FPG8NY",
+      "brand": "dreame",
+      "cat": "smarthome",
+      "now": 329,
+      "was": 499,
+      "title": {
+        "de": "dreame L10s Ultra Gen 3 Saug- und Wischroboter",
+        "en": "dreame L10s Ultra Gen 3 robot vacuum and mop"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 13.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 13 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-13T09:50:00Z",
+      "checked": "2026-12-13T09:50:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "dyson-v8-origin-akkusauger",
+      "asin": "B0GVP7XY36",
+      "brand": "Dyson",
+      "cat": "home",
+      "now": 249,
+      "was": 379,
+      "title": {
+        "de": "Dyson V8 Origin Akku-Staubsauger",
+        "en": "Dyson V8 Origin cordless vacuum"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 13.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 13 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-13T09:50:00Z",
+      "checked": "2026-12-13T09:50:00Z",
+      "validUntil": "2026-12-16"
+    },
+    {
+      "id": "hisense-hs2100-soundbar",
+      "asin": "B0CCRDYSNS",
+      "brand": "Hisense",
+      "cat": "tv",
+      "now": 84.9,
+      "was": 129,
+      "title": {
+        "de": "Hisense HS2100 2.1-Soundbar (240 W, Dolby Audio)",
+        "en": "Hisense HS2100 2.1 soundbar (240 W, Dolby Audio)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 13.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 13 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-13T09:50:00Z",
+      "checked": "2026-12-13T09:50:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "steelseries-apex-3-gaming-tastatur",
+      "asin": "B083M9CBD5",
+      "brand": "SteelSeries",
+      "cat": "computer",
+      "now": 49,
+      "was": 79.99,
+      "title": {
+        "de": "SteelSeries Apex 3 Gaming-Tastatur",
+        "en": "SteelSeries Apex 3 gaming keyboard"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 13.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 13 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-13T09:50:00Z",
+      "checked": "2026-12-13T09:50:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "samsung-crystal-u7099h-55-zoll",
+      "asin": "B0GXZGQTGX",
+      "brand": "Samsung",
+      "cat": "tv",
+      "now": 399,
+      "was": 640,
+      "title": {
+        "de": "Samsung Crystal UHD U7099H 55 Zoll 4K-Fernseher",
+        "en": "Samsung Crystal UHD U7099H 55-inch 4K TV"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 13.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 13 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-13T09:50:00Z",
+      "checked": "2026-12-13T09:50:00Z"
+    },
+    {
+      "id": "delonghi-magnifica-evo-next",
+      "asin": "B0D4ZNSQ6L",
+      "brand": "De'Longhi",
+      "cat": "kitchen",
+      "now": 425.99,
+      "was": 698.99,
+      "title": {
+        "de": "De'Longhi Magnifica Evo Next Kaffeevollautomat (Titan)",
+        "en": "De'Longhi Magnifica Evo Next bean-to-cup (titanium)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 13.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 13 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-13T09:50:00Z",
+      "checked": "2026-12-13T09:50:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "huawei-freebuds-se-5-max",
+      "asin": "B0HJWNKM3S",
+      "brand": "HUAWEI",
+      "cat": "headphones",
+      "now": 46.49,
+      "was": 79,
+      "title": {
+        "de": "HUAWEI FreeBuds SE 5 MAX (ANC, schwarz)",
+        "en": "HUAWEI FreeBuds SE 5 MAX (ANC, black)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 13.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 13 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-13T09:50:00Z",
+      "checked": "2026-12-13T09:50:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "cosori-airfryer-6-2l-sichtfenster",
+      "asin": "B0CBC78NGX",
+      "brand": "Cosori",
+      "cat": "kitchen",
+      "now": 59.99,
+      "was": 103.68,
+      "title": {
+        "de": "Cosori Heißluftfritteuse 6,2 l mit Sichtfenster",
+        "en": "Cosori air fryer 6.2 l with viewing window"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 13.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 13 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-13T09:50:00Z",
+      "checked": "2026-12-13T09:50:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "turtle-beach-stealth-600-gen3-xbox",
+      "asin": "B0CYWFH5Y9",
+      "brand": "Turtle Beach",
+      "cat": "computer",
+      "now": 59.99,
+      "was": 109.99,
+      "title": {
+        "de": "Turtle Beach Stealth 600 (Gen 3) Gaming-Headset Xbox",
+        "en": "Turtle Beach Stealth 600 (Gen 3) gaming headset Xbox"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 13.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 13 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-13T09:50:00Z",
+      "checked": "2026-12-13T09:50:00Z"
+    },
+    {
+      "id": "ecovacs-deebot-t30e-omni",
+      "asin": "B0GS64JBHY",
+      "brand": "ECOVACS",
+      "cat": "smarthome",
+      "now": 219,
+      "was": 399,
+      "title": {
+        "de": "ECOVACS DEEBOT T30e Omni Saug- und Wischroboter",
+        "en": "ECOVACS DEEBOT T30e Omni robot vacuum and mop"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 13.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 13 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-13T09:50:00Z",
+      "checked": "2026-12-13T09:50:00Z"
+    },
+    {
+      "id": "bosch-kuechenmaschine-serie-4-mum58710",
+      "asin": "B0FNDKZ925",
+      "brand": "Bosch",
+      "cat": "kitchen",
+      "now": 179,
+      "was": 329,
+      "title": {
+        "de": "Bosch Küchenmaschine Serie 4 MUM58710 (1000 W)",
+        "en": "Bosch kitchen machine Series 4 MUM58710 (1000 W)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 13.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 13 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-13T09:50:00Z",
+      "checked": "2026-12-13T09:50:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "cosori-mini-airfryer-2l-caf-li211",
+      "asin": "B0DJH83G29",
+      "brand": "Cosori",
+      "cat": "kitchen",
+      "now": 47.48,
+      "was": 109.9,
+      "title": {
+        "de": "Cosori Mini-Heißluftfritteuse 2 l (CAF-LI211)",
+        "en": "Cosori mini air fryer 2 l (CAF-LI211)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 13.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 13 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-13T09:50:00Z",
+      "checked": "2026-12-13T09:50:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "cuisinart-clicksmart-kochgeschirr-18-teilig",
+      "asin": "B0H7XS38R5",
+      "brand": "Cuisinart",
+      "cat": "kitchen",
+      "now": 92.9,
+      "was": 249.9,
+      "title": {
+        "de": "Cuisinart ClickSmart Antihaft-Kochgeschirr 18-teilig",
+        "en": "Cuisinart ClickSmart non-stick cookware set, 18 pcs"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo sonst ab 159,90 € (13.12.). Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo otherwise from €159.90 (13 Dec). Sold by Amazon."
+      },
+      "added": "2026-12-13T09:50:00Z",
+      "checked": "2026-12-13T09:50:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
       "id": "severin-ka9307-filterkaffeemaschine-2-thermokannen",
       "asin": "B0C8YQTB62",
       "brand": "SEVERIN",
