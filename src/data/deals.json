@@ -3,6 +3,63 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "cecotec-ionicare-5200-aura-haartrockner",
+      "asin": "B07ZRR8LJF",
+      "brand": "Cecotec",
+      "cat": "beauty",
+      "now": 13.99,
+      "was": 30.28,
+      "title": {
+        "de": "Cecotec Haartrockner IoniCare 5200 Aura (Schwarz, 2300 W)",
+        "en": "Cecotec IoniCare 5200 Aura hair dryer (black, 2300 W)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo sonst ab 21,45 € (13.12.). Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo otherwise from €21.45 (13 Dec). Sold by Amazon."
+      },
+      "added": "2026-12-13T07:15:00Z",
+      "checked": "2026-12-13T07:15:00Z",
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "dell-14-ryzen-ai-7-350-16gb-1tb",
+      "asin": "B0G5BKWWBB",
+      "brand": "Dell",
+      "cat": "computer",
+      "now": 809,
+      "was": 1229,
+      "title": {
+        "de": "Dell 14 Laptop (AMD Ryzen AI 7 350, 16 GB, 1 TB SSD)",
+        "en": "Dell 14 laptop (AMD Ryzen AI 7 350, 16 GB, 1 TB SSD)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 13.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 13 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-13T07:15:00Z",
+      "checked": "2026-12-13T07:15:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "delonghi-classic-em352-espressomaschine",
+      "asin": "B0HBD524RW",
+      "brand": "De'Longhi",
+      "cat": "kitchen",
+      "now": 99.9,
+      "was": 149.9,
+      "title": {
+        "de": "De'Longhi Classic EM352.G Espressomaschine mit Milchaufschäumer",
+        "en": "De'Longhi Classic EM352.G espresso machine with milk frother"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 13.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 13 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-13T07:15:00Z",
+      "checked": "2026-12-13T07:15:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
       "id": "samsung-galaxy-book6-14-core5-512gb",
       "asin": "B0HHRR7YK1",
       "brand": "Samsung",
