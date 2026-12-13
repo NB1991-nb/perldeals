@@ -3,6 +3,43 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "gutfels-coffee-2030-filterkaffeemaschine-thermoskanne",
+      "asin": "B0B7K2PQPY",
+      "brand": "GUTFELS",
+      "cat": "kitchen",
+      "now": 29.95,
+      "was": 54.95,
+      "title": {
+        "de": "Gutfels Coffee 2030 Filterkaffeemaschine mit Thermoskanne (12 Tassen)",
+        "en": "Gutfels Coffee 2030 filter coffee maker with thermal jug (12 cups)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 13.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 13 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-13T14:30:00Z",
+      "checked": "2026-12-13T14:30:00Z",
+      "validUntil": "2026-12-14"
+    },
+    {
+      "id": "lg-ultragear-32g60za-32-zoll-curved-qhd",
+      "asin": "B0GSWS673P",
+      "brand": "LG",
+      "cat": "computer",
+      "now": 186.99,
+      "was": 239,
+      "title": {
+        "de": "LG UltraGear 32G60ZA-B 32 Zoll Curved QHD Gaming-Monitor (180 Hz)",
+        "en": "LG UltraGear 32G60ZA-B 32-inch curved QHD gaming monitor (180 Hz)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 13.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 13 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-13T14:30:00Z",
+      "checked": "2026-12-13T14:30:00Z"
+    },
+    {
       "id": "lego-75421-smart-play-darth-vader-tie-fighter",
       "asin": "B0FPXVHD1Y",
       "brand": "LEGO",
