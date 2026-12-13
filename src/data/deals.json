@@ -3,6 +3,63 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "severin-ka9307-filterkaffeemaschine-2-thermokannen",
+      "asin": "B0C8YQTB62",
+      "brand": "SEVERIN",
+      "cat": "kitchen",
+      "now": 38.99,
+      "was": 79.99,
+      "title": {
+        "de": "Severin Filterkaffeemaschine mit 2 Thermokannen KA 9307",
+        "en": "Severin filter coffee maker with 2 thermal jugs KA 9307"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 13.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 13 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-13T08:30:00Z",
+      "checked": "2026-12-13T08:30:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "philips-wasserkocher-hd9350-daily",
+      "asin": "B075FC8ZJ3",
+      "brand": "PHILIPS",
+      "cat": "kitchen",
+      "now": 24.69,
+      "was": 41.99,
+      "title": {
+        "de": "Philips Wasserkocher Daily Collection HD9350 (Edelstahl, 1,7 l)",
+        "en": "Philips Daily Collection kettle HD9350 (stainless steel, 1.7 l)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 13.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 13 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-13T08:30:00Z",
+      "checked": "2026-12-13T08:30:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "marvels-wolverine-ps5",
+      "asin": "B0H3PSTZXX",
+      "brand": "Playstation",
+      "cat": "computer",
+      "now": 29.99,
+      "was": 79.99,
+      "title": {
+        "de": "Marvel's Wolverine (PS5)",
+        "en": "Marvel's Wolverine (PS5)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 13.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 13 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-13T08:30:00Z",
+      "checked": "2026-12-13T08:30:00Z",
+      "validUntil": "2026-12-23"
+    },
+    {
       "id": "cecotec-ionicare-5200-aura-haartrockner",
       "asin": "B07ZRR8LJF",
       "brand": "Cecotec",
