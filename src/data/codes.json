@@ -1018,5 +1018,22 @@
   "landing": "https://de.myprotein.com/c/nutrition/protein/",
   "source": "https://de.myprotein.com/c/voucher-codes/",
   "checked": "2026-12-03"
+ },
+ {
+  "shop": "amazon",
+  "shopName": "Amazon.de",
+  "code": null,
+  "title": {
+   "de": "10 € Rabatt auf die erste Bestellung in der Amazon-App",
+   "en": "€10 off your first order in the Amazon app"
+  },
+  "conditions": {
+   "de": "Ab 25 € Bestellwert; nur wer noch nie über die App bestellt hat (personalisiert – Berechtigung zeigt die Aktionsseite in der App); nur Artikel, die Amazon verkauft und versendet; nur Smartphone-App. Laut MonsterDealz bis 31.12.2026 oder solange Kontingent reicht.",
+   "en": "From €25 order value; only if you have never ordered via the app (personalised – the in-app promo page shows eligibility); only items sold and shipped by Amazon; smartphone app only. Per MonsterDealz until 31 Dec 2026 or while quota lasts."
+  },
+  "validUntil": "2026-12-31",
+  "landing": "https://www.amazon.de/",
+  "source": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/gutscheine-rabatte/10e-rabatt-auf-euren-ersten-einkauf-in-der-amazon-app/1460437",
+  "checked": "2026-12-13"
  }
 ]
