@@ -1701,7 +1701,7 @@ function buildTopicIndex(){
   const sec = Object.entries(G).map(([g, name]) => { const l = TOPICS.filter(T => T.group === g && topicIndexed(T)); return l.length ? `<section class="section"><h2>${name}</h2>${topicChips(l)}</section>` : ""; }).join("");
   const br = BRANDS.filter(b => brandLive(b.key).length).sort((a,b)=>a.name.localeCompare(b.name));
   const body = `<div class="wrap">${cr.html}<div class="feed-head" style="display:block"><h1>Angebote nach Thema</h1><p class="lead">Alle geprüften Deals, sortiert nach Produktart, Budget und Marke. Jede Seite zeigt nur aktuelle Angebote mit Preisverlauf, täglich aktualisiert.</p></div>${sec}
-    <section class="section"><h2>Nach Marke</h2><nav class="chips topic-chips" aria-label="Marken">${br.map(b => `<a class="chip" href="${BRAND_PATH(b.key)}">${esc(b.name)} <span class="n">${brandLive(b.key).length}</span></a>`).join("")}</nav></section></div>`;
+    <section class="section"><h2>Nach Marke</h2><nav class="chips topic-chips" aria-label="Marken">${br.map(b => `<a class="chip" href="${BRAND_PATH(b.key)}">${esc(b.name)} <span class="n">${brandLive(b.key).length}</span></a>`).join("")}</nav></section>${followBox("de")}</div>`;
   layout({lang:"de", pathFor:l => l === "en" ? "/en/offers/" : "/angebote/", title:"Angebote nach Thema und Marke · perldeals", description:`Alle geprüften Deals nach Produktart, Preis und Marke: Saugroboter, Fernseher, Kopfhörer, Laptops, LEGO, vegane Produkte und mehr. Stand ${MONTH_DE}.`, body, ld:[{"@context":"https://schema.org", ...cr.ld}]});
 }
 function buildBrand(b){
