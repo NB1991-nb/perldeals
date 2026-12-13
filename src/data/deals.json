@@ -3,6 +3,61 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "esn-ultrapure-creatine-300-kapseln",
+      "asin": "B074J8D4QZ",
+      "brand": "ESN",
+      "cat": "sport",
+      "now": 25.39,
+      "was": 35.9,
+      "title": {
+        "de": "ESN Ultrapure Creatine Monohydrate (300 Kapseln)",
+        "en": "ESN Ultrapure Creatine Monohydrate (300 capsules)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo sonst ab 29,95 € (13.12.). Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo otherwise from €29.95 (13 Dec). Sold by Amazon."
+      },
+      "added": "2026-12-13T17:30:00Z",
+      "checked": "2026-12-13T17:30:00Z",
+      "validUntil": "2026-12-17"
+    },
+    {
+      "id": "lexar-es3-1tb-externe-ssd-usb-c",
+      "asin": "B0DFY3K6L9",
+      "brand": "Lexar",
+      "cat": "computer",
+      "now": 118.72,
+      "was": 156.17,
+      "title": {
+        "de": "Lexar ES3 1 TB externe SSD (USB-C, bis 1050 MB/s)",
+        "en": "Lexar ES3 1 TB external SSD (USB-C, up to 1050 MB/s)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo sonst ab 179,99 € (13.12.). Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo otherwise from €179.99 (13 Dec). Sold by Amazon."
+      },
+      "added": "2026-12-13T17:30:00Z",
+      "checked": "2026-12-13T17:30:00Z"
+    },
+    {
+      "id": "jbl-quantum-650-kabelloses-gaming-headset",
+      "asin": "B0FSGH4DJD",
+      "brand": "JBL",
+      "cat": "computer",
+      "now": 79,
+      "was": 149.99,
+      "title": {
+        "de": "JBL Quantum 650 kabelloses Gaming-Headset (schwarz)",
+        "en": "JBL Quantum 650 wireless gaming headset (black)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 13.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 13.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 13 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-13T17:30:00Z",
+      "checked": "2026-12-13T17:30:00Z"
+    },
+    {
       "id": "gutfels-coffee-2030-filterkaffeemaschine-thermoskanne",
       "asin": "B0B7K2PQPY",
       "brand": "GUTFELS",
