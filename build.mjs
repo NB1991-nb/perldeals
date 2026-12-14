@@ -312,6 +312,23 @@ function akBanner(){ return `<div class="wrap"><a class="ak-banner" href="/resel
     <strong class="ak-head">Wir kaufen deine <span class="ak-rot" aria-hidden="true">${AK_WORDS.map(w => `<b>${w}</b>`).join("")}</span><span class="sr">Sammlerstücke!</span></strong>
     <span class="ak-sub">Pokémon, Yu-Gi-Oh, One Piece, Retro-Konsolen, Videospiele und LEGO: Fotos per WhatsApp schicken, Angebot bekommen.</span>
     <span class="ak-btn">📲 Jetzt anfragen <span aria-hidden="true">→</span></span></div></a></div>`; }
+let _TB = {};
+function topBar(lang){
+  if (_TB[lang]) return _TB[lang];
+  const ds = DATA.deals.slice().sort((a,b) => topScore(b) - topScore(a)).filter(d => (d.img || d.asin) && d.was > d.now && pct(d) >= 20).slice(0, 9);
+  const de = lang === "de";
+  const amz = de ? [
+    ["🏷️","Amazon-Gutscheine & Aktionen","Alle aktuellen Codes und Rabatte","/gutscheine/amazon/",false],
+    ["👑","Prime 30 Tage gratis testen","Schneller Versand, Prime Video, Deals",amzTag("https://www.amazon.de/prime"),true],
+    ["🎧","Audible gratis testen","Hörbücher – Konditionen bei Amazon",amzTag("https://www.amazon.de/hz/audible/mlp"),true]
+  ] : [["👑","Try Amazon Prime free","Fast delivery, Prime Video, deals",amzTag("https://www.amazon.de/prime"),true]];
+  const dSlide = d => `<a class="hs-slide tb-slide" href="${R.deal[lang](d.id)}"><span class="tb-img">${pic(d,40)}</span><span class="tb-t"><b class="tb-pct">−${pct(d)}%${NP(d)?"*":""}</b> ${esc(d.title[lang])}</span><span class="tb-go">${de?"Zum Deal":"View"} →</span></a>`;
+  const aSlide = ([i,t,s,u,ext]) => `<a class="hs-slide tb-slide tb-amz" href="${esc(u)}"${ext?` ${AFF}`:""}><span class="tb-img tb-ic">${i}</span><span class="tb-t"><b>${esc(t)}</b> <small>${esc(s)}</small></span><span class="tb-go">${ext?`<span class="ad-tag">${de?"Anzeige":"Ad"}</span>`:""} →</span></a>`;
+  const slides = [];
+  ds.forEach((d,k) => { slides.push(dSlide(d)); if (k % 3 === 1 && amz.length) slides.push(aSlide(amz.shift())); });
+  amz.forEach(a => slides.push(aSlide(a)));
+  return _TB[lang] = `<div class="top-bar" data-slider aria-label="${de?"Top-Deals":"Top deals"}"><div class="wrap tb-wrap"><span class="tb-lab">🔥 ${de?"Top-Deals":"Top deals"}</span><div class="hs-track">${slides.join("")}</div><span class="hs-dots" hidden>${slides.map((_,k)=>`<button type="button" class="hs-dot${k?"":" on"}" tabindex="-1" aria-hidden="true"></button>`).join("")}</span></div></div>`;
+}
 function akStrip(){ return `<a class="ak-strip" href="/reseller/karten-ankauf/" aria-label="Ankauf: Wir kaufen deine Karten, Konsolen und LEGO"><span class="wrap"><span class="ak-mini" aria-hidden="true"><i></i><i></i><i></i></span><span class="ak-st"><span class="ak-x">💰 </span>Wir kaufen <span class="ak-x">deine </span><span class="ak-rot" aria-hidden="true">${AK_WORDS.map(w => `<b>${w}</b>`).join("")}</span><span class="sr">Sammlerstücke!</span></span><span class="ak-sbtn">Jetzt anfragen →</span></span></a>`; }
 const OG_PAGES = new Map();
 /* 22.11.: Navigation zusammengefasst (Nico OK) – 5 Bereiche mit Aufklappmenü statt 20 Einzel-Links; Footer in 4 Spalten */
@@ -438,7 +455,7 @@ ${ld.map(ldjson).join("\n")}
     ${navMenu(lang)}
   </div></nav>
 </header>
-${AKSHOW ? akStrip() : ""}
+${noindex ? "" : topBar(lang)}
 <main id="main">
 ${body}
 ${AKSHOW && !body.includes("ak-banner") ? `<div class="ak-foot">${akBanner()}</div>` : ""}

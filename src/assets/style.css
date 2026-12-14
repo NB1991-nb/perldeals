@@ -849,3 +849,20 @@ html.dd-lock,html.dd-lock body{overflow:hidden}
 .es-deal .btn{align-self:flex-start}
 .es-disc{font-size:.8rem;opacity:.75;margin-top:2rem}
 .es-foot{padding:1.5rem 0;font-size:.85rem;opacity:.8}
+/* Top-Deals-Leiste (alle Seiten) */
+.top-bar{background:linear-gradient(90deg,#0f3d36,#1d6b5c 60%,#14192b);color:#fff;border-bottom:1px solid rgba(0,0,0,.15)}
+.tb-wrap{display:flex;align-items:center;gap:10px;padding-top:6px;padding-bottom:6px}
+.tb-lab{flex:none;font-weight:800;font-size:13px;color:#FFD75E;white-space:nowrap}
+.top-bar .hs-track{flex:1;min-width:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.top-bar .hs-track::-webkit-scrollbar{display:none}
+.tb-slide{flex:0 0 100%;scroll-snap-align:start;display:flex;align-items:center;gap:10px;min-width:0;color:#fff;text-decoration:none;min-height:48px}
+.tb-img{flex:none;width:44px;height:44px;border-radius:10px;background:#fff;display:grid;place-items:center;overflow:hidden}
+.tb-img img{width:100%;height:100%;object-fit:contain}
+.tb-img svg{width:26px;height:26px;color:#0f3d36}
+.tb-ic{font-size:24px}
+.tb-t{flex:1;min-width:0;font-size:14px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tb-t small{opacity:.8}
+.tb-pct{display:inline-block;background:#FFD75E;color:#14192b;border-radius:6px;padding:0 6px;margin-right:4px}
+.tb-go{flex:none;background:#FFD75E;color:#14192b;font-weight:800;font-size:13px;border-radius:999px;padding:7px 12px;white-space:nowrap}
+.tb-go .ad-tag{font-size:10px;margin-right:2px}
+@media (max-width:600px){.tb-lab{display:none}.tb-go{padding:7px 10px}}
