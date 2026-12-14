@@ -3,6 +3,44 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "cheeky-panda-bambus-toilettenpapier-24",
+      "asin": "B07TVF8YRP",
+      "brand": "The Cheeky Panda",
+      "cat": "home",
+      "now": 20.73,
+      "was": 29.99,
+      "title": {
+        "de": "The Cheeky Panda Bambus-Toilettenpapier 3-lagig, 24 Rollen",
+        "en": "The Cheeky Panda bamboo toilet paper, 3-ply, 24 rolls"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 14.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 14.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 14 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 14 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-14T15:30:00Z",
+      "checked": "2026-12-14T15:30:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "hogwarts-legacy-ps5-dez",
+      "asin": "B0BBTNHTBY",
+      "brand": "Warner Bros",
+      "cat": "computer",
+      "now": 16.99,
+      "was": 29.99,
+      "title": {
+        "de": "Hogwarts Legacy (PS5)",
+        "en": "Hogwarts Legacy (PS5)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 14.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 14.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 14 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 14 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-14T15:30:00Z",
+      "checked": "2026-12-14T15:30:00Z",
+      "validUntil": "2026-12-31"
+    },
+    {
       "id": "final-fantasy-vii-rebirth-ps5",
       "asin": "B0CJ5535ND",
       "brand": "SQUARE ENIX",
