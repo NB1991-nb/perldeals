@@ -3,6 +3,118 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "paw-patrol-dinowelt-nintendo-switch",
+      "asin": "B0GWJYFY4W",
+      "brand": "Bandai Namco",
+      "cat": "toys",
+      "now": 26.99,
+      "was": 37.86,
+      "title": {
+        "de": "Paw Patrol: Dinowelt (Nintendo Switch)",
+        "en": "Paw Patrol: Dino World (Nintendo Switch)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 14.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 14.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 14 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-14T11:30:00Z",
+      "checked": "2026-12-14T11:30:00Z"
+    },
+    {
+      "id": "tp-link-archer-ax18-wifi-6-router",
+      "asin": "B0CFYJSQ62",
+      "brand": "TP-Link",
+      "cat": "computer",
+      "now": 39,
+      "was": 59.9,
+      "title": {
+        "de": "TP-Link Archer AX18 Wi-Fi-6-Router (AX1500)",
+        "en": "TP-Link Archer AX18 Wi-Fi 6 router (AX1500)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 14.12.2026; Vergleichspreis = UVP laut Amazon; idealo sonst ab 55,54 € (14.12.). Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo otherwise from €55.54 (14 Dec). Sold by Amazon."
+      },
+      "added": "2026-12-14T11:30:00Z",
+      "checked": "2026-12-14T11:30:00Z"
+    },
+    {
+      "id": "amazon-kindle-paperwhite-kids-16gb-2024",
+      "asin": "B0CFPBQXGP",
+      "brand": "Amazon",
+      "cat": "smarthome",
+      "now": 144.99,
+      "was": 234.99,
+      "title": {
+        "de": "Amazon Kindle Paperwhite Kids 16 GB (2024)",
+        "en": "Amazon Kindle Paperwhite Kids 16 GB (2024)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 14.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 14.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 14 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-14T11:30:00Z",
+      "checked": "2026-12-14T11:30:00Z",
+      "validUntil": "2026-12-29"
+    },
+    {
+      "id": "russell-hobbs-satisfry-heissluftfritteuse-4-3l",
+      "asin": "B0DWS7SR2C",
+      "brand": "Russell Hobbs",
+      "cat": "kitchen",
+      "now": 47.5,
+      "was": 77.17,
+      "title": {
+        "de": "Russell Hobbs Heißluftfritteuse SatisFry 4,3 l",
+        "en": "Russell Hobbs SatisFry air fryer 4.3 l"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 14.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 14.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 14 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-14T11:30:00Z",
+      "checked": "2026-12-14T11:30:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "amazon-fire-tv-soundbar-2-0",
+      "asin": "B0CWVZRMCX",
+      "brand": "Amazon",
+      "cat": "tv",
+      "now": 71.99,
+      "was": 139.99,
+      "title": {
+        "de": "Amazon Fire TV Soundbar (2.0, DTS Virtual:X, Dolby Audio)",
+        "en": "Amazon Fire TV Soundbar (2.0, DTS Virtual:X, Dolby Audio)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 14.12.2026; Vergleichspreis = UVP laut Amazon; idealo sonst ab 95,79 € (14.12.). Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo otherwise from €95.79 (14 Dec). Sold by Amazon."
+      },
+      "added": "2026-12-14T11:30:00Z",
+      "checked": "2026-12-14T11:30:00Z",
+      "validUntil": "2026-12-29"
+    },
+    {
+      "id": "amazon-fire-tv-stick-hd-neueste-generation",
+      "asin": "B0DJGCX6Q2",
+      "brand": "Amazon",
+      "cat": "tv",
+      "now": 21.99,
+      "was": 64.99,
+      "title": {
+        "de": "Amazon Fire TV Stick HD (neueste Generation)",
+        "en": "Amazon Fire TV Stick HD (latest generation)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 14.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 14.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 14 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-14T11:30:00Z",
+      "checked": "2026-12-14T11:30:00Z",
+      "validUntil": "2026-12-29"
+    },
+    {
       "id": "the-blood-of-dawnwalker-day-1-edition-ps5",
       "asin": "B0GYT5XJ7N",
       "brand": "Bandai Namco",
