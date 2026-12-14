@@ -398,6 +398,21 @@ document.querySelectorAll("a[data-job]").forEach(a => a.addEventListener("click"
   document.querySelectorAll("a[href*='amazon.de']").forEach(fix);
   document.addEventListener("click", function(e){ var a = e.target.closest && e.target.closest("a[href*='amazon.de']"); if (a) fix(a); }, true);
 })();
+/* 14.12.: Internationale Besucher (Browsersprache ES/FR/IT/NL) landen im passenden Amazon-Shop.
+   Unsere Store-ID verdient laut PartnerNet (Konsolidierte Übersicht) auch in anderen EU-Shops (z. B. amazon.nl).
+   Nur Produktseiten (/dp/ASIN) und Suchen (/s?k=) werden umgeschrieben, Tag bleibt erhalten. */
+(function(){
+  var L = ""; try { L = ((navigator.languages && navigator.languages[0]) || navigator.language || "").toLowerCase().slice(0, 2); } catch (e) {}
+  var HOST = { es: "www.amazon.es", fr: "www.amazon.fr", it: "www.amazon.it", nl: "www.amazon.nl" }[L];
+  if (!HOST) return;
+  function intl(a){
+    var m = a.href && a.href.match(/^https?:\/\/(www\.)?amazon\.de(\/(?:[^?#]*\/)?dp\/[A-Z0-9]{10}[^#]*|\/s\?[^#]*)/);
+    if (m && /[?&]tag=/.test(a.href)) a.href = "https://" + HOST + m[2];
+  }
+  function run(){ document.querySelectorAll("a[href*='amazon.de']").forEach(intl); }
+  run(); setTimeout(run, 0);
+  document.addEventListener("click", function(e){ var a = e.target.closest && e.target.closest("a[href*='amazon.de']"); if (a) intl(a); }, true);
+})();
 
 /* „Guter Deal“-Daumen (Nico 08.12.): Zähler laden, einmal pro Gerät abstimmen (Merker nur lokal) */
 (function(){
