@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "amazon-ember-4-serie-43-zoll-fire-tv",
+      "asin": "B0DFNT93NY",
+      "brand": "Amazon",
+      "cat": "tv",
+      "now": 279.99,
+      "was": 499.99,
+      "title": {
+        "de": "Amazon Ember 4-Serie 43 Zoll 4K-Smart-TV mit Fire TV",
+        "en": "Amazon Ember 4-Series 43\" 4K smart TV with Fire TV"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 14.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 14.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 14 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 14 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-14T16:30:00Z",
+      "checked": "2026-12-14T16:30:00Z",
+      "validUntil": "2026-12-29"
+    },
+    {
       "id": "cheeky-panda-bambus-toilettenpapier-24",
       "asin": "B07TVF8YRP",
       "brand": "The Cheeky Panda",
