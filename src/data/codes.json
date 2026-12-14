@@ -1052,5 +1052,22 @@
   "landing": "https://www.amazon.de/",
   "source": "https://www.netzwelt.de/schnaeppchen/254228-amazon-verschenkt-5-euro-so-sichert-euch-prime-video-gutschein.html",
   "checked": "2026-12-13"
+ },
+ {
+  "shop": "ehoi",
+  "shopName": "e-hoi",
+  "code": null,
+  "title": {
+   "de": "30 € Reisegutschein für die Newsletter-Anmeldung",
+   "en": "€30 travel voucher for newsletter sign-up"
+  },
+  "conditions": {
+   "de": "Mindestbuchungswert 500 € (laut e-hoi.de, Stand 14.12.2026). Gültigkeit und Bedingungen siehe e-hoi.",
+   "en": "Minimum booking value €500 (per e-hoi.de, as of 14 Dec 2026). Validity and terms see e-hoi."
+  },
+  "validUntil": "2026-12-31",
+  "landing": "https://www.e-hoi.de/newsletter/",
+  "source": "https://www.e-hoi.de/newsletter/",
+  "checked": "2026-12-14"
  }
 ]
