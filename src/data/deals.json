@@ -3,6 +3,24 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "final-fantasy-vii-rebirth-ps5",
+      "asin": "B0CJ5535ND",
+      "brand": "SQUARE ENIX",
+      "cat": "computer",
+      "now": 16.99,
+      "was": 36.5,
+      "title": {
+        "de": "Final Fantasy VII Rebirth (PS5)",
+        "en": "Final Fantasy VII Rebirth (PS5)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 14.12.2026; Vergleichspreis = Statt-Preis laut Amazon; idealo-Bestpreis am 14.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 14 Dec 2026; reference = Amazon \"was\" price; idealo best price on 14 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-14T14:30:00Z",
+      "checked": "2026-12-14T14:30:00Z"
+    },
+    {
       "id": "paw-patrol-dinowelt-nintendo-switch",
       "asin": "B0GWJYFY4W",
       "brand": "Bandai Namco",
