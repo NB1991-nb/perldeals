@@ -815,3 +815,13 @@ html.dd-lock,html.dd-lock body{overflow:hidden}
 .wa-top-b{margin-left:auto;flex:none;background:#25d366;color:#fff;font-weight:700;padding:.4rem .85rem;border-radius:999px}
 @media (prefers-color-scheme:dark){.wa-top{background:#12301f;color:#d7f5e3;border-color:#25d36666}.wa-top:hover{background:#173a27}}
 @media (max-width:520px){.wa-top{font-size:.88rem}.wa-top-b{padding:.35rem .7rem}}
+
+.hero-slider{position:relative;min-width:0}
+.hs-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;gap:0;scrollbar-width:none;border-radius:inherit}
+.hs-track::-webkit-scrollbar{display:none}
+.hs-slide{flex:0 0 100%;scroll-snap-align:start;min-width:0}
+.hs-nav{display:flex;align-items:center;justify-content:center;gap:.6rem;margin-top:.6rem}
+.hs-prev,.hs-next{border:1px solid var(--line,#ddd);background:var(--card,#fff);color:inherit;width:2rem;height:2rem;border-radius:50%;font-size:1.2rem;line-height:1;cursor:pointer}
+.hs-dots{display:flex;gap:.35rem}
+.hs-dot{width:.55rem;height:.55rem;border-radius:50%;border:0;padding:0;background:var(--line,#ccc);cursor:pointer}
+.hs-dot.on{background:var(--accent,#1b7f5a);width:1.3rem;border-radius:999px}

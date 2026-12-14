@@ -543,6 +543,7 @@ const pages = [];
 function buildHome(lang){
   // "Perle des Tages": the highest-ranked deal (discount + best price + freshness, see topScore), preferably with a photo
   const u = UI[lang], top = sorted.slice(0, 12).find(d => d.img) || sorted[0];
+  const slides = [top, ...sorted.slice(0, 60).filter(d => (d.img || d.asin) && d !== top && d.was > d.now && (d.was - d.now) / d.was >= 0.25).slice(0, 7)];
   const C = {
     de:{eyebrow:`${fmtDay(DATA.updated, "de")} · ${DATA.deals.length} Deals geprüft`, h1:"Nur die <em>Perlen</em> unter den Deals.",
         lead:"Wir prüfen jeden Rabatt gegen den Preisverlauf und andere Händler, bevor er hier landet. Zu beliebten Produkten schreiben wir Kaufberatungen, die die wichtigste Frage zuerst beantworten: Lohnt sich das?",
@@ -575,15 +576,18 @@ function buildHome(lang){
         <div><input id="adv-mini-q" name="q" type="text" maxlength="300" placeholder="${lang==="de"?"z. B. Mähroboter für 600 m² unter 700 €":"e.g. noise cancelling headphones under €100"}"><button class="btn btn-primary" type="submit">${lang==="de"?"Fragen":"Ask"}</button></div>
       </form>
     </div>
-    <article class="feature">
-      <a class="visual" href="${R.deal[lang](top.id)}" tabindex="-1" aria-hidden="true">${pic(top,96)}<span class="tag-dark">${C.tag}</span>${discBadge(top)}</a>
+    <div class="hero-slider" data-slider>
+      <div class="hs-track">${slides.map((d,k)=>`<article class="feature hs-slide" aria-roledescription="slide" aria-label="${k+1} / ${slides.length}">
+      <a class="visual" href="${R.deal[lang](d.id)}" tabindex="-1" aria-hidden="true">${pic(d,96)}<span class="tag-dark">${k===0?C.tag:(lang==="de"?"Top-Deal":"Top deal")}</span>${discBadge(d)}</a>
       <div class="feature-body">
-        <h2><a href="${R.deal[lang](top.id)}">${esc(top.title[lang])}</a>${veganTag(top, lang)}</h2>
-        ${NP(top) ? npPrice(top, lang) : `<div class="price"><span class="now">${eur(top.now, lang)}</span><span class="was">${eur(top.was, lang)}</span><span class="save">${eur(top.was-top.now, lang)} ${u.saved}</span></div>`}
-        ${top.note?`<p class="note">${esc(top.note[lang])}</p>`:""}
-        <a class="btn btn-primary" href="${dealLink(top)}" ${AFF}>${u.atShop(shopName(top))} <span class="ad-tag">${u.ad}</span></a>
+        <h2><a href="${R.deal[lang](d.id)}">${esc(d.title[lang])}</a>${veganTag(d, lang)}</h2>
+        ${NP(d) ? npPrice(d, lang) : `<div class="price"><span class="now">${eur(d.now, lang)}</span><span class="was">${eur(d.was, lang)}</span><span class="save">${eur(d.was-d.now, lang)} ${u.saved}</span></div>`}
+        ${d.note?`<p class="note">${esc(d.note[lang])}</p>`:""}
+        <a class="btn btn-primary" href="${dealLink(d)}" ${AFF}>${u.atShop(shopName(d))} <span class="ad-tag">${u.ad}</span></a>
       </div>
-    </article>
+    </article>`).join("")}</div>
+      <div class="hs-nav"><button type="button" class="hs-prev" aria-label="${lang==="de"?"Vorheriger Deal":"Previous deal"}">‹</button><span class="hs-dots">${slides.map((_,k)=>`<button type="button" class="hs-dot${k?"":" on"}" aria-label="${k+1}"></button>`).join("")}</span><button type="button" class="hs-next" aria-label="${lang==="de"?"Nächster Deal":"Next deal"}">›</button></div>
+    </div>
   </div></section>
   <div class="wrap" id="deal-alarm">${subBox(lang, "home")}${followBox(lang, true)}</div>
   ${rail(lang, null)}
