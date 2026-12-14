@@ -156,6 +156,8 @@ const bfTopBox = lang => {
   <p class="sub-msg" role="status" aria-live="polite"></p></form></div>`;
 };
 const waTop = lang => lang==="de" ? `<a class="wa-top" href="${SOCIAL.wa}" target="_blank" rel="noopener"><span class="wa-top-i">📲</span><span><strong>Neue Deals & Gutscheine direkt aufs Handy</strong> – folge unserem WhatsApp-Kanal, kostenlos und ohne Spam.</span><span class="wa-top-b">Folgen</span></a>` : "";
+const BOUNTY = [["👑","Prime 30 Tage gratis testen","Schneller Versand, Prime Video, Deals","https://www.amazon.de/prime"],["🎧","Audible testen","Hörbücher – Konditionen auf der Amazon-Seite","https://www.amazon.de/hz/audible/mlp"],["🎵","Music Unlimited testen","Musik werbefrei – Aktion auf der Amazon-Seite","https://www.amazon.de/music/unlimited"],["📚","Kindle Unlimited testen","E-Books im Abo – Aktion auf der Amazon-Seite","https://www.amazon.de/kindle-dbs/hz/subscribe/ku"]];
+const bountyBox = lang => lang!=="de" ? "" : `<section class="bounty-box"><h2>Gratis testen bei Amazon <span class="ad-tag">Anzeige</span></h2><p class="muted">Kostenlose Probezeiträume – die genauen Bedingungen stehen jeweils auf der Amazon-Seite.</p><div class="bounty-grid">${BOUNTY.map(([i,t,d,u])=>`<a class="bounty" href="${amzTag(u)}" ${AFF}><span class="bi">${i}</span><span><strong>${t}</strong><small>${d}</small></span></a>`).join("")}</div></section>`;
 const followBox = (lang, noBf) => (BF_SEASON && !noBf ? subBox(lang, "follow-bf") : "") + `<aside class="follow" aria-label="${lang==="de"?"Deals aufs Handy":"Deals on your phone"}">
   <div><strong>${lang==="de"?"Keine Perle mehr verpassen":"Never miss a pearl"}</strong><span>${lang==="de"?"Die besten Deals kostenlos aufs Handy, ohne Spam.":"The best deals on your phone for free, no spam."}</span></div>
   <div class="follow-btns"><a class="btn follow-wa" href="${SOCIAL.wa}" target="_blank" rel="noopener">WhatsApp-Kanal</a><a class="btn follow-tg" href="${SOCIAL.tg}" target="_blank" rel="noopener">Telegram</a><a class="btn follow-fb" href="${SOCIAL.fb}" target="_blank" rel="noopener">${lang==="de"?"Facebook-Gruppe":"Facebook group"}</a></div>
@@ -1418,7 +1420,7 @@ function buildCoupon(lang, k, name){
     [`Is ${name} worth it without a voucher?`, deals.length ? `Often yes: ${deals.length} offers are discounted right now, the best one by ${best}%. They are listed below with price and previous price.` : `We have no checked ${name} deals right now. Check back soon or set a price alert.`]
   ];
   const others = couponShops().filter(x => x.k !== k).map(x => `<a class="chip" href="${R.coupon[lang](x.k)}">${esc(x.name)}</a>`).join("");
-  const body = `<div class="wrap">${cr.html}${waTop(lang)}
+  const body = `<div class="wrap">${cr.html}${waTop(lang)}${k==="amazon"?bountyBox(lang):""}
     <div class="article-head"><div class="eyebrow">${de?"Gutscheine · geprüft":"Vouchers · checked"}</div><h1>${esc(h1)}</h1>
       <div class="updated"><span>${codes.length} ${de?"Codes und Aktionen":"codes and offers"}</span><span>${deals.length} ${de?"Angebote":"deals"}</span><span>${de?"Stand":"As of"} ${fmtDay(DATA.updated, lang)}</span></div>
       ${de ? `<div class="answer"><h2>Kurze Antwort</h2><p>${esc(codes.length ? `Ja, für ${name} gibt es gerade ${codes.length === 1 ? "einen geprüften Gutschein bzw. eine Aktion" : codes.length + " geprüfte Gutscheine und Aktionen"}: ${codes.slice(0, 2).map(c => c.title.de).join(" · ")}. Bedingungen und Enddatum stehen beim jeweiligen Code.` : `Gerade gibt es keinen gültigen ${name}-Gutscheincode, den wir geprüft haben.${deals.length ? ` Dafür sind ${deals.length} Angebote reduziert, bis zu ${best} %.` : ""} Mit dem Gutschein-Alarm bekommst du neue Codes per E-Mail.`)}</p></div>` : ""}
@@ -1759,7 +1761,7 @@ const wMod = w => wDeals(w).length ? DATA.updated.slice(0, 10) : wStand(w);
 function buildWissen(w){
   const cr = crumbs("de", [["Start", R.home.de], ["Wissen", "/wissen/"], [w.title.split(":")[0]]]);
   const others = WISSEN.items.filter(x => x.slug !== w.slug);
-  const body = `<div class="wrap legal wissen">${cr.html}${waTop("de")}<div class="eyebrow">Wissen · aktualisiert ${fmtDay(wMod(w) + "T12:00:00", "de")}</div><h1>${esc(w.title)}</h1><p class="lead">${esc(w.lead)}</p>
+  const body = `<div class="wrap legal wissen">${cr.html}${waTop("de")}${/amazon|prime|kindle|audible|gutschein/.test(w.slug)?bountyBox("de"):""}<div class="eyebrow">Wissen · aktualisiert ${fmtDay(wMod(w) + "T12:00:00", "de")}</div><h1>${esc(w.title)}</h1><p class="lead">${esc(w.lead)}</p>
     ${wCta(w)}${wLive(w)}<p class="deal-acts">${waShare(BASE + `/wissen/${w.slug}/`, w.title.split(":")[0] + ":", "de")}</p>${w.sections.map(([h, ps], i) => `<h2>${esc(h)}</h2>${ps.map(p => `<p>${linkify(p)}</p>`).join("")}${figs(w, i)}`).join("")}
     <section class="section faq"><h2>Häufige Fragen</h2>${w.faq.map(f => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</section>
     ${(w.sources||[]).length ? `<section class="section"><h2>Quellen</h2>${srcList2(w.sources)}</section>` : ""}

@@ -825,3 +825,16 @@ html.dd-lock,html.dd-lock body{overflow:hidden}
 .hs-dots{display:flex;gap:.35rem}
 .hs-dot{width:.55rem;height:.55rem;border-radius:50%;border:0;padding:0;background:var(--line,#ccc);cursor:pointer}
 .hs-dot.on{background:var(--accent,#1b7f5a);width:1.3rem;border-radius:999px}
+
+.bounty-box{margin:.5rem 0 1.25rem;padding:1rem;border:1px solid var(--line,#ddd);border-radius:14px;background:var(--card,#fff)}
+.bounty-box h2{font-size:1.1rem;margin:0 0 .2rem}
+.bounty-box .muted{font-size:.85rem;margin:0 0 .7rem;opacity:.75}
+.bounty-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.5rem}
+.bounty{display:flex;align-items:center;gap:.6rem;padding:.6rem .7rem;border-radius:10px;border:1px solid var(--line,#e3e3e3);text-decoration:none;color:inherit}
+.bounty:hover{border-color:var(--accent,#1b7f5a)}
+.bounty .bi{font-size:1.4rem}
+.bounty strong{display:block;font-size:.92rem}
+.bounty small{display:block;font-size:.78rem;opacity:.75}
+.bounty .ad-tag{margin-left:auto;flex:none}
+
+@media (max-width:520px){.bounty-grid{grid-template-columns:1fr 1fr}.bounty small,.bounty-box .muted{display:none}.bounty{padding:.5rem}.bounty strong{font-size:.82rem}.bounty .bi{font-size:1.15rem}}
