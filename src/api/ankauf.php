@@ -18,7 +18,7 @@ if (!pd_rate('ankauf|' . pd_ip_key(), 4, 3600) || !pd_rate('ankauf-day|' . pd_ip
 
 $clip = fn(string $k, int $n) => mb_substr(trim(str_replace(["\r\n", "\r"], "\n", (string)($_POST[$k] ?? ''))), 0, $n);
 $name = $clip('name', 80); $email = pd_email($_POST['email'] ?? null); $phone = preg_replace('/[^0-9+ \/()-]/', '', $clip('phone', 40));
-$cats = ['Pokémon-Karten','Yu-Gi-Oh-Karten','One-Piece-Karten','Andere Sammelkarten','Retro-Konsolen','Videospiele','LEGO','Sonstiges'];
+$cats = ['Pokémon-Karten','Yu-Gi-Oh-Karten','One-Piece-Karten','Andere Sammelkarten','Retro-Konsolen','Videospiele','LEGO','Uhren','Sonstiges'];
 $cat = in_array($_POST['kategorie'] ?? '', $cats, true) ? $_POST['kategorie'] : 'Sonstiges';
 $desc = $clip('beschreibung', 3000); $plz = preg_replace('/[^0-9A-Za-z -]/', '', $clip('plz', 12));
 if ($name === '' || !$email || mb_strlen($desc) < 10) $fail('felder');

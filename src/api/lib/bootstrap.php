@@ -201,7 +201,7 @@ function pd_email(?string $e): ?string {
 
 function pd_lang(?string $l): string { return $l === 'en' ? 'en' : 'de'; }
 
-const PD_RS_TOPICS = ['pokemon', 'onepiece', 'lego', 'konsolen', 'top', 'netzwerk'];
+const PD_RS_TOPICS = ['pokemon', 'onepiece', 'lego', 'konsolen', 'uhren', 'top', 'netzwerk'];
 
 /* Reseller-Deal-Alarm: one row per user (topics, filters); hits are queued per user and item. */
 function pd_reseller_tables(): void {

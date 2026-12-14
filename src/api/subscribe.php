@@ -146,7 +146,7 @@ $pdo->exec("DELETE FROM pending_subs WHERE expires_at < UTC_TIMESTAMP()");
 $link = PD_SITE . '/api/subscribe.php?confirm=' . $raw . '&lang=' . $lang;
 $de = $lang === 'de';
 if ($kind === 'reseller') {
-    $names = ['pokemon' => 'Pokémon', 'onepiece' => 'One Piece', 'lego' => 'LEGO', 'konsolen' => 'Konsolen', 'top' => 'beste Deals & Aktionen', 'netzwerk' => 'Angebote direkt von perldeals'];
+    $names = ['pokemon' => 'Pokémon', 'onepiece' => 'One Piece', 'lego' => 'LEGO', 'konsolen' => 'Konsolen', 'uhren' => 'Uhren', 'top' => 'beste Deals & Aktionen', 'netzwerk' => 'Angebote direkt von perldeals'];
     $tl = implode(', ', array_map(fn($t) => $names[$t], $rs['topics']));
     $subject = $de ? 'Bitte bestätigen: Reseller-Deal-Alarm von perldeals' : 'Please confirm: perldeals reseller deal alarm';
     $what = $de ? 'den Reseller-Deal-Alarm (' . $tl . ')' . ($rs['d'] ? ', ab ' . $rs['d'] . ' % Rabatt' : '') . ($rs['m'] ? ', ab ' . number_format($rs['m'], 0, ',', '.') . ' € Marge' : '')

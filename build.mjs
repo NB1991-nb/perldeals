@@ -1797,6 +1797,7 @@ function buildWissenIndex(){
    und aus den Deals (Themen per rsTopics). Deal-Alarm: kind "reseller" in /api/subscribe.php, Versand in cron.php. */
 const RS = fs.existsSync(`${SRC}/data/reseller.json`) ? JSON.parse(fs.readFileSync(`${SRC}/data/reseller.json`, "utf8")) : null;
 const RS_T = {
+  uhren:{name:"Uhren", path:"/reseller/uhren/", icon:"⌚"},
   pokemon:{name:"Pokémon", path:"/reseller/pokemon/", icon:"⚡"},
   onepiece:{name:"One Piece", path:"/reseller/one-piece/", icon:"🏴‍☠️"},
   lego:{name:"LEGO", path:"/reseller/lego-eol/", icon:"🧱"},
@@ -2042,7 +2043,7 @@ function buildKarriere(){
   layout({lang:"de", single:true, noindex:true, pathFor:()=>"/karriere/danke/", title:"Bewerbung gesendet · perldeals", description:"Deine Bewerbung bei perldeals ist angekommen.", body:`<div class="wrap"><div class="feed-head" style="display:block"><div class="eyebrow">Karriere</div><h1>Danke, deine Bewerbung ist angekommen!</h1><p class="lead">Wir melden uns in den nächsten Tagen bei dir – per WhatsApp, Telefon oder E-Mail.</p></div><p><a class="btn btn-primary" href="/">Zu den Deals</a></p></div>`});
 }
 const rsNav = active => `<nav class="chips topic-chips rs-nav" aria-label="Reseller-Bereich"><a class="chip" href="/reseller/"${active==="hub"?' aria-current="page"':""}>Übersicht</a>${Object.entries(RS_T).map(([k,T]) => `<a class="chip" href="${T.path}"${active===k?' aria-current="page"':""}>${T.icon} ${T.name}</a>`).join("")}<a class="chip" href="/reseller/lego-weglegen/"${active==="weglegen"?' aria-current="page"':""}>📦 Weglegen</a><a class="chip" href="/reseller/release-kalender/"${active==="termine"?' aria-current="page"':""}>📅 Termine</a><a class="chip" href="/reseller/aktionen/"${active==="aktionen"?' aria-current="page"':""}>🏷️ Aktionen</a><a class="chip" href="/reseller/angebote/"${active==="angebote"?' aria-current="page"':""}>💎 Angebote</a><a class="chip" href="/reseller/karten-ankauf/"${active==="ankauf"?' aria-current="page"':""}>💰 Ankauf</a><a class="chip" href="/reseller/rechner/"${active==="rechner"?' aria-current="page"':""}>🧮 Rechner</a><a class="chip" href="/reseller/ebay-shop/"${active==="ebay"?' aria-current="page"':""}>🛒 eBay-Shop</a><a class="chip" href="/reseller/ratgeber/"${active==="ratgeber"?' aria-current="page"':""}>📘 Ratgeber</a><a class="chip" href="/reseller/alarm/"${active==="alarm"?' aria-current="page"':""}>🔔 Alarm</a></nav>`;
-const akForm = (catSel) => { const cats = ["Pokémon-Karten","Yu-Gi-Oh-Karten","One-Piece-Karten","Andere Sammelkarten","Retro-Konsolen","Videospiele","LEGO","Sonstiges"];
+const akForm = (catSel) => { const cats = ["Pokémon-Karten","Yu-Gi-Oh-Karten","One-Piece-Karten","Andere Sammelkarten","Retro-Konsolen","Videospiele","LEGO","Uhren","Sonstiges"];
   return `<section class="wrap section" id="ankauf-formular"><h2>Lieber per Formular? Anfrage mit Fotos senden</h2>
   <p class="ak-err" id="ak-err" hidden></p>
   <form class="ak-form" method="post" action="/api/ankauf.php" enctype="multipart/form-data">
@@ -2202,6 +2203,9 @@ function buildLegoWeglegen(){
 }
 /* ---- 19.11. (Nico): mehr Anmeldungen + SEO/KI-Seiten für Reseller: Alarm-Landingpages je Thema und Antwortseiten /reseller/fragen/ ---- */
 const RS_ALARM_T = [
+  {key:"uhren", slug:"uhren", h:"Uhren-Alarm: neue Markenuhren im Zulauf per E-Mail", name:"Uhren",
+   lead:"Erfahre zuerst, wenn bei uns eine neue Rolex, Omega, Tudor oder Cartier im Zulauf ist. Kostenlos, jederzeit abbestellbar.",
+   body:() => rsSec("Noch schneller: WhatsApp-Kanal", `<p>Neue Uhren zeigen wir zuerst im WhatsApp-Kanal. Preise gibt es auf Anfrage.</p><p class=\"lp-cta\"><a class=\"btn btn-primary\" href=\"https://whatsapp.com/channel/0029Vb9fM3NAjPXVs4EXek23\" target=\"_blank\" rel=\"noopener\">⌚ Kanal folgen</a> <a class=\"btn btn-ghost\" href=\"/reseller/uhren/\">Uhren im Zulauf</a></p>`)},
   {key:"pokemon", slug:"pokemon", h:"Pokémon-Alarm: neue Sets, Restocks und Deals per E-Mail", name:"Pokémon",
    lead:"Erfahre sofort, wenn ein neues Pokémon-Set, eine Top-Trainer-Box oder ein Display erscheint, ein Händler eine Aktion startet oder wir einen geprüften Pokémon-Deal finden. Kostenlos, jederzeit abbestellbar.",
    body:() => rsSec("Diese Termine stehen als Nächstes an", rsReleaseTable("pokemon", 6))},
@@ -2219,6 +2223,14 @@ const RS_ALARM_HOW = `<ol class="wa-how"><li><strong>E-Mail eintragen</strong> u
 const rsQA = (q, a) => `<section class="wrap section"><div class="answer"><h2>Kurze Antwort</h2><p>${a}</p></div></section>`;
 function buildResellerSeo(){
   if (!RS) return;
+  { const own = (RS.own || []).filter(o => (o.topics || []).includes("uhren") && o.status === "verfügbar");
+    rsPage({path:"/reseller/uhren/", active:"uhren", trail:[["Uhren im Zulauf"]], eyebrow:"Uhren · im Zulauf · Preise auf Anfrage",
+      h1:"Uhren im Zulauf: Rolex, Omega, Tudor & mehr", lead:"Hier und im WhatsApp-Kanal zeigen wir Markenuhren, die gerade bei uns ankommen. Preise gibt es auf Anfrage per WhatsApp. Du willst selbst eine Uhr verkaufen? Dann schick uns Fotos.",
+      title:"Uhren im Zulauf: Rolex, Omega & Tudor auf Anfrage · perldeals", desc:"Neue Markenuhren im Zulauf bei perldeals: Rolex, Omega, Tudor, Cartier. Zuerst im WhatsApp-Kanal, Preise auf Anfrage. Uhr verkaufen? Ankauf per WhatsApp.",
+      body:`<div class="wrap"><div class="ak-cta"><a class="btn btn-primary" data-cta href="https://whatsapp.com/channel/0029Vb9fM3NAjPXVs4EXek23" target="_blank" rel="noopener">⌚ WhatsApp-Kanal folgen</a><a class="btn btn-ghost" data-cta href="https://wa.me/${WA_PHONE.slice(1)}?text=${encodeURIComponent("UHR-ANFRAGE\nHallo perldeals, ich interessiere mich für eine Uhr aus dem Zulauf: ")}" target="_blank" rel="noopener">📲 Uhr anfragen</a><a class="btn btn-ghost" href="/reseller/alarm/uhren/">🔔 Uhren-Alarm per E-Mail</a></div></div>`
+        + rsSec("Aktuell im Zulauf", own.length ? `<ul class="link-list">${own.map(o => `<li id="${esc(o.id)}"><strong>${esc(o.title)}</strong>${o.condition ? " · " + esc(o.condition) : ""} · Preis auf Anfrage</li>`).join("")}</ul>` : `<p>Neue Uhren kommen laufend rein und erscheinen zuerst im WhatsApp-Kanal. Folge dem Kanal oder aktiviere den Uhren-Alarm, dann verpasst du nichts.</p>`)
+        + rsSec("Deine Uhr verkaufen", `<p>Wir kaufen Markenuhren bis etwa 20.000 € an, am liebsten mit Box, Papieren und Kaufbeleg. Schick uns Fotos, du bekommst ein kostenloses, unverbindliches Angebot.</p><p class="lp-cta"><a class="btn btn-primary" data-cta href="https://wa.me/${WA_PHONE.slice(1)}?text=${encodeURIComponent("UHR-ANKAUF\nHallo perldeals, ich möchte eine Uhr verkaufen.\n\nModell/Referenz: \nJahr: \nBox/Papiere/Kaufbeleg: \nPreisvorstellung (optional): \n\nFotos schicke ich gleich mit.")}" target="_blank" rel="noopener">📲 Uhr per WhatsApp anbieten</a> <a class="btn btn-ghost" href="/reseller/ankauf/uhren/">Alles zum Uhren-Ankauf</a></p>`),
+      faq:[["Warum stehen keine Preise da?","Die Uhren sind gerade im Zulauf. Den Preis nennen wir dir auf Anfrage per WhatsApp."],["Wie erfahre ich von neuen Uhren?","Folge unserem WhatsApp-Kanal oder aktiviere den kostenlosen Uhren-Alarm per E-Mail."]]}); }
   for (const T of RS_ALARM_T) {
     rsPage({path:`/reseller/alarm/${T.slug}/`, active:"alarm", trail:[["Deal-Alarm", "/reseller/alarm/"], [T.name]], eyebrow:`Kostenloser ${T.name}-Alarm`, h1:T.h, lead:esc(T.lead),
       title:`${T.h} · perldeals`, desc:`${T.lead.slice(0, 150)}`,
@@ -2911,8 +2923,8 @@ function buildResellerMore(){
   const AKD = fs.existsSync(`${SRC}/data/ankauf.json`) ? JSON.parse(fs.readFileSync(`${SRC}/data/ankauf.json`, "utf8")) : {pages:[]};
   for (const a of AKD.pages) {
     const path = `/reseller/ankauf/${a.slug}/`;
-    const txt = `Hallo perldeals, ich möchte ${a.what} verkaufen (über perldeals.com${path}).\n\nWas genau: \nUngefähre Anzahl: \nZustand: \nPreisvorstellung (optional): \nPLZ / Ort: \n\nFotos schicke ich gleich mit.`;
-    const cta = `<div class="ak-cta"><a class="btn btn-primary" href="${esc(`https://wa.me/${WA_PHONE.slice(1)}?text=${encodeURIComponent(txt)}`)}" rel="noopener">📲 ${esc(a.what)} per WhatsApp anbieten</a><a class="btn btn-ghost" href="${esc(`mailto:kontakt@perldeals.com?subject=${encodeURIComponent("Ankauf: "+a.what)}&body=${encodeURIComponent(txt.replace("Fotos schicke ich gleich mit.","Fotos hänge ich an."))}`)}">✉️ Per E-Mail anbieten</a><a class="btn btn-ghost" href="/reseller/ankauf/auftrag/">📦 Ankauf-Auftrag: einschicken</a></div>`;
+    const txt = `${a.waPrefix ? a.waPrefix + "\n" : ""}Hallo perldeals, ich möchte ${a.what} verkaufen (über perldeals.com${path}).\n\nWas genau: \nUngefähre Anzahl: \nZustand: \nPreisvorstellung (optional): \nPLZ / Ort: \n\nFotos schicke ich gleich mit.`;
+    const cta = `<div class="ak-cta"><a class="btn btn-primary" href="${esc(`https://wa.me/${WA_PHONE.slice(1)}?text=${encodeURIComponent(txt)}`)}" rel="noopener">📲 ${esc(a.what)} per WhatsApp anbieten</a><a class="btn btn-ghost" href="${esc(`mailto:kontakt@perldeals.com?subject=${encodeURIComponent("Ankauf: "+a.what)}&body=${encodeURIComponent(txt.replace("Fotos schicke ich gleich mit.","Fotos hänge ich an."))}`)}">✉️ Per E-Mail anbieten</a>${a.channel ? `<a class="btn btn-ghost" href="https://whatsapp.com/channel/0029Vb9fM3NAjPXVs4EXek23" target="_blank" rel="noopener">⌚ WhatsApp-Kanal: Uhren im Zulauf</a>` : `<a class="btn btn-ghost" href="/reseller/ankauf/auftrag/">📦 Ankauf-Auftrag: einschicken</a>`}</div>`;
     const others = AKD.pages.filter(x => x.slug !== a.slug);
     const faq = [...a.faq, ["Was kostet die Anfrage?","Nichts. Anfrage und Angebot sind kostenlos und unverbindlich. Du entscheidest danach, ob du verkaufst."], ["Wie läuft der Ankauf ab?","Fotos und Eckdaten per WhatsApp oder E-Mail schicken, wir prüfen anhand aktueller Marktpreise und melden uns mit einem Angebot. Passt es, sprechen wir Übergabe oder versicherten Versand und die Bezahlung ab."], ["Was kauft ihr nicht an?","Fälschungen, Proxies und Nachbauten sowie beschädigte oder defekte Ware."]];
     rsPage({path, active:"ankauf", trail:[["Ankauf", "/reseller/karten-ankauf/"], [a.what]], eyebrow:`Ankauf · ${a.what} · deutschlandweit`, h1:a.h1, lead:esc(a.lead), title:`${a.title} · perldeals`, desc:a.desc,

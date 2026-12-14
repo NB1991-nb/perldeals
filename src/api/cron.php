@@ -190,7 +190,7 @@ if (is_array($rsData)) {
     }
     foreach ($rsData['own'] ?? [] as $o) {
         if (($o['status'] ?? '') !== 'verfügbar') continue;
-        $rsItems[] = ['id' => $o['id'], 'topics' => ['netzwerk'], 'added' => $o['added'], 'filter' => false,
+        $rsItems[] = ['id' => $o['id'], 'topics' => array_values(array_unique(array_merge(['netzwerk'], $o['topics'] ?? []))), 'added' => $o['added'], 'filter' => false,
             'title' => '🤝 Direkt von perldeals: ' . $o['title'], 'url' => PD_SITE . '/reseller/angebote/#' . $o['id'],
             'line' => $eurDe((float)$o['price']) . (!empty($o['condition']) ? ' · ' . $o['condition'] : '') . (!empty($o['qty']) ? ' · ' . $o['qty'] . ' Stück' : '')];
     }

@@ -2,6 +2,64 @@
  "updated": "2026-11-23",
  "pages": [
   {
+   "slug": "uhren",
+   "what": "Uhren",
+   "waPrefix": "UHR-ANKAUF",
+   "channel": true,
+   "form": "Uhren",
+   "title": "Uhren Ankauf: Rolex, Omega, Tudor & Markenuhren verkaufen",
+   "h1": "Uhren Ankauf: Wir kaufen deine Markenuhr",
+   "desc": "Markenuhren bis 20.000 € an perldeals verkaufen: Rolex, Omega, Tudor, Cartier, Breitling, TAG Heuer, MoonSwatch und mehr. Fotos per WhatsApp, kostenloses Angebot, Auszahlung per Überweisung.",
+   "lead": "Du willst deine Rolex, Omega, Tudor oder Cartier verkaufen? Schick uns Fotos per WhatsApp und bekomme ein kostenloses, unverbindliches Angebot. Wir kaufen deutschlandweit per versichertem Versand an.",
+   "intro": [
+    "Wir sind Händler und kaufen Markenuhren bis etwa 20.000 € an, am liebsten mit Box, Originalpapieren und Kaufbeleg. Unser Angebot richtet sich nach tatsächlich erzielten Marktpreisen. Weil wir Gebühren, Versicherung, Prüfung und eine mögliche Revision tragen, liegt es unter dem Endkundenpreis – dafür bekommst du dein Geld schnell und ohne Aufwand.",
+    "Wichtig: Schreib bitte „UHR-ANKAUF“ an den Anfang deiner Nachricht. Über den Button unten passiert das automatisch."
+   ],
+   "buy": [
+    "Rolex: Submariner, GMT-Master II, Datejust, Oyster Perpetual, Explorer, Sea-Dweller, Daytona",
+    "Omega: Speedmaster, Seamaster Diver 300M, Aqua Terra, Constellation",
+    "Tudor: Black Bay, Pelagos, Ranger",
+    "Cartier: Tank, Santos, Ballon Bleu",
+    "Breitling, TAG Heuer, IWC, Panerai, Longines, Zenith",
+    "Omega x Swatch MoonSwatch und Tissot PRX",
+    "Am liebsten Full Set: Box, Papiere/Garantiekarte und Kaufbeleg"
+   ],
+   "tips": [
+    "Uhr von vorn, hinten, seitlich und die Schließe fotografieren, bei Tageslicht",
+    "Box, Papiere, Garantiekarte und Kaufbeleg mit aufs Foto legen",
+    "Referenznummer, Kaufjahr und letzte Revision angeben",
+    "Uhren mit Lederarmband (Leder, Kroko, Alligator) kaufen wir nicht an"
+   ],
+   "faq": [
+    [
+     "Welche Uhren kauft ihr an?",
+     "Markenuhren bis etwa 20.000 €, vor allem Rolex, Omega, Tudor, Cartier, Breitling und TAG Heuer, außerdem MoonSwatch und Tissot PRX. Am liebsten mit Box und Papieren."
+    ],
+    [
+     "Kauft ihr auch Uhren mit Lederarmband?",
+     "Nein. Uhren mit Armband aus Leder oder anderen tierischen Materialien kaufen wir nicht an."
+    ],
+    [
+     "Wie wird bezahlt?",
+     "Per Überweisung. Die Uhr schickst du uns versichert, wir prüfen Echtheit und Zustand."
+    ],
+    [
+     "Kauft ihr Fälschungen oder Hommage-Uhren?",
+     "Nein, nur Originale. Nachbauten, Repliken und Hommage-Uhren kaufen wir nicht an."
+    ]
+   ],
+   "links": [
+    [
+     "/reseller/uhren/",
+     "Uhren im Zulauf: neue Uhren zuerst sehen"
+    ],
+    [
+     "/reseller/alarm/uhren/",
+     "Uhren-Alarm per E-Mail"
+    ]
+   ]
+  },
+  {
    "slug": "pokemon-karten",
    "what": "Pokémon-Karten",
    "title": "Pokémon-Karten Ankauf: Sammlung, Einzelkarten & Displays verkaufen",
