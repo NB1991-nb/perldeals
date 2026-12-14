@@ -838,3 +838,14 @@ html.dd-lock,html.dd-lock body{overflow:hidden}
 .bounty .ad-tag{margin-left:auto;flex:none}
 
 @media (max-width:520px){.bounty-grid{grid-template-columns:1fr 1fr}.bounty small,.bounty-box .muted{display:none}.bounty{padding:.5rem}.bounty strong{font-size:.82rem}.bounty .bi{font-size:1.15rem}}
+
+.es-top{border-bottom:1px solid var(--line,#ddd);padding:.8rem 0;background:var(--card,#fff)}
+.es-top .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.es-logo{font-weight:800;font-size:1.2rem;text-decoration:none;color:inherit}
+.es-logo span{font-size:.7rem;background:var(--accent,#0B776B);color:#fff;padding:.1rem .35rem;border-radius:6px;vertical-align:middle}
+.es-list{list-style:none;padding:0;display:grid;gap:.6rem}
+.es-deal{display:flex;flex-direction:column;gap:.35rem;padding:.8rem;border:1px solid var(--line,#e3e3e3);border-radius:12px;background:var(--card,#fff)}
+.es-deal .muted{font-size:.82rem;opacity:.75}
+.es-deal .btn{align-self:flex-start}
+.es-disc{font-size:.8rem;opacity:.75;margin-top:2rem}
+.es-foot{padding:1.5rem 0;font-size:.85rem;opacity:.8}

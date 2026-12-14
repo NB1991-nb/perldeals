@@ -594,7 +594,7 @@ function buildHome(lang){
   <div class="wrap" id="deal-alarm">${subBox(lang, "home")}${followBox(lang, true)}</div>
   ${rail(lang, null)}
   ${grid(sorted, lang, "h2", u.current, {limit:36, feed:`data/feed-${lang}.html`, quick:true})}
-  ${lang==="de" ? `<section class="wrap section home-guides"><h2>Beliebte Ratgeber &amp; Gutscheine</h2><ul class="link-list">${[["/gutscheine/amazon/","Amazon-Gutscheine &amp; Aktionen"],["/geschenke/","Geschenkideen nach Budget"],["/bestenliste/","Bestenlisten 2026"],["/rabatte/","Alle Rabattcodes"]].map(([h,t])=>`<li><a href="${h}">${t}</a></li>`).join("")}${WISSEN.items.slice(-16).reverse().map(w=>`<li><a href="/wissen/${w.slug}/">${esc(w.title)}</a></li>`).join("")}</ul></section>` : `<section class="wrap section home-guides"><h2>Popular guides</h2><ul class="link-list">${[["/en/best/","Best lists 2026"],["/en/gifts/","Gift ideas by budget"],["/en/discounts/","Discount codes"]].map(([h,t])=>`<li><a href="${h}">${t}</a></li>`).join("")}</ul></section>`}
+  ${lang==="de" ? `<section class="wrap section home-guides"><h2>Beliebte Ratgeber &amp; Gutscheine</h2><ul class="link-list">${[["/gutscheine/amazon/","Amazon-Gutscheine &amp; Aktionen"],["/geschenke/","Geschenkideen nach Budget"],["/bestenliste/","Bestenlisten 2026"],["/rabatte/","Alle Rabattcodes"],["/es/","🇪🇸 perldeals en español"]].map(([h,t])=>`<li><a href="${h}">${t}</a></li>`).join("")}${WISSEN.items.slice(-16).reverse().map(w=>`<li><a href="/wissen/${w.slug}/">${esc(w.title)}</a></li>`).join("")}</ul></section>` : `<section class="wrap section home-guides"><h2>Popular guides</h2><ul class="link-list">${[["/en/best/","Best lists 2026"],["/en/gifts/","Gift ideas by budget"],["/en/discounts/","Discount codes"],["/es/","🇪🇸 perldeals en español"]].map(([h,t])=>`<li><a href="${h}">${t}</a></li>`).join("")}</ul></section>`}
   <section class="band"><div class="wrap">
     <div>
       <div class="eyebrow">${C.bandEyebrow}</div>
@@ -3487,3 +3487,4 @@ fs.writeFileSync(`${OUT}/.well-known/security.txt`, `Contact: mailto:${SITE.emai
 
 if (!SITE.phone) console.warn("WARNUNG: Im Impressum fehlt noch eine Telefonnummer (src/data/site.json -> phone).");
 console.log(`Gebaut: ${pages.length} Seiten in ./${OUT}`);
+await import("./scripts/build-es.mjs");
