@@ -3,6 +3,43 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "the-blood-of-dawnwalker-day-1-edition-ps5",
+      "asin": "B0GYT5XJ7N",
+      "brand": "Bandai Namco",
+      "cat": "computer",
+      "now": 39.99,
+      "was": 69.99,
+      "title": {
+        "de": "The Blood of Dawnwalker Day 1 Edition (PS5)",
+        "en": "The Blood of Dawnwalker Day 1 Edition (PS5)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 14.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 14.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 14 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-14T09:30:00Z",
+      "checked": "2026-12-14T09:30:00Z"
+    },
+    {
+      "id": "amazon-fire-tv-stick-4k-plus-wifi-6",
+      "asin": "B0F7ZFWVTC",
+      "brand": "Amazon",
+      "cat": "tv",
+      "now": 39.99,
+      "was": 84.99,
+      "title": {
+        "de": "Amazon Fire TV Stick 4K Plus (Wi-Fi 6, Dolby Vision)",
+        "en": "Amazon Fire TV Stick 4K Plus (Wi-Fi 6, Dolby Vision)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 14.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 14.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 13 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 14 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-14T09:30:00Z",
+      "checked": "2026-12-14T09:30:00Z",
+      "validUntil": "2026-12-29"
+    },
+    {
       "id": "einhell-te-cd-18-2-li-i-22-akku-schlagbohrschrauber",
       "asin": "B09NNWTVJG",
       "brand": "Einhell",
