@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "amazon-fire-tv-cube-3-gen-dez",
+      "asin": "B09BZWZS6S",
+      "brand": "Amazon",
+      "cat": "tv",
+      "now": 119,
+      "was": 229.99,
+      "title": {
+        "de": "Amazon Fire TV Cube (3. Generation) mit Alexa-Sprachsteuerung",
+        "en": "Amazon Fire TV Cube (3rd gen) with Alexa voice control"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 15.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 15 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 15 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-15T09:30:00Z",
+      "checked": "2026-12-15T09:30:00Z",
+      "validUntil": "2026-12-29"
+    },
+    {
       "id": "split-fiction-ps5-dez",
       "asin": "B0DQ5W7J7M",
       "brand": "Electronic Arts",
