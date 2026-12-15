@@ -22,7 +22,7 @@ $one = fn(string $k, int $n) => trim(preg_replace('/\s+/', ' ', $clip($k, $n)));
 $name = $one('name', 80); $email = pd_email($_POST['email'] ?? null);
 $street = $one('street', 100); $city = $one('city', 80);
 $phone = preg_replace('/[^0-9+ \/()-]/', '', $one('phone', 40));
-$cats = ['Pokémon-Karten','One-Piece-Karten','Yu-Gi-Oh-Karten','Andere Sammelkarten','Retro-Konsolen','Videospiele','LEGO','Sonstiges'];
+$cats = ['Pokémon-Karten','One-Piece-Karten','Yu-Gi-Oh-Karten','Andere Sammelkarten','Retro-Konsolen','Videospiele','LEGO','Uhren','Sonstiges'];
 $cat = in_array($_POST['kategorie'] ?? '', $cats, true) ? $_POST['kategorie'] : 'Sonstiges';
 $pos = $clip('positionen', 4000); $preis = $one('preis', 20); $bezug = $one('bezug', 80);
 if ($name === '' || !$email || $street === '' || $city === '' || mb_strlen($pos) < 10) $fail('felder');
@@ -51,11 +51,19 @@ $cust = implode("\n", [
     "Wichtig: Der Auftrag ist noch kein Verkauf. Nach Eingang prüfen wir deine Ware und schicken dir ein verbindliches Angebot per E-Mail (in der Regel innerhalb von 5 Werktagen, gültig 7 Tage). Erst wenn du es annimmst, kommt der Kauf zustande. Dann überweisen wir innerhalb von 3 Werktagen und erstatten dir die Kosten eines versicherten Standardversands.",
     "",
     "SO SCHICKST DU DEINE WARE EIN",
+    ...($cat === 'Uhren' ? [
+    "1. Uhr gut gepolstert verpacken, am besten in der Originalbox. Box, Originalpapiere/Garantiekarte und Kaufnachweis bitte mit einpacken, falls vorhanden.",
+    "2. Alles in einen stabilen Karton mit Füllmaterial, nichts darf verrutschen. Bitte keine ungepolsterten Briefe.",
+    "3. Diesen Begleitzettel ausdrucken und ins Paket legen (oder die Auftragsnummer gut lesbar auf einen Zettel schreiben).",
+    "4. Immer versichert und mit Sendungsnummer verschicken. Beleg aufheben – die Versandkosten erstatten wir beim Ankauf.",
+    "5. Gern kurz per E-Mail oder WhatsApp die Sendungsnummer schicken.",
+    ] : [
     "1. Karten einzeln in Hüllen (Sleeves), wertvolle zusätzlich in Toploader. Sammlungen und Bulk in Kartenboxen, versiegelte Ware in Luftpolsterfolie.",
     "2. Alles in einen stabilen Karton mit Füllmaterial, nichts darf verrutschen. Bitte keine ungepolsterten Briefe.",
     "3. Diesen Begleitzettel ausdrucken und ins Paket legen (oder die Auftragsnummer gut lesbar auf einen Zettel schreiben).",
     "4. Ab 50 € Warenwert versichert und mit Sendungsnummer verschicken. Beleg aufheben – die Versandkosten erstatten wir beim Ankauf.",
     "5. Gern kurz per E-Mail die Sendungsnummer schicken.",
+    ]),
     "",
     "VERSANDADRESSE",
     $ship,
