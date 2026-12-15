@@ -3,6 +3,118 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "yankee-candle-duftkerze-im-glas-gross-perfekte-weihnachtsgeschenke-ifl8",
+      "asin": "B017KPIFL8",
+      "brand": "Yankee Candle",
+      "cat": "home",
+      "now": 19.94,
+      "was": 34.99,
+      "title": {
+        "de": "Yankee Candle Duftkerze im Glas (groß) – Perfekte Weihnachtsgeschenke für Frauen",
+        "en": "Yankee Candle Duftkerze im Glas (groß) – Perfekte Weihnachtsgeschenke für Frauen"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-15T20:25:00Z",
+      "checked": "2026-12-15T20:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "cecotec-heissluftfritteuse-cecofry-duolevel-10000-2400-w-10l-yvq5",
+      "asin": "B0GLYJYVQ5",
+      "brand": "Cecotec",
+      "cat": "kitchen",
+      "now": 71.99,
+      "was": 109,
+      "title": {
+        "de": "Cecotec Heißluftfritteuse Cecofry DuoLevel 10000, 2400 W, 10L",
+        "en": "Cecotec Heißluftfritteuse Cecofry DuoLevel 10000, 2400 W, 10L"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-15T20:25:00Z",
+      "checked": "2026-12-15T20:25:00Z",
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "gillette-fusion-5-rasierer-herren-nassrasierer-metall-schwarz-d1b5",
+      "asin": "B0DT47D1B5",
+      "brand": "Gillette",
+      "cat": "beauty",
+      "now": 33.79,
+      "was": 49.99,
+      "title": {
+        "de": "Gillette Fusion 5 Rasierer Herren, Nassrasierer, Metall, Schwarz",
+        "en": "Gillette Fusion 5 Rasierer Herren, Nassrasierer, Metall, Schwarz"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-15T20:25:00Z",
+      "checked": "2026-12-15T20:25:00Z",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "gartenschlauch-flexibler-7-5m-1-2-zoll-3-wly9",
+      "asin": "B0G4QRWLY9",
+      "brand": "Cunbayi",
+      "cat": "garden",
+      "now": 18.99,
+      "was": 26.99,
+      "title": {
+        "de": "Gartenschlauch Flexibler 7,5M,1/2 zoll,3/4 zoll 8 Funktionen Leichter Schlauch für Bewässerung,Gartenreinigung, Autowäsche, Gießen, …",
+        "en": "Gartenschlauch Flexibler 7,5M,1/2 zoll,3/4 zoll 8 Funktionen Leichter Schlauch für Bewässerung,Gartenreinigung, Autowäsche, Gießen, …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch WodonDirect (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by WodonDirect (marketplace)."
+      },
+      "added": "2026-12-15T20:25:00Z",
+      "checked": "2026-12-15T20:25:00Z"
+    },
+    {
+      "id": "tcl-s55he-soundbar-2-1-kanal-mit-kabellosem-5p49",
+      "asin": "B0D96Q5P49",
+      "brand": "TCL",
+      "cat": "speaker",
+      "now": 98.98,
+      "was": 129,
+      "title": {
+        "de": "TCL S55HE Soundbar 2.1 Kanal mit kabellosem Subwoofer, 220W Heimkino-Lautsprecher, Dolby Atmos, DTS Virtual:X, Sound Expansion, Bluetooth …",
+        "en": "TCL S55HE Soundbar 2.1 Kanal mit kabellosem Subwoofer, 220W Heimkino-Lautsprecher, Dolby Atmos, DTS Virtual:X, Sound Expansion, Bluetooth …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-15T20:25:00Z",
+      "checked": "2026-12-15T20:25:00Z"
+    },
+    {
+      "id": "schlauchtrommel-gartenschlauch-trommel-mit-180-schwenkbarer-wand-schla-hf5t",
+      "asin": "B0G8YRHF5T",
+      "brand": "Mixwise",
+      "cat": "garden",
+      "now": 29.87,
+      "was": 37.99,
+      "title": {
+        "de": "Schlauchtrommel Gartenschlauch Trommel mit 180° Schwenkbarer,Wand-Schlauchbox 10-fach Verstellbarer Düse, Automatischem Rückzugssystem und …",
+        "en": "Schlauchtrommel Gartenschlauch Trommel mit 180° Schwenkbarer,Wand-Schlauchbox 10-fach Verstellbarer Düse, Automatischem Rückzugssystem und …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Fellnest (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = was-price per Amazon. Sold by Fellnest (marketplace)."
+      },
+      "added": "2026-12-15T20:25:00Z",
+      "checked": "2026-12-15T20:25:00Z",
+      "validUntil": "2026-12-21"
+    },
+    {
       "id": "xp-pen-xppen-magic-note-pad-papier-tablet-wtxf",
       "asin": "B0DXNXWTXF",
       "brand": "XP-Pen",
