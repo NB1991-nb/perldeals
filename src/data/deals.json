@@ -3,6 +3,323 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "2026-neu-bluetooth-kopfhoerer-in-ear-kopfhoerer-kabellos-rgq9",
+      "asin": "B0HTHSRGQ9",
+      "brand": "Tiksounds",
+      "cat": "headphones",
+      "now": 19.99,
+      "was": 79.99,
+      "title": {
+        "de": "2026 Neu Bluetooth Kopfhörer, In Ear Kopfhörer Kabellos Bluetooth 5.4, 4 ENC Noise Cancelling Mic mit 40Std Tiefer Bass, Wireless HiFi …",
+        "en": "2026 Neu Bluetooth Kopfhörer, In Ear Kopfhörer Kabellos Bluetooth 5.4, 4 ENC Noise Cancelling Mic mit 40Std Tiefer Bass, Wireless HiFi …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch shen zhen shi nan ling wei ke ji you xian gong si (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = was-price per Amazon. Sold by shen zhen shi nan ling wei ke ji you xian gong si (marketplace)."
+      },
+      "added": "2026-12-15T15:25:00Z",
+      "checked": "2026-12-15T15:25:00Z",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "smartwatch-damen-mit-7-armbaendern-geschenkbox-1-83-z4hj",
+      "asin": "B0HN7NZ4HJ",
+      "brand": "Mingtawn",
+      "cat": "watch",
+      "now": 37.99,
+      "was": 139.99,
+      "title": {
+        "de": "Smartwatch Damen mit 7 Armbändern & Geschenkbox, 1,83\" HD Fitness Tracker",
+        "en": "Smartwatch Damen mit 7 Armbändern & Geschenkbox, 1,83\" HD Fitness Tracker"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Kaqila (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = was-price per Amazon. Sold by Kaqila (marketplace)."
+      },
+      "added": "2026-12-15T15:25:00Z",
+      "checked": "2026-12-15T15:25:00Z",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "500-millionen-negative-ionen-foehn-haartrockner-160-000-wr3q",
+      "asin": "B0HCNNWR3Q",
+      "brand": "Flashbase",
+      "cat": "beauty",
+      "now": 54.14,
+      "was": 129.99,
+      "title": {
+        "de": "500 Millionen negative Ionen Föhn,Haartrockner,160.000 U/min Bürstenloser Hochgeschwindigkeitsmotor 49dB geräuscharme,4 Temperaturstufen 3 …",
+        "en": "500 Millionen negative Ionen Föhn,Haartrockner,160.000 U/min Bürstenloser Hochgeschwindigkeitsmotor 49dB geräuscharme,4 Temperaturstufen 3 …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch YunHui YIGOU (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = was-price per Amazon. Sold by YunHui YIGOU (marketplace)."
+      },
+      "added": "2026-12-15T15:25:00Z",
+      "checked": "2026-12-15T15:25:00Z",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "dymona-v18-pro-7-in-1-faltbarer-akku-crz3",
+      "asin": "B0HNVZCRZ3",
+      "brand": "DyMona",
+      "cat": "home",
+      "now": 129.89,
+      "was": 279.99,
+      "title": {
+        "de": "DyMona V18 PRO 7-in-1 Faltbarer Akku Staubsauger Kabellos, 50.000pa,1,4 KG",
+        "en": "DyMona V18 PRO 7-in-1 Faltbarer Akku Staubsauger Kabellos, 50.000pa,1,4 KG"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Qing’sGreen (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = was-price per Amazon. Sold by Qing’sGreen (marketplace)."
+      },
+      "added": "2026-12-15T15:25:00Z",
+      "checked": "2026-12-15T15:25:00Z"
+    },
+    {
+      "id": "weseary-wireless-gaming-headset-fuer-xbox-series-x-f5sq",
+      "asin": "B0GK6PF5SQ",
+      "brand": "WESEARY",
+      "cat": "computer",
+      "now": 37.98,
+      "was": 79.99,
+      "title": {
+        "de": "WESEARY Wireless Gaming Headset für Xbox Series X/S, Xbox One, PC, PS5/4",
+        "en": "WESEARY Wireless Gaming Headset für Xbox Series X/S, Xbox One, PC, PS5/4"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch WESEARY STORE (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = was-price per Amazon. Sold by WESEARY STORE (marketplace)."
+      },
+      "added": "2026-12-15T15:25:00Z",
+      "checked": "2026-12-15T15:25:00Z",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "duracell-optimum-aa-alkaline-batterien-4-stueck-1-xy66",
+      "asin": "B093Q5XY66",
+      "brand": "Duracell",
+      "cat": "home",
+      "now": 3.79,
+      "was": 7.99,
+      "title": {
+        "de": "DURACELL Optimum AA Alkaline-Batterien (4 Stück) 1.5V, LR06",
+        "en": "DURACELL Optimum AA Alkaline-Batterien (4 Stück) 1.5V, LR06"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-15T15:25:00Z",
+      "checked": "2026-12-15T15:25:00Z"
+    },
+    {
+      "id": "schmidt-spiele-49323-black-dog-familienspiel-den-letzten-a47u",
+      "asin": "B01HRYA47U",
+      "brand": "Schmidt",
+      "cat": "toys",
+      "now": 14.99,
+      "was": 25.99,
+      "title": {
+        "de": "Schmidt Spiele 49323 Black DOG, Familienspiel – Den letzten beissen die Hunde",
+        "en": "Schmidt Spiele 49323 Black DOG, Familienspiel – Den letzten beissen die Hunde"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-15T15:25:00Z",
+      "checked": "2026-12-15T15:25:00Z"
+    },
+    {
+      "id": "old-spice-gentle-man-s-coconut-vanilla-3-8psh",
+      "asin": "B0GGB48PSH",
+      "brand": "Old Spice",
+      "cat": "beauty",
+      "now": 5.9,
+      "was": 9.99,
+      "title": {
+        "de": "Old Spice Gentle Man's Coconut + Vanilla 3-in-1 Duschgel & Shampoo 800 ml",
+        "en": "Old Spice Gentle Man's Coconut + Vanilla 3-in-1 Duschgel & Shampoo 800 ml"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-15T15:25:00Z",
+      "checked": "2026-12-15T15:25:00Z",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "grundig-vcr-2330-saugroboter-1000-pa-100-min-nzq1",
+      "asin": "B0CP47NZQ1",
+      "brand": "GRUNDIG",
+      "cat": "home",
+      "now": 89.99,
+      "was": 149,
+      "title": {
+        "de": "GRUNDIG VCR 2330 Saugroboter, 1000 Pa, 100 Min. Laufzeit",
+        "en": "GRUNDIG VCR 2330 Saugroboter, 1000 Pa, 100 Min. Laufzeit"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-15T15:25:00Z",
+      "checked": "2026-12-15T15:25:00Z",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "logitech-g-g335-kabelgebundenes-gaming-headset-6tg5",
+      "asin": "B07W6J6TG5",
+      "brand": "Logitech G",
+      "cat": "computer",
+      "now": 38.71,
+      "was": 59.99,
+      "title": {
+        "de": "Logitech G G335, Kabelgebundenes Gaming-Headset",
+        "en": "Logitech G G335, Kabelgebundenes Gaming-Headset"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-15T15:25:00Z",
+      "checked": "2026-12-15T15:25:00Z"
+    },
+    {
+      "id": "amazon-basics-3-teiliges-antihaft-bratpfannen-set-20cm-cnmx",
+      "asin": "B074RPCNMX",
+      "brand": "Amazon Basics",
+      "cat": "kitchen",
+      "now": 26.66,
+      "was": 37.99,
+      "title": {
+        "de": "Amazon Basics 3-teiliges Antihaft-Bratpfannen-Set, 20cm, 25cm und 30cm, Spiralboden, Soft-Touch-Griffe, für Gas-, Elektro- und Glasherde, …",
+        "en": "Amazon Basics 3-teiliges Antihaft-Bratpfannen-Set, 20cm, 25cm und 30cm, Spiralboden, Soft-Touch-Griffe, für Gas-, Elektro- und Glasherde, …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-15T15:25:00Z",
+      "checked": "2026-12-15T15:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "chivalz-luftreiniger-fuer-schlafzimmer-allergiker-mit-aromatherapie-we-9bdp",
+      "asin": "B0GY4S9BDP",
+      "brand": "CHIVALZ",
+      "cat": "home",
+      "now": 63.99,
+      "was": 84.99,
+      "title": {
+        "de": "CHIVALZ Luftreiniger für Schlafzimmer, Allergiker mit Aromatherapie, Weiß",
+        "en": "CHIVALZ Luftreiniger für Schlafzimmer, Allergiker mit Aromatherapie, Weiß"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Dezhao Supplies Ltd (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by Dezhao Supplies Ltd (marketplace)."
+      },
+      "added": "2026-12-15T15:25:00Z",
+      "checked": "2026-12-15T15:25:00Z"
+    },
+    {
+      "id": "petkit-5-in-1-gemischtes-katzenstreu-14-4kg-qchw",
+      "asin": "B0DNSQQCHW",
+      "brand": "PETKIT",
+      "cat": "pets",
+      "now": 61.19,
+      "was": 79.99,
+      "title": {
+        "de": "PETKIT 5 in 1 Gemischtes Katzenstreu, 14.4kg,Klumpstreu für Katzen,Spülbar, Geruchsfrei, Aktivkohle, Extrem Saugfähig und Schnell Trocknend …",
+        "en": "PETKIT 5 in 1 Gemischtes Katzenstreu, 14.4kg,Klumpstreu für Katzen,Spülbar, Geruchsfrei, Aktivkohle, Extrem Saugfähig und Schnell Trocknend …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch PETKIT-de (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by PETKIT-de (marketplace)."
+      },
+      "added": "2026-12-15T15:25:00Z",
+      "checked": "2026-12-15T15:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "ion8-auslaufsichere-trinkflasche-500ml-18oz-rosa-bluete-v7kz",
+      "asin": "B074WDV7KZ",
+      "brand": "ion8",
+      "cat": "sport",
+      "now": 9.1,
+      "was": 11.99,
+      "title": {
+        "de": "ion8 Auslaufsichere Trinkflasche, 500ml (18oz), Rosa Blüte",
+        "en": "ion8 Auslaufsichere Trinkflasche, 500ml (18oz), Rosa Blüte"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-15T15:25:00Z",
+      "checked": "2026-12-15T15:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "glekglek-fahrrad-trinkflasche-750ml-geruchsfreie-sport-trinkflasche-an-smfh",
+      "asin": "B0DSVLSMFH",
+      "brand": "GLEKGLEK",
+      "cat": "sport",
+      "now": 12.64,
+      "was": 16.42,
+      "title": {
+        "de": "GLEKGLEK Fahrrad Trinkflasche 750ml, Geruchsfreie Sport Trinkflasche – Angenehmes Trinken, Leichtes Gewicht, Radfahren, Schwimmen",
+        "en": "GLEKGLEK Fahrrad Trinkflasche 750ml, Geruchsfreie Sport Trinkflasche – Angenehmes Trinken, Leichtes Gewicht, Radfahren, Schwimmen"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch GLEKGLEK (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by GLEKGLEK (marketplace)."
+      },
+      "added": "2026-12-15T15:25:00Z",
+      "checked": "2026-12-15T15:25:00Z"
+    },
+    {
+      "id": "coblob-power-bank-27000-mah-powerbank-schnellladefunktion-usb-ft94",
+      "asin": "B0DC6JFT94",
+      "brand": "Coblob",
+      "cat": "phone",
+      "now": 17.84,
+      "was": 22.49,
+      "title": {
+        "de": "Coblob Power Bank 27000 mAh, Powerbank Schnellladefunktion USB C PD 20W",
+        "en": "Coblob Power Bank 27000 mAh, Powerbank Schnellladefunktion USB C PD 20W"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch suyuantrading (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by suyuantrading (marketplace)."
+      },
+      "added": "2026-12-15T15:25:00Z",
+      "checked": "2026-12-15T15:25:00Z",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "ugreen-usb-3-0-festplattengehaeuse-uasp-3-5-2wj6",
+      "asin": "B076WS2WJ6",
+      "brand": "UGREEN",
+      "cat": "computer",
+      "now": 18.98,
+      "was": 23.99,
+      "title": {
+        "de": "UGREEN USB 3.0 Festplattengehäuse UASP 3,5 Zoll Externes Gehäuse",
+        "en": "UGREEN USB 3.0 Festplattengehäuse UASP 3,5 Zoll Externes Gehäuse"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch UGREEN GROUP LIMITED UK (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by UGREEN GROUP LIMITED UK (marketplace)."
+      },
+      "added": "2026-12-15T15:25:00Z",
+      "checked": "2026-12-15T15:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
       "id": "coioc-bluetooth-lautsprecher-mit-licht-bluetooth-5-4-ntzp",
       "asin": "B0HDP9NTZP",
       "brand": "coioc",
