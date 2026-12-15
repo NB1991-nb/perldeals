@@ -3,6 +3,24 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "logitech-g203-lightsync-weiss-dez",
+      "asin": "B07W6JN8N7",
+      "brand": "Logitech G",
+      "cat": "computer",
+      "now": 20.81,
+      "was": 39.99,
+      "title": {
+        "de": "Logitech G203 Lightsync Gaming-Maus, Weiß (RGB, 8.000 DPI)",
+        "en": "Logitech G203 Lightsync gaming mouse, white (RGB, 8,000 DPI)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 15.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 15 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 15 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-15T10:30:00Z",
+      "checked": "2026-12-15T10:30:00Z"
+    },
+    {
       "id": "amazon-fire-tv-cube-3-gen-dez",
       "asin": "B09BZWZS6S",
       "brand": "Amazon",
