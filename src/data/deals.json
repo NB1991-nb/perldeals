@@ -3,6 +3,194 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "soundcore-by-anker-p31i-kabellose-bluetooth-kopfhoerer-hi-4fv3",
+      "asin": "B0FNWJ4FV3",
+      "brand": "Soundcore",
+      "cat": "headphones",
+      "now": 37.99,
+      "was": 69.99,
+      "title": {
+        "de": "Soundcore by Anker P31i kabellose Bluetooth-Kopfhörer, Hi-Res Sound, Rosa",
+        "en": "Soundcore by Anker P31i kabellose Bluetooth-Kopfhörer, Hi-Res Sound, Rosa"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch AnkerDirect DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by AnkerDirect DE (marketplace)."
+      },
+      "added": "2026-12-15T13:25:00Z",
+      "checked": "2026-12-15T13:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "sony-ht-s400-2-1-kanal-330w-soundbar-xtg2",
+      "asin": "B09RV4XTG2",
+      "brand": "Sony",
+      "cat": "speaker",
+      "now": 147,
+      "was": 269,
+      "title": {
+        "de": "Sony HT-S400 2.1-Kanal 330W Soundbar für TV mit drahtlosem Subwoofer mit Bluetooth Surround Sound, Dolby Digital",
+        "en": "Sony HT-S400 2.1-Kanal 330W Soundbar für TV mit drahtlosem Subwoofer mit Bluetooth Surround Sound, Dolby Digital"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-15T13:25:00Z",
+      "checked": "2026-12-15T13:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "bic-hybrid-5-flex-rasierer-herren-nassrasierer-mit-mnzs",
+      "asin": "B08ZJLMNZS",
+      "brand": "BIC",
+      "cat": "beauty",
+      "now": 11.69,
+      "was": 19.99,
+      "title": {
+        "de": "BIC Hybrid 5 Flex Rasierer Herren, Nassrasierer mit 10 Wechselklingen mit je 5 Klingen, mit Aloe Vera & Vitamin E, mit Präzisionstrimmer",
+        "en": "BIC Hybrid 5 Flex Rasierer Herren, Nassrasierer mit 10 Wechselklingen mit je 5 Klingen, mit Aloe Vera & Vitamin E, mit Präzisionstrimmer"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-15T13:25:00Z",
+      "checked": "2026-12-15T13:25:00Z",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "vexilar-w15-saugroboter-mit-wischfunktion-10-000-pa-48vb",
+      "asin": "B0HC1448VB",
+      "brand": "Vexilar",
+      "cat": "home",
+      "now": 161.94,
+      "was": 259.99,
+      "title": {
+        "de": "Vexilar W15 Saugroboter mit Wischfunktion, 10.000 Pa, Absaugstation",
+        "en": "Vexilar W15 Saugroboter mit Wischfunktion, 10.000 Pa, Absaugstation"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-15T13:25:00Z",
+      "checked": "2026-12-15T13:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "mammotion-yuka-mini-2-500-maehroboter-mit-mini-qws5",
+      "asin": "B0H18PQWS5",
+      "brand": "Mammotion",
+      "cat": "garden",
+      "now": 699,
+      "was": 1099,
+      "title": {
+        "de": "MAMMOTION YUKA mini 2 500 Mähroboter mit mini Garage(separater Versand)",
+        "en": "MAMMOTION YUKA mini 2 500 Mähroboter mit mini Garage(separater Versand)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Mammotion Technik (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by Mammotion Technik (marketplace)."
+      },
+      "added": "2026-12-15T13:25:00Z",
+      "checked": "2026-12-15T13:25:00Z"
+    },
+    {
+      "id": "lisen-tablet-halterung-tisch-tablet-staender-ipad-halterung-cyvh",
+      "asin": "B0CST4CYVH",
+      "brand": "LISEN",
+      "cat": "computer",
+      "now": 10.98,
+      "was": 16.99,
+      "title": {
+        "de": "LISEN Tablet Halterung Tisch,Tablet Ständer iPad Halterung für iPad mini",
+        "en": "LISEN Tablet Halterung Tisch,Tablet Ständer iPad Halterung für iPad mini"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch NoneSTOP (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by NoneSTOP (marketplace)."
+      },
+      "added": "2026-12-15T13:25:00Z",
+      "checked": "2026-12-15T13:25:00Z",
+      "validUntil": "2026-12-15"
+    },
+    {
+      "id": "smartwatch-herren-damen-1-8-smart-watch-mit-gf33",
+      "asin": "B0HK77GF33",
+      "brand": "Gydom",
+      "cat": "watch",
+      "now": 69.59,
+      "was": 99.99,
+      "title": {
+        "de": "Smartwatch Herren Damen,1,8\" Smart Watch mit Alexa und Telefonfunktion, Fitnessuhr mit Schrittzähler Herzfrequenz SpO2, Schlafmonitor, 120+ …",
+        "en": "Smartwatch Herren Damen,1,8\" Smart Watch mit Alexa und Telefonfunktion, Fitnessuhr mit Schrittzähler Herzfrequenz SpO2, Schlafmonitor, 120+ …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Gydom DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by Gydom DE (marketplace)."
+      },
+      "added": "2026-12-15T13:25:00Z",
+      "checked": "2026-12-15T13:25:00Z",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "robotime-3d-puzzle-holz-murmelbahn-trackball-modell-bausatz-h1h7",
+      "asin": "B09245H1H7",
+      "brand": "ROBOTIME",
+      "cat": "toys",
+      "now": 37.76,
+      "was": 53.95,
+      "title": {
+        "de": "Robotime 3D Puzzle Holz Murmelbahn Trackball Modell Bausatz für Erwachsene Mechanische kugelbahn Holzpuzzle Mit Acrylständer Holzbausatz",
+        "en": "Robotime 3D Puzzle Holz Murmelbahn Trackball Modell Bausatz für Erwachsene Mechanische kugelbahn Holzpuzzle Mit Acrylständer Holzbausatz"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Robotime (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = was-price per Amazon. Sold by Robotime (marketplace)."
+      },
+      "added": "2026-12-15T13:25:00Z",
+      "checked": "2026-12-15T13:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "soundcore-2-by-anker-portable-bluetooth-speaker-12w-q4gp",
+      "asin": "B0DK1MQ4GP",
+      "brand": "Anker",
+      "cat": "speaker",
+      "now": 25.99,
+      "was": 32.99,
+      "title": {
+        "de": "soundcore 2 by Anker Portable Bluetooth Speaker, 12W Stereo Sound, BassUp",
+        "en": "soundcore 2 by Anker Portable Bluetooth Speaker, 12W Stereo Sound, BassUp"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch AnkerDirect DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = was-price per Amazon. Sold by AnkerDirect DE (marketplace)."
+      },
+      "added": "2026-12-15T13:25:00Z",
+      "checked": "2026-12-15T13:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "inateck-huelle-mit-tastatur-samsung-tab-s10-s9-sypr",
+      "asin": "B0F6MPSYPR",
+      "brand": "Inateck",
+      "cat": "computer",
+      "now": 47.99,
+      "was": 59.99,
+      "title": {
+        "de": "Inateck Hülle mit Tastatur Samsung Tab S10/S9, abnehmbar",
+        "en": "Inateck Hülle mit Tastatur Samsung Tab S10/S9, abnehmbar"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch inateck EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by inateck EU (marketplace)."
+      },
+      "added": "2026-12-15T13:25:00Z",
+      "checked": "2026-12-15T13:25:00Z"
+    },
+    {
       "id": "smartwatch-herren-mit-taschenlampe-jdz1",
       "asin": "B0HHMJJDZ1",
       "brand": "IOWODO",
