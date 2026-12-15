@@ -3,6 +3,157 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "midea-edelstahl-wasserkocher-1-5l-temperatureinstellung-45-100-j2qt",
+      "asin": "B08KDRJ2QT",
+      "brand": "Midea",
+      "cat": "kitchen",
+      "now": 27.99,
+      "was": 54.99,
+      "title": {
+        "de": "Midea Edelstahl Wasserkocher 1,5L, Temperatureinstellung 45-100℃, Weiß",
+        "en": "Midea Edelstahl Wasserkocher 1,5L, Temperatureinstellung 45-100℃, Weiß"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-15T17:25:00Z",
+      "checked": "2026-12-15T17:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "hot-wheels-unlimited-benzinkanister-stunt-box-spielset-auto-241f",
+      "asin": "B09BW4241F",
+      "brand": "Hot Wheels",
+      "cat": "toys",
+      "now": 19.99,
+      "was": 34.99,
+      "title": {
+        "de": "Hot Wheels Unlimited Benzinkanister Stunt-Box Spielset & Auto",
+        "en": "Hot Wheels Unlimited Benzinkanister Stunt-Box Spielset & Auto"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-15T17:25:00Z",
+      "checked": "2026-12-15T17:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "koorui-e2712k-27-zoll-monitor-fhd-144hz-va-lhlk",
+      "asin": "B0DK12LHLK",
+      "brand": "KOORUI",
+      "cat": "computer",
+      "now": 52.57,
+      "was": 89.99,
+      "title": {
+        "de": "KOORUI E2712K 27 Zoll Monitor FHD 144Hz VA AdaptiveSync HDMI EyeCare VESA",
+        "en": "KOORUI E2712K 27 Zoll Monitor FHD 144Hz VA AdaptiveSync HDMI EyeCare VESA"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-15T17:25:00Z",
+      "checked": "2026-12-15T17:25:00Z",
+      "validUntil": "2026-12-25"
+    },
+    {
+      "id": "yusman-9000a-starthilfe-powerbank-mit-kompressor-160psi-12v-hj68",
+      "asin": "B0HCHBHJ68",
+      "brand": "YUSMAN",
+      "cat": "tools",
+      "now": 59.99,
+      "was": 89.99,
+      "title": {
+        "de": "YUSMAN 9000A Starthilfe Powerbank mit Kompressor 160PSI 12V LED",
+        "en": "YUSMAN 9000A Starthilfe Powerbank mit Kompressor 160PSI 12V LED"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch YUSMAN KYM (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by YUSMAN KYM (marketplace)."
+      },
+      "added": "2026-12-15T17:25:00Z",
+      "checked": "2026-12-15T17:25:00Z"
+    },
+    {
+      "id": "worx-wa3644-original-powershare-pro-akku-20v-li-h7tj",
+      "asin": "B0CLYQH7TJ",
+      "brand": "WORX",
+      "cat": "tools",
+      "now": 32.27,
+      "was": 42.95,
+      "title": {
+        "de": "WORX WA3644 Original PowerShare Pro Akku 20V, Li-Ion, 4,0 Ah",
+        "en": "WORX WA3644 Original PowerShare Pro Akku 20V, Li-Ion, 4,0 Ah"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-15T17:25:00Z",
+      "checked": "2026-12-15T17:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "haka-spuelmaschinen-set-4-teilig-komplett-set-fuer-w5yv",
+      "asin": "B0BB6PW5YV",
+      "brand": "HAKA",
+      "cat": "home",
+      "now": 36.95,
+      "was": 48.35,
+      "title": {
+        "de": "HAKA Spülmaschinen-Set, 4-teilig, Komplett-Set für Geschirr & Maschine",
+        "en": "HAKA Spülmaschinen-Set, 4-teilig, Komplett-Set für Geschirr & Maschine"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch HAKA Kunz GmbH (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = was-price per Amazon. Sold by HAKA Kunz GmbH (marketplace)."
+      },
+      "added": "2026-12-15T17:25:00Z",
+      "checked": "2026-12-15T17:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "tcl-a65k-3-1-2-kanal-soundbar-fuer-1vgz",
+      "asin": "B0H32W1VGZ",
+      "brand": "TCL",
+      "cat": "tv",
+      "now": 219,
+      "was": 289,
+      "title": {
+        "de": "TCL A65K 3.1.2-Kanal-Soundbar für TV mit Subwoofer, Dolby Atmos",
+        "en": "TCL A65K 3.1.2-Kanal-Soundbar für TV mit Subwoofer, Dolby Atmos"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-15T17:25:00Z",
+      "checked": "2026-12-15T17:25:00Z",
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "burnnove-babyphone-mit-kamera-ohne-wlan-5-zoll-893l",
+      "asin": "B0GTL4893L",
+      "brand": "BURNNOVE",
+      "cat": "toys",
+      "now": 39.99,
+      "was": 49.99,
+      "title": {
+        "de": "BURNNOVE Babyphone mit Kamera ohne WLAN, 5 Zoll IPS 720P, 3500mAh Akku",
+        "en": "BURNNOVE Babyphone mit Kamera ohne WLAN, 5 Zoll IPS 720P, 3500mAh Akku"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch SX HEALTH FULL LIMITED (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = was-price per Amazon. Sold by SX HEALTH FULL LIMITED (marketplace)."
+      },
+      "added": "2026-12-15T17:25:00Z",
+      "checked": "2026-12-15T17:25:00Z",
+      "validUntil": "2026-12-21"
+    },
+    {
       "id": "grundig-km8440-filterkaffeemaschine-digital-rot-1000-w-1-zt5w",
       "asin": "B0DB2GZT5W",
       "brand": "GRUNDIG",
