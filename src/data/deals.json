@@ -3,6 +3,43 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "grundig-km8440-filterkaffeemaschine-digital-rot-1000-w-1-zt5w",
+      "asin": "B0DB2GZT5W",
+      "brand": "GRUNDIG",
+      "cat": "kitchen",
+      "now": 23.99,
+      "was": 31.87,
+      "title": {
+        "de": "GRUNDIG KM8440 Filterkaffeemaschine digital, Rot, 1000 W, 1,25 Liter",
+        "en": "GRUNDIG KM8440 Filterkaffeemaschine digital, Rot, 1000 W, 1,25 Liter"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-15T16:25:00Z",
+      "checked": "2026-12-15T16:25:00Z"
+    },
+    {
+      "id": "haiboxing-ferngesteuertes-auto-1-18-4wd-offroad-truggy-42zl",
+      "asin": "B092SG42ZL",
+      "brand": "HAIBOXING",
+      "cat": "toys",
+      "now": 79.99,
+      "was": 99.99,
+      "title": {
+        "de": "HAIBOXING Ferngesteuertes Auto 1:18 4WD Offroad Truggy 36+ km/h Hobby Grade",
+        "en": "HAIBOXING Ferngesteuertes Auto 1:18 4WD Offroad Truggy 36+ km/h Hobby Grade"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch KEZZ-RACING (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by KEZZ-RACING (marketplace)."
+      },
+      "added": "2026-12-15T16:25:00Z",
+      "checked": "2026-12-15T16:25:00Z",
+      "validUntil": "2026-12-15"
+    },
+    {
       "id": "2026-neu-bluetooth-kopfhoerer-in-ear-kopfhoerer-kabellos-rgq9",
       "asin": "B0HTHSRGQ9",
       "brand": "Tiksounds",
