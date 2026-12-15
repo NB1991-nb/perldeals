@@ -3,6 +3,42 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "playmobil-71464-feuerwehrboot-aqua-scooter-dez",
+      "asin": "B0CK1V4XZR",
+      "brand": "PLAYMOBIL",
+      "cat": "toys",
+      "now": 17.59,
+      "was": 29.99,
+      "title": {
+        "de": "PLAYMOBIL City Action 71464 Feuerwehrboot mit Aqua Scooter",
+        "en": "PLAYMOBIL City Action 71464 fire boat with aqua scooter"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 15.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 15 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 15 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-15T11:30:00Z",
+      "checked": "2026-12-15T11:30:00Z"
+    },
+    {
+      "id": "carrera-rc-factory-racing-21-buggy-dez",
+      "asin": "B0CVRTTRLB",
+      "brand": "Carrera",
+      "cat": "toys",
+      "now": 22.39,
+      "was": 39.99,
+      "title": {
+        "de": "Carrera RC Factory Racing 21 Buggy 1:20 (2,4 GHz, 370201070)",
+        "en": "Carrera RC Factory Racing 21 buggy 1:20 (2.4 GHz, 370201070)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon; idealo-Bestpreis am 15.12. gleich. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 15 Dec 2026; reference = list price (RRP) per Amazon; idealo best price on 15 Dec equal. Sold by Amazon."
+      },
+      "added": "2026-12-15T11:30:00Z",
+      "checked": "2026-12-15T11:30:00Z"
+    },
+    {
       "id": "logitech-g203-lightsync-weiss-dez",
       "asin": "B07W6JN8N7",
       "brand": "Logitech G",
