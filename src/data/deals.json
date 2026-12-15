@@ -3,6 +3,233 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "coioc-bluetooth-lautsprecher-mit-licht-bluetooth-5-4-ntzp",
+      "asin": "B0HDP9NTZP",
+      "brand": "coioc",
+      "cat": "speaker",
+      "now": 32.99,
+      "was": 129.99,
+      "title": {
+        "de": "coioc Bluetooth Lautsprecher mit Licht, Bluetooth 5.4 Musikbox,25W Dual Lautsprecher, LED Anzeige & 25 Std Akku,Dualen Bass-Treibern, IPX7 …",
+        "en": "coioc Bluetooth Lautsprecher mit Licht, Bluetooth 5.4 Musikbox,25W Dual Lautsprecher, LED Anzeige & 25 Std Akku,Dualen Bass-Treibern, IPX7 …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch CoIoC (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = was-price per Amazon. Sold by CoIoC (marketplace)."
+      },
+      "added": "2026-12-15T14:25:00Z",
+      "checked": "2026-12-15T14:25:00Z",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "klarstein-heissluftfritteuse-1500-w-4-3l-air-fryer-4n5l",
+      "asin": "B0BB754N5L",
+      "brand": "Klarstein",
+      "cat": "kitchen",
+      "now": 34.99,
+      "was": 106.99,
+      "title": {
+        "de": "Klarstein Heißluftfritteuse 1500 W, 4,3L Air Fryer ohne Öl mit Touch-Bedienfeld, 8 Programme, Timer, einstellbare Temperatur, Edelstahl",
+        "en": "Klarstein Heißluftfritteuse 1500 W, 4,3L Air Fryer ohne Öl mit Touch-Bedienfeld, 8 Programme, Timer, einstellbare Temperatur, Edelstahl"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Klarstein Deutschland (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by Klarstein Deutschland (marketplace)."
+      },
+      "added": "2026-12-15T14:25:00Z",
+      "checked": "2026-12-15T14:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "echo-dot-version-2022-weiss-mit-alexa-early-gr7c",
+      "asin": "B0CQTHGR7C",
+      "brand": "Amazon",
+      "cat": "smarthome",
+      "now": 59.98,
+      "was": 179.98,
+      "title": {
+        "de": "Echo Dot (Version 2022) – Weiß, mit Alexa+ Early Access (Packung mit 2)",
+        "en": "Echo Dot (Version 2022) – Weiß, mit Alexa+ Early Access (Packung mit 2)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-15T14:25:00Z",
+      "checked": "2026-12-15T14:25:00Z",
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "18v-5500mah-18v-akku-ersatzakku-mit-dc18rc-ladegeraet-92d9",
+      "asin": "B0DNQ992D9",
+      "brand": "BXOXD",
+      "cat": "tools",
+      "now": 25.49,
+      "was": 45.99,
+      "title": {
+        "de": "18V 5500mAh 18V Akku Ersatzakku mit DC18RC Ladegerät Kompatibel mit BL1860 BL1860B BL1855 BL1855B BL1850 BL1850B BL1860B DC18RC",
+        "en": "18V 5500mAh 18V Akku Ersatzakku mit DC18RC Ladegerät Kompatibel mit BL1860 BL1860B BL1855 BL1855B BL1850 BL1850B BL1860B DC18RC"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch YSHKJ-EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = was-price per Amazon. Sold by YSHKJ-EU (marketplace)."
+      },
+      "added": "2026-12-15T14:25:00Z",
+      "checked": "2026-12-15T14:25:00Z",
+      "validUntil": "2026-12-15"
+    },
+    {
+      "id": "coway-luftreiniger-fuer-zuhause-schlafzimmer-hepa-schlafmodus-airmega-4f7f",
+      "asin": "B0CRDT4F7F",
+      "brand": "Coway",
+      "cat": "home",
+      "now": 83.99,
+      "was": 149.99,
+      "title": {
+        "de": "COWAY Luftreiniger für Zuhause Schlafzimmer, HEPA, Schlafmodus, AIRMEGA 100",
+        "en": "COWAY Luftreiniger für Zuhause Schlafzimmer, HEPA, Schlafmodus, AIRMEGA 100"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch CowayDirect DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by CowayDirect DE (marketplace)."
+      },
+      "added": "2026-12-15T14:25:00Z",
+      "checked": "2026-12-15T14:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "ecovacs-deebot-t90-max-pro-saugroboter-mit-wischfunktion-6lrm",
+      "asin": "B0H9XM6LRM",
+      "brand": "ECOVACS",
+      "cat": "home",
+      "now": 349,
+      "was": 599,
+      "title": {
+        "de": "ECOVACS DEEBOT T90 MAX PRO Saugroboter mit Wischfunktion, 40.000 Pa Blast",
+        "en": "ECOVACS DEEBOT T90 MAX PRO Saugroboter mit Wischfunktion, 40.000 Pa Blast"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch ECOVACS ROBOTICS DEUTSCHLAND (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by ECOVACS ROBOTICS DEUTSCHLAND (marketplace)."
+      },
+      "added": "2026-12-15T14:25:00Z",
+      "checked": "2026-12-15T14:25:00Z",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "cecotec-kaffeevollautomat-cremmaet-lungo-steam-mit-dampfduese-19-q1cm",
+      "asin": "B0FKT4Q1CM",
+      "brand": "Cecotec",
+      "cat": "kitchen",
+      "now": 227.99,
+      "was": 359,
+      "title": {
+        "de": "Cecotec Kaffeevollautomat Cremmaet Lungo Steam mit Dampfdüse, 19 Bar, 2 L",
+        "en": "Cecotec Kaffeevollautomat Cremmaet Lungo Steam mit Dampfdüse, 19 Bar, 2 L"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-15T14:25:00Z",
+      "checked": "2026-12-15T14:25:00Z",
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "handy-ohne-vertrag-android-15-smartphone-18gb-ram-f8sg",
+      "asin": "B0H4Q9F8SG",
+      "brand": "NexiPosket",
+      "cat": "phone",
+      "now": 129.98,
+      "was": 174,
+      "title": {
+        "de": "Handy Ohne Vertrag, Android 15 Smartphone, 18GB RAM 256GB Speicher, 6,56 Zoll 90Hz Display, 5000mAh Akku, 4G, Dual SIM, GPS, Fingerabdruck, …",
+        "en": "Handy Ohne Vertrag, Android 15 Smartphone, 18GB RAM 256GB Speicher, 6,56 Zoll 90Hz Display, 5000mAh Akku, 4G, Dual SIM, GPS, Fingerabdruck, …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch CLOUDMATRIX TECHNOLOGY (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by CLOUDMATRIX TECHNOLOGY (marketplace)."
+      },
+      "added": "2026-12-15T14:25:00Z",
+      "checked": "2026-12-15T14:25:00Z",
+      "validUntil": "2026-12-15"
+    },
+    {
+      "id": "digiera-64-gb-ct100-microsdxc-uhs-i-speicherkarte-fw4n",
+      "asin": "B0DQL5FW4N",
+      "brand": "DIGIERA",
+      "cat": "computer",
+      "now": 15.89,
+      "was": 20.89,
+      "title": {
+        "de": "DIGIERA 64 GB CT100 microSDXC UHS-I Speicherkarte mit Adapter - bis zu 100 MB/s, C10, U1, V10, Full HD, A1, Micro-SD-Karte für Smartphones, …",
+        "en": "DIGIERA 64 GB CT100 microSDXC UHS-I Speicherkarte mit Adapter - bis zu 100 MB/s, C10, U1, V10, Full HD, A1, Micro-SD-Karte für Smartphones, …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch DIGIERA Official-EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = was-price per Amazon. Sold by DIGIERA Official-EU (marketplace)."
+      },
+      "added": "2026-12-15T14:25:00Z",
+      "checked": "2026-12-15T14:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "attack-shark-x8se-mouse-for-large-hand-55g-gxfr",
+      "asin": "B0FJ4TGXFR",
+      "brand": "ATTACK SHARK",
+      "cat": "computer",
+      "now": 25.51,
+      "was": 32.99,
+      "title": {
+        "de": "ATTACK SHARK X8SE Mouse for Large Hand, 55g Superlight, PixArt PAW3311 Gaming Sensor, BT/2.4G Wireless/Wired, Adjustable DPI up to 25000, …",
+        "en": "ATTACK SHARK X8SE Mouse for Large Hand, 55g Superlight, PixArt PAW3311 Gaming Sensor, BT/2.4G Wireless/Wired, Adjustable DPI up to 25000, …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch KUIYN (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = was-price per Amazon. Sold by KUIYN (marketplace)."
+      },
+      "added": "2026-12-15T14:25:00Z",
+      "checked": "2026-12-15T14:25:00Z"
+    },
+    {
+      "id": "finish-ultimate-fresh-spuelmaschinentabs-geschirrspueltabs-fuer-ultima-pl6h",
+      "asin": "B0FMY9PL6H",
+      "brand": "Finish",
+      "cat": "home",
+      "now": 38.98,
+      "was": 49.99,
+      "title": {
+        "de": "Finish Ultimate Fresh Spülmaschinentabs - Geschirrspültabs für ultimative Reinigung, Fettlösekraft und Glanz - Sparpack mit 352 Tabs (4 x …",
+        "en": "Finish Ultimate Fresh Spülmaschinentabs - Geschirrspültabs für ultimative Reinigung, Fettlösekraft und Glanz - Sparpack mit 352 Tabs (4 x …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Pennguin-DE-Home (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = was-price per Amazon. Sold by Pennguin-DE-Home (marketplace)."
+      },
+      "added": "2026-12-15T14:25:00Z",
+      "checked": "2026-12-15T14:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "gawfolk-27-zoll-curved-gaming-monitor-200hz-pc-jlr1",
+      "asin": "B0GS93JLR1",
+      "brand": "Gawfolk",
+      "cat": "computer",
+      "now": 119.97,
+      "was": 149.99,
+      "title": {
+        "de": "Gawfolk 27 Zoll Curved Gaming Monitor 200Hz, PC Bildschirm mit Lautsprecher",
+        "en": "Gawfolk 27 Zoll Curved Gaming Monitor 200Hz, PC Bildschirm mit Lautsprecher"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch WinStar Tech (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by WinStar Tech (marketplace)."
+      },
+      "added": "2026-12-15T14:25:00Z",
+      "checked": "2026-12-15T14:25:00Z",
+      "validUntil": "2026-12-21"
+    },
+    {
       "id": "soundcore-by-anker-p31i-kabellose-bluetooth-kopfhoerer-hi-4fv3",
       "asin": "B0FNWJ4FV3",
       "brand": "Soundcore",
