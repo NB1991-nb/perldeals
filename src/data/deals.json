@@ -3,6 +3,80 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "chanteclair-i-concentrati-ammorbidente-sublime-fiori-di-arancio-54w8",
+      "asin": "B0896754W8",
+      "brand": "CHANTECLAIR",
+      "cat": "home",
+      "now": 3.06,
+      "was": 7.67,
+      "title": {
+        "de": "CHANTECLAIR i Concentrati Ammorbidente Sublime Fiori di arancio e Narciso Orangen und Narzissenblüten Weichspüler 1000ml lang anhaltender …",
+        "en": "CHANTECLAIR i Concentrati Ammorbidente Sublime Fiori di arancio e Narciso Orangen und Narzissenblüten Weichspüler 1000ml lang anhaltender …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch dambiro1 (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = was-price per Amazon. Sold by dambiro1 (marketplace)."
+      },
+      "added": "2026-12-15T18:25:00Z",
+      "checked": "2026-12-15T18:25:00Z"
+    },
+    {
+      "id": "viofo-a119-mini-2-dashcam-auto-2k-60fps-fxxh",
+      "asin": "B0C5J4FXXH",
+      "brand": "VIOFO",
+      "cat": "tools",
+      "now": 113.99,
+      "was": 159.99,
+      "title": {
+        "de": "VIOFO A119 Mini 2 Dashcam Auto, 2K 60fps HDR, 5GHz WLAN, GPS, Parkmodus",
+        "en": "VIOFO A119 Mini 2 Dashcam Auto, 2K 60fps HDR, 5GHz WLAN, GPS, Parkmodus"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch VIOFO Ltd (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by VIOFO Ltd (marketplace)."
+      },
+      "added": "2026-12-15T18:25:00Z",
+      "checked": "2026-12-15T18:25:00Z",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "podoru-powerbank-fuer-magsafe-5000mah-mini-wireless-power-v18z",
+      "asin": "B0F6LTV18Z",
+      "brand": "podoru",
+      "cat": "phone",
+      "now": 18.99,
+      "was": 24.95,
+      "title": {
+        "de": "Podoru Powerbank für Magsafe, 5000mAh Mini Wireless Power Bank für iPhone",
+        "en": "Podoru Powerbank für Magsafe, 5000mAh Mini Wireless Power Bank für iPhone"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Yilupower (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by Yilupower (marketplace)."
+      },
+      "added": "2026-12-15T18:25:00Z",
+      "checked": "2026-12-15T18:25:00Z",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "samsung-galaxy-a17-5g-ai-smartphone-ki-handy-jflh",
+      "asin": "B0FJSDJFLH",
+      "brand": "Samsung",
+      "cat": "phone",
+      "now": 235.66,
+      "was": 299,
+      "title": {
+        "de": "Samsung Galaxy A17 5G AI Smartphone, KI-Handy mit Android, Dünner 7,5-mm-Rahmen, 50-MP-Kamera, 128 GB Speicher, 4 GB RAM, 5.000-mAh-Akku, …",
+        "en": "Samsung Galaxy A17 5G AI Smartphone, KI-Handy mit Android, Dünner 7,5-mm-Rahmen, 50-MP-Kamera, 128 GB Speicher, 4 GB RAM, 5.000-mAh-Akku, …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch ZeyaGmbH (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by ZeyaGmbH (marketplace)."
+      },
+      "added": "2026-12-15T18:25:00Z",
+      "checked": "2026-12-15T18:25:00Z"
+    },
+    {
       "id": "midea-edelstahl-wasserkocher-1-5l-temperatureinstellung-45-100-j2qt",
       "asin": "B08KDRJ2QT",
       "brand": "Midea",
