@@ -3,6 +3,63 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "xp-pen-xppen-magic-note-pad-papier-tablet-wtxf",
+      "asin": "B0DXNXWTXF",
+      "brand": "XP-Pen",
+      "cat": "computer",
+      "now": 299.99,
+      "was": 439.99,
+      "title": {
+        "de": "XP-Pen XPPen Magic Note Pad Papier-Tablet mit 10,95-Zoll-Farbdisplay",
+        "en": "XP-Pen XPPen Magic Note Pad Papier-Tablet mit 10,95-Zoll-Farbdisplay"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch XPPEN Direct DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by XPPEN Direct DE (marketplace)."
+      },
+      "added": "2026-12-15T19:25:00Z",
+      "checked": "2026-12-15T19:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "twinzee-tritan-trinkflasche-1-l-bpa-frei-auslaufsicher-h6k4",
+      "asin": "B0G7DJH6K4",
+      "brand": "Twinzee",
+      "cat": "sport",
+      "now": 11.99,
+      "was": 16.99,
+      "title": {
+        "de": "Twinzee Tritan Trinkflasche 1 L BPA-frei Auslaufsicher Hellgrün",
+        "en": "Twinzee Tritan Trinkflasche 1 L BPA-frei Auslaufsicher Hellgrün"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch BMS Deutschland (Marketplace).",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = was-price per Amazon. Sold by BMS Deutschland (marketplace)."
+      },
+      "added": "2026-12-15T19:25:00Z",
+      "checked": "2026-12-15T19:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "woodwick-mittelgrosse-duftkerze-im-sanduhrglas-mit-knisterndem-docht-ckdr",
+      "asin": "B07NZ1CKDR",
+      "brand": "WoodWick",
+      "cat": "home",
+      "now": 9.79,
+      "was": 12.99,
+      "title": {
+        "de": "WoodWick Mittelgroße Duftkerze im Sanduhrglas mit knisterndem Docht – Brenndauer bis zu 20 Stunden",
+        "en": "WoodWick Mittelgroße Duftkerze im Sanduhrglas mit knisterndem Docht – Brenndauer bis zu 20 Stunden"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-15T19:25:00Z",
+      "checked": "2026-12-15T19:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
       "id": "chanteclair-i-concentrati-ammorbidente-sublime-fiori-di-arancio-54w8",
       "asin": "B0896754W8",
       "brand": "CHANTECLAIR",
