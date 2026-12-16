@@ -3,6 +3,80 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "energizer-ultimate-fr6-mignon-aa-batterie-lithium-3000-lrnc",
+      "asin": "B0DWXZLRNC",
+      "brand": "Energizer",
+      "cat": "home",
+      "now": 39.75,
+      "was": 59.99,
+      "title": {
+        "de": "Energizer Ultimate FR6 Mignon (AA)-Batterie Lithium 3000 mAh 1.5 V 20 St.",
+        "en": "Energizer Ultimate FR6 Mignon (AA)-Batterie Lithium 3000 mAh 1.5 V 20 St."
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch ginas-energy-store (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by ginas-energy-store (marketplace)."
+      },
+      "added": "2026-12-16T14:22:00+01:00",
+      "checked": "2026-12-16T14:22:00+01:00"
+    },
+    {
+      "id": "earfun-air-pro-4-bluetooth-kopfhoerer-mit-adaptive-sh1x",
+      "asin": "B0D5M9SH1X",
+      "brand": "EarFun",
+      "cat": "headphones",
+      "now": 55.24,
+      "was": 79.99,
+      "title": {
+        "de": "EarFun Air Pro 4 Bluetooth Kopfhörer mit Adaptive Geräuschunterdrückung",
+        "en": "EarFun Air Pro 4 Bluetooth Kopfhörer mit Adaptive Geräuschunterdrückung"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch EarFun EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by EarFun EU (marketplace)."
+      },
+      "added": "2026-12-16T14:22:00+01:00",
+      "checked": "2026-12-16T14:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "3er-set-duftkerzen-reisekerzen-im-blechdosen-set-lavendel-jyjw",
+      "asin": "B0G3B9JYJW",
+      "brand": "EasyBreez",
+      "cat": "home",
+      "now": 6.99,
+      "was": 9.99,
+      "title": {
+        "de": "3er-Set Duftkerzen – Reisekerzen im Blechdosen-Set Lavendel & Thymian, Vanillekuchen, Jasmin & Moschus & Sandelholz, je ca. 62 g, 8–10 Std. …",
+        "en": "3er-Set Duftkerzen – Reisekerzen im Blechdosen-Set Lavendel & Thymian, Vanillekuchen, Jasmin & Moschus & Sandelholz, je ca. 62 g, 8–10 Std. …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch cheungho (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by cheungho (marketplace)."
+      },
+      "added": "2026-12-16T14:22:00+01:00",
+      "checked": "2026-12-16T14:22:00+01:00"
+    },
+    {
+      "id": "iniu-45w-schnellladen-power-bank-40-kleiner-10000mah-c7gs",
+      "asin": "B0CB1DC7GS",
+      "brand": "INIU",
+      "cat": "phone",
+      "now": 21.64,
+      "was": 27.99,
+      "title": {
+        "de": "INIU 45W Schnellladen Power Bank, 40% Kleiner 10000mAh Externe Handyakkus",
+        "en": "INIU 45W Schnellladen Power Bank, 40% Kleiner 10000mAh Externe Handyakkus"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T14:22:00+01:00",
+      "checked": "2026-12-16T14:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
       "id": "2026-kopfhoerer-kabellos-bluetooth-5-4-bluetooth-kopfhoerer-thcf",
       "asin": "B0HV48THCF",
       "brand": "Nerunsa",
