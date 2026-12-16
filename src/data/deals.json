@@ -3,6 +3,82 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "2-stueck-8-0ah-gba-kompatibel-fuer-bosch-ksvj",
+      "asin": "B0GZ3MKSVJ",
+      "brand": "TOPBATT",
+      "cat": "tools",
+      "now": 39.99,
+      "was": 79.99,
+      "title": {
+        "de": "2 Stück 8.0Ah GBA kompatibel für Bosch Akku Professional 18V System Akku",
+        "en": "2 Stück 8.0Ah GBA kompatibel für Bosch Akku Professional 18V System Akku"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch TOPBATT-DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = was-price per Amazon. Sold by TOPBATT-DE (marketplace)."
+      },
+      "added": "2026-12-16T17:22:00+01:00",
+      "checked": "2026-12-16T17:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "gustovac-premium-vakuumbeutel-100-stk-16x25cm-profi-folienbeutel-o175",
+      "asin": "B01N5KO175",
+      "brand": "GustoVac",
+      "cat": "kitchen",
+      "now": 13.68,
+      "was": 19.99,
+      "title": {
+        "de": "GustoVac Premium Vakuumbeutel, 100 Stk. 16x25cm Profi- Folienbeutel, Vakuumierbeutel für Vakuumierer, Kochfest & Sous Vide Gefrierbeutel, …",
+        "en": "GustoVac Premium Vakuumbeutel, 100 Stk. 16x25cm Profi- Folienbeutel, Vakuumierbeutel für Vakuumierer, Kochfest & Sous Vide Gefrierbeutel, …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch DS e-Sales GmbH (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by DS e-Sales GmbH (marketplace)."
+      },
+      "added": "2026-12-16T17:22:00+01:00",
+      "checked": "2026-12-16T17:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "arethone-9-stueck-wasserfilter-fuer-brita-maxtra-pro-r2dp",
+      "asin": "B0GH16R2DP",
+      "brand": "ARETHONE",
+      "cat": "kitchen",
+      "now": 19.89,
+      "was": 28.99,
+      "title": {
+        "de": "ARETHONE 9 Stück Wasserfilter für Brita Maxtra Pro Filter & Brita Kanne",
+        "en": "ARETHONE 9 Stück Wasserfilter für Brita Maxtra Pro Filter & Brita Kanne"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch ARETHONE (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by ARETHONE (marketplace)."
+      },
+      "added": "2026-12-16T17:22:00+01:00",
+      "checked": "2026-12-16T17:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "bedsure-bettwaesche-135x200-baumwolle-4tlg-grauolivgruen-set-80x80-jkng",
+      "asin": "B0DLKFJKNG",
+      "brand": "BEDSURE",
+      "cat": "home",
+      "now": 39.69,
+      "was": 54.99,
+      "title": {
+        "de": "BEDSURE Bettwäsche 135x200 Baumwolle 4tlg. - Grauolivgrün Set 80x80 Kissen",
+        "en": "BEDSURE Bettwäsche 135x200 Baumwolle 4tlg. - Grauolivgrün Set 80x80 Kissen"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Bedsure EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Bedsure EU (marketplace)."
+      },
+      "added": "2026-12-16T17:22:00+01:00",
+      "checked": "2026-12-16T17:22:00+01:00",
+      "validUntil": "2026-12-19"
+    },
+    {
       "id": "foreo-issa-4-4-in-1-schallzahnbuerste-fuer-kznt",
       "asin": "B0FCFYKZNT",
       "brand": "FOREO",
