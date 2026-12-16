@@ -3,6 +3,63 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "amazon-echo-spot-neueste-generation-smarter-wecker-mit-fmjc",
+      "asin": "B0H33PFMJC",
+      "brand": "Amazon",
+      "cat": "smarthome",
+      "now": 79.98,
+      "was": 239.98,
+      "title": {
+        "de": "Amazon Echo Spot (neueste generation), smarter Wecker mit sattem Klang, Schwarz, mit Alexa+ Early Access (Packung mit 2)",
+        "en": "Amazon Echo Spot (neueste generation), smarter Wecker mit sattem Klang, Schwarz, mit Alexa+ Early Access (Packung mit 2)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T15:22:00+01:00",
+      "checked": "2026-12-16T15:22:00+01:00",
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "turtle-beach-recon-70-multiplattform-gaming-headset-mit-wv23",
+      "asin": "B0CWS6WV23",
+      "brand": "Turtle Beach",
+      "cat": "computer",
+      "now": 21.59,
+      "was": 34.99,
+      "title": {
+        "de": "Turtle Beach Recon 70 Multiplattform-Gaming-Headset mit Kabel, PS5/PC/XBOX",
+        "en": "Turtle Beach Recon 70 Multiplattform-Gaming-Headset mit Kabel, PS5/PC/XBOX"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T15:22:00+01:00",
+      "checked": "2026-12-16T15:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "ariel-pulverwaschmittel-color-72-waeschen-waschmittel-pulver-jqb4",
+      "asin": "B0GKVHJQB4",
+      "brand": "Ariel",
+      "cat": "home",
+      "now": 15.03,
+      "was": 22.99,
+      "title": {
+        "de": "Ariel Pulverwaschmittel Color+, 72 Wäschen, Waschmittel Pulver",
+        "en": "Ariel Pulverwaschmittel Color+, 72 Wäschen, Waschmittel Pulver"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T15:22:00+01:00",
+      "checked": "2026-12-16T15:22:00+01:00",
+      "validUntil": "2026-12-22"
+    },
+    {
       "id": "energizer-ultimate-fr6-mignon-aa-batterie-lithium-3000-lrnc",
       "asin": "B0DWXZLRNC",
       "brand": "Energizer",
