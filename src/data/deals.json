@@ -3,6 +3,42 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "hochgeschwindigkeits-foehn-160-000-u-min-ionen-haartrockner-h676",
+      "asin": "B0GTTLH676",
+      "brand": "FAMOO",
+      "cat": "beauty",
+      "now": 59.99,
+      "was": 159.99,
+      "title": {
+        "de": "Hochgeschwindigkeits Föhn, 160.000 U/min Ionen Haartrockner, LED Display, 500 Million Negativ Ionen Fön, 56dB Geräuscharme NTC …",
+        "en": "Hochgeschwindigkeits Föhn, 160.000 U/min Ionen Haartrockner, LED Display, 500 Million Negativ Ionen Fön, 56dB Geräuscharme NTC …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch shen zhen shi bei shu ke ji you xian gong si (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = was-price per Amazon. Sold by shen zhen shi bei shu ke ji you xian gong si (marketplace)."
+      },
+      "added": "2026-12-16T09:25:00+01:00",
+      "checked": "2026-12-16T09:25:00+01:00"
+    },
+    {
+      "id": "krups-km3210-pro-aroma-plus-filterkaffeemaschine-10-tassen-cd1q",
+      "asin": "B01CSMCD1Q",
+      "brand": "KRUPS",
+      "cat": "kitchen",
+      "now": 44.9,
+      "was": 57.99,
+      "title": {
+        "de": "Krups KM3210 Pro Aroma Plus Filterkaffeemaschine, 10 Tassen, 1,25 L, 30-Minuten-Warmhaltefunktion, sichtbares Wasserstands Fenster, …",
+        "en": "Krups KM3210 Pro Aroma Plus Filterkaffeemaschine, 10 Tassen, 1,25 L, 30-Minuten-Warmhaltefunktion, sichtbares Wasserstands Fenster, …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T09:25:00+01:00",
+      "checked": "2026-12-16T09:25:00+01:00"
+    },
+    {
       "id": "owmsic-smartwatch-herren-damen-1-39-hd-fitnessuhr-xym2",
       "asin": "B0HTB3XYM2",
       "brand": "OWMSIC",
