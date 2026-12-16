@@ -3,6 +3,173 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "foreo-issa-4-4-in-1-schallzahnbuerste-fuer-kznt",
+      "asin": "B0FCFYKZNT",
+      "brand": "FOREO",
+      "cat": "beauty",
+      "now": 49.9,
+      "was": 99,
+      "title": {
+        "de": "FOREO ISSA 4 – 4-in-1-Schallzahnbürste für umfassende Mundpflege, Blue",
+        "en": "FOREO ISSA 4 – 4-in-1-Schallzahnbürste für umfassende Mundpflege, Blue"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Foreo (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Foreo (marketplace)."
+      },
+      "added": "2026-12-16T16:22:00+01:00",
+      "checked": "2026-12-16T16:22:00+01:00"
+    },
+    {
+      "id": "klarstein-espresso-siebtraegermaschine-mit-milchaufschaeumer-1-8l-mini-vpdz",
+      "asin": "B09H2XVPDZ",
+      "brand": "Klarstein",
+      "cat": "kitchen",
+      "now": 89.99,
+      "was": 159.99,
+      "title": {
+        "de": "Klarstein Espresso Siebträgermaschine mit Milchaufschäumer, 1,8L Mini-Espressomaschine mit Siebträger, 20 Bar Edelstahl-Kaffeemaschine …",
+        "en": "Klarstein Espresso Siebträgermaschine mit Milchaufschäumer, 1,8L Mini-Espressomaschine mit Siebträger, 20 Bar Edelstahl-Kaffeemaschine …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Klarstein Deutschland (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = was-price per Amazon. Sold by Klarstein Deutschland (marketplace)."
+      },
+      "added": "2026-12-16T16:22:00+01:00",
+      "checked": "2026-12-16T16:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "drsaec-bluetooth-kopfhoerer-in-ear-kopfhoerer-kabellos-bluetooth-c2b5",
+      "asin": "B0C68QC2B5",
+      "brand": "Drsaec",
+      "cat": "headphones",
+      "now": 22.79,
+      "was": 32.99,
+      "title": {
+        "de": "Drsaec Bluetooth Kopfhörer In Ear Kopfhörer Kabellos Bluetooth 5.4 Roségold",
+        "en": "Drsaec Bluetooth Kopfhörer In Ear Kopfhörer Kabellos Bluetooth 5.4 Roségold"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Drsaec (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Drsaec (marketplace)."
+      },
+      "added": "2026-12-16T16:22:00+01:00",
+      "checked": "2026-12-16T16:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "utrai-8000a-starthilfe-powerbank-fuer-pkw-mit-kompressor-f8b6",
+      "asin": "B0GTPPF8B6",
+      "brand": "UTRAI",
+      "cat": "tools",
+      "now": 85.99,
+      "was": 116.99,
+      "title": {
+        "de": "UTRAI 8000A Starthilfe Powerbank für Pkw mit Kompressor und Magnetlampe",
+        "en": "UTRAI 8000A Starthilfe Powerbank für Pkw mit Kompressor und Magnetlampe"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch alinstore (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by alinstore (marketplace)."
+      },
+      "added": "2026-12-16T16:22:00+01:00",
+      "checked": "2026-12-16T16:22:00+01:00"
+    },
+    {
+      "id": "302xl-302-xl-kompatibel-fuer-hp-302-druckerpatronen-h5bd",
+      "asin": "B07X22H5BD",
+      "brand": "LxTek",
+      "cat": "computer",
+      "now": 27.98,
+      "was": 37.99,
+      "title": {
+        "de": "302XL 302 XL Kompatibel für HP 302 Druckerpatronen Kompatibel für HP 302 XL",
+        "en": "302XL 302 XL Kompatibel für HP 302 Druckerpatronen Kompatibel für HP 302 XL"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch leilei combine shop (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by leilei combine shop (marketplace)."
+      },
+      "added": "2026-12-16T16:22:00+01:00",
+      "checked": "2026-12-16T16:22:00+01:00",
+      "validUntil": "2026-12-23"
+    },
+    {
+      "id": "playmobil-70067-kpgn",
+      "asin": "B07JLFKPGN",
+      "brand": "PLAYMOBIL",
+      "cat": "toys",
+      "now": 46.8,
+      "was": 59.99,
+      "title": {
+        "de": "PLAYMOBIL – 70067",
+        "en": "PLAYMOBIL – 70067"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T16:22:00+01:00",
+      "checked": "2026-12-16T16:22:00+01:00"
+    },
+    {
+      "id": "8-stueck-kinder-aufsteckbuersten-kompatibel-mit-oral-b-h61t",
+      "asin": "B0B79LH61T",
+      "brand": "serinina",
+      "cat": "beauty",
+      "now": 5.99,
+      "was": 7.7,
+      "title": {
+        "de": "8 Stück Kinder Aufsteckbürsten Kompatibel mit Oral B Elektrische Zahnbürste Kinder, Weiche Aufsteckbürste für Oral-B Pro Kids Vitality …",
+        "en": "8 Stück Kinder Aufsteckbürsten Kompatibel mit Oral B Elektrische Zahnbürste Kinder, Weiche Aufsteckbürste für Oral-B Pro Kids Vitality …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch SERININA (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = was-price per Amazon. Sold by SERININA (marketplace)."
+      },
+      "added": "2026-12-16T16:22:00+01:00",
+      "checked": "2026-12-16T16:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "ukexe-5000-a-starthilfe-mit-160-psi-luftkompressor-yvtf",
+      "asin": "B0H8D5YVTF",
+      "brand": "UKEXE",
+      "cat": "tools",
+      "now": 39.99,
+      "was": 49.99,
+      "title": {
+        "de": "UKEXE 5000 A Starthilfe mit 160 PSI Luftkompressor, 88,8 Wh tragbarer Reifenfüller, LED-Anzeige für 10,0 l Gas und 9,0 l Diesel, 12 V …",
+        "en": "UKEXE 5000 A Starthilfe mit 160 PSI Luftkompressor, 88,8 Wh tragbarer Reifenfüller, LED-Anzeige für 10,0 l Gas und 9,0 l Diesel, 12 V …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch LuChiOu (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = was-price per Amazon. Sold by LuChiOu (marketplace)."
+      },
+      "added": "2026-12-16T16:22:00+01:00",
+      "checked": "2026-12-16T16:22:00+01:00",
+      "validUntil": "2026-12-16"
+    },
+    {
+      "id": "pidan-tofu-bentonit-katzenstreu-mit-aktivkohle-11-6-ghnt",
+      "asin": "B0GZS9GHNT",
+      "brand": "pidan",
+      "cat": "pets",
+      "now": 41.59,
+      "was": 51.99,
+      "title": {
+        "de": "pidan Tofu- & Bentonit-Katzenstreu mit Aktivkohle 11,6 kg",
+        "en": "pidan Tofu- & Bentonit-Katzenstreu mit Aktivkohle 11,6 kg"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch pidan Store (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = was-price per Amazon. Sold by pidan Store (marketplace)."
+      },
+      "added": "2026-12-16T16:22:00+01:00",
+      "checked": "2026-12-16T16:22:00+01:00"
+    },
+    {
       "id": "amazon-echo-spot-neueste-generation-smarter-wecker-mit-fmjc",
       "asin": "B0H33PFMJC",
       "brand": "Amazon",
