@@ -4795,6 +4795,96 @@
      "https://www.monsterdealz.de/magazin/amazon-rueckgabefrist"
     ]
    ]
+  },
+  {
+   "slug": "powerstation-vergleich-jackery-anker-solix-allpowers",
+   "title": "Powerstation-Vergleich: Jackery, Anker SOLIX oder ALLPOWERS? (ADAC-Test 2025)",
+   "desc": "Jackery Explorer 1000 v2, Anker SOLIX C800 Plus und ALLPOWERS R1500 im Vergleich – mit den Ergebnissen des ADAC-Tests 2025: gemessene Kapazität, Gewicht, Stärken und Schwächen.",
+   "lead": "Kurze Antwort: Im ADAC-Test von Juni 2025 schnitt die ALLPOWERS R1500 mit Note 2,5 („gut“) am besten von den drei Marken ab und hatte die meiste nutzbare Energie (gemessen rund 1.000 Wh), ist mit 16,7 kg aber schwer. Die Anker SOLIX C800 Plus bekam ebenfalls 2,5, ist kleiner (768 Wh angegeben, 630 Wh AC gemessen) und bringt Kfz- und Solar-Ladekabel mit. Die Jackery Explorer 1000 v2 wurde mit 5,0 („mangelhaft“) abgewertet, weil ihre DC-Ladeeingänge nicht voneinander entkoppelt sind. Testsieger insgesamt war die Bluetti AC180P (2,0).",
+   "sections": [
+    [
+     "Die drei Modelle im Überblick (ADAC-Messwerte)",
+     [
+      "ALLPOWERS R1500: 1.152 Wh angegeben, gemessen 1.000 Wh (AC) bzw. 1.004 Wh (DC); 1.800 W Nennleistung; 16,7 kg; LFP-Akku; UVP laut ADAC 1.000 €; ADAC-Note 2,5.",
+      "Anker SOLIX C800 Plus: 768 Wh angegeben, gemessen 630 Wh (AC) bzw. 663 Wh (DC); 1.200 W Nennleistung; 10,9 kg; LFP-Akku; UVP laut ADAC 699 €; ADAC-Note 2,5.",
+      "Jackery Explorer 1000 v2: 1.070 Wh angegeben, gemessen 943 Wh (AC) bzw. 930 Wh (DC); 1.500 W Nennleistung; 10,8 kg; LFP-Akku; UVP laut ADAC 999 €; ADAC-Note 5,0 wegen nicht entkoppelter DC-Eingänge."
+     ]
+    ],
+    [
+     "Stärken und Schwächen laut ADAC",
+     [
+      "ALLPOWERS R1500 – Plus: hohe Ausgangsleistung, hohe Solar-Ladeleistung (650 W), vier 230-V-Steckdosen, zwei induktive Ladepads, App, erweiterbar mit Zusatzakku. Minus: groß und schwer, schlechteste Handhabung im Test, lauter Lüfter, Kfz- und Solarkabel nicht dabei, keine Lichtfunktion.",
+      "Anker SOLIX C800 Plus – Plus: große Griffe, drei 230-V-Anschlüsse, gute App, Kfz- und Solarkabel sowie Leuchte und zwei tragbare Lampen dabei. Minus: nutzbare AC-Energie nur ausreichend, kleines Display, Solar-Ladeleistung ausbaufähig, keine Akku-Erweiterung, lauter Lüfter unter Volllast.",
+      "Jackery Explorer 1000 v2 – Plus: zuverlässige Funktion, gute Handhabung, sehr gute App, einstellbare Ladeleistung, integrierte Leuchte. Minus: DC-Ladeeingänge nicht entkoppelt (Grund für „mangelhaft“), Kfz- und Solarkabel nicht dabei, nur ein USB-A-Anschluss, keine Akku-Erweiterung."
+     ]
+    ],
+    [
+     "Welche passt zu wem?",
+     [
+      "Viel Energie für Camping oder Stromausfall und das Gewicht ist egal: ALLPOWERS R1500.",
+      "Leichter und komplett ausgestattet für Wochenend-Trips: Anker SOLIX C800 Plus – aber mit deutlich weniger nutzbarer Energie.",
+      "Jackery Explorer 1000 v2: handlich und mit guter App, aber im ADAC-Test wegen eines Sicherheitsthemas beim Laden abgewertet. Wer sie nutzt, sollte nicht gleichzeitig über Kfz- und Solar-Eingang laden.",
+      "ADAC-Tipp: Erst Bedarf rechnen. Eine 1.000-Wh-Station betreibt eine 50-W-Kühlbox rund 20 Stunden. Wechselrichter ausschalten, wenn keine 230-V-Steckdose gebraucht wird – er kann schon allein rund 30 W verbrauchen."
+     ]
+    ],
+    [
+     "Aktuelle Aktionen der Hersteller",
+     [
+      "Alle drei Marken sind unsere Partner. Gültige Gutscheine und Aktionen stehen tagesaktuell auf den Gutschein-Seiten (Links unten). Preise ändern sich oft – die UVP aus dem ADAC-Test ist nur ein Anhaltspunkt."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Welche Powerstation ist laut ADAC die beste?",
+     "Testsieger im ADAC-Test 2025 war die Bluetti AC180P mit Note 2,0. Von Jackery, Anker SOLIX und ALLPOWERS schnitten ALLPOWERS R1500 und Anker SOLIX C800 Plus mit je 2,5 („gut“) am besten ab."
+    ],
+    [
+     "Warum ist die Jackery Explorer 1000 v2 beim ADAC mangelhaft?",
+     "Der ADAC hat sie auf 5,0 abgewertet, weil die DC-Ladeeingänge (Kfz und Solar) nicht voneinander entkoppelt sind. Sonst lobt der ADAC Funktion, Handhabung und App."
+    ],
+    [
+     "Wie viel Kapazität ist wirklich nutzbar?",
+     "Weniger als angegeben: Der ADAC maß z. B. bei der ALLPOWERS R1500 rund 1.000 von 1.152 Wh, bei der Jackery 943 von 1.070 Wh und bei der Anker SOLIX C800 Plus 630 von 768 Wh (AC)."
+    ],
+    [
+     "Wie lange läuft eine Kühlbox an einer Powerstation?",
+     "Laut ADAC-Rechnung etwa 20 Stunden bei einer 50-W-Kühlbox und 1.000 Wh Kapazität – real etwas weniger, weil nicht die volle Kapazität nutzbar ist."
+    ]
+   ],
+   "links": [
+    [
+     "/gutscheine/allpowers/",
+     "ALLPOWERS Gutschein & Aktionen"
+    ],
+    [
+     "/gutscheine/ankersolix/",
+     "Anker SOLIX Gutschein & Aktionen"
+    ],
+    [
+     "/gutscheine/jackery/",
+     "Jackery Gutschein & Aktionen"
+    ]
+   ],
+   "sources": [
+    [
+     "ADAC: Mobile Powerstations im Test (11.06.2025)",
+     "https://www.adac.de/rund-ums-haus/energie/versorgung/mobile-powerstations-test/"
+    ],
+    [
+     "ADAC: Allpowers R1500",
+     "https://www.adac.de/rund-ums-haus/energie/versorgung/mobile-powerstations-test/allpowers-r1500-id-5028/"
+    ],
+    [
+     "ADAC: Anker Solix C800 Plus",
+     "https://www.adac.de/rund-ums-haus/energie/versorgung/mobile-powerstations-test/anker-solix-c800-plus-id-5029/"
+    ],
+    [
+     "ADAC: Jackery Explorer 1000 v2",
+     "https://www.adac.de/rund-ums-haus/energie/versorgung/mobile-powerstations-test/jackery-explorer-1000-v2-id-5032/"
+    ]
+   ],
+   "updated": "2026-12-16"
   }
  ]
 }

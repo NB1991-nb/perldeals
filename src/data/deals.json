@@ -3,6 +3,80 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "dotn-bluetooth-lautsprecher-musikbox-bluetooth-5-4-mit-5cjc",
+      "asin": "B0HR9R5CJC",
+      "brand": "dotn",
+      "cat": "speaker",
+      "now": 25.99,
+      "was": 99.99,
+      "title": {
+        "de": "dotn Bluetooth Lautsprecher, Musikbox Bluetooth 5.4 mit RGB Licht, Tragbare Bluetooth Box, Freisprechfunktion, IPX7 Wasserdicht, …",
+        "en": "dotn Bluetooth Lautsprecher, Musikbox Bluetooth 5.4 mit RGB Licht, Tragbare Bluetooth Box, Freisprechfunktion, IPX7 Wasserdicht, …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch aoansm (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = was-price per Amazon. Sold by aoansm (marketplace)."
+      },
+      "added": "2026-12-16T10:22:00+01:00",
+      "checked": "2026-12-16T10:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "jumper-2026-15-6-laptop-12gb-ram-256gb-w46f",
+      "asin": "B0HMW6W46F",
+      "brand": "jumper",
+      "cat": "computer",
+      "now": 319.99,
+      "was": 649.99,
+      "title": {
+        "de": "jumper 2026 15,6'' Laptop 12GB RAM 256GB ROM für Unternehmen und Studenten",
+        "en": "jumper 2026 15,6'' Laptop 12GB RAM 256GB ROM für Unternehmen und Studenten"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Chaijun  Limited (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = was-price per Amazon. Sold by Chaijun  Limited (marketplace)."
+      },
+      "added": "2026-12-16T10:22:00+01:00",
+      "checked": "2026-12-16T10:22:00+01:00"
+    },
+    {
+      "id": "lexar-sl500-portable-ssd-bis-zu-2000-mb-ktn6",
+      "asin": "B0GXYKKTN6",
+      "brand": "Lexar",
+      "cat": "computer",
+      "now": 151.86,
+      "was": 219.99,
+      "title": {
+        "de": "Lexar SL500 Portable SSD, bis zu 2000 MB/s AFA Edition, 1TB",
+        "en": "Lexar SL500 Portable SSD, bis zu 2000 MB/s AFA Edition, 1TB"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch YISAVE TECHNOLOGY (HK) (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = was-price per Amazon. Sold by YISAVE TECHNOLOGY (HK) (marketplace)."
+      },
+      "added": "2026-12-16T10:22:00+01:00",
+      "checked": "2026-12-16T10:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "russell-hobbs-wasserkocher-retro-schwarz-1-7l-polierter-jh7y",
+      "asin": "B01J1RJH7Y",
+      "brand": "Russell Hobbs",
+      "cat": "kitchen",
+      "now": 55.72,
+      "was": 69.99,
+      "title": {
+        "de": "Russell Hobbs Wasserkocher Retro Schwarz, 1,7l,Polierter Edelstahl 21671-70",
+        "en": "Russell Hobbs Wasserkocher Retro Schwarz, 1,7l,Polierter Edelstahl 21671-70"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Kluwe Commerce (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Kluwe Commerce (marketplace)."
+      },
+      "added": "2026-12-16T10:22:00+01:00",
+      "checked": "2026-12-16T10:22:00+01:00"
+    },
+    {
       "id": "hochgeschwindigkeits-foehn-160-000-u-min-ionen-haartrockner-h676",
       "asin": "B0GTTLH676",
       "brand": "FAMOO",
