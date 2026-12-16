@@ -55,6 +55,12 @@ jobs:
         env:
           AWIN_API_TOKEN: ${{ secrets.AWIN_API_TOKEN }}
         run: node scripts/awin-api.mjs
+      - name: financeAds-API (Vergleichsrechner Geld & Versicherung)
+        continue-on-error: true
+        timeout-minutes: 4
+        env:
+          FINANCEADS_API_KEY: ${{ secrets.FINANCEADS_API_KEY }}
+        run: node scripts/financeads.mjs
       - name: Preisverlauf vom Live-Server laden
         run: curl -fsS --max-time 20 https://perldeals.com/data/price-history.json -o src/data/price-history.json || echo '{}' > src/data/price-history.json
       - name: Archiv der Auto-Deals vom Live-Server laden (abgelaufene Auto-Deals bleiben als Seite online)

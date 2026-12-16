@@ -1468,6 +1468,74 @@ function buildCoupon(lang, k, name){
   layout({lang, pathFor:l=>R.coupon[l](k), title:`${h1} · perldeals`, description: de ? `${name} Gutschein ${month}: ${codes.length + aw.length} geprüfte Codes und Aktionen${deals.length?`, ${deals.length} Angebote mit bis zu ${best} % Rabatt`:""}. Mit Bedingungen und Prüfdatum.` : `${name} voucher ${month}: ${codes.length} checked codes and offers${deals.length?`, ${deals.length} deals with up to ${best}% off`:""}. With conditions and check date.`, body, ld});
 }
 
+/* Geld & Versicherung (Nico 16.12.): Vergleiche aus der financeAds-Produktdaten-API (scripts/financeads.mjs).
+   Seiten entstehen nur, wenn die API echte Produkte liefert (mind. 3). Nichts erfinden. */
+const FA = fs.existsSync(`${SRC}/data/financeads.json`) ? JSON.parse(fs.readFileSync(`${SRC}/data/financeads.json`, "utf8")) : {cats:{}};
+const GELD = {
+  currentaccounts: ["girokonto-vergleich", "Girokonto-Vergleich", "kostenloses Girokonto", "Welches Girokonto ist kostenlos und lohnt sich?"],
+  savingsaccounts: ["tagesgeld-vergleich", "Tagesgeld-Vergleich", "Tagesgeld", "Wo gibt es die besten Tagesgeldzinsen?"],
+  fixedsavingsaccounts: ["festgeld-vergleich", "Festgeld-Vergleich", "Festgeld", "Wo gibt es die besten Festgeldzinsen?"],
+  creditcards: ["kreditkarten-vergleich", "Kreditkarten-Vergleich", "Kreditkarte", "Welche Kreditkarte ist kostenlos und gut?"],
+  brokerageaccounts: ["depot-vergleich", "Depot-Vergleich", "Depot / Broker", "Welcher Broker ist günstig für ETFs und Aktien?"],
+  businessaccounts: ["geschaeftskonto-vergleich", "Geschäftskonto-Vergleich", "Geschäftskonto", "Welches Geschäftskonto passt für Selbstständige?"],
+  loans: ["kredit-vergleich", "Kredit-Vergleich", "Ratenkredit", "Wo bekomme ich einen günstigen Kredit?"],
+  mortgages: ["baufinanzierung-vergleich", "Baufinanzierung-Vergleich", "Baufinanzierung", "Wo finde ich eine günstige Baufinanzierung?"],
+  liabilityinsurances: ["haftpflichtversicherung-vergleich", "Haftpflichtversicherung-Vergleich", "Privathaftpflicht", "Welche Privathaftpflicht ist gut und günstig?"],
+  homeinsurances: ["hausratversicherung-vergleich", "Hausratversicherung-Vergleich", "Hausratversicherung", "Welche Hausratversicherung lohnt sich?"],
+  legalprotectioninsurances: ["rechtsschutzversicherung-vergleich", "Rechtsschutzversicherung-Vergleich", "Rechtsschutz", "Welche Rechtsschutzversicherung ist sinnvoll?"],
+  supplementarydentalinsurances: ["zahnzusatzversicherung-vergleich", "Zahnzusatzversicherung-Vergleich", "Zahnzusatzversicherung", "Welche Zahnzusatzversicherung ist gut?"],
+  travelhealthinsurances: ["auslandskrankenversicherung-vergleich", "Auslandskrankenversicherung-Vergleich", "Auslandskrankenversicherung", "Welche Auslandskrankenversicherung brauche ich?"],
+  pethealthinsurances: ["tierkrankenversicherung-vergleich", "Tierkrankenversicherung-Vergleich", "Tierkrankenversicherung", "Lohnt sich eine Tierkrankenversicherung?"],
+  dogliabilityinsurances: ["hundehaftpflicht-vergleich", "Hundehaftpflicht-Vergleich", "Hundehaftpflicht", "Welche Hundehaftpflicht ist günstig?"],
+  petliabilityinsurances: ["tierhalterhaftpflicht-vergleich", "Tierhalterhaftpflicht-Vergleich", "Tierhalterhaftpflicht", "Welche Tierhalterhaftpflicht passt?"],
+  horseliabilityinsurances: ["pferdehaftpflicht-vergleich", "Pferdehaftpflicht-Vergleich", "Pferdehaftpflicht", "Welche Pferdehaftpflicht ist gut?"],
+  termlifeinsurances: ["risikolebensversicherung-vergleich", "Risikolebensversicherung-Vergleich", "Risikolebensversicherung", "Welche Risikolebensversicherung ist günstig?"],
+  funeralexpenseinsurances: ["sterbegeldversicherung-vergleich", "Sterbegeldversicherung-Vergleich", "Sterbegeldversicherung", "Lohnt sich eine Sterbegeldversicherung?"],
+  deviceinsurances: ["handyversicherung-vergleich", "Handy- und Geräteversicherung im Vergleich", "Geräteversicherung", "Lohnt sich eine Handyversicherung?"],
+  rentaldepositinsurances: ["mietkaution-vergleich", "Mietkautionsversicherung-Vergleich", "Mietkautionsversicherung", "Was ist eine Mietkautionsbürgschaft?"],
+  buildingsavings: ["bausparen-vergleich", "Bausparvertrag-Vergleich", "Bausparen", "Lohnt sich ein Bausparvertrag?"],
+  crowdinvesting: ["crowdinvesting-vergleich", "Crowdinvesting-Plattformen im Vergleich", "Crowdinvesting", "Welche Crowdinvesting-Plattform gibt es?"],
+  cryptos: ["krypto-boersen-vergleich", "Krypto-Börsen im Vergleich", "Krypto-Börse", "Wo kann man Bitcoin & Co. kaufen?"],
+  roboadvisor: ["robo-advisor-vergleich", "Robo-Advisor-Vergleich", "Robo-Advisor", "Welcher Robo-Advisor ist gut?"],
+  retirementbrokerageaccounts: ["altersvorsorgedepot-vergleich", "Altersvorsorgedepot-Vergleich", "Altersvorsorgedepot", "Wo eröffne ich ein Altersvorsorgedepot?"],
+  taxsoftware: ["steuersoftware-vergleich", "Steuersoftware-Vergleich", "Steuersoftware", "Welche Steuersoftware ist gut und günstig?"]
+};
+const geldCats = () => Object.keys(GELD).filter(c => FA.cats[c] && (FA.cats[c].products || []).length >= 3);
+const geldPath = c => `/geld/${GELD[c][0]}/`;
+function buildGeldPage(c){
+  const [slug, h, short, q] = GELD[c], P = FA.cats[c].products.slice(0, 20), month = new Date(DATA.updated).toLocaleDateString("de-DE", {month:"long", year:"numeric"});
+  const h1 = `${h} ${month}`, top = P.slice(0, 3).map(p => p.name).join(", ");
+  const withBonus = P.filter(p => p.incentive && p.incentive.value);
+  const cr = crumbs("de", [["Start", "/"], ["Geld & Versicherung", "/geld/"], [h]]);
+  const faq = [
+    [q, `Laut dem financeAds-Vergleichsrechner (Stand ${fmtDay(FA.at || DATA.updated, "de")}) stehen gerade ${top} vorn. Welches Angebot passt, hängt von deiner Situation ab: Vergleiche Kosten, Bedingungen und Bewertungen in der Tabelle und lies die Details beim Anbieter.`],
+    [`Woher kommen die Daten?`, `Die Tarife und Konditionen stammen aus der Produktdatenbank unseres Partners financeAds und werden bei jedem Seiten-Update neu geladen. Wir verändern sie nicht. Verbindlich sind immer die Angaben beim Anbieter.`],
+    [`Verdient perldeals an den Links?`, `Ja. Die Links sind Werbelinks (Anzeige). Schließt du über einen Link ab, erhalten wir eine Provision vom Anbieter. Für dich ändert sich am Preis nichts. Die Reihenfolge kommt aus dem Vergleichsrechner, nicht aus der Provision.`]
+  ];
+  const row = (p, i) => `<li class="geld-row"><span class="geld-rank">${i + 1}</span>${p.logo ? `<img src="${esc(p.logo)}" alt="${esc(p.provider || p.name)}" width="120" height="30" loading="lazy">` : ""}<div><strong>${esc(p.name)}</strong>${p.provider && p.provider !== p.name ? ` <small class="muted">${esc(p.provider)}</small>` : ""}
+    ${p.rating && p.rating.score ? `<div class="muted">★ ${String(p.rating.score).replace(".", ",")}${p.rating.count ? ` (${p.rating.count} Bewertungen${p.rating.source ? `, ${esc(p.rating.source)}` : ""})` : ""}</div>` : ""}
+    ${p.incentive && p.incentive.value ? `<div><b>Bonus: ${esc(p.incentive.prefix)} ${p.incentive.value} ${p.incentive.currency === "EUR" ? "€" : esc(p.incentive.currency)}</b>${p.incentive.text ? ` – ${esc(p.incentive.text)}` : ""}</div>` : ""}
+    ${p.benefits.length ? `<ul class="geld-ben">${p.benefits.map(b => `<li class="${b.type === "negative" ? "neg" : "pos"}">${esc(b.text)}</li>`).join("")}</ul>` : ""}
+    ${p.notice ? `<p class="muted"><small>${esc(p.notice)}</small></p>` : ""}
+    <a class="btn btn-primary" href="${esc(p.link)}" ${AFF}>Zum Angebot <span class="ad-tag">Anzeige</span></a></div>${p.view ? `<img src="${esc(p.view)}" width="1" height="1" alt="" loading="lazy" style="position:absolute;opacity:0">` : ""}</li>`;
+  const others = geldCats().filter(x => x !== c).map(x => `<a class="chip" href="${geldPath(x)}">${esc(GELD[x][1])}</a>`).join("");
+  const body = `<div class="wrap">${cr.html}<div class="article-head"><div class="eyebrow">Geld &amp; Versicherung · Vergleich</div><h1>${esc(h1)}</h1>
+    <div class="updated"><span>${P.length} Angebote</span><span>Stand ${fmtDay(FA.at || DATA.updated, "de")}</span><span>Daten: financeAds</span></div>
+    <div class="answer"><h2>Kurze Antwort</h2><p>${esc(`${q} Im aktuellen Vergleich (${P.length} Angebote) liegen ${top} vorn.${withBonus.length ? ` ${withBonus.length} ${withBonus.length===1?"Anbieter zahlt":"Anbieter zahlen"} gerade einen Bonus.` : ""} Unten siehst du alle Angebote mit Bewertung, Vor- und Nachteilen.`)}</p></div></div>
+    <ol class="geld-list">${P.map(row).join("")}</ol>
+    ${FA.cats[c].footer ? `<p class="muted"><small>${esc(FA.cats[c].footer)}</small></p>` : ""}
+    ${faqBlock("de", faq)}
+    ${others ? `<section class="section"><h2>Weitere Vergleiche</h2><div class="chips">${others}</div></section>` : ""}</div>`;
+  layout({lang:"de", single:true, pathFor:l=>geldPath(c), title:`${h1}: ${P.length} Angebote · perldeals`, description:`${h} ${month}: ${P.length} ${short}-Angebote mit Bewertungen und Bonus im Überblick, täglich aktualisiert. Vorn: ${top}.`.slice(0, 300), body, ld:[faqLd(faq), {"@context":"https://schema.org", ...cr.ld}, {"@context":"https://schema.org","@type":"ItemList","name":h1,"itemListElement":P.map((p,i)=>({"@type":"ListItem","position":i+1,"name":p.name}))}]});
+}
+function buildGeldHub(){
+  const cs = geldCats(); if (!cs.length) return;
+  const cr = crumbs("de", [["Start", "/"], ["Geld & Versicherung"]]);
+  const body = `<div class="wrap">${cr.html}<div class="article-head"><div class="eyebrow">Geld &amp; Versicherung</div><h1>Geld &amp; Versicherung: Vergleiche</h1><p class="lead">Konten, Kredite, Geldanlage und Versicherungen im Vergleich – mit Daten aus dem financeAds-Vergleichsrechner, täglich aktualisiert. Stand ${fmtDay(FA.at || DATA.updated, "de")}.</p></div>
+    <ul class="link-list">${cs.map(c => `<li><a href="${geldPath(c)}">${esc(GELD[c][1])}</a> <span class="muted">(${FA.cats[c].products.length} Angebote)</span></li>`).join("")}</ul></div>`;
+  layout({lang:"de", single:true, pathFor:l=>"/geld/", title:"Geld & Versicherung im Vergleich · perldeals", description:`${cs.length} Vergleiche: Girokonto, Tagesgeld, Kreditkarte, Depot, Kredit und Versicherungen – mit aktuellen Konditionen und Bonus-Aktionen.`, body});
+}
+
 /* Gutschein-Alarm (Nico 05.11.): neue Codes je Shop per Mail (kind "codes" in /api/subscribe.php, Versand in cron.php aus /data/codes-live.json) */
 const codeId = c => `${c.shop}:${(c.code || "").toLowerCase()}:${String(c.title.de || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").slice(0, 40)}`;
 const codeAlarmBox = (lang, pre = [], source = "codes") => {
@@ -3304,7 +3372,7 @@ if (fs.existsSync(`${SRC}/data/awin-candidates.json`)) fs.copyFileSync(`${SRC}/d
 fs.writeFileSync(`${OUT}/data/codes-live.json`, JSON.stringify({updated: DATA.updated, codes: activeCodes().map(c => ({id: codeId(c), shop: c.shop, shopName: c.shopName, code: c.code || null, title: c.title.de, conditions: c.conditions && c.conditions.de || "", validUntil: c.validUntil || null, url: BASE + R.coupon.de(c.shop)}))}));
 fs.writeFileSync(`${OUT}/data/auto-archive.json`, JSON.stringify(AUTO_ARCH));
 fs.writeFileSync(`${OUT}/data/deals-live.json`, JSON.stringify({updated: DATA.updated, deals: sorted.filter(d => !NP(d)).slice(0, 60).map(d => ({id:d.id, title:d.title.de, now:d.now, was:d.was, shop:d.shopName || shopName(d), low:!!d.low, added:d.added, auto:!!d.auto}))}));
-for (const [a, b] of [["awin-promotions.json","awin-aktionen.json"],["awin-programme.json","awin-programme.json"],["awin-api-status.json","awin-api-status.json"]]) if (fs.existsSync(`${SRC}/data/${a}`)) fs.copyFileSync(`${SRC}/data/${a}`, `${OUT}/data/${b}`);
+for (const [a, b] of [["awin-promotions.json","awin-aktionen.json"],["awin-programme.json","awin-programme.json"],["awin-api-status.json","awin-api-status.json"],["financeads-status.json","financeads-status.json"]]) if (fs.existsSync(`${SRC}/data/${a}`)) fs.copyFileSync(`${SRC}/data/${a}`, `${OUT}/data/${b}`);
 if (fs.existsSync(`${SRC}/data/awin-history.json`)) fs.writeFileSync(`${OUT}/data/awin-history.json.gz`, (await import("node:zlib")).gzipSync(fs.readFileSync(`${SRC}/data/awin-history.json`)));
 if (fs.existsSync(`${SRC}/data/amazon-candidates.json`)) fs.copyFileSync(`${SRC}/data/amazon-candidates.json`, `${OUT}/data/amazon-kandidaten.json`);
 fs.writeFileSync(`${OUT}/data/price-history.json`, JSON.stringify(HIST));
@@ -3332,6 +3400,7 @@ for (const lang of LANGS){
   EXPIRED.forEach(a => buildExpired(lang, a));
   buildExpiredHub(lang);
   if (lang === "de") DATA.deals.forEach(buildStatus);
+  if (lang === "de") { geldCats().forEach(buildGeldPage); buildGeldHub(); }
   Object.keys(GUIDES).forEach(id => buildGuide(lang, id));
   Object.keys(ARTICLES).forEach(k => buildArticle(lang, k));
   Object.keys(BEST).forEach(k => buildBest(lang, k));

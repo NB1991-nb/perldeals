@@ -866,3 +866,10 @@ html.dd-lock,html.dd-lock body{overflow:hidden}
 .tb-go{flex:none;background:#FFD75E;color:#14192b;font-weight:800;font-size:13px;border-radius:999px;padding:7px 12px;white-space:nowrap}
 .tb-go .ad-tag{font-size:10px;margin-right:2px}
 @media (max-width:600px){.tb-lab{display:none}.tb-go{padding:7px 10px}}
+/* Geld-Vergleiche (financeAds) */
+.geld-list{list-style:none;padding:0;margin:1rem 0;display:grid;gap:.8rem}
+.geld-row{position:relative;display:grid;grid-template-columns:2rem auto 1fr;gap:.8rem;align-items:start;padding:1rem;border:1px solid var(--line,#e5e5e5);border-radius:12px;background:var(--card,#fff)}
+.geld-rank{font-weight:700;font-size:1.2rem}
+.geld-row img{max-width:120px;height:auto}
+.geld-ben{margin:.4rem 0;padding-left:1.1rem}.geld-ben .pos::marker{content:"✓ "}.geld-ben .neg::marker{content:"– "}
+@media(max-width:600px){.geld-row{grid-template-columns:1.5rem 1fr}.geld-row>img{grid-column:2}}

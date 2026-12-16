@@ -17,3 +17,5 @@ ops/
 *.zip
 *.bundle
 .env
+src/data/financeads.json
+src/data/financeads-status.json
