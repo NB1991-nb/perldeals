@@ -3,6 +3,659 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "smartwatch-damen-herren-1-83-hd-fitness-tracker-p1c6",
+      "asin": "B0HT9TP1C6",
+      "brand": "RLQA",
+      "cat": "watch",
+      "now": 29.99,
+      "was": 129.99,
+      "title": {
+        "de": "Smartwatch Damen Herren, 1.83\" HD Fitness Tracker mit Schrittzähler/Blutdruckmessung/Pulsuhren/Telefonfunktion, Schlaftracker, 120+ …",
+        "en": "Smartwatch Damen Herren, 1.83\" HD Fitness Tracker mit Schrittzähler/Blutdruckmessung/Pulsuhren/Telefonfunktion, Schlaftracker, 120+ …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch RLQA-DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = was-price per Amazon. Sold by RLQA-DE (marketplace)."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "2026-kopfhoerer-kabellos-bluetooth-5-4-bluetooth-kopfhoerer-vj3t",
+      "asin": "B0HRV5VJ3T",
+      "brand": "Kuizil",
+      "cat": "headphones",
+      "now": 39.99,
+      "was": 129.99,
+      "title": {
+        "de": "2026 Kopfhörer Kabellos Bluetooth 5.4, Bluetooth Kopfhörer, 48 EQ, mit APP",
+        "en": "2026 Kopfhörer Kabellos Bluetooth 5.4, Bluetooth Kopfhörer, 48 EQ, mit APP"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Kuizil (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = was-price per Amazon. Sold by Kuizil (marketplace)."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z"
+    },
+    {
+      "id": "logitech-g-g305-lightspeed-kabellose-gaming-maus-mit-dzr3",
+      "asin": "B07CGNDZR3",
+      "brand": "Logitech G",
+      "cat": "computer",
+      "now": 28.9,
+      "was": 59.99,
+      "title": {
+        "de": "Logitech G G305 LIGHTSPEED kabellose Gaming-Maus mit HERO 12K DPI Sensor",
+        "en": "Logitech G G305 LIGHTSPEED kabellose Gaming-Maus mit HERO 12K DPI Sensor"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z"
+    },
+    {
+      "id": "poco-c81-pro-smartphone-4-gb-128-gb-7gps",
+      "asin": "B0GVJP7GPS",
+      "brand": "Xiaomi",
+      "cat": "phone",
+      "now": 99.9,
+      "was": 199.9,
+      "title": {
+        "de": "Poco C81 Pro Smartphone, 4 GB + 128 GB, Handy, 6000 mAh Akku, 120 Hz Bildschirm, 6,9 Zoll Display, 13 MP AI-Doppelkamera, grün, zusätzliche …",
+        "en": "Poco C81 Pro Smartphone, 4 GB + 128 GB, Handy, 6000 mAh Akku, 120 Hz Bildschirm, 6,9 Zoll Display, 13 MP AI-Doppelkamera, grün, zusätzliche …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z"
+    },
+    {
+      "id": "amazon-echo-show-8-neueste-generation-brillantes-8-yzff",
+      "asin": "B0DTQWYZFF",
+      "brand": "Amazon",
+      "cat": "smarthome",
+      "now": 109.99,
+      "was": 219.99,
+      "title": {
+        "de": "Amazon Echo Show 8 (neueste Generation), brillantes 8,7-Zoll-Display in HD-Auflösung mit raumfüllendem und 3D-Audio, Weiß, mit Alexa+ Early …",
+        "en": "Amazon Echo Show 8 (neueste Generation), brillantes 8,7-Zoll-Display in HD-Auflösung mit raumfüllendem und 3D-Audio, Weiß, mit Alexa+ Early …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z",
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "duschdas-care-duschgel-kokos-sheabutter-225-ml-milde-ttzc",
+      "asin": "B0CFLGTTZC",
+      "brand": "Duschdas",
+      "cat": "beauty",
+      "now": 5.7,
+      "was": 10.74,
+      "title": {
+        "de": "Duschdas Care Duschgel Kokos & Sheabutter 225 ml – Milde Pflegedusche ph-hautneutral",
+        "en": "Duschdas Care Duschgel Kokos & Sheabutter 225 ml – Milde Pflegedusche ph-hautneutral"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z"
+    },
+    {
+      "id": "nivea-men-black-white-72-h-invisible-fresh-qy6y",
+      "asin": "B09BFJQY6Y",
+      "brand": "NIVEA MEN",
+      "cat": "beauty",
+      "now": 2.55,
+      "was": 4.63,
+      "title": {
+        "de": "NIVEA MEN Black&White 72 H Invisible Fresh Antitranspirant Spray für Herren 150 ml",
+        "en": "NIVEA MEN Black&White 72 H Invisible Fresh Antitranspirant Spray für Herren 150 ml"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z"
+    },
+    {
+      "id": "mameido-trinkflasche-kohlensaeure-geeignet-aus-tritan-1-l-3jg3",
+      "asin": "B08HHV3JG3",
+      "brand": "MAMEIDO",
+      "cat": "sport",
+      "now": 13.16,
+      "was": 23.99,
+      "title": {
+        "de": "MAMEIDO Trinkflasche Kohlensäure geeignet aus Tritan 1 l Rich Black",
+        "en": "MAMEIDO Trinkflasche Kohlensäure geeignet aus Tritan 1 l Rich Black"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch RM COMMERCE (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by RM COMMERCE (marketplace)."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "stieprox-intensiv-shampoo-ciclopiroxolamin-1-5-100-ml-gmbs",
+      "asin": "B00AFXGMBS",
+      "brand": "STIEPROX",
+      "cat": "beauty",
+      "now": 9.8,
+      "was": 16.89,
+      "title": {
+        "de": "Stieprox Intensiv Shampoo, Ciclopiroxolamin 1,5%, 100 ml, Anti-Schuppen",
+        "en": "Stieprox Intensiv Shampoo, Ciclopiroxolamin 1,5%, 100 ml, Anti-Schuppen"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "autorennbahn-ab-4-5-6-7-8-jahre-11qk",
+      "asin": "B0GL7S11QK",
+      "brand": "Coroiesty",
+      "cat": "toys",
+      "now": 35.99,
+      "was": 59.99,
+      "title": {
+        "de": "Autorennbahn ab 4 5 6 7 8 Jahre, Flexibles DIY Gleis-Set – Flexible Track Kran Spiele (360° Autorennbahn)",
+        "en": "Autorennbahn ab 4 5 6 7 8 Jahre, Flexibles DIY Gleis-Set – Flexible Track Kran Spiele (360° Autorennbahn)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch FunPlay Store (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by FunPlay Store (marketplace)."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "ecovacs-goat-o800-rtk-maehroboter-ohne-begrenzungskabel-800-y1tp",
+      "asin": "B0G57XY1TP",
+      "brand": "ECOVACS",
+      "cat": "garden",
+      "now": 499,
+      "was": 799,
+      "title": {
+        "de": "ECOVACS Goat O800 RTK Mähroboter ohne Begrenzungskabel 800 m² Care Kit",
+        "en": "ECOVACS Goat O800 RTK Mähroboter ohne Begrenzungskabel 800 m² Care Kit"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch ECOVACS ROBOTICS DEUTSCHLAND (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by ECOVACS ROBOTICS DEUTSCHLAND (marketplace)."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "philips-sonicare-c1-proresults-original-ersatzbuerstenkoepfe-weiss-8er-b3sl",
+      "asin": "B0DHZQB3SL",
+      "brand": "PHILIPS",
+      "cat": "beauty",
+      "now": 24.99,
+      "was": 39.99,
+      "title": {
+        "de": "Philips Sonicare C1 ProResults, Original Ersatzbürstenköpfe, Weiß, 8er-Pack, HX6018/87",
+        "en": "Philips Sonicare C1 ProResults, Original Ersatzbürstenköpfe, Weiß, 8er-Pack, HX6018/87"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "colorking-540xl-541xl-multipack-ersatz-fuer-canon-druckerpatronen-xtgy",
+      "asin": "B09PDCXTGY",
+      "brand": "ColorKing",
+      "cat": "computer",
+      "now": 30.39,
+      "was": 48.99,
+      "title": {
+        "de": "ColorKing 540XL 541XL Multipack Ersatz für Canon Druckerpatronen 540 541 XL",
+        "en": "ColorKing 540XL 541XL Multipack Ersatz für Canon Druckerpatronen 540 541 XL"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Qianjikejii (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Qianjikejii (marketplace)."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "ugreen-festplattengehaeuse-2-5-zoll-6gbps-externes-gehaeuse-hvbd",
+      "asin": "B07D2BHVBD",
+      "brand": "UGREEN",
+      "cat": "computer",
+      "now": 8.98,
+      "was": 13.99,
+      "title": {
+        "de": "UGREEN Festplattengehäuse 2,5 Zoll 6Gbps Externes Gehäuse",
+        "en": "UGREEN Festplattengehäuse 2,5 Zoll 6Gbps Externes Gehäuse"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch UGREEN GROUP LIMITED UK (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by UGREEN GROUP LIMITED UK (marketplace)."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "uraqt-muellbeutel-180-stueck-12-rollen-klein-muellbeutel-5shr",
+      "asin": "B0CNVT5SHR",
+      "brand": "URAQT",
+      "cat": "home",
+      "now": 5.09,
+      "was": 7.99,
+      "title": {
+        "de": "URAQT Müllbeutel - 180 Stück, 12 Rollen Klein Müllbeutel für Auto, Mini Müllsäcke für Haushalt, Küche - Schwarz, Grau, Orange, Lila",
+        "en": "URAQT Müllbeutel - 180 Stück, 12 Rollen Klein Müllbeutel für Auto, Mini Müllsäcke für Haushalt, Küche - Schwarz, Grau, Orange, Lila"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch HAPPYSALLER (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = was-price per Amazon. Sold by HAPPYSALLER (marketplace)."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "adidas-unisex-tiro-0-75-litre-bottle-white-bny5",
+      "asin": "B0CZ13BNY5",
+      "brand": "adidas",
+      "cat": "sport",
+      "now": 6.49,
+      "was": 10,
+      "title": {
+        "de": "adidas Unisex Tiro 0.75 Litre Bottle, white/black, One Size",
+        "en": "adidas Unisex Tiro 0.75 Litre Bottle, white/black, One Size"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z"
+    },
+    {
+      "id": "militaer-smartwatch-herren-mit-gps-1500-mah-akku-25wx",
+      "asin": "B0HJH125WX",
+      "brand": "RUXINGX",
+      "cat": "watch",
+      "now": 66.49,
+      "was": 99.99,
+      "title": {
+        "de": "Militär Smartwatch Herren mit GPS, 1500 mAh Akku, Taschenlampe, Kompass",
+        "en": "Militär Smartwatch Herren mit GPS, 1500 mAh Akku, Taschenlampe, Kompass"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch YUESHAN (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by YUESHAN (marketplace)."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "eko-muellbeutel-groesse-a-3l-6l-extra-starke-x78m",
+      "asin": "B077P2X78M",
+      "brand": "EKO",
+      "cat": "home",
+      "now": 1.95,
+      "was": 2.95,
+      "title": {
+        "de": "EKO Müllbeutel Größe A (3L- 6L), extra starke Müllsäcke mit Zugband für Küche und Bad, 30 Beutel, 1 Packung, weiß, klein, Geeignet für …",
+        "en": "EKO Müllbeutel Größe A (3L- 6L), extra starke Müllsäcke mit Zugband für Küche und Bad, 30 Beutel, 1 Packung, weiß, klein, Geeignet für …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z"
+    },
+    {
+      "id": "playmobil-6878-lqbw",
+      "asin": "B01608LQBW",
+      "brand": "PLAYMOBIL",
+      "cat": "toys",
+      "now": 12,
+      "was": 17.99,
+      "title": {
+        "de": "PLAYMOBIL – 6878",
+        "en": "PLAYMOBIL – 6878"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z"
+    },
+    {
+      "id": "wolfbox-4000a-starthilfe-fuer-12v-fahrzeuge-bis-zu-rj2s",
+      "asin": "B0CRRKRJ2S",
+      "brand": "WOLFBOX",
+      "cat": "tools",
+      "now": 99.99,
+      "was": 149.99,
+      "title": {
+        "de": "WOLFBOX 4000A Starthilfe für 12V Fahrzeuge, Bis zu 10L Benzin / 10L Diesel",
+        "en": "WOLFBOX 4000A Starthilfe für 12V Fahrzeuge, Bis zu 10L Benzin / 10L Diesel"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch TANLINK-EUR (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by TANLINK-EUR (marketplace)."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "xiaomi-poco-x8-smartphone-12-256-gb-schwarz-bpzc",
+      "asin": "B0H6XYBPZC",
+      "brand": "Xiaomi",
+      "cat": "phone",
+      "now": 309.9,
+      "was": 449.9,
+      "title": {
+        "de": "Xiaomi POCO X8, Smartphone 12+256 GB, Schwarz, 8340mAh Akku, 67W Laden",
+        "en": "Xiaomi POCO X8, Smartphone 12+256 GB, Schwarz, 8340mAh Akku, 67W Laden"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z"
+    },
+    {
+      "id": "playmobil-dollhouse-70206-familienkueche-kuechenzeile-mit-backofen-spu-myf4",
+      "asin": "B07P8PMYF4",
+      "brand": "PLAYMOBIL",
+      "cat": "toys",
+      "now": 17.99,
+      "was": 25.99,
+      "title": {
+        "de": "PLAYMOBIL Dollhouse 70206 Familienküche, Küchenzeile mit Backofen, Spülmaschine, Kühlschrank und Essbereich sowie cleveren Utensilien zum …",
+        "en": "PLAYMOBIL Dollhouse 70206 Familienküche, Küchenzeile mit Backofen, Spülmaschine, Kühlschrank und Essbereich sowie cleveren Utensilien zum …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z"
+    },
+    {
+      "id": "hp-omnibook-3-laptop-16-2k-ips-intel-y4y6",
+      "asin": "B0GK9KY4Y6",
+      "brand": "HP",
+      "cat": "computer",
+      "now": 469,
+      "was": 669,
+      "title": {
+        "de": "HP OmniBook 3 Laptop, 16\" 2K IPS, Intel Core 3, 8GB RAM, 512GB SSD",
+        "en": "HP OmniBook 3 Laptop, 16\" 2K IPS, Intel Core 3, 8GB RAM, 512GB SSD"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z"
+    },
+    {
+      "id": "knka-luftreiniger-fuer-raucher-haustierbesitzer-cadr-300m3-h-6vrr",
+      "asin": "B0FRRS6VRR",
+      "brand": "KNKA",
+      "cat": "home",
+      "now": 99.98,
+      "was": 139.99,
+      "title": {
+        "de": "KNKA Luftreiniger für Raucher & Haustierbesitzer, CADR 300m³/h bis 53m²",
+        "en": "KNKA Luftreiniger für Raucher & Haustierbesitzer, CADR 300m³/h bis 53m²"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch KNKA Global (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by KNKA Global (marketplace)."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z",
+      "validUntil": "2026-12-16"
+    },
+    {
+      "id": "utrai-9000a-starthilfe-powerbank-fuer-pkw-mit-kompressor-6kzg",
+      "asin": "B0F4C96KZG",
+      "brand": "UTRAI",
+      "cat": "tools",
+      "now": 85.49,
+      "was": 116.49,
+      "title": {
+        "de": "UTRAI 9000A Starthilfe Powerbank für Pkw mit Kompressor,160W DC-Ausgang",
+        "en": "UTRAI 9000A Starthilfe Powerbank für Pkw mit Kompressor,160W DC-Ausgang"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch alinstore (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by alinstore (marketplace)."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "vakuumierbeutel-3-rollen-vakuumierfolie-lebensmittel-28-25-20x300cm-kbmm",
+      "asin": "B09CGLKBMM",
+      "brand": "Vpcok Direct",
+      "cat": "kitchen",
+      "now": 7.99,
+      "was": 10.99,
+      "title": {
+        "de": "Vakuumierbeutel 3 Rollen Vakuumierfolie Lebensmittel 28/25/20x300cm",
+        "en": "Vakuumierbeutel 3 Rollen Vakuumierfolie Lebensmittel 28/25/20x300cm"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch DTLUIGI (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by DTLUIGI (marketplace)."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "gpc-image-364xl-druckerpatronen-kompatibel-fuer-hp-364-vft7",
+      "asin": "B077TKVFT7",
+      "brand": "GPC IMAGE",
+      "cat": "computer",
+      "now": 10.44,
+      "was": 13.99,
+      "title": {
+        "de": "GPC IMAGE 364XL Druckerpatronen Kompatibel für HP 364 Photosmart 5520",
+        "en": "GPC IMAGE 364XL Druckerpatronen Kompatibel für HP 364 Photosmart 5520"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Venga Store (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Venga Store (marketplace)."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "vakuumierbeutel-20x30cm-100-beutel-vakuumierfolie-lebensmittel-bpa-fre-7khc",
+      "asin": "B0BNN57KHC",
+      "brand": "Vpcok Direct",
+      "cat": "kitchen",
+      "now": 12.74,
+      "was": 16.99,
+      "title": {
+        "de": "Vakuumierbeutel 20x30cm 100 Beutel, Vakuumierfolie Lebensmittel BPA-frei",
+        "en": "Vakuumierbeutel 20x30cm 100 Beutel, Vakuumierfolie Lebensmittel BPA-frei"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch FEYDAM & CO SRLS (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by FEYDAM & CO SRLS (marketplace)."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "ion8-auslaufsichere-trinkflasche-500ml-18oz-rosa-tcpe",
+      "asin": "B01L76TCPE",
+      "brand": "ion8",
+      "cat": "sport",
+      "now": 9,
+      "was": 11.99,
+      "title": {
+        "de": "ion8 Auslaufsichere Trinkflasche, 500ml (18oz), Rosa",
+        "en": "ion8 Auslaufsichere Trinkflasche, 500ml (18oz), Rosa"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "soundcore-by-anker-p20i-kabellose-bluetooth-kopfhoerer-in-jxbk",
+      "asin": "B0BTYCJXBK",
+      "brand": "Soundcore",
+      "cat": "headphones",
+      "now": 21.24,
+      "was": 27.99,
+      "title": {
+        "de": "soundcore by Anker P20i Kabellose Bluetooth Kopfhörer in-Ear, 10mm Treiber",
+        "en": "soundcore by Anker P20i Kabellose Bluetooth Kopfhörer in-Ear, 10mm Treiber"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch AnkerDirect DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by AnkerDirect DE (marketplace)."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "fokky-fitnessbaender-resistance-bands-mit-tueranker-schutzpad-und-qn2q",
+      "asin": "B0DDL1QN2Q",
+      "brand": "Fokky",
+      "cat": "sport",
+      "now": 9.98,
+      "was": 12.99,
+      "title": {
+        "de": "Fokky Fitnessbänder, Resistance Bands mit Türanker, Schutzpad und 2*Griffen",
+        "en": "Fokky Fitnessbänder, Resistance Bands mit Türanker, Schutzpad und 2*Griffen"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Quickzy Marwa (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Quickzy Marwa (marketplace)."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "aisbo-bettwaesche-135x200-4teilig-grau-mikrofaser-bettwaesche-sets-fr9m",
+      "asin": "B08FWTFR9M",
+      "brand": "Aisbo",
+      "cat": "home",
+      "now": 16.93,
+      "was": 21.99,
+      "title": {
+        "de": "Aisbo Bettwäsche 135x200 4teilig Grau - Mikrofaser Bettwäsche-Sets Anthrazit mit Reißverschluss, ÖKO-TEX Bettbezug 135 x 200 cm 4tlg mit …",
+        "en": "Aisbo Bettwäsche 135x200 4teilig Grau - Mikrofaser Bettwäsche-Sets Anthrazit mit Reißverschluss, ÖKO-TEX Bettbezug 135 x 200 cm 4tlg mit …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Aisbo EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Aisbo EU (marketplace)."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "amazon-basics-hochleistungs-alkali-batterien-aa-und-aaa-k2w9",
+      "asin": "B094D3K2W9",
+      "brand": "Amazon Basics",
+      "cat": "home",
+      "now": 10.02,
+      "was": 12.94,
+      "title": {
+        "de": "Amazon Basics Hochleistungs-Alkali-Batterien, AA und AAA, Vorteilspack, 12 AA-Batterien und 12 AAA-Batterien, 1,5 V, 10 Jahre lagerfähig, …",
+        "en": "Amazon Basics Hochleistungs-Alkali-Batterien, AA und AAA, Vorteilspack, 12 AA-Batterien und 12 AAA-Batterien, 1,5 V, 10 Jahre lagerfähig, …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "playmobil-71203-79wm",
+      "asin": "B0BKQX79WM",
+      "brand": "PLAYMOBIL",
+      "cat": "toys",
+      "now": 39.72,
+      "was": 49.99,
+      "title": {
+        "de": "PLAYMOBIL – 71203",
+        "en": "PLAYMOBIL – 71203"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z"
+    },
+    {
+      "id": "ugee-ut2-grafiktablett-mit-display-ohne-pc-android-w6f9",
+      "asin": "B0DLBFW6F9",
+      "brand": "Ugee",
+      "cat": "computer",
+      "now": 271.99,
+      "was": 339.99,
+      "title": {
+        "de": "Ugee UT2 Grafiktablett mit Display Ohne PC, Android 14 Standalone-Tablet",
+        "en": "Ugee UT2 Grafiktablett mit Display Ohne PC, Android 14 Standalone-Tablet"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch UGEE TECHNOLOGY EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by UGEE TECHNOLOGY EU (marketplace)."
+      },
+      "added": "2026-12-16T06:25:00Z",
+      "checked": "2026-12-16T06:25:00Z",
+      "validUntil": "2026-12-21"
+    },
+    {
       "id": "yankee-candle-duftkerze-im-glas-gross-perfekte-weihnachtsgeschenke-ifl8",
       "asin": "B017KPIFL8",
       "brand": "Yankee Candle",
