@@ -1515,7 +1515,8 @@ function buildGeldPage(c){
   const row = (p, i) => `<li class="geld-row"><span class="geld-rank">${i + 1}</span>${p.logo ? `<img src="${esc(p.logo)}" alt="${esc(p.provider || p.name)}" width="120" height="30" loading="lazy">` : ""}<div><strong>${esc(p.name)}</strong>${p.provider && p.provider !== p.name ? ` <small class="muted">${esc(p.provider)}</small>` : ""}
     ${p.rating && p.rating.score ? `<div class="muted">★ ${String(p.rating.score).replace(".", ",")}${p.rating.count ? ` (${p.rating.count} Bewertungen${p.rating.source ? `, ${esc(p.rating.source)}` : ""})` : ""}</div>` : ""}
     ${p.incentive && p.incentive.value ? `<div><b>Bonus: ${esc(p.incentive.prefix)} ${p.incentive.value} ${p.incentive.currency === "EUR" ? "€" : esc(p.incentive.currency)}</b>${p.incentive.text ? ` – ${esc(p.incentive.text)}` : ""}</div>` : ""}
-    ${p.benefits.length ? `<ul class="geld-ben">${p.benefits.map(b => `<li class="${b.type === "negative" ? "neg" : "pos"}">${esc(b.text)}</li>`).join("")}</ul>` : ""}
+    ${p.total && p.total.sum !== null ? `<div class="muted">${p.total.type === "benefit" ? "Ertrag" : "Kosten"} pro Jahr laut financeAds-Rechner (Standardannahmen): <b>${String(p.total.sum.toFixed(2)).replace(".", ",")} €</b></div>` : ""}
+    ${p.benefits.length ? `<ul class="geld-ben">${p.benefits.map(b => `<li class="${/neg|disadv|nachteil|malus/i.test(b.type) ? "neg" : "pos"}">${esc(b.text)}</li>`).join("")}</ul>` : ""}
     ${p.notice ? `<p class="muted"><small>${esc(p.notice)}</small></p>` : ""}
     <a class="btn btn-primary" href="${esc(p.link)}" ${AFF}>Zum Angebot <span class="ad-tag">Anzeige</span></a></div>${p.view ? `<img src="${esc(p.view)}" width="1" height="1" alt="" loading="lazy" style="position:absolute;opacity:0">` : ""}</li>`;
   const others = geldCats().filter(x => x !== c).map(x => `<a class="chip" href="${geldPath(x)}">${esc(GELD[x][1])}</a>`).join("");

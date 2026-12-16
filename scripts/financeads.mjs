@@ -34,9 +34,9 @@ function slim(p) {
   const cc = p.calculated_conditions || {};
   const link = firstStr(b.tracking && (b.tracking.url || b.tracking), /^https?:|^\/\//);
   return {
-    id: b.id, name: txt(b.name), provider: txt(b.advertiser && b.advertiser.name) || txt(b.program && b.program.name),
+    id: b.id, name: (() => { const pn = txt(b.program && b.program.name), nm = txt(b.name); return pn && !nm.toLowerCase().includes(pn.toLowerCase()) ? `${pn} ${nm}` : nm || pn; })(), provider: txt(b.program && b.program.name) || txt(b.advertiser && b.advertiser.name),
     logo: abs(logo), link: abs(link), view: abs(typeof b.view_url === "string" ? b.view_url : null),
-    total: num(typeof cc.total === "object" && cc.total ? cc.total.value : cc.total),
+    total: cc.total && typeof cc.total === "object" ? (num(cc.total.sum) === null ? null : { sum: Math.round(num(cc.total.sum) * 100) / 100, type: cc.total.type || "" }) : null,
     incentive: inc ? { prefix: txt(inc.prefix), value: num(inc.value), currency: inc.currency || "EUR", text: txt(inc.description).slice(0, 200), end: inc.end_datetime || null } : null,
     rating: r ? { score: num(r.average_score), count: num(r.number_of_reviews), source: txt(r.source) } : null,
     benefits: ben, notice: txt(b.notices).slice(0, 300)

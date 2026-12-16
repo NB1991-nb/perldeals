@@ -3,6 +3,24 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "jumper-15-6-zoll-laptop-12gb-ram-256gb-hylr",
+      "asin": "B0HFRWHYLR",
+      "brand": "jumper",
+      "cat": "computer",
+      "now": 319.99,
+      "was": 529.99,
+      "title": {
+        "de": "jumper 15,6 Zoll Laptop 12GB RAM 256GB SSD Gold 5405U CPU(bis zu 2,3 GHz)",
+        "en": "jumper 15,6 Zoll Laptop 12GB RAM 256GB SSD Gold 5405U CPU(bis zu 2,3 GHz)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Aomingjia Limited (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Aomingjia Limited (marketplace)."
+      },
+      "added": "2026-12-16T12:22:00+01:00",
+      "checked": "2026-12-16T12:22:00+01:00"
+    },
+    {
       "id": "brother-mfc-j6540dwe-ecopro-din-a3-4-in-kdm3",
       "asin": "B0BNYVKDM3",
       "brand": "Brother",
