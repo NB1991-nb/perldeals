@@ -3,6 +3,251 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "2026-kopfhoerer-kabellos-bluetooth-5-4-bluetooth-kopfhoerer-thcf",
+      "asin": "B0HV48THCF",
+      "brand": "Nerunsa",
+      "cat": "headphones",
+      "now": 24.99,
+      "was": 119.99,
+      "title": {
+        "de": "2026 Kopfhörer Kabellos Bluetooth 5.4, Bluetooth Kopfhörer mit APP, 6D HIFI",
+        "en": "2026 Kopfhörer Kabellos Bluetooth 5.4, Bluetooth Kopfhörer mit APP, 6D HIFI"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Nerunsa-EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Nerunsa-EU (marketplace)."
+      },
+      "added": "2026-12-16T13:22:00+01:00",
+      "checked": "2026-12-16T13:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "shark-speedstyle-pro-haartrockner-5-aufsaetze-faltbarer-griff-dspx",
+      "asin": "B0DD7KDSPX",
+      "brand": "Shark",
+      "cat": "beauty",
+      "now": 104.49,
+      "was": 229.99,
+      "title": {
+        "de": "Shark SpeedStyle Pro Haartrockner, 5 Aufsätze, Faltbarer Griff, Schwarz",
+        "en": "Shark SpeedStyle Pro Haartrockner, 5 Aufsätze, Faltbarer Griff, Schwarz"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T13:22:00+01:00",
+      "checked": "2026-12-16T13:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "philips-hair-clipper-series-9000-haarschneider-fuer-maenner-fnyb",
+      "asin": "B0HG17FNYB",
+      "brand": "PHILIPS",
+      "cat": "beauty",
+      "now": 64.99,
+      "was": 129.99,
+      "title": {
+        "de": "Philips Hair Clipper Series 9000 - Haarschneider für Männer & Frauen, selbstschärfende Klingen, 28 Längen in 1-mm-Schritten, Trim-and-Flow, …",
+        "en": "Philips Hair Clipper Series 9000 - Haarschneider für Männer & Frauen, selbstschärfende Klingen, 28 Längen in 1-mm-Schritten, Trim-and-Flow, …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T13:22:00+01:00",
+      "checked": "2026-12-16T13:22:00+01:00",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "yankee-candle-duftkerze-im-glas-gross-perfekte-geschenke-ek7a",
+      "asin": "B0037EEK7A",
+      "brand": "Yankee Candle",
+      "cat": "home",
+      "now": 19.94,
+      "was": 34.99,
+      "title": {
+        "de": "Yankee Candle Duftkerze im Glas (groß) – Perfekte Geschenke für Frauen",
+        "en": "Yankee Candle Duftkerze im Glas (groß) – Perfekte Geschenke für Frauen"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T13:22:00+01:00",
+      "checked": "2026-12-16T13:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "ion8-leichte-stahl-trinkflasche-600ml-20oz-grau-qjl9",
+      "asin": "B0BB3FQJL9",
+      "brand": "ion8",
+      "cat": "sport",
+      "now": 10,
+      "was": 15.99,
+      "title": {
+        "de": "ion8 Leichte Stahl Trinkflasche, 600ml/20oz, Grau",
+        "en": "ion8 Leichte Stahl Trinkflasche, 600ml/20oz, Grau"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T13:22:00+01:00",
+      "checked": "2026-12-16T13:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "digitalkamera-mit-wlan-autofokus-vlogging-kamera-mit-makro-gppp",
+      "asin": "B0HG21GPPP",
+      "brand": "MNIFTO",
+      "cat": "computer",
+      "now": 85.49,
+      "was": 129.99,
+      "title": {
+        "de": "Digitalkamera mit WLAN & Autofokus, Vlogging Kamera mit Makro- und Weitwinkelobjektiv, Mikrofon und 2 Akkus, 64MP 5K Digitalkamera für …",
+        "en": "Digitalkamera mit WLAN & Autofokus, Vlogging Kamera mit Makro- und Weitwinkelobjektiv, Mikrofon und 2 Akkus, 64MP 5K Digitalkamera für …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch WENQUANDIANZI (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by WENQUANDIANZI (marketplace)."
+      },
+      "added": "2026-12-16T13:22:00+01:00",
+      "checked": "2026-12-16T13:22:00+01:00",
+      "validUntil": "2026-12-29"
+    },
+    {
+      "id": "steinborg-kuechenmaschine-mit-digitalwaage-1300w-knetmaschine-5l-edels-lxq8",
+      "asin": "B0HMS6LXQ8",
+      "brand": "Steinborg",
+      "cat": "kitchen",
+      "now": 99.9,
+      "was": 149.9,
+      "title": {
+        "de": "Steinborg® Küchenmaschine mit Digitalwaage – 1300W Knetmaschine, 5L Edelstahl-Rührschüssel, 6 Geschwindigkeitsstufen, Pulsfunktion, …",
+        "en": "Steinborg® Küchenmaschine mit Digitalwaage – 1300W Knetmaschine, 5L Edelstahl-Rührschüssel, 6 Geschwindigkeitsstufen, Pulsfunktion, …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Enstore Deutschland (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = was-price per Amazon. Sold by Enstore Deutschland (marketplace)."
+      },
+      "added": "2026-12-16T13:22:00+01:00",
+      "checked": "2026-12-16T13:22:00+01:00"
+    },
+    {
+      "id": "samsung-9100-pro-heatsink-nvme-m-2-ssd-pn9n",
+      "asin": "B0DWT6PN9N",
+      "brand": "Samsung",
+      "cat": "computer",
+      "now": 238.99,
+      "was": 349.99,
+      "title": {
+        "de": "Samsung 9100 PRO Heatsink NVMe M.2 SSD, 1 TB, MZ-VAP1T0CW",
+        "en": "Samsung 9100 PRO Heatsink NVMe M.2 SSD, 1 TB, MZ-VAP1T0CW"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T13:22:00+01:00",
+      "checked": "2026-12-16T13:22:00+01:00",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "kneipp-aroma-pflegedusche-lieblingsmensch-duschgel-200ml-9whk",
+      "asin": "B0DYKC9WHK",
+      "brand": "Kneipp",
+      "cat": "beauty",
+      "now": 2.75,
+      "was": 3.99,
+      "title": {
+        "de": "Kneipp Aroma-Pflegedusche Lieblingsmensch Duschgel, 200ml",
+        "en": "Kneipp Aroma-Pflegedusche Lieblingsmensch Duschgel, 200ml"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T13:22:00+01:00",
+      "checked": "2026-12-16T13:22:00+01:00"
+    },
+    {
+      "id": "licargo-auto-innenraum-scheiben-reiniger-set-autopflege-cockpitpflege-7z5j",
+      "asin": "B0GH2K7Z5J",
+      "brand": "LICARGO",
+      "cat": "tools",
+      "now": 28.49,
+      "was": 39.99,
+      "title": {
+        "de": "LICARGO Auto Innenraum & Scheiben Reiniger Set - Autopflege Cockpitpflege",
+        "en": "LICARGO Auto Innenraum & Scheiben Reiniger Set - Autopflege Cockpitpflege"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch PS eCommerce GmbH (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by PS eCommerce GmbH (marketplace)."
+      },
+      "added": "2026-12-16T13:22:00+01:00",
+      "checked": "2026-12-16T13:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "gxtrust-helox-kabellose-gaming-maus-ultraleicht-75g-schwarz-868d",
+      "asin": "B0D7CH868D",
+      "brand": "Trust Gaming",
+      "cat": "computer",
+      "now": 14.89,
+      "was": 19.99,
+      "title": {
+        "de": "GXTrust Helox Kabellose Gaming Maus, Ultraleicht 75g, Schwarz",
+        "en": "GXTrust Helox Kabellose Gaming Maus, Ultraleicht 75g, Schwarz"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T13:22:00+01:00",
+      "checked": "2026-12-16T13:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "weisser-riese-fluessigwaschmittel-color-124wl-waschmittel-konzentrat-66d7",
+      "asin": "B0H1MZ66D7",
+      "brand": "Weißer Riese",
+      "cat": "home",
+      "now": 19.99,
+      "was": 25.61,
+      "title": {
+        "de": "Weißer Riese Flüssigwaschmittel Color (124WL), Waschmittel Konzentrat",
+        "en": "Weißer Riese Flüssigwaschmittel Color (124WL), Waschmittel Konzentrat"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T13:22:00+01:00",
+      "checked": "2026-12-16T13:22:00+01:00",
+      "validUntil": "2027-01-07"
+    },
+    {
+      "id": "procase-huelle-fuer-11-lenovo-idea-tab-2025-fjsn",
+      "asin": "B0FKM2FJSN",
+      "brand": "ProCase",
+      "cat": "computer",
+      "now": 7.99,
+      "was": 9.99,
+      "title": {
+        "de": "ProCase Hülle für 11'' Lenovo Idea Tab 2025, Schutzhülle Case Smart Cover- Navy",
+        "en": "ProCase Hülle für 11'' Lenovo Idea Tab 2025, Schutzhülle Case Smart Cover- Navy"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Zibo Store (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = was-price per Amazon. Sold by Zibo Store (marketplace)."
+      },
+      "added": "2026-12-16T13:22:00+01:00",
+      "checked": "2026-12-16T13:22:00+01:00",
+      "validUntil": "2026-12-18"
+    },
+    {
       "id": "jumper-15-6-zoll-laptop-12gb-ram-256gb-hylr",
       "asin": "B0HFRWHYLR",
       "brand": "jumper",
