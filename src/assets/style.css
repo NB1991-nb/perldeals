@@ -16,7 +16,7 @@
   --f-display:"Bricolage Grotesque","Avenir Next","Segoe UI",system-ui,sans-serif;
   --f-body:"Instrument Sans","Helvetica Neue",Arial,system-ui,sans-serif;
   --f-mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
-  --r:14px; --maxw:1180px; color-scheme:light;
+  --r:14px; --maxw:1180px; --card:var(--surface); color-scheme:light;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --bg:#0B1313; --surface:#121C1C; --surface-2:#192524; --ink:#E6EEEC; --muted:#97A7A3; --line:#253433;
@@ -873,3 +873,4 @@ html.dd-lock,html.dd-lock body{overflow:hidden}
 .geld-row img{max-width:120px;height:auto}
 .geld-ben{margin:.4rem 0;padding-left:1.1rem}.geld-ben .pos::marker{content:"✓ "}.geld-ben .neg::marker{content:"– "}
 @media(max-width:600px){.geld-row{grid-template-columns:1.5rem 1fr}.geld-row>img{grid-column:2}}
+.hs-slide,.hs-slide *{overflow-wrap:anywhere}
