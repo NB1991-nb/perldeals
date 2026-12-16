@@ -135,7 +135,8 @@ jobs:
       - name: Neue Deals im Telegram-Kanal posten (Push) bzw. Tageszusammenfassung (erster geplanter Lauf)
         continue-on-error: true
         timeout-minutes: 3
-        if: github.event_name == 'push' || github.event_name == 'schedule'
+        # Nico 16.12.: nur noch WhatsApp + Facebook posten, Telegram aus
+        if: false
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

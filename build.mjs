@@ -160,7 +160,7 @@ const BOUNTY = [["👑","Prime 30 Tage gratis testen","Schneller Versand, Prime 
 const bountyBox = lang => lang!=="de" ? "" : `<section class="bounty-box"><h2>Gratis testen bei Amazon <span class="ad-tag">Anzeige</span></h2><p class="muted">Kostenlose Probezeiträume – die genauen Bedingungen stehen jeweils auf der Amazon-Seite.</p><div class="bounty-grid">${BOUNTY.map(([i,t,d,u])=>`<a class="bounty" href="${amzTag(u)}" ${AFF}><span class="bi">${i}</span><span><strong>${t}</strong><small>${d}</small></span></a>`).join("")}</div></section>`;
 const followBox = (lang, noBf) => (BF_SEASON && !noBf ? subBox(lang, "follow-bf") : "") + `<aside class="follow" aria-label="${lang==="de"?"Deals aufs Handy":"Deals on your phone"}">
   <div><strong>${lang==="de"?"Keine Perle mehr verpassen":"Never miss a pearl"}</strong><span>${lang==="de"?"Die besten Deals kostenlos aufs Handy, ohne Spam.":"The best deals on your phone for free, no spam."}</span></div>
-  <div class="follow-btns"><a class="btn follow-wa" href="${SOCIAL.wa}" target="_blank" rel="noopener">WhatsApp-Kanal</a><a class="btn follow-tg" href="${SOCIAL.tg}" target="_blank" rel="noopener">Telegram</a><a class="btn follow-fb" href="${SOCIAL.fb}" target="_blank" rel="noopener">${lang==="de"?"Facebook-Gruppe":"Facebook group"}</a></div>
+  <div class="follow-btns"><a class="btn follow-wa" href="${SOCIAL.wa}" target="_blank" rel="noopener">WhatsApp-Kanal</a><a class="btn follow-fb" href="${SOCIAL.fb}" target="_blank" rel="noopener">${lang==="de"?"Facebook-Gruppe":"Facebook group"}</a></div>
 </aside>`;
 const epn = (url, ref = "perldeals") => `${url}${url.includes("?") ? "&" : "?"}mkcid=1&mkrid=707-53477-19255-0&siteid=77&campid=${EPN_CAMPID}&customid=${encodeURIComponent(ref)}&toolid=10001&mkevt=1`;
 const ebaySearch = q => epn(`https://www.ebay.de/sch/i.html?_nkw=${encodeURIComponent(q)}`, "perldeals-best");
@@ -359,7 +359,7 @@ function footMenu(lang, u){
   ];
   const season = typeof HUBS !== "undefined" && HUBS && HUBS.seasons ? `<nav aria-label="${de ? "Aktionstage" : "Shopping events"}" class="foot-shops"><strong>${de ? "Gerade aktuell:" : "Right now:"}</strong> ${Object.keys(HUBS.seasons).map(k => `<a href="${HUBS.seasons[k].path[lang]}">${esc(HUBS.seasons[k][lang].eyebrow)}</a>`).join("")}</nav>` : "";
   return `<div class="foot-cols">${cols.join("")}</div>${season}
-    <nav aria-label="${de ? "Folge uns" : "Follow us"}" class="foot-social"><strong>${de ? "Deals aufs Handy:" : "Deals on your phone:"}</strong><a href="${SOCIAL.wa}" target="_blank" rel="noopener">WhatsApp-Kanal</a><a href="${SOCIAL.tg}" target="_blank" rel="noopener">Telegram</a><a href="${SOCIAL.fb}" target="_blank" rel="noopener">${de ? "Facebook-Gruppe" : "Facebook group"}</a></nav>`;
+    <nav aria-label="${de ? "Folge uns" : "Follow us"}" class="foot-social"><strong>${de ? "Deals aufs Handy:" : "Deals on your phone:"}</strong><a href="${SOCIAL.wa}" target="_blank" rel="noopener">WhatsApp-Kanal</a><a href="${SOCIAL.fb}" target="_blank" rel="noopener">${de ? "Facebook-Gruppe" : "Facebook group"}</a></nav>`;
 }
 function buildShopIndex(lang){
   const de = lang === "de";
@@ -1721,10 +1721,10 @@ function buildWhatsapp(){
       <li><strong>Kontakt speichern:</strong> Tippe auf den zweiten Button und dann auf „Kontakt hinzufügen“ bzw. „Neuen Kontakt erstellen“. Im WhatsApp-Status siehst du dann jeden Tag die besten Deals.</li>
       <li><strong>Frage zu einem Deal?</strong> <a href="https://wa.me/${WA_PHONE.slice(1)}?text=${encodeURIComponent("Hallo perldeals, ich komme von perldeals.com 👋")}" rel="noopener">Schreib uns einfach auf WhatsApp</a>.</li>
     </ol>
-    <p class="wa-note">Lieber Telegram? <a href="${SOCIAL.tg}" rel="noopener">t.me/perldeals</a> · Alle Deals mit Preisverlauf: <a href="/">perldeals.com</a></p>
+    <p class="wa-note">Alle Deals mit Preisverlauf: <a href="/">perldeals.com</a></p>
   </div>`;
   layout({lang:"de", pathFor:l=>"/whatsapp/", title:"Deals auf WhatsApp: Kanal folgen · perldeals", description:"Folge dem perldeals WhatsApp-Kanal und speichere perldeals als Kontakt: täglich geprüfte Deals und Schnäppchen direkt aufs Handy, kostenlos und ohne Spam.", body});
-  layout({lang:"de", single:true, pathFor:()=>"/telegram/", title:"Deals auf Telegram: Kanal folgen · perldeals", description:"Folge dem perldeals Telegram-Kanal: die stärksten geprüften Deals und jeden Morgen die Perlen des Tages direkt aufs Handy. Kostenlos.",
+  layout({lang:"de", single:true, noindex:true, pathFor:()=>"/telegram/", title:"Deals auf Telegram: Kanal folgen · perldeals", description:"Folge dem perldeals Telegram-Kanal: die stärksten geprüften Deals und jeden Morgen die Perlen des Tages direkt aufs Handy. Kostenlos.",
     body:`<div class="wrap legal"><div class="eyebrow">Telegram</div><h1>perldeals auf Telegram</h1><p class="lead">Jeden Morgen die „Perlen des Tages“ und neue Top-Deals ab 20 % Ersparnis – geprüft gegen den Preisverlauf, direkt aufs Handy.</p><p><a class="btn btn-primary" href="${SOCIAL.tg}" rel="noopener">Telegram-Kanal öffnen</a></p><p>Lieber WhatsApp? <a href="/whatsapp/">Zum WhatsApp-Kanal</a></p></div>`});
 }
 /* ---------------- Themen- und Marken-Seiten (SEO, nur DE) ----------------
@@ -1914,7 +1914,7 @@ const rsAlarmBox = (source, pre = []) => `<form class="sub rs-alarm" id="alarm" 
   <div class="sub-row"><input type="email" name="email" required autocomplete="email" placeholder="Deine E-Mail-Adresse" aria-label="E-Mail-Adresse"><input type="text" name="website" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true"><button class="btn btn-primary" type="submit">Alarm aktivieren</button></div>
   <label class="sub-nl"><input type="checkbox" name="newsletter" value="1"> Zusätzlich den perldeals-Newsletter mit den besten Deals und Aktionen erhalten (freiwillig, jederzeit abbestellbar)</label>
   <p class="sub-legal">Mit Klick erhältst du eine Bestätigungs-E-Mail (Double-Opt-in). Erst nach Bestätigung schicken wir dir Benachrichtigungen mit Deals und Partnerlinks, je E-Mail mit Abmeldelink. Mindestrabatt und Mindestmarge gelten für Deals; neue Erscheinungstermine und Aktionen zu deinen Themen bekommst du immer. <a href="${R.privacy.de}">Datenschutz</a></p>
-  <p class="sub-legal">Lieber aufs Handy? <a href="${SOCIAL.tg}" rel="noopener">Telegram-Kanal</a> · <a href="/whatsapp/">WhatsApp-Kanal</a> (dort kommen alle Top-Deals, nicht nur Reseller-Themen).</p>
+  <p class="sub-legal">Lieber aufs Handy? <a href="/whatsapp/">WhatsApp-Kanal</a> (dort kommen alle Top-Deals, nicht nur Reseller-Themen).</p>
   <p class="sub-msg" role="status" aria-live="polite"></p></form>`;
 const rsProducts = r => r.products.length ? `<ul class="rs-prod">${r.products.map(p => `<li>${esc(p.type)}${p.price ? `: <strong>${eur(p.price,"de")}</strong>` : ""}</li>`).join("")}</ul>` : "Produkte noch nicht angekündigt";
 const rsSrc = list => (list||[]).slice(0,2).map((u,i) => `<a href="${esc(u)}" rel="nofollow noopener" target="_blank">Quelle${list.length>1?" "+(i+1):""}</a>`).join(" · ");
