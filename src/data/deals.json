@@ -3,6 +3,288 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "owmsic-smartwatch-herren-damen-1-39-hd-fitnessuhr-xym2",
+      "asin": "B0HTB3XYM2",
+      "brand": "OWMSIC",
+      "cat": "watch",
+      "now": 25.99,
+      "was": 65.99,
+      "title": {
+        "de": "OWMSIC Smartwatch Herren Damen, 1,39\" HD Fitnessuhr mit Telefonfunktion",
+        "en": "OWMSIC Smartwatch Herren Damen, 1,39\" HD Fitnessuhr mit Telefonfunktion"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch CiShanKeJi (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = was-price per Amazon. Sold by CiShanKeJi (marketplace)."
+      },
+      "added": "2026-12-16T07:25:00Z",
+      "checked": "2026-12-16T07:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "autorennbahn-ab-4-5-6-7-8-jahre-1j8k",
+      "asin": "B0GL7P1J8K",
+      "brand": "Coroiesty",
+      "cat": "toys",
+      "now": 35.99,
+      "was": 59.99,
+      "title": {
+        "de": "Autorennbahn ab 4 5 6 7 8 Jahre, Rennbahn Kinder Flexibles DIY – Gleis-Set Flexible Track Kran Spiele (360°DIY Rennbahn)",
+        "en": "Autorennbahn ab 4 5 6 7 8 Jahre, Rennbahn Kinder Flexibles DIY – Gleis-Set Flexible Track Kran Spiele (360°DIY Rennbahn)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch FunPlay Store (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by FunPlay Store (marketplace)."
+      },
+      "added": "2026-12-16T07:25:00Z",
+      "checked": "2026-12-16T07:25:00Z",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "power-bank-45w-26800mah-schnellladen-30-groessere-kapazitaet-sjkr",
+      "asin": "B0HMCJSJKR",
+      "brand": "OHOVIV",
+      "cat": "phone",
+      "now": 28.98,
+      "was": 45.19,
+      "title": {
+        "de": "Power Bank 45W, 26800mAh Schnellladen, 30% Größere Kapazität, Schwarz",
+        "en": "Power Bank 45W, 26800mAh Schnellladen, 30% Größere Kapazität, Schwarz"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch liuyufengshop (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by liuyufengshop (marketplace)."
+      },
+      "added": "2026-12-16T07:25:00Z",
+      "checked": "2026-12-16T07:25:00Z",
+      "validUntil": "2026-12-29"
+    },
+    {
+      "id": "sensodyne-sensitivitaet-zahnfleisch-zahnpasta-3x75-ml-zahnfleischschut-4fxz",
+      "asin": "B0F4RM4FXZ",
+      "brand": "Sensodyne",
+      "cat": "beauty",
+      "now": 11.85,
+      "was": 17.97,
+      "title": {
+        "de": "Sensodyne Sensitivität & Zahnfleisch Zahnpasta, 3x75 ml, Zahnfleischschutz",
+        "en": "Sensodyne Sensitivität & Zahnfleisch Zahnpasta, 3x75 ml, Zahnfleischschutz"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T07:25:00Z",
+      "checked": "2026-12-16T07:25:00Z",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "bugatti-bettwaesche-100-baumwolle-135x200-cm-gruen-grau-fmkf",
+      "asin": "B0D9H8FMKF",
+      "brand": "bugatti",
+      "cat": "home",
+      "now": 39.99,
+      "was": 59.99,
+      "title": {
+        "de": "bugatti Bettwäsche 100% Baumwolle 135x200 cm grün & grau - Mako Satin",
+        "en": "bugatti Bettwäsche 100% Baumwolle 135x200 cm grün & grau - Mako Satin"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch IBENA (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = was-price per Amazon. Sold by IBENA (marketplace)."
+      },
+      "added": "2026-12-16T07:25:00Z",
+      "checked": "2026-12-16T07:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "sensodyne-proschmelz-junior-zahnpasta-4x75ml-starker-zahnschmelz-6-mdxy",
+      "asin": "B0FNNDMDXY",
+      "brand": "PROSCHMELZ",
+      "cat": "beauty",
+      "now": 10.88,
+      "was": 15.8,
+      "title": {
+        "de": "Sensodyne ProSchmelz Junior Zahnpasta, 4x75ml, starker Zahnschmelz, 6-12 J.",
+        "en": "Sensodyne ProSchmelz Junior Zahnpasta, 4x75ml, starker Zahnschmelz, 6-12 J."
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T07:25:00Z",
+      "checked": "2026-12-16T07:25:00Z",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "jeeber-2k-3mp-wlan-babyphone-mit-kamera-app-75fw",
+      "asin": "B0DHWY75FW",
+      "brand": "jeeber",
+      "cat": "toys",
+      "now": 98.79,
+      "was": 138.99,
+      "title": {
+        "de": "jeeber 2K/3MP WLAN Babyphone mit Kamera App, 5-Zoll-IPS Baby Monitor, 360°",
+        "en": "jeeber 2K/3MP WLAN Babyphone mit Kamera App, 5-Zoll-IPS Baby Monitor, 360°"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Jeeber DE-HTYY (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Jeeber DE-HTYY (marketplace)."
+      },
+      "added": "2026-12-16T07:25:00Z",
+      "checked": "2026-12-16T07:25:00Z",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "ion8-leichte-stahl-trinkflasche-600ml-20oz-blau-ftky",
+      "asin": "B089KSFTKY",
+      "brand": "ion8",
+      "cat": "sport",
+      "now": 9.6,
+      "was": 12.99,
+      "title": {
+        "de": "ion8 Leichte Stahl Trinkflasche, 600ml/20oz, Blau",
+        "en": "ion8 Leichte Stahl Trinkflasche, 600ml/20oz, Blau"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T07:25:00Z",
+      "checked": "2026-12-16T07:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "vonko-s6-pro-saugroboter-mit-wischfunktion-und-absaugstation-dkrc",
+      "asin": "B0H8CGDKRC",
+      "brand": "VONKO",
+      "cat": "home",
+      "now": 149.99,
+      "was": 199.99,
+      "title": {
+        "de": "VONKO S6 Pro Saugroboter mit Wischfunktion und Absaugstation, 8000Pa Saugkraft,LiDAR 2.0 Laser Navigation,180 …",
+        "en": "VONKO S6 Pro Saugroboter mit Wischfunktion und Absaugstation, 8000Pa Saugkraft,LiDAR 2.0 Laser Navigation,180 …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Sanaflow (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Sanaflow (marketplace)."
+      },
+      "added": "2026-12-16T07:25:00Z",
+      "checked": "2026-12-16T07:25:00Z"
+    },
+    {
+      "id": "sandisk-extreme-portable-ssd-4-tb-bis-zu-jsgl",
+      "asin": "B0GMX1JSGL",
+      "brand": "SANDISK",
+      "cat": "computer",
+      "now": 749.99,
+      "was": 999.99,
+      "title": {
+        "de": "SANDISK Extreme Portable SSD 4 TB, bis zu 2.000 MB/s Lesen",
+        "en": "SANDISK Extreme Portable SSD 4 TB, bis zu 2.000 MB/s Lesen"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T07:25:00Z",
+      "checked": "2026-12-16T07:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "solati-haarschneidemaschine-herren-kabelloser-haarschneider-fuer-haare-y6t8",
+      "asin": "B0H9LDY6T8",
+      "brand": "Solati",
+      "cat": "beauty",
+      "now": 22.99,
+      "was": 29.99,
+      "title": {
+        "de": "Solati Haarschneidemaschine Herren, kabelloser Haarschneider für Haare, Bart und präzise Konturen, T-Scherkopf mit Edelstahlklingen, …",
+        "en": "Solati Haarschneidemaschine Herren, kabelloser Haarschneider für Haare, Bart und präzise Konturen, T-Scherkopf mit Edelstahlklingen, …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch BWF-EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by BWF-EU (marketplace)."
+      },
+      "added": "2026-12-16T07:25:00Z",
+      "checked": "2026-12-16T07:25:00Z"
+    },
+    {
+      "id": "pampers-99-water-baby-feuchttuecher-1200-feuchttuecher-12sd",
+      "asin": "B0H9LL12SD",
+      "brand": "Pampers",
+      "cat": "toys",
+      "now": 23.59,
+      "was": 29.99,
+      "title": {
+        "de": "Pampers 99% Water Baby Feuchttücher, 1200 Feuchttücher",
+        "en": "Pampers 99% Water Baby Feuchttücher, 1200 Feuchttücher"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T07:25:00Z",
+      "checked": "2026-12-16T07:25:00Z",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "longyi-6k-digitalkamera-64mp-16x-digitalzoom-und-3-bmy5",
+      "asin": "B0H8YBBMY5",
+      "brand": "LONGYI",
+      "cat": "computer",
+      "now": 119.99,
+      "was": 149.99,
+      "title": {
+        "de": "Longyi 6K Digitalkamera 64MP, 16x Digitalzoom und 3,0\" 180°-Klappbildschirm",
+        "en": "Longyi 6K Digitalkamera 64MP, 16x Digitalzoom und 3,0\" 180°-Klappbildschirm"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch joinusstore (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by joinusstore (marketplace)."
+      },
+      "added": "2026-12-16T07:25:00Z",
+      "checked": "2026-12-16T07:25:00Z"
+    },
+    {
+      "id": "ferngesteuertes-auto-erwachsene-jungen-1-14-all-terrain-g3qf",
+      "asin": "B0FZ8LG3QF",
+      "brand": "Cirmine",
+      "cat": "toys",
+      "now": 87.99,
+      "was": 109.99,
+      "title": {
+        "de": "Ferngesteuertes auto Erwachsene &Jungen 1:14 All Terrain Offroad 40 km/h",
+        "en": "Ferngesteuertes auto Erwachsene &Jungen 1:14 All Terrain Offroad 40 km/h"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Cirmine DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = was-price per Amazon. Sold by Cirmine DE (marketplace)."
+      },
+      "added": "2026-12-16T07:25:00Z",
+      "checked": "2026-12-16T07:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "mixjoy-katzenklo-edelstahl-xl-katzentoilette-edelstahl-28l-gross-slfy",
+      "asin": "B0F4KMSLFY",
+      "brand": "MIXJOY",
+      "cat": "home",
+      "now": 35.99,
+      "was": 44.99,
+      "title": {
+        "de": "MIXJOY Katzenklo Edelstahl XL, Katzentoilette Edelstahl 28L Groß Kapazität Auslaufsicher mit Hohem Rand, Offene Katzenklo mit …",
+        "en": "MIXJOY Katzenklo Edelstahl XL, Katzentoilette Edelstahl 28L Groß Kapazität Auslaufsicher mit Hohem Rand, Offene Katzenklo mit …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch YIMAKEEs (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by YIMAKEEs (marketplace)."
+      },
+      "added": "2026-12-16T07:25:00Z",
+      "checked": "2026-12-16T07:25:00Z",
+      "validUntil": "2026-12-20"
+    },
+    {
       "id": "smartwatch-damen-herren-1-83-hd-fitness-tracker-p1c6",
       "asin": "B0HT9TP1C6",
       "brand": "RLQA",
