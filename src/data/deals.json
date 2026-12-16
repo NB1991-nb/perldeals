@@ -3,6 +3,79 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "brother-mfc-j6540dwe-ecopro-din-a3-4-in-kdm3",
+      "asin": "B0BNYVKDM3",
+      "brand": "Brother",
+      "cat": "computer",
+      "now": 226.05,
+      "was": 339,
+      "title": {
+        "de": "Brother MFC-J6540DWE EcoPro DIN A3 4-in-1 Farbtintenstrahl-Multifunktionsgerät (250 Blatt Papierkassette, Drucker, Scanner, Kopierer, Fax), …",
+        "en": "Brother MFC-J6540DWE EcoPro DIN A3 4-in-1 Farbtintenstrahl-Multifunktionsgerät (250 Blatt Papierkassette, Drucker, Scanner, Kopierer, Fax), …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch wirhabensnoch (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by wirhabensnoch (marketplace)."
+      },
+      "added": "2026-12-16T11:22:00+01:00",
+      "checked": "2026-12-16T11:22:00+01:00"
+    },
+    {
+      "id": "slopehill-professioneller-haartrockner-110000rpm-268g-superleicht-2000-g2m6",
+      "asin": "B08HRQG2M6",
+      "brand": "slopehill",
+      "cat": "beauty",
+      "now": 67.95,
+      "was": 100,
+      "title": {
+        "de": "slopehill Professioneller Haartrockner, 110000RPM, 268g Superleicht, 2000W – LED-Anzeige, leise & langlebig (Grau)",
+        "en": "slopehill Professioneller Haartrockner, 110000RPM, 268g Superleicht, 2000W – LED-Anzeige, leise & langlebig (Grau)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T11:22:00+01:00",
+      "checked": "2026-12-16T11:22:00+01:00",
+      "validUntil": "2026-12-16"
+    },
+    {
+      "id": "lego-creator-3in1-retro-kamera-31147-cwhw",
+      "asin": "B0CFW1CWHW",
+      "brand": "LEGO",
+      "cat": "toys",
+      "now": 13.87,
+      "was": 19.99,
+      "title": {
+        "de": "LEGO Creator 3in1 Retro Kamera 31147",
+        "en": "LEGO Creator 3in1 Retro Kamera 31147"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T11:22:00+01:00",
+      "checked": "2026-12-16T11:22:00+01:00"
+    },
+    {
+      "id": "mammotion-yuka-mini-2-800-rasenroboter-ohne-begrenzungskabel-pznh",
+      "asin": "B0H71WPZNH",
+      "brand": "Mammotion",
+      "cat": "garden",
+      "now": 899,
+      "was": 1299,
+      "title": {
+        "de": "MAMMOTION YUKA mini 2 800 Rasenroboter ohne Begrenzungskabel",
+        "en": "MAMMOTION YUKA mini 2 800 Rasenroboter ohne Begrenzungskabel"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Mammotion Technik (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Mammotion Technik (marketplace)."
+      },
+      "added": "2026-12-16T11:22:00+01:00",
+      "checked": "2026-12-16T11:22:00+01:00"
+    },
+    {
       "id": "dotn-bluetooth-lautsprecher-musikbox-bluetooth-5-4-mit-5cjc",
       "asin": "B0HR9R5CJC",
       "brand": "dotn",

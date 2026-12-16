@@ -22,19 +22,24 @@ const url = (cat, v) => `https://api.financeads.net/api/${v}/affiliate/products/
 const abs = u => !u ? null : String(u).startsWith("//") ? "https:" + u : String(u);
 const num = x => x === null || x === undefined || x === "" || isNaN(+x) ? null : +x;
 
+const firstStr = (x, re) => { if (!x) return null; if (typeof x === "string") return (!re || re.test(x)) ? x : null; if (Array.isArray(x)) { for (const y of x) { const r = firstStr(y, re); if (r) return r; } return null; } if (typeof x === "object") { for (const y of Object.values(x)) { const r = firstStr(y, re); if (r) return r; } } return null; };
+const arr = x => Array.isArray(x) ? x : x && typeof x === "object" ? Object.values(x) : [];
+const txt = x => String(typeof x === "string" ? x : (x && (x.de || x.text || x.description)) || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
 function slim(p) {
   const b = p.base_data || {};
-  const logo = ((b.program && b.program.logo_urls) || []).map(o => Object.values(o || {})[0]).find(Boolean);
-  const inc = Array.isArray(p.incentives) ? p.incentives[0] : p.incentives;
-  const r = Array.isArray(p.ratings) ? p.ratings[0] : p.ratings;
-  const ben = (Array.isArray(p.benefits) ? p.benefits : []).map(x => ({ text: String(x.text || x.description || "").replace(/<[^>]+>/g, "").trim(), type: x.type || "neutral" })).filter(x => x.text).slice(0, 6);
+  const logo = firstStr(b.program && b.program.logo_urls, /bilder|\.(png|jpe?g|svg|gif|webp)/i);
+  const inc = arr(p.incentives).find(i => i && i.value) || (p.incentives && p.incentives.value ? p.incentives : null);
+  const r = arr(p.ratings).find(x => x && x.average_score) || (p.ratings && p.ratings.average_score ? p.ratings : null);
+  const ben = arr(p.benefits).map(x => ({ text: txt(x && (x.text || x.description)), type: (x && x.type) || "neutral" })).filter(x => x.text).slice(0, 6);
   const cc = p.calculated_conditions || {};
+  const link = firstStr(b.tracking && (b.tracking.url || b.tracking), /^https?:|^\/\//);
   return {
-    id: b.id, name: b.name || "", provider: (b.advertiser && b.advertiser.name) || (b.program && b.program.name) || "",
-    logo: abs(logo), link: abs(b.tracking && b.tracking.url), view: abs(b.view_url),
-    total: num(cc.total), incentive: inc && inc.value ? { prefix: inc.prefix || "", value: num(inc.value), currency: inc.currency || "EUR", text: String(inc.description || "").replace(/<[^>]+>/g, "").trim().slice(0, 200), end: inc.end_datetime || null } : null,
-    rating: r && r.average_score ? { score: num(r.average_score), count: num(r.number_of_reviews), source: r.source || "" } : null,
-    benefits: ben, notice: String(b.notices || "").replace(/<[^>]+>/g, "").trim().slice(0, 300)
+    id: b.id, name: txt(b.name), provider: txt(b.advertiser && b.advertiser.name) || txt(b.program && b.program.name),
+    logo: abs(logo), link: abs(link), view: abs(typeof b.view_url === "string" ? b.view_url : null),
+    total: num(typeof cc.total === "object" && cc.total ? cc.total.value : cc.total),
+    incentive: inc ? { prefix: txt(inc.prefix), value: num(inc.value), currency: inc.currency || "EUR", text: txt(inc.description).slice(0, 200), end: inc.end_datetime || null } : null,
+    rating: r ? { score: num(r.average_score), count: num(r.number_of_reviews), source: txt(r.source) } : null,
+    benefits: ben, notice: txt(b.notices).slice(0, 300)
   };
 }
 
@@ -47,6 +52,7 @@ else for (const [cat, v] of Object.entries(FA_CATS)) {
     if (!r.ok) { status.cats[cat] = `HTTP ${r.status} ${text.replace(/\s+/g, " ").slice(0, 150)}`; continue; }
     const j = JSON.parse(text), d = j.data || {};
     const list = [...(d.products || [])].map(slim).filter(p => p.name && p.link);
+    if (!status.sample && (d.products || [])[0]) { const p0 = d.products[0]; status.sample = Object.fromEntries(Object.entries(p0).map(([k, v]) => [k, JSON.stringify(v).slice(0, 400)])); }
     result.cats[cat] = { products: list, footer: d.notices && d.notices.footer ? String(d.notices.footer).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().slice(0, 600) : "" };
     status.cats[cat] = list.length;
   } catch (e) { status.cats[cat] = "Fehler " + String(e.message).slice(0, 120); }
