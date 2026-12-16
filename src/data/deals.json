@@ -3,6 +3,43 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "akku-staubsauger-fuer-zuhause-kabelloser-stabstaubsauger-45k-pa-bgnq",
+      "asin": "B0GVYTBGNQ",
+      "brand": "iXlion",
+      "cat": "home",
+      "now": 69.99,
+      "was": 99.99,
+      "title": {
+        "de": "Akku Staubsauger für Zuhause kabelloser Stabstaubsauger: 45K Pa, 550 W, Anti-Tangle-Bürste, HEPA-Filter, 60 Min, Abnehmbare Batterie , LED …",
+        "en": "Akku Staubsauger für Zuhause kabelloser Stabstaubsauger: 45K Pa, 550 W, Anti-Tangle-Bürste, HEPA-Filter, 60 Min, Abnehmbare Batterie , LED …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch xiannengfushi (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by xiannengfushi (marketplace)."
+      },
+      "added": "2026-12-16T19:22:00+01:00",
+      "checked": "2026-12-16T19:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "5m-flexible-autorennbahn-kinder-ab-3-jahren-3-gc8m",
+      "asin": "B0HG11GC8M",
+      "brand": "Pfloge",
+      "cat": "toys",
+      "now": 21.17,
+      "was": 26.99,
+      "title": {
+        "de": "5M Flexible Autorennbahn Kinder ab 3 Jahren, 3 Spurige DIY-Rennbahn,3 Autos",
+        "en": "5M Flexible Autorennbahn Kinder ab 3 Jahren, 3 Spurige DIY-Rennbahn,3 Autos"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch LUOLIN TRADE LIMITED (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = was-price per Amazon. Sold by LUOLIN TRADE LIMITED (marketplace)."
+      },
+      "added": "2026-12-16T19:22:00+01:00",
+      "checked": "2026-12-16T19:22:00+01:00"
+    },
+    {
       "id": "kerzen-weihnachtsgeschenke-fuer-frauen-maenner-duftkerze-weihnachten-9-5h95",
       "asin": "B0H97V5H95",
       "brand": "Trulloyoo",
