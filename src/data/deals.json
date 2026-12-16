@@ -3,6 +3,62 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "color-copy-laserdruckpapier-120g-m2-a4-250-blatt-czce",
+      "asin": "B00ET4CZCE",
+      "brand": "Color Copy",
+      "cat": "computer",
+      "now": 6.72,
+      "was": 13.63,
+      "title": {
+        "de": "Color Copy Laserdruckpapier, 120g/m2, A4, 250 Blatt",
+        "en": "Color Copy Laserdruckpapier, 120g/m2, A4, 250 Blatt"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T21:22:00+01:00",
+      "checked": "2026-12-16T21:22:00+01:00"
+    },
+    {
+      "id": "xiaomi-poco-c95-pro-smartphone-8-256-gb-kx8b",
+      "asin": "B0HGG8KX8B",
+      "brand": "Xiaomi",
+      "cat": "phone",
+      "now": 204.9,
+      "was": 329.9,
+      "title": {
+        "de": "Xiaomi POCO C95 Pro, Smartphone 8+256 GB, Grün, 7500mAh, 45W Schnellladen",
+        "en": "Xiaomi POCO C95 Pro, Smartphone 8+256 GB, Grün, 7500mAh, 45W Schnellladen"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T21:22:00+01:00",
+      "checked": "2026-12-16T21:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "amzfast-27-zoll-280hz-curved-gaming-monitor-1920x1080-z69f",
+      "asin": "B0DYJZZ69F",
+      "brand": "Amzfast",
+      "cat": "computer",
+      "now": 139.98,
+      "was": 179.99,
+      "title": {
+        "de": "Amzfast 27 Zoll 280Hz Curved Gaming Monitor, 1920x1080 FHD, 4000:1 Kontrast, 95% DCI-P3, 130% sRGB, 400cd/m², AI DBL, Eye Care, 1ms MPRT, …",
+        "en": "Amzfast 27 Zoll 280Hz Curved Gaming Monitor, 1920x1080 FHD, 4000:1 Kontrast, 95% DCI-P3, 130% sRGB, 400cd/m², AI DBL, Eye Care, 1ms MPRT, …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amzfast  Official (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amzfast  Official (marketplace)."
+      },
+      "added": "2026-12-16T21:22:00+01:00",
+      "checked": "2026-12-16T21:22:00+01:00",
+      "validUntil": "2026-12-24"
+    },
+    {
       "id": "soundcore-by-anker-select-4-go-bluetooth-mini-5x7k",
       "asin": "B0DHCG5X7K",
       "brand": "Soundcore",
