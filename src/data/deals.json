@@ -3,6 +3,61 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "soundcore-by-anker-select-4-go-bluetooth-mini-5x7k",
+      "asin": "B0DHCG5X7K",
+      "brand": "Soundcore",
+      "cat": "speaker",
+      "now": 18.99,
+      "was": 29.99,
+      "title": {
+        "de": "soundcore by Anker Select 4 Go Bluetooth Mini Lautsprecher, ultraportabel",
+        "en": "soundcore by Anker Select 4 Go Bluetooth Mini Lautsprecher, ultraportabel"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch AnkerDirect DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by AnkerDirect DE (marketplace)."
+      },
+      "added": "2026-12-16T20:22:00+01:00",
+      "checked": "2026-12-16T20:22:00+01:00"
+    },
+    {
+      "id": "de-longhi-magnifica-evo-kaffeevollautomat-7-rezepte-schwarz-q965",
+      "asin": "B09CGRQ965",
+      "brand": "De'Longhi",
+      "cat": "kitchen",
+      "now": 349.99,
+      "was": 479.9,
+      "title": {
+        "de": "De'Longhi Magnifica Evo - Kaffeevollautomat 7 Rezepte Schwarz",
+        "en": "De'Longhi Magnifica Evo - Kaffeevollautomat 7 Rezepte Schwarz"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T20:22:00+01:00",
+      "checked": "2026-12-16T20:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "philips-kaffeevollautomat-lattego-5500-serie-schwarz-20-spezialitaeten-kj1b",
+      "asin": "B0CTCQKJ1B",
+      "brand": "PHILIPS",
+      "cat": "kitchen",
+      "now": 619.99,
+      "was": 799.99,
+      "title": {
+        "de": "PHILIPS Kaffeevollautomat LatteGo 5500 Serie, Schwarz, 20 Spezialitäten",
+        "en": "PHILIPS Kaffeevollautomat LatteGo 5500 Serie, Schwarz, 20 Spezialitäten"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-16T20:22:00+01:00",
+      "checked": "2026-12-16T20:22:00+01:00"
+    },
+    {
       "id": "akku-staubsauger-fuer-zuhause-kabelloser-stabstaubsauger-45k-pa-bgnq",
       "asin": "B0GVYTBGNQ",
       "brand": "iXlion",
