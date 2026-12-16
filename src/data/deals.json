@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "kerzen-weihnachtsgeschenke-fuer-frauen-maenner-duftkerze-weihnachten-9-5h95",
+      "asin": "B0H97V5H95",
+      "brand": "Trulloyoo",
+      "cat": "home",
+      "now": 8.98,
+      "was": 17.99,
+      "title": {
+        "de": "Kerzen Weihnachtsgeschenke für Frauen Männer,Duftkerze Weihnachten 9 Stück",
+        "en": "Kerzen Weihnachtsgeschenke für Frauen Männer,Duftkerze Weihnachten 9 Stück"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 16.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch CRXTECH (Marketplace).",
+        "en": "Amazon price via Amazon API on 16.12.2026; reference = was-price per Amazon. Sold by CRXTECH (marketplace)."
+      },
+      "added": "2026-12-16T18:22:00+01:00",
+      "checked": "2026-12-16T18:22:00+01:00",
+      "validUntil": "2026-12-18"
+    },
+    {
       "id": "2-stueck-8-0ah-gba-kompatibel-fuer-bosch-ksvj",
       "asin": "B0GZ3MKSVJ",
       "brand": "TOPBATT",
