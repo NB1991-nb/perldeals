@@ -2,7 +2,7 @@
 declare(strict_types=1);
 /*
  * Ankauf-Auftrag (Einsendung) – Formular auf /reseller/ankauf/auftrag/ (seit 08.11.2026).
- * POST: name, email, street, city, phone?, kategorie, positionen, preis?, bezug?, agb=1, eigentum=1, website (Honeypot)
+ * POST: name, email, street, city, phone?, inhaber, iban, kategorie, positionen, preis?, bezug?, agb=1, eigentum=1, website (Honeypot)
  * Erzeugt eine Auftragsnummer, schickt dem Kunden die Auftragsbestätigung (Versandadresse, Begleitzettel, Ablauf)
  * und perldeals eine Kopie (Antwort-an = Kunde). Es wird nichts auf dem Server gespeichert.
  */
@@ -25,7 +25,19 @@ $phone = preg_replace('/[^0-9+ \/()-]/', '', $one('phone', 40));
 $cats = ['Pokémon-Karten','One-Piece-Karten','Yu-Gi-Oh-Karten','Andere Sammelkarten','Retro-Konsolen','Videospiele','LEGO','Uhren','Sonstiges'];
 $cat = in_array($_POST['kategorie'] ?? '', $cats, true) ? $_POST['kategorie'] : 'Sonstiges';
 $pos = $clip('positionen', 4000); $preis = $one('preis', 20); $bezug = $one('bezug', 80);
-if ($name === '' || !$email || $street === '' || $city === '' || mb_strlen($pos) < 10) $fail('felder');
+$inhaber = $one('inhaber', 80);
+$iban = strtoupper(preg_replace('/[^A-Za-z0-9]/', '', (string)($_POST['iban'] ?? '')));
+$ibanOk = function (string $i): bool {
+    if (!preg_match('/^[A-Z]{2}\d{2}[A-Z0-9]{11,30}$/', $i)) return false;
+    $r = substr($i, 4) . substr($i, 0, 4); $num = '';
+    foreach (str_split($r) as $c) $num .= ctype_alpha($c) ? (string)(ord($c) - 55) : $c;
+    $mod = 0; foreach (str_split($num, 7) as $part) $mod = (int)(($mod . $part) % 97);
+    return $mod === 1;
+};
+if ($name === '' || !$email || $street === '' || $city === '' || mb_strlen($pos) < 10 || $inhaber === '') $fail('felder');
+if (!$ibanOk($iban)) $fail('iban');
+$ibanFmt = trim(chunk_split($iban, 4, ' '));
+$ibanMask = substr($iban, 0, 4) . ' **** **** ' . substr($iban, -4);
 if (($_POST['agb'] ?? '') !== '1' || ($_POST['eigentum'] ?? '') !== '1') $fail('consent');
 
 $nr = 'PD-' . gmdate('ymd') . '-' . strtoupper(substr(bin2hex(random_bytes(3)), 0, 5));
@@ -48,7 +60,7 @@ $cust = implode("\n", [
     "",
     "danke für deinen Ankauf-Auftrag bei perldeals. Deine Auftragsnummer: $nr",
     "",
-    "Wichtig: Der Auftrag ist noch kein Verkauf. Nach Eingang prüfen wir deine Ware und schicken dir ein verbindliches Angebot per E-Mail (in der Regel innerhalb von 5 Werktagen, gültig 7 Tage). Erst wenn du es annimmst, kommt der Kauf zustande. Dann überweisen wir innerhalb von 3 Werktagen und erstatten dir die Kosten eines versicherten Standardversands.",
+    "Wichtig: Der Auftrag ist noch kein Verkauf. Nach Eingang prüfen wir deine Ware und schicken dir ein verbindliches Angebot per E-Mail (in der Regel innerhalb von 5 Werktagen, gültig 7 Tage). Erst wenn du es annimmst, kommt der Kauf zustande. Dann überweisen wir innerhalb von 3 Werktagen auf dein angegebenes Konto ($ibanMask, Inhaber: $inhaber) und erstatten dir die Kosten eines versicherten Standardversands. Mit der Überweisung bekommst du automatisch unseren Ankaufbeleg (Gutschrift) per E-Mail.",
     "",
     "SO SCHICKST DU DEINE WARE EIN",
     ...($cat === 'Uhren' ? [
@@ -84,6 +96,7 @@ $custHtml = '<div style="font:15px/1.55 Arial,sans-serif;color:#0d2522;max-width
 $own = implode("\n", [
     "Neuer Ankauf-Auftrag $nr ($when)", "",
     "Name: $name", "E-Mail: $email", "Telefon: " . ($phone ?: '-'), "Anschrift: $street, $city",
+    "Kontoinhaber: $inhaber", "IBAN: $ibanFmt", "",
     "Kategorie: $cat", "Preisvorstellung: " . ($preis ?: '-'), "Bezug/Vorabangebot: " . ($bezug ?: '-'), "",
     "Positionen:", $pos, "",
     "Ankaufbedingungen akzeptiert: ja · Eigentum/18+ bestätigt: ja",
