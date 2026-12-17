@@ -3,6 +3,212 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "45w-power-bank-20000mah-powerbank-fuer-iphone-mit-m9m9",
+      "asin": "B0HMGWM9M9",
+      "brand": "IGGPBB",
+      "cat": "phone",
+      "now": 29.99,
+      "was": 107.1,
+      "title": {
+        "de": "45W Power Bank, 20000mAh Powerbank für iPhone mit 2 integriertem Kabel",
+        "en": "45W Power Bank, 20000mAh Powerbank für iPhone mit 2 integriertem Kabel"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 17.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch ZHKAI-US (Marketplace).",
+        "en": "Amazon price via Amazon API on 17.12.2026; reference = was-price per Amazon. Sold by ZHKAI-US (marketplace)."
+      },
+      "added": "2026-12-17T07:22:00+01:00",
+      "checked": "2026-12-17T07:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "hama-usb-c-schnellladegeraet-gan-65-watt-2x-ww1s",
+      "asin": "B0DQ1PWW1S",
+      "brand": "Hama",
+      "cat": "computer",
+      "now": 24.95,
+      "was": 54.99,
+      "title": {
+        "de": "Hama USB C, Schnellladegerät GaN 65 Watt, 2X USB-C, 1x USB-A, klappbar",
+        "en": "Hama USB C, Schnellladegerät GaN 65 Watt, 2X USB-C, 1x USB-A, klappbar"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 17.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 17.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-17T07:22:00+01:00",
+      "checked": "2026-12-17T07:22:00+01:00"
+    },
+    {
+      "id": "barbie-adventskalender-mit-puppe-und-fantasiezubehoer-8mrx",
+      "asin": "B0DLBW8MRX",
+      "brand": "Barbie",
+      "cat": "toys",
+      "now": 17.99,
+      "was": 29.99,
+      "title": {
+        "de": "Barbie Adventskalender mit Puppe und Fantasiezubehör",
+        "en": "Barbie Adventskalender mit Puppe und Fantasiezubehör"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 17.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 17.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-17T07:22:00+01:00",
+      "checked": "2026-12-17T07:22:00+01:00"
+    },
+    {
+      "id": "starthilfe-powerbank-fuer-pkw-9000a-all-gas-12-t7f8",
+      "asin": "B0FXB1T7F8",
+      "brand": "TREKURE",
+      "cat": "tools",
+      "now": 49.99,
+      "was": 69.99,
+      "title": {
+        "de": "Starthilfe Powerbank für PKW 9000A (All Gas/12,0L Diesel), Auto Starthilfe 26800mAh, 12V Autobatterie Booster mit 800 Lumen Taschenlampe, 2 …",
+        "en": "Starthilfe Powerbank für PKW 9000A (All Gas/12,0L Diesel), Auto Starthilfe 26800mAh, 12V Autobatterie Booster mit 800 Lumen Taschenlampe, 2 …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 17.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch KAClCAL (Marketplace).",
+        "en": "Amazon price via Amazon API on 17.12.2026; reference = list price (RRP) per Amazon. Sold by KAClCAL (marketplace)."
+      },
+      "added": "2026-12-17T07:22:00+01:00",
+      "checked": "2026-12-17T07:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "qggq-architecture-klemmbausteine-ideas-mini-bausteinen-film-stem-3jrd",
+      "asin": "B0G24Y3JRD",
+      "brand": "QGGQ",
+      "cat": "toys",
+      "now": 35.97,
+      "was": 49.99,
+      "title": {
+        "de": "QGGQ Architecture Klemmbausteine Ideas Mini Bausteinen, Film STEM Lord Magic Moc Rings deko Geschenk für Erwachsene Jungen ab 8-16+ Nicht …",
+        "en": "QGGQ Architecture Klemmbausteine Ideas Mini Bausteinen, Film STEM Lord Magic Moc Rings deko Geschenk für Erwachsene Jungen ab 8-16+ Nicht …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 17.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Jitai Toy (Marketplace).",
+        "en": "Amazon price via Amazon API on 17.12.2026; reference = list price (RRP) per Amazon. Sold by Jitai Toy (marketplace)."
+      },
+      "added": "2026-12-17T07:22:00+01:00",
+      "checked": "2026-12-17T07:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "bestisan-soundbar-fuer-tv-2-1-soundbar-mit-4jlr",
+      "asin": "B0GQXD4JLR",
+      "brand": "BESTISAN",
+      "cat": "speaker",
+      "now": 59.99,
+      "was": 79.99,
+      "title": {
+        "de": "BESTISAN Soundbar für tv, 2.1 Soundbar mit HDMI eARC, AUX, optischem Eingang, USB-Wiedergabe für PC/Gaming/Projektoren, 16,5 Zoll",
+        "en": "BESTISAN Soundbar für tv, 2.1 Soundbar mit HDMI eARC, AUX, optischem Eingang, USB-Wiedergabe für PC/Gaming/Projektoren, 16,5 Zoll"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 17.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch HJX US (Marketplace).",
+        "en": "Amazon price via Amazon API on 17.12.2026; reference = list price (RRP) per Amazon. Sold by HJX US (marketplace)."
+      },
+      "added": "2026-12-17T07:22:00+01:00",
+      "checked": "2026-12-17T07:22:00+01:00"
+    },
+    {
+      "id": "soundcore-by-anker-p20i-kabellose-bluetooth-kopfhoerer-in-p346",
+      "asin": "B0D5HSP346",
+      "brand": "Soundcore",
+      "cat": "headphones",
+      "now": 21.24,
+      "was": 27.99,
+      "title": {
+        "de": "Soundcore by Anker P20i Kabellose Bluetooth Kopfhörer in-Ear, 10mm Treiber, Bluetooth 5.3, Anpassbarer EQ, 30 Std. Spielzeit, IPX5 …",
+        "en": "Soundcore by Anker P20i Kabellose Bluetooth Kopfhörer in-Ear, 10mm Treiber, Bluetooth 5.3, Anpassbarer EQ, 30 Std. Spielzeit, IPX5 …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 17.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch AnkerDirect DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 17.12.2026; reference = was-price per Amazon. Sold by AnkerDirect DE (marketplace)."
+      },
+      "added": "2026-12-17T07:22:00+01:00",
+      "checked": "2026-12-17T07:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "entersports-bauchroller-bauchmuskeltrainer-bauchmuskelroller-mit-zwei-mpft",
+      "asin": "B0F25TMPFT",
+      "brand": "EnterSports",
+      "cat": "sport",
+      "now": 12.9,
+      "was": 16.97,
+      "title": {
+        "de": "EnterSports Bauchroller, Bauchmuskeltrainer, Bauchmuskelroller mit Zwei Kniematte, Bauchrad Für Bauchmuskeltraining, Bauchtrainer für …",
+        "en": "EnterSports Bauchroller, Bauchmuskeltrainer, Bauchmuskelroller mit Zwei Kniematte, Bauchrad Für Bauchmuskeltraining, Bauchtrainer für …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 17.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch SCTTREES-EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 17.12.2026; reference = list price (RRP) per Amazon. Sold by SCTTREES-EU (marketplace)."
+      },
+      "added": "2026-12-17T07:22:00+01:00",
+      "checked": "2026-12-17T07:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "lavera-anti-uv-fluid-lsf-30-schuetzt-vor-mnkw",
+      "asin": "B0CYCBMNKW",
+      "brand": "lavera",
+      "cat": "beauty",
+      "now": 7.56,
+      "was": 9.99,
+      "title": {
+        "de": "lavera Anti-UV Fluid LSF 30 - schützt vor UV-Strahlung - mineralischer Schutz - gegen sonnenbedingte Hautalterung - vegan - Naturkosmetik - …",
+        "en": "lavera Anti-UV Fluid LSF 30 - schützt vor UV-Strahlung - mineralischer Schutz - gegen sonnenbedingte Hautalterung - vegan - Naturkosmetik - …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 17.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 17.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-17T07:22:00+01:00",
+      "checked": "2026-12-17T07:22:00+01:00",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "powarobor-2x-bl1850b-18v-5-5ah-ersatzakku-kompatibel-gy1z",
+      "asin": "B0DK2QGY1Z",
+      "brand": "Powarobor",
+      "cat": "tools",
+      "now": 46.86,
+      "was": 58.98,
+      "title": {
+        "de": "Powarobor 2X BL1850B 18V 5,5Ah ErsatzAkku Kompatibel Mit Makita 18V Akku",
+        "en": "Powarobor 2X BL1850B 18V 5,5Ah ErsatzAkku Kompatibel Mit Makita 18V Akku"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 17.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch LUODANMEI (Marketplace).",
+        "en": "Amazon price via Amazon API on 17.12.2026; reference = list price (RRP) per Amazon. Sold by LUODANMEI (marketplace)."
+      },
+      "added": "2026-12-17T07:22:00+01:00",
+      "checked": "2026-12-17T07:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "vexilar-v10-pro-akku-staubsauger-kabellos-45-kpa-kqtn",
+      "asin": "B0HHDSKQTN",
+      "brand": "Vexilar",
+      "cat": "home",
+      "now": 79.99,
+      "was": 99.99,
+      "title": {
+        "de": "Vexilar V10 Pro Akku Staubsauger Kabellos, 45 kPa/450 W, 45 Min Laufzeit",
+        "en": "Vexilar V10 Pro Akku Staubsauger Kabellos, 45 kPa/450 W, 45 Min Laufzeit"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 17.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 17.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-17T07:22:00+01:00",
+      "checked": "2026-12-17T07:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
       "id": "color-copy-laserdruckpapier-120g-m2-a4-250-blatt-czce",
       "asin": "B00ET4CZCE",
       "brand": "Color Copy",
