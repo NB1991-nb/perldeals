@@ -3,6 +3,265 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "shark-detect-clean-empty-akku-staubsauger-mit-absaugstation-tg2t",
+      "asin": "B0FK56TG2T",
+      "brand": "Shark",
+      "cat": "home",
+      "now": 229.99,
+      "was": 599.99,
+      "title": {
+        "de": "Shark Detect Clean & Empty Akku-Staubsauger mit Absaugstation, Weiß",
+        "en": "Shark Detect Clean & Empty Akku-Staubsauger mit Absaugstation, Weiß"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 17.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 17.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-17T08:22:00+01:00",
+      "checked": "2026-12-17T08:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "hot-wheels-racing-formel-1-downhill-circuit-rennstrecke-sbd6",
+      "asin": "B0G3QKSBD6",
+      "brand": "Hot Wheels",
+      "cat": "toys",
+      "now": 43.9,
+      "was": 89.99,
+      "title": {
+        "de": "Hot Wheels Racing Formel 1 Downhill Circuit Rennstrecke",
+        "en": "Hot Wheels Racing Formel 1 Downhill Circuit Rennstrecke"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 17.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 17.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-17T08:22:00+01:00",
+      "checked": "2026-12-17T08:22:00+01:00"
+    },
+    {
+      "id": "triir-dr-sweat-deo-roll-on-extra-strong-6s62",
+      "asin": "B07RS66S62",
+      "brand": "Dr. Sweat",
+      "cat": "beauty",
+      "now": 11.32,
+      "was": 19.95,
+      "title": {
+        "de": "TRIIR Dr. Sweat Deo Roll-On Extra Strong Antitranspirant für extra starken Schutz gegen Schweiß und Geruch 50 ml",
+        "en": "TRIIR Dr. Sweat Deo Roll-On Extra Strong Antitranspirant für extra starken Schutz gegen Schweiß und Geruch 50 ml"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 17.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Home-Flair® (Marketplace).",
+        "en": "Amazon price via Amazon API on 17.12.2026; reference = list price (RRP) per Amazon. Sold by Home-Flair® (marketplace)."
+      },
+      "added": "2026-12-17T08:22:00+01:00",
+      "checked": "2026-12-17T08:22:00+01:00"
+    },
+    {
+      "id": "tosy-magnet-pyramid-stone-1-milliarde-formen-12-xbdv",
+      "asin": "B0DMSVXBDV",
+      "brand": "TOSY",
+      "cat": "toys",
+      "now": 19.79,
+      "was": 32.99,
+      "title": {
+        "de": "TOSY Magnet Pyramid Stone – 1 Milliarde Formen, 12-teiliger Formwandler, holografisches kreatives Magnetpuzzle, STEM-Geschenk zu …",
+        "en": "TOSY Magnet Pyramid Stone – 1 Milliarde Formen, 12-teiliger Formwandler, holografisches kreatives Magnetpuzzle, STEM-Geschenk zu …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 17.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch TOSY DE Store (Marketplace).",
+        "en": "Amazon price via Amazon API on 17.12.2026; reference = list price (RRP) per Amazon. Sold by TOSY DE Store (marketplace)."
+      },
+      "added": "2026-12-17T08:22:00+01:00",
+      "checked": "2026-12-17T08:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "philips-sonicare-w2-optimal-white-original-ersatzbuerstenkoepfe-weiss-9jn7",
+      "asin": "B0DHKS9JN7",
+      "brand": "PHILIPS",
+      "cat": "beauty",
+      "now": 29.99,
+      "was": 49.99,
+      "title": {
+        "de": "Philips Sonicare W2 Optimal White, Original Ersatzbürstenköpfe, Weiß, 8er-Pack, HX6068/87",
+        "en": "Philips Sonicare W2 Optimal White, Original Ersatzbürstenköpfe, Weiß, 8er-Pack, HX6068/87"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 17.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 17.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-17T08:22:00+01:00",
+      "checked": "2026-12-17T08:22:00+01:00",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "veet-men-intimate-trimmer-fuer-intimbereich-gesicht-koerper-86vj",
+      "asin": "B0DY1Y86VJ",
+      "brand": "Veet",
+      "cat": "beauty",
+      "now": 26.58,
+      "was": 39.99,
+      "title": {
+        "de": "Veet Men Intimate Trimmer für Intimbereich, Gesicht & Körper, wasserfest",
+        "en": "Veet Men Intimate Trimmer für Intimbereich, Gesicht & Körper, wasserfest"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 17.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 17.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-17T08:22:00+01:00",
+      "checked": "2026-12-17T08:22:00+01:00"
+    },
+    {
+      "id": "digitalkamera-56mp-1080p-fotokamera-mit-32gb-sd-karte-fm7m",
+      "asin": "B0HBQ4FM7M",
+      "brand": "Sealong",
+      "cat": "computer",
+      "now": 39.99,
+      "was": 59.99,
+      "title": {
+        "de": "Digitalkamera 56MP 1080P Fotokamera mit 32GB SD-Karte & 2 Akkus, 16-Fach Digitalzoom mit 2,8\" LCD-Display, Fotoapparat Kompakt …",
+        "en": "Digitalkamera 56MP 1080P Fotokamera mit 32GB SD-Karte & 2 Akkus, 16-Fach Digitalzoom mit 2,8\" LCD-Display, Fotoapparat Kompakt …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 17.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch RECTANGLE SUN limited (Marketplace).",
+        "en": "Amazon price via Amazon API on 17.12.2026; reference = list price (RRP) per Amazon. Sold by RECTANGLE SUN limited (marketplace)."
+      },
+      "added": "2026-12-17T08:22:00+01:00",
+      "checked": "2026-12-17T08:22:00+01:00"
+    },
+    {
+      "id": "lego-creator-3in1-wilde-tiere-praechtiges-nashorn-mit-v3x9",
+      "asin": "B0DWXQV3X9",
+      "brand": "LEGO",
+      "cat": "toys",
+      "now": 41.69,
+      "was": 59.99,
+      "title": {
+        "de": "LEGO Creator 3in1 Wilde Tiere: Prächtiges Nashorn mit Vögeln 31171",
+        "en": "LEGO Creator 3in1 Wilde Tiere: Prächtiges Nashorn mit Vögeln 31171"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 17.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 17.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-17T08:22:00+01:00",
+      "checked": "2026-12-17T08:22:00+01:00"
+    },
+    {
+      "id": "mini-beamer-philoent-smart-projektor-4k-1080p-unterstuetzt-wsx1",
+      "asin": "B0GXJVWSX1",
+      "brand": "Philoent",
+      "cat": "smarthome",
+      "now": 69.99,
+      "was": 99.99,
+      "title": {
+        "de": "Mini Beamer, Philoent Smart Projektor 4K/1080P Unterstützt Neueste Apps WiFi 6 Bluetooth 5.4 Auto Screen Trapezkorrektur Niedriges …",
+        "en": "Mini Beamer, Philoent Smart Projektor 4K/1080P Unterstützt Neueste Apps WiFi 6 Bluetooth 5.4 Auto Screen Trapezkorrektur Niedriges …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 17.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch X-Cloud-X (Marketplace).",
+        "en": "Amazon price via Amazon API on 17.12.2026; reference = list price (RRP) per Amazon. Sold by X-Cloud-X (marketplace)."
+      },
+      "added": "2026-12-17T08:22:00+01:00",
+      "checked": "2026-12-17T08:22:00+01:00"
+    },
+    {
+      "id": "haiboxing-18859e-1-18-rc-monstertruck-4wd-offroad-1bb2",
+      "asin": "B0FR4N1BB2",
+      "brand": "HAIBOXING",
+      "cat": "toys",
+      "now": 80.99,
+      "was": 104.9,
+      "title": {
+        "de": "HAIBOXING 18859E 1:18 RC Monstertruck 4WD Offroad, 36 km/h Ferngesteuertes RC Auto mit Alu-Kappen-Öl-Stoßdämpfern, Metall-Antriebswelle, …",
+        "en": "HAIBOXING 18859E 1:18 RC Monstertruck 4WD Offroad, 36 km/h Ferngesteuertes RC Auto mit Alu-Kappen-Öl-Stoßdämpfern, Metall-Antriebswelle, …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 17.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch HBX-RC (Marketplace).",
+        "en": "Amazon price via Amazon API on 17.12.2026; reference = list price (RRP) per Amazon. Sold by HBX-RC (marketplace)."
+      },
+      "added": "2026-12-17T08:22:00+01:00",
+      "checked": "2026-12-17T08:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "tresko-flexischlauch-22-5-m-flexibler-gartenschlauch-dehnbar-2qp6",
+      "asin": "B08BG12QP6",
+      "brand": "TRESKO",
+      "cat": "garden",
+      "now": 21.74,
+      "was": 27.79,
+      "title": {
+        "de": "TRESKO® flexiSchlauch 22,5 m - Flexibler Gartenschlauch dehnbar – Flexi Wonder Knickfrei Flexibel",
+        "en": "TRESKO® flexiSchlauch 22,5 m - Flexibler Gartenschlauch dehnbar – Flexi Wonder Knickfrei Flexibel"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 17.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch DWD-Company GmbH & Co. KG (Marketplace).",
+        "en": "Amazon price via Amazon API on 17.12.2026; reference = list price (RRP) per Amazon. Sold by DWD-Company GmbH & Co. KG (marketplace)."
+      },
+      "added": "2026-12-17T08:22:00+01:00",
+      "checked": "2026-12-17T08:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "gxtrust-azor-gaming-tastatur-mit-beleuchtung-deutsches-layout-lq91",
+      "asin": "B08GKNLQ91",
+      "brand": "GXTrust",
+      "cat": "computer",
+      "now": 15.99,
+      "was": 19.99,
+      "title": {
+        "de": "GXTrust Azor Gaming Tastatur mit Beleuchtung Deutsches Layout (QWERTZ)",
+        "en": "GXTrust Azor Gaming Tastatur mit Beleuchtung Deutsches Layout (QWERTZ)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 17.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 17.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-17T08:22:00+01:00",
+      "checked": "2026-12-17T08:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "viss-max-power-scheuermilch-pure-white-x-500-r9bg",
+      "asin": "B09XBPR9BG",
+      "brand": "Viss",
+      "cat": "home",
+      "now": 1.59,
+      "was": 1.99,
+      "title": {
+        "de": "Viss Max Power Scheuermilch Pure White x 500 ml",
+        "en": "Viss Max Power Scheuermilch Pure White x 500 ml"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 17.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 17.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-17T08:22:00+01:00",
+      "checked": "2026-12-17T08:22:00+01:00"
+    },
+    {
+      "id": "amorxiao-duftkerzen-geschenkset-sandelholz-rauchige-vanille-2-x-m9hw",
+      "asin": "B0HN57M9HW",
+      "brand": "Amorxiao",
+      "cat": "home",
+      "now": 15.99,
+      "was": 19.99,
+      "title": {
+        "de": "AMORXIAO Duftkerzen Geschenkset, Sandelholz & Rauchige Vanille, 2 x 226 g",
+        "en": "AMORXIAO Duftkerzen Geschenkset, Sandelholz & Rauchige Vanille, 2 x 226 g"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 17.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Zemai EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 17.12.2026; reference = list price (RRP) per Amazon. Sold by Zemai EU (marketplace)."
+      },
+      "added": "2026-12-17T08:22:00+01:00",
+      "checked": "2026-12-17T08:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
       "id": "45w-power-bank-20000mah-powerbank-fuer-iphone-mit-m9m9",
       "asin": "B0HMGWM9M9",
       "brand": "IGGPBB",
