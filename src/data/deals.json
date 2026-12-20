@@ -3,6 +3,44 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "febreze-bad-lufterfrischer-reine-frische-5-stueck-bekaempft-un-jfh9",
+      "asin": "B0CQMJJFH9",
+      "brand": "Febreze",
+      "cat": "home",
+      "now": 9.99,
+      "was": 14.99,
+      "title": {
+        "de": "Febreze Bad Lufterfrischer Reine Frische, 5 Stück | Bekämpft und verhindert Badgerüche kontinuierlich und sorgt für lang anhaltende Frische.",
+        "en": "Febreze Bad Lufterfrischer Reine Frische, 5 Stück | Bekämpft und verhindert Badgerüche kontinuierlich und sorgt für lang anhaltende Frische."
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-20T18:22:00+01:00",
+      "checked": "2026-12-20T18:22:00+01:00",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "piz-buin-sonnenpflege-sonnenschutz-lotion-lsf15-1er-pack-1-x-2-lkbt",
+      "asin": "B07NKGLKBT",
+      "brand": "Piz Buin",
+      "cat": "beauty",
+      "now": 11.15,
+      "was": 13.94,
+      "title": {
+        "de": "Piz Buin Sonnenpflege Sonnenschutz Lotion LSF15, 1er Pack (1 x 200 ml)",
+        "en": "Piz Buin Sonnenpflege Sonnenschutz Lotion LSF15, 1er Pack (1 x 200 ml)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch winwingoods (Marketplace).",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = was-price per Amazon. Sold by winwingoods (marketplace)."
+      },
+      "added": "2026-12-20T18:22:00+01:00",
+      "checked": "2026-12-20T18:22:00+01:00",
+      "validUntil": "2026-12-25"
+    },
+    {
       "id": "old-spice-whitewater-3-in-1-mehrzweck-shampoo-fuer-haar-gesich-lmrq",
       "asin": "B0BQJ7LMRQ",
       "brand": "Old Spice",
