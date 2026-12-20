@@ -3,6 +3,139 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "severin-filterkaffee-maschine-mit-glaskanne-1000w-tropf-stopp-q78m",
+      "asin": "B0DJ31Q78M",
+      "brand": "SEVERIN",
+      "cat": "kitchen",
+      "now": 29.99,
+      "was": 69.99,
+      "title": {
+        "de": "Severin Filterkaffee-Maschine mit Glaskanne, 1000W, Tropf-Stopp | Schwenkfilter, automatische Abschaltung, Kontrollleuchte, Kabelfach …",
+        "en": "Severin Filterkaffee-Maschine mit Glaskanne, 1000W, Tropf-Stopp | Schwenkfilter, automatische Abschaltung, Kontrollleuchte, Kabelfach …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-20T10:22:00+01:00",
+      "checked": "2026-12-20T10:22:00+01:00",
+      "validUntil": "2026-12-25"
+    },
+    {
+      "id": "akku-staubsauger-kabellos-680w-65kpa-70minfuertierhaare-teppic-1m92",
+      "asin": "B0HFVN1M92",
+      "brand": "TVTAU",
+      "cat": "home",
+      "now": 113.99,
+      "was": 199.99,
+      "title": {
+        "de": "Akku Staubsauger Kabellos 680W/65KPa/70MinfürTierhaare&Teppiche&Hartböden | X1 Handstaubsauger …",
+        "en": "Akku Staubsauger Kabellos 680W/65KPa/70MinfürTierhaare&Teppiche&Hartböden | X1 Handstaubsauger …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch TVTAU Haupt (Marketplace).",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = list price (RRP) per Amazon. Sold by TVTAU Haupt (marketplace)."
+      },
+      "added": "2026-12-20T10:22:00+01:00",
+      "checked": "2026-12-20T10:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "tom-tailor-renforce-bettwaesche-80x80-cm-135x200-cm-100-baumwo-m8z7",
+      "asin": "B0CW6FM8Z7",
+      "brand": "TOM TAILOR",
+      "cat": "home",
+      "now": 22.99,
+      "was": 39.99,
+      "title": {
+        "de": "TOM TAILOR Renforcé-Bettwäsche, 80x80 cm + 135x200 cm, 100% Baumwolle/ Renforcé, mit Wendemotiv und farbigem Markenreißverschluss …",
+        "en": "TOM TAILOR Renforcé-Bettwäsche, 80x80 cm + 135x200 cm, 100% Baumwolle/ Renforcé, mit Wendemotiv und farbigem Markenreißverschluss …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-20T10:22:00+01:00",
+      "checked": "2026-12-20T10:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "cherry-stream-keyboard-kabelgebundene-tastatur-usb-anschluss-w-68y5",
+      "asin": "B07Y3W68Y5",
+      "brand": "CHERRY",
+      "cat": "computer",
+      "now": 24.99,
+      "was": 36.99,
+      "title": {
+        "de": "CHERRY Stream Keyboard, Kabelgebundene Tastatur (USB-Anschluss), Weiß-Grau | Deutsches Layout (QWERTZ), Fullsize-Keyboard mit …",
+        "en": "CHERRY Stream Keyboard, Kabelgebundene Tastatur (USB-Anschluss), Weiß-Grau | Deutsches Layout (QWERTZ), Fullsize-Keyboard mit …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-20T10:22:00+01:00",
+      "checked": "2026-12-20T10:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "luckfire-m7-tuev-zertifizierte-starthilfe-powerbank-fuer-pkw-m-1ny7",
+      "asin": "B0DPSM1NY7",
+      "brand": "Luckfire",
+      "cat": "tools",
+      "now": 94.99,
+      "was": 139.99,
+      "title": {
+        "de": "LUCKFIRE M7 TÜV-zertifizierte Starthilfe Powerbank für Pkw mit Kompressor | 0V-Start, Steuergerät-Schutz durch SmartIgnition …",
+        "en": "LUCKFIRE M7 TÜV-zertifizierte Starthilfe Powerbank für Pkw mit Kompressor | 0V-Start, Steuergerät-Schutz durch SmartIgnition …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Luckfire (Marketplace).",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = list price (RRP) per Amazon. Sold by Luckfire (marketplace)."
+      },
+      "added": "2026-12-20T10:22:00+01:00",
+      "checked": "2026-12-20T10:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "8-stuecke-aufsteckbuersten-ersatzzahnbuersten-kompatibel-mit-p-5my1",
+      "asin": "B09F6J5MY1",
+      "brand": "aismaili",
+      "cat": "beauty",
+      "now": 9.99,
+      "was": 13.99,
+      "title": {
+        "de": "8 Stücke Aufsteckbürsten Ersatzzahnbürsten Kompatibel mit Philips Sonicare Elektrische Zahnbürste, 4 Stücke Weiße und 4 Stücke Schwarz …",
+        "en": "8 Stücke Aufsteckbürsten Ersatzzahnbürsten Kompatibel mit Philips Sonicare Elektrische Zahnbürste, 4 Stücke Weiße und 4 Stücke Schwarz …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch shushua (Marketplace).",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = was-price per Amazon. Sold by shushua (marketplace)."
+      },
+      "added": "2026-12-20T10:22:00+01:00",
+      "checked": "2026-12-20T10:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "fanxiang-s101q-256gb-sata-iii-ssd-2-5-zoll-interne-festplatte-6br5",
+      "asin": "B0CM396BR5",
+      "brand": "fanxiang",
+      "cat": "computer",
+      "now": 31.99,
+      "was": 42.99,
+      "title": {
+        "de": "fanxiang S101Q 256GB SATA III SSD 2,5 Zoll Interne Festplatte für PC Laptop | Bis zu 530 MB/s Lesegeschwindigkeit, Interne SSD …",
+        "en": "fanxiang S101Q 256GB SATA III SSD 2,5 Zoll Interne Festplatte für PC Laptop | Bis zu 530 MB/s Lesegeschwindigkeit, Interne SSD …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch LDCEMS (Marketplace).",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = list price (RRP) per Amazon. Sold by LDCEMS (marketplace)."
+      },
+      "added": "2026-12-20T10:22:00+01:00",
+      "checked": "2026-12-20T10:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
       "id": "kopfhoerer-kabellos-bluetooth-5-4-kopfhoerer-2026-6d-stereo-56-58lk",
       "asin": "B0HV5M58LK",
       "brand": "Ordtop",
