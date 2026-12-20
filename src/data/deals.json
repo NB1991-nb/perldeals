@@ -3,6 +3,101 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "mortal-kombat-1-premium-edition-playstation-5-1h1h",
+      "asin": "B0C6161H1H",
+      "brand": "Warner Bros",
+      "cat": "computer",
+      "now": 22.29,
+      "was": 69.97,
+      "title": {
+        "de": "Mortal Kombat 1 Premium Edition (PlayStation 5)",
+        "en": "Mortal Kombat 1 Premium Edition (PlayStation 5)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-20T16:22:00+01:00",
+      "checked": "2026-12-20T16:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "3-in-1-jurassic-dinosaurier-klemmbausteinset-kompatibel-mit-le-3frj",
+      "asin": "B0G9VC3FRJ",
+      "brand": "GXJTYYBS",
+      "cat": "toys",
+      "now": 12.99,
+      "was": 29.99,
+      "title": {
+        "de": "3-in-1 Jurassic Dinosaurier-Klemmbausteinset kompatibel mit LEGO Dino | 327PCS Kompatibel Mit Lego. Maul und Glieder sind beweglich …",
+        "en": "3-in-1 Jurassic Dinosaurier-Klemmbausteinset kompatibel mit LEGO Dino | 327PCS Kompatibel Mit Lego. Maul und Glieder sind beweglich …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch GXJTYYBS (Marketplace).",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = list price (RRP) per Amazon. Sold by GXJTYYBS (marketplace)."
+      },
+      "added": "2026-12-20T16:22:00+01:00",
+      "checked": "2026-12-20T16:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "epson-ecotank-et-5855-din-a4-multifunktions-wi-fi-tintentankdr-wnf8",
+      "asin": "B0DSJPWNF8",
+      "brand": "Epson",
+      "cat": "computer",
+      "now": 795,
+      "was": 1229.99,
+      "title": {
+        "de": "Epson EcoTank ET-5855 DIN-A4-Multifunktions-Wi-Fi-Tintentankdrucker mit Fax",
+        "en": "Epson EcoTank ET-5855 DIN-A4-Multifunktions-Wi-Fi-Tintentankdrucker mit Fax"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch MTMoffice (Marketplace).",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = list price (RRP) per Amazon. Sold by MTMoffice (marketplace)."
+      },
+      "added": "2026-12-20T16:22:00+01:00",
+      "checked": "2026-12-20T16:22:00+01:00",
+      "validUntil": "2026-12-25"
+    },
+    {
+      "id": "gku-dashcam-auto-vorne-hinten-4k-1080p-5ghz-wifi-dashcam-mit-6-dgy8",
+      "asin": "B0C33RDGY8",
+      "brand": "GKU",
+      "cat": "tools",
+      "now": 59.95,
+      "was": 89.99,
+      "title": {
+        "de": "GKU Dashcam Auto Vorne Hinten 4K+1080P, 5GHz WiFi Dashcam mit 64GB SD Karte | Auto Kamera mit Super Nachtsicht, WDR, 170° Weitwinkel …",
+        "en": "GKU Dashcam Auto Vorne Hinten 4K+1080P, 5GHz WiFi Dashcam mit 64GB SD Karte | Auto Kamera mit Super Nachtsicht, WDR, 170° Weitwinkel …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Kuyu Store (Marketplace).",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = list price (RRP) per Amazon. Sold by Kuyu Store (marketplace)."
+      },
+      "added": "2026-12-20T16:22:00+01:00",
+      "checked": "2026-12-20T16:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "sonax-scheibenreiniger-gebrauchsfertig-orange-rosemary-5-liter-k5lp",
+      "asin": "B0FSRVK5LP",
+      "brand": "SONAX",
+      "cat": "tools",
+      "now": 7.27,
+      "was": 10.79,
+      "title": {
+        "de": "SONAX ScheibenReiniger gebrauchsfertig Orange+Rosemary (5 Liter) | Gebrauchsfertiger Sommer ScheibenReiniger mit frischem Orangenduft …",
+        "en": "SONAX ScheibenReiniger gebrauchsfertig Orange+Rosemary (5 Liter) | Gebrauchsfertiger Sommer ScheibenReiniger mit frischem Orangenduft …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-20T16:22:00+01:00",
+      "checked": "2026-12-20T16:22:00+01:00",
+      "validUntil": "2026-12-25"
+    },
+    {
       "id": "soundcore-by-anker-boom-2-outdoor-lautsprecher-80w-subwoofer-b-rvtw",
       "asin": "B0CQ53RVTW",
       "brand": "Soundcore",
