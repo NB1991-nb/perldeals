@@ -3,6 +3,82 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "soundcore-by-anker-boom-2-outdoor-lautsprecher-80w-subwoofer-b-rvtw",
+      "asin": "B0CQ53RVTW",
+      "brand": "Soundcore",
+      "cat": "speaker",
+      "now": 79.99,
+      "was": 129.99,
+      "title": {
+        "de": "Soundcore by Anker Boom 2 Outdoor-Lautsprecher, 80W, Subwoofer, BassUp 2.0 | 24h Akku, IPX7 Wasserdicht & Schwimmt, LED-Licht, EQ, BT …",
+        "en": "Soundcore by Anker Boom 2 Outdoor-Lautsprecher, 80W, Subwoofer, BassUp 2.0 | 24h Akku, IPX7 Wasserdicht & Schwimmt, LED-Licht, EQ, BT …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch AnkerDirect DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = list price (RRP) per Amazon. Sold by AnkerDirect DE (marketplace)."
+      },
+      "added": "2026-12-20T15:22:00+01:00",
+      "checked": "2026-12-20T15:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "varta-batterien-aa-wiederaufladbar-6-stueck-recharge-accu-powe-etkk",
+      "asin": "B00EAIETKK",
+      "brand": "VARTA",
+      "cat": "tools",
+      "now": 11.49,
+      "was": 16.99,
+      "title": {
+        "de": "VARTA Batterien AA, wiederaufladbar 6 Stück, Recharge Accu Power, 2100 mAh | Ni-MH Akku, Baugröße HR6 mit 1,2 V, vorgeladen, ohne …",
+        "en": "VARTA Batterien AA, wiederaufladbar 6 Stück, Recharge Accu Power, 2100 mAh | Ni-MH Akku, Baugröße HR6 mit 1,2 V, vorgeladen, ohne …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch ANABASIS (Marketplace).",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = list price (RRP) per Amazon. Sold by ANABASIS (marketplace)."
+      },
+      "added": "2026-12-20T15:22:00+01:00",
+      "checked": "2026-12-20T15:22:00+01:00",
+      "validUntil": "2026-12-25"
+    },
+    {
+      "id": "vantrue-e1-pro-4k-hdr-starvis-2-dashcam-auto-vorne-mini-dash-c-jv3h",
+      "asin": "B0DSKXJV3H",
+      "brand": "VANTRUE",
+      "cat": "tools",
+      "now": 127.99,
+      "was": 169.99,
+      "title": {
+        "de": "VANTRUE E1 Pro 4K HDR STARVIS 2 Dashcam Auto Vorne, Mini Dash Cam mit CPL | 15Sek. Puffer Parküberwachung, Prima Nachtsicht, DSGVO …",
+        "en": "VANTRUE E1 Pro 4K HDR STARVIS 2 Dashcam Auto Vorne, Mini Dash Cam mit CPL | 15Sek. Puffer Parküberwachung, Prima Nachtsicht, DSGVO …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Comfyer (Marketplace).",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = list price (RRP) per Amazon. Sold by Comfyer (marketplace)."
+      },
+      "added": "2026-12-20T15:22:00+01:00",
+      "checked": "2026-12-20T15:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "hwagol-smartwatch-damen-herren-1-39-zoll-touchscreen-smart-wat-4bjy",
+      "asin": "B0CFXP4BJY",
+      "brand": "Hwagol",
+      "cat": "watch",
+      "now": 19.54,
+      "was": 24.99,
+      "title": {
+        "de": "Hwagol Smartwatch Damen Herren, 1.39\" Zoll Touchscreen Smart Watch mit Bluetooth Anrufe, Uhr Damen Herren mit 140+ Sportmodi SpO2 …",
+        "en": "Hwagol Smartwatch Damen Herren, 1.39\" Zoll Touchscreen Smart Watch mit Bluetooth Anrufe, Uhr Damen Herren mit 140+ Sportmodi SpO2 …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch JSWL-US (Marketplace).",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = list price (RRP) per Amazon. Sold by JSWL-US (marketplace)."
+      },
+      "added": "2026-12-20T15:22:00+01:00",
+      "checked": "2026-12-20T15:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
       "id": "sony-wh-ch530-kabellose-bluetooth-kopfhoerer-schwarz-leicht-10-sz58",
       "asin": "B0HBR9SZ58",
       "brand": "Sony",
