@@ -1553,7 +1553,7 @@ function buildGeldArtikel(a){
 function buildGeldRatgeberIndex(){
   const cr = crumbs("de", [["Start", "/"], ["Geld & Versicherung", "/geld/"], ["Ratgeber"]]);
   const body = `<div class="wrap legal">${cr.html}<div class="eyebrow">Geld &amp; Versicherung</div><h1>Geld-Ratgeber: Sparen, Konto, Kredit, Versicherung</h1><p class="lead">${GR.items.length} Fachartikel zu Geld und Versicherungen – verständlich erklärt, mit Quellen von Bundesbank, Verbraucherzentralen und Gesetzestexten. Stand ${fmtDay(GR.updated + "T12:00:00", "de")}.</p>
-    ${grKats().map(k => `<section class="section"><h2>${esc(k)}</h2><ul class="link-list">${GR.items.filter(a => a.kat === k).map(a => `<li><a href="${grPath(a)}"><strong>${esc(a.title)}</strong></a><br><span>${esc(a.desc)}</span></li>`).join("")}</ul></section>`).join("")}
+    ${grKats().map(k => `<section class="section"><h2>${esc(k)}</h2><div class="gtiles">${GR.items.filter(a => a.kat === k).map(gTileA).join("")}</div></section>`).join("")}
     ${grNote}</div>`;
   layout({lang:"de", single:true, pathFor:l=>"/geld/ratgeber/", title:"Geld-Ratgeber: Sparen, Konto, Kredit, Versicherung · perldeals", description:`${GR.items.length} Ratgeber zu Altersvorsorgedepot, Tagesgeld, Einlagensicherung, Kontowechsel, Kredit, Schufa, Haftpflicht, Hausrat und Steuern – mit Quellen.`, body, ld:[{"@context":"https://schema.org", ...cr.ld}]});
 }
@@ -1569,13 +1569,29 @@ function buildGeldRedaktion(){
     <p><a href="/geld/ratgeber/">Zu den Geld-Ratgebern</a> · <a href="/geld/">Zur Übersicht Geld &amp; Versicherung</a></p></div>`;
   layout({lang:"de", single:true, pathFor:l=>"/geld/redaktion/", title:"Geld & Versicherung: Redaktionsgrundsätze · perldeals", description:"Woher die Informationen in unseren Geld-Ratgebern kommen, wie wir Vergleiche erstellen und wie perldeals Geld verdient.", body, ld:[{"@context":"https://schema.org", ...cr.ld}]});
 }
+/* Kachel-Übersicht (Nico 20.12. 11:18: „übersichtlichere Seite mit Kacheln“) */
+const GKAT = [
+  ["Konto & Karte", "💳", "Girokonto, Kreditkarte, Kontowechsel", ["currentaccounts", "creditcards", "businessaccounts"]],
+  ["Zinsen & Sparen", "🏦", "Tagesgeld, Festgeld, Einlagensicherung", ["savingsaccounts", "fixedsavingsaccounts", "buildingsavings"]],
+  ["Geldanlage", "📈", "ETF, Depot, Robo-Advisor, Krypto", ["brokerageaccounts", "roboadvisor", "crowdinvesting", "cryptos"]],
+  ["Altersvorsorge", "🧓", "Altersvorsorgedepot und Vorsorge", ["retirementbrokerageaccounts"]],
+  ["Kredit", "🧾", "Ratenkredit, Baufinanzierung, Schufa", ["loans", "mortgages"]],
+  ["Versicherung", "🛡️", "Haftpflicht, Hausrat, BU, Zahn, Tier", ["liabilityinsurances", "homeinsurances", "legalprotectioninsurances", "supplementarydentalinsurances", "travelhealthinsurances", "termlifeinsurances", "funeralexpenseinsurances", "deviceinsurances", "rentaldepositinsurances", "pethealthinsurances", "dogliabilityinsurances", "petliabilityinsurances", "horseliabilityinsurances"]],
+  ["Steuern", "🧮", "Sparerpauschbetrag, Krypto-Steuer", ["taxsoftware"]]
+];
+const gSlug = k => slugify(k);
+const gShort = (t, n = 115) => t.length > n ? t.slice(0, n).replace(/\s+\S*$/, "") + " …" : t;
+const gTileA = a => `<a class="gtile" href="${grPath(a)}"><span class="gtile-eb">Ratgeber</span><strong>${esc(a.title.split(":")[0])}</strong><span class="gtile-d">${esc(gShort(a.desc))}</span><span class="gtile-go">Lesen →</span></a>`;
+const gTileV = c => `<a class="gtile gtile-v" href="${geldPath(c)}"><span class="gtile-eb">Vergleich</span><strong>${esc(GELD[c][1])}</strong><span class="gtile-d">${FA.cats[c].products.length} Angebote, täglich aktualisiert</span><span class="gtile-go">Vergleichen →</span></a>`;
 function buildGeldHub(){
   const cs = geldCats();
   const cr = crumbs("de", [["Start", "/"], ["Geld & Versicherung"]]);
-  const body = `<div class="wrap">${cr.html}<div class="article-head"><div class="eyebrow">Geld &amp; Versicherung</div><h1>Geld &amp; Versicherung: Ratgeber und Vergleiche</h1><p class="lead">Verständliche Ratgeber zu Sparen, Konto, Kredit, Altersvorsorge und Versicherungen – mit Quellen von Bundesbank und Verbraucherzentralen.${cs.length ? ` Dazu ${cs.length} aktuelle Vergleiche mit Daten aus dem financeAds-Vergleichsrechner (Stand ${fmtDay(FA.at || DATA.updated, "de")}).` : ""}</p></div>
-    <section class="section"><h2>Neu: Geld-Ratgeber</h2><ul class="link-list">${GR.items.slice(0, 8).map(a => `<li><a href="${grPath(a)}"><strong>${esc(a.title)}</strong></a><br><span>${esc(a.desc)}</span></li>`).join("")}</ul><p><a class="btn" href="/geld/ratgeber/">Alle ${GR.items.length} Ratgeber</a></p></section>
-    ${cs.length ? `<section class="section"><h2>Vergleiche</h2><ul class="link-list">${cs.map(c => `<li><a href="${geldPath(c)}">${esc(GELD[c][1])}</a> <span class="muted">(${FA.cats[c].products.length} Angebote)</span></li>`).join("")}</ul></section>` : ""}
-    <section class="section"><h2>So arbeiten wir</h2><p>Unsere Artikel stützen sich auf überprüfbare Quellen und tragen ein Aktualisierungsdatum. Links zu Anbietern sind als Anzeige gekennzeichnet. <a href="/geld/redaktion/">Mehr zu unseren Redaktionsgrundsätzen</a></p></section></div>`;
+  const kats = GKAT.map(([name, ic, sub, vcs]) => ({name, ic, sub, arts: GR.items.filter(a => a.kat === name), vgl: vcs.filter(c => cs.includes(c))})).filter(k => k.arts.length || k.vgl.length);
+  const nav = `<nav class="gkat-nav" aria-label="Themen">${kats.map(k => `<a class="gkat" href="#${gSlug(k.name)}"><span class="gkat-ic" aria-hidden="true">${k.ic}</span><strong>${esc(k.name)}</strong><span>${esc(k.sub)}</span><small>${k.arts.length ? `${k.arts.length} Ratgeber` : ""}${k.arts.length && k.vgl.length ? " · " : ""}${k.vgl.length ? `${k.vgl.length} Vergleich${k.vgl.length > 1 ? "e" : ""}` : ""}</small></a>`).join("")}</nav>`;
+  const secs = kats.map(k => `<section class="section gsec" id="${gSlug(k.name)}"><h2><span aria-hidden="true">${k.ic}</span> ${esc(k.name)}</h2><div class="gtiles">${k.arts.map(gTileA).join("")}${k.vgl.map(gTileV).join("")}</div></section>`).join("");
+  const body = `<div class="wrap">${cr.html}<div class="article-head"><div class="eyebrow">Geld &amp; Versicherung</div><h1>Geld &amp; Versicherung</h1><p class="lead">Verständliche Ratgeber mit Quellen von Bundesbank und Verbraucherzentralen${cs.length ? ` – und ${cs.length} Vergleiche mit aktuellen Konditionen` : ""}. Wähle ein Thema:</p></div>
+    ${nav}${secs}
+    <section class="section"><div class="geld-note"><strong>So arbeiten wir:</strong> Jeder Ratgeber nennt seine Quellen und trägt ein Aktualisierungsdatum. Links zu Anbietern sind als Anzeige gekennzeichnet. <a href="/geld/redaktion/">Unsere Redaktionsgrundsätze</a> · <a href="/geld/ratgeber/">Alle Ratgeber als Liste</a></div></section></div>`;
   layout({lang:"de", single:true, pathFor:l=>"/geld/", title:"Geld & Versicherung: Ratgeber und Vergleiche · perldeals", description:`${GR.items.length} Geld-Ratgeber mit Quellen${cs.length ? ` und ${cs.length} Vergleiche` : ""}: Altersvorsorgedepot, Tagesgeld, Girokonto, Kredit, Schufa, Haftpflicht, Hausrat und Steuern.`, body});
 }
 
