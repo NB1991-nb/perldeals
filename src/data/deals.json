@@ -3,6 +3,158 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "mancave-duschgel-geschenkset-herren-4-x-500ml-vier-duefte-meer-l7vd",
+      "asin": "B08B5WL7VD",
+      "brand": "ManCave",
+      "cat": "beauty",
+      "now": 23.99,
+      "was": 51.75,
+      "title": {
+        "de": "ManCave Duschgel Geschenkset Herren 4 x 500ml, Vier Düfte | Meersalz, Zitrone und Eiche, Zedernholz, Wilde Minze, sulfatfrei, vegan",
+        "en": "ManCave Duschgel Geschenkset Herren 4 x 500ml, Vier Düfte | Meersalz, Zitrone und Eiche, Zedernholz, Wilde Minze, sulfatfrei, vegan"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-20T13:22:00+01:00",
+      "checked": "2026-12-20T13:22:00+01:00",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "mova-lidax-ultra-1600-maehroboter-ohne-begrenzungskabel-3d-lid-lqfj",
+      "asin": "B0GD21LQFJ",
+      "brand": "MOVA",
+      "cat": "garden",
+      "now": 799,
+      "was": 1499,
+      "title": {
+        "de": "MOVA LiDAX Ultra 1600 Mähroboter ohne Begrenzungskabel, 3D-LiDAR&KI Vision | Empf. 1600 m², mit 4G-Modul, ohne RTK, automatische …",
+        "en": "MOVA LiDAX Ultra 1600 Mähroboter ohne Begrenzungskabel, 3D-LiDAR&KI Vision | Empf. 1600 m², mit 4G-Modul, ohne RTK, automatische …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-20T13:22:00+01:00",
+      "checked": "2026-12-20T13:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "obvhnua-babyphone-mit-kamera-ohne-wlan-5-zoll-720p-100-std-vox-c3b9",
+      "asin": "B0HFW7C3B9",
+      "brand": "OBVHNUA",
+      "cat": "toys",
+      "now": 39.99,
+      "was": 69.99,
+      "title": {
+        "de": "OBVHNUA Babyphone mit Kamera ohne WLAN 5 Zoll 720P, 100 Std. VOX | Split-Screen, 355° schwenkbar, Infrarot-Nachtsicht, 4X Zoom …",
+        "en": "OBVHNUA Babyphone mit Kamera ohne WLAN 5 Zoll 720P, 100 Std. VOX | Split-Screen, 355° schwenkbar, Infrarot-Nachtsicht, 4X Zoom …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch SX HEALTH FULL LIMITED (Marketplace).",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = list price (RRP) per Amazon. Sold by SX HEALTH FULL LIMITED (marketplace)."
+      },
+      "added": "2026-12-20T13:22:00+01:00",
+      "checked": "2026-12-20T13:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "monsga-saugroboter-mit-wischfunktion-5000-pa-saugkraft-140-min-6lqq",
+      "asin": "B0HBWW6LQQ",
+      "brand": "MONSGA",
+      "cat": "home",
+      "now": 94.99,
+      "was": 129.99,
+      "title": {
+        "de": "MONSGA Saugroboter mit Wischfunktion, 5000 Pa Saugkraft, 140 Min.Laufzeit | 3-in-1 Saug and Wischroboter, Anti-Tangle, Teppich-Boost …",
+        "en": "MONSGA Saugroboter mit Wischfunktion, 5000 Pa Saugkraft, 140 Min.Laufzeit | 3-in-1 Saug and Wischroboter, Anti-Tangle, Teppich-Boost …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-20T13:22:00+01:00",
+      "checked": "2026-12-20T13:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "lanqinglv-bettwaesche-135x200-maedchen-herzen-kinder-bettwaesc-f26y",
+      "asin": "B0D925F26Y",
+      "brand": "Lanqinglv",
+      "cat": "home",
+      "now": 19.94,
+      "was": 26.99,
+      "title": {
+        "de": "Lanqinglv Bettwäsche 135x200 Mädchen Herzen Kinder Bettwäsche Microfaser | Weiß Rosa Rot Herzchen,ÖKO-TEX Bettwäsche Set,Bettbezug mit …",
+        "en": "Lanqinglv Bettwäsche 135x200 Mädchen Herzen Kinder Bettwäsche Microfaser | Weiß Rosa Rot Herzchen,ÖKO-TEX Bettwäsche Set,Bettbezug mit …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Lanqinglv (Marketplace).",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = list price (RRP) per Amazon. Sold by Lanqinglv (marketplace)."
+      },
+      "added": "2026-12-20T13:22:00+01:00",
+      "checked": "2026-12-20T13:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "cif-professional-allzweckreiniger-zitrus-2-x-5l-grq3",
+      "asin": "B0845YGRQ3",
+      "brand": "Cif",
+      "cat": "home",
+      "now": 25.31,
+      "was": 33.22,
+      "title": {
+        "de": "Cif Professional Allzweckreiniger Zitrus 2 x 5L",
+        "en": "Cif Professional Allzweckreiniger Zitrus 2 x 5L"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Winkall (Marketplace).",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = was-price per Amazon. Sold by Winkall (marketplace)."
+      },
+      "added": "2026-12-20T13:22:00+01:00",
+      "checked": "2026-12-20T13:22:00+01:00",
+      "validUntil": "2026-12-25"
+    },
+    {
+      "id": "msi-gaming-monitor-va-panel-24-fhd-neu-180-hz-1920-x-1080-180-pfv5",
+      "asin": "B0FV92PFV5",
+      "brand": "MSI",
+      "cat": "computer",
+      "now": 99,
+      "was": 128.99,
+      "title": {
+        "de": "MSI Gaming Monitor | VA Panel | 24\" / FHD (Neu), 180 Hz | 1920 x 1080, 180 Hz, 1 ms, 1500R, HDR-fähig, Eye Care, Rahmenlos – HDMI 2.0b …",
+        "en": "MSI Gaming Monitor | VA Panel | 24\" / FHD (Neu), 180 Hz | 1920 x 1080, 180 Hz, 1 ms, 1500R, HDR-fähig, Eye Care, Rahmenlos – HDMI 2.0b …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-20T13:22:00+01:00",
+      "checked": "2026-12-20T13:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "pullup-dip-klimmzugstange-fuer-tuerrahmen-zum-einhaengen-ohne-jq44",
+      "asin": "B0C9HPJQ44",
+      "brand": "PULLUP & DIP",
+      "cat": "sport",
+      "now": 39.9,
+      "was": 49.9,
+      "title": {
+        "de": "PULLUP & DIP Klimmzugstange für Türrahmen zum Einhängen ohne Schrauben und kein Abrutschen, Profi Türreck, Pull-up Bar mit gepolsterten …",
+        "en": "PULLUP & DIP Klimmzugstange für Türrahmen zum Einhängen ohne Schrauben und kein Abrutschen, Profi Türreck, Pull-up Bar mit gepolsterten …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch FT Fitness Technology (Marketplace).",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = was-price per Amazon. Sold by FT Fitness Technology (marketplace)."
+      },
+      "added": "2026-12-20T13:22:00+01:00",
+      "checked": "2026-12-20T13:22:00+01:00",
+      "validUntil": "2026-12-22"
+    },
+    {
       "id": "soundcore-by-anker-p31i-kabellose-bluetooth-kopfhoerer-hi-res-xg2w",
       "asin": "B0FNWFXG2W",
       "brand": "Soundcore",
