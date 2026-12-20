@@ -341,7 +341,7 @@ function navMenu(lang){
   const guide = de ? [[R.advisor.de, "✨ KI-Berater"], [R.bestIndex.de, "Bestenlisten"], [R.guides.de, "Kaufberatung"], ["/wissen/", "Wissen & Fragen"], [R.gifts.de, "🎁 Geschenke"], ["/vegan-ratgeber/", "Vegan-Ratgeber"]]
     : [[R.advisor.en, "✨ AI advisor"], [R.bestIndex.en, "Best lists"], [R.guides.en, "Buying guides"], ["/en/knowledge/", "Knowledge"], [R.gifts.en, "🎁 Gifts"]];
   const rs = [["/reseller/", "Übersicht"], ["/reseller/pokemon-haendler/", "⚡ Pokémon"], ["/reseller/lego-eol/", "🧱 LEGO-EOL"], ["/reseller/lego-weglegen/", "📦 LEGO zum Weglegen"], ["/reseller/release-kalender/", "📅 Termine"], ["/reseller/rechner/", "🧮 Rechner"], ["/reseller/karten-ankauf/", "💰 Ankauf"], ["/reseller/ebay-shop/", "🛒 eBay-Shop"]];
-  return `${dd(de ? "Deals" : "Deals", deals)}${bfOn ? `<a href="${R.bf[lang]}" class="hot">Black Friday</a>` : ""}<a href="${R.codes[lang]}">🏷️ ${de ? "Gutscheine" : "Coupons"}</a>${dd(de ? "Ratgeber" : "Guides", guide)}${de ? dd("🃏 Reseller", rs, "nav-dd-rs") : ""}<a href="${SOCIAL.wa}" target="_blank" rel="noopener" class="wa-nav" aria-label="WhatsApp-Kanal">📲<span class="wa-t"> WhatsApp</span></a>`;
+  return `${dd(de ? "Deals" : "Deals", deals)}${bfOn ? `<a href="${R.bf[lang]}" class="hot">Black Friday</a>` : ""}<a href="${R.codes[lang]}">🏷️ ${de ? "Gutscheine" : "Coupons"}</a>${dd(de ? "Ratgeber" : "Guides", guide)}${de ? dd("💶 Geld", [["/geld/", "Übersicht"], ["/geld/ratgeber/", "Alle Ratgeber"], ["/geld/ratgeber/altersvorsorgedepot-2027/", "Altersvorsorgedepot 2027"], ["/geld/ratgeber/ezb-zinserhoehung-dezember-2026/", "EZB-Zinsen & Tagesgeld"], ["/geld/ratgeber/neues-kreditrecht-2026/", "Neues Kreditrecht"], ["/geld/ratgeber/privathaftpflicht-worauf-achten/", "Privathaftpflicht"]]) : ""}${de ? dd("🃏 Reseller", rs, "nav-dd-rs") : ""}<a href="${SOCIAL.wa}" target="_blank" rel="noopener" class="wa-nav" aria-label="WhatsApp-Kanal">📲<span class="wa-t"> WhatsApp</span></a>`;
 }
 function footMenu(lang, u){
   const de = lang === "de";
@@ -611,7 +611,7 @@ function buildHome(lang){
   <div class="wrap" id="deal-alarm">${subBox(lang, "home")}${followBox(lang, true)}</div>
   ${rail(lang, null)}
   ${grid(sorted, lang, "h2", u.current, {limit:36, feed:`data/feed-${lang}.html`, quick:true})}
-  ${lang==="de" ? `<section class="wrap section home-guides"><h2>Beliebte Ratgeber &amp; Gutscheine</h2><ul class="link-list">${[["/gutscheine/amazon/","Amazon-Gutscheine &amp; Aktionen"],...(fs.existsSync(`${SRC}/data/financeads.json`) ? [["/geld/","Geld &amp; Versicherung im Vergleich"]] : []),["/geschenke/","Geschenkideen nach Budget"],["/bestenliste/","Bestenlisten 2026"],["/rabatte/","Alle Rabattcodes"],["/es/","🇪🇸 perldeals en español"]].map(([h,t])=>`<li><a href="${h}">${t}</a></li>`).join("")}${WISSEN.items.slice(-16).reverse().map(w=>`<li><a href="/wissen/${w.slug}/">${esc(w.title)}</a></li>`).join("")}</ul></section>` : `<section class="wrap section home-guides"><h2>Popular guides</h2><ul class="link-list">${[["/en/best/","Best lists 2026"],["/en/gifts/","Gift ideas by budget"],["/en/discounts/","Discount codes"],["/es/","🇪🇸 perldeals en español"]].map(([h,t])=>`<li><a href="${h}">${t}</a></li>`).join("")}</ul></section>`}
+  ${lang==="de" ? `<section class="wrap section home-guides"><h2>Beliebte Ratgeber &amp; Gutscheine</h2><ul class="link-list">${[["/gutscheine/amazon/","Amazon-Gutscheine &amp; Aktionen"],["/geld/","Geld &amp; Versicherung: Ratgeber &amp; Vergleiche"],["/geschenke/","Geschenkideen nach Budget"],["/bestenliste/","Bestenlisten 2026"],["/rabatte/","Alle Rabattcodes"],["/es/","🇪🇸 perldeals en español"]].map(([h,t])=>`<li><a href="${h}">${t}</a></li>`).join("")}${WISSEN.items.slice(-16).reverse().map(w=>`<li><a href="/wissen/${w.slug}/">${esc(w.title)}</a></li>`).join("")}</ul></section>` : `<section class="wrap section home-guides"><h2>Popular guides</h2><ul class="link-list">${[["/en/best/","Best lists 2026"],["/en/gifts/","Gift ideas by budget"],["/en/discounts/","Discount codes"],["/es/","🇪🇸 perldeals en español"]].map(([h,t])=>`<li><a href="${h}">${t}</a></li>`).join("")}</ul></section>`}
   <section class="band"><div class="wrap">
     <div>
       <div class="eyebrow">${C.bandEyebrow}</div>
@@ -1525,16 +1525,58 @@ function buildGeldPage(c){
     <div class="answer"><h2>Kurze Antwort</h2><p>${esc(`${q} Im aktuellen Vergleich (${P.length} Angebote) liegen ${top} vorn.${withBonus.length ? ` ${withBonus.length} ${withBonus.length===1?"Anbieter zahlt":"Anbieter zahlen"} gerade einen Bonus.` : ""} Unten siehst du alle Angebote mit Bewertung, Vor- und Nachteilen.`)}</p></div></div>
     <ol class="geld-list">${P.map(row).join("")}</ol>
     ${FA.cats[c].footer ? `<p class="muted"><small>${esc(FA.cats[c].footer)}</small></p>` : ""}
+    ${(() => { const gr = GR.items.filter(a => (a.vergleich || []).includes(c)); return gr.length ? `<section class="section"><h2>Ratgeber zum Thema</h2><ul class="link-list">${gr.map(a => `<li><a href="${grPath(a)}">${esc(a.title)}</a></li>`).join("")}</ul></section>` : ""; })()}
     ${faqBlock("de", faq)}
     ${others ? `<section class="section"><h2>Weitere Vergleiche</h2><div class="chips">${others}</div></section>` : ""}</div>`;
   layout({lang:"de", single:true, pathFor:l=>geldPath(c), title:`${h1}: ${P.length} Angebote · perldeals`, description:`${h} ${month}: ${P.length} ${short}-Angebote mit Bewertungen und Bonus im Überblick, täglich aktualisiert. Vorn: ${top}.`.slice(0, 300), body, ld:[faqLd(faq), {"@context":"https://schema.org", ...cr.ld}, {"@context":"https://schema.org","@type":"ItemList","name":h1,"itemListElement":P.map((p,i)=>({"@type":"ListItem","position":i+1,"name":p.name}))}]});
 }
+/* Geld-Ratgeber (Nico 20.12.): eigene Fachartikel mit Quellen (src/data/geld-ratgeber.json) – Voraussetzung für die financeAds-Freigabe. Nur belegte Fakten. */
+const GR = fs.existsSync(`${SRC}/data/geld-ratgeber.json`) ? JSON.parse(fs.readFileSync(`${SRC}/data/geld-ratgeber.json`, "utf8")) : {items:[]};
+const grPath = a => `/geld/ratgeber/${a.slug}/`;
+const grKats = () => [...new Set(GR.items.map(a => a.kat))];
+const grNote = `<aside class="geld-note"><strong>Hinweis:</strong> Dieser Ratgeber informiert allgemein und ersetzt keine individuelle Anlage-, Steuer-, Rechts- oder Versicherungsberatung. Alle Angaben stammen aus den genannten Quellen und wurden mit Stand-Datum geprüft. Konditionen und Gesetze können sich ändern. <a href="/geld/redaktion/">So arbeiten wir</a></aside>`;
+function buildGeldArtikel(a){
+  const cr = crumbs("de", [["Start", "/"], ["Geld & Versicherung", "/geld/"], ["Ratgeber", "/geld/ratgeber/"], [a.title.split(":")[0]]]);
+  const vg = (a.vergleich || []).filter(c => GELD[c] && geldCats().includes(c));
+  const rel = GR.items.filter(x => x.slug !== a.slug && (x.kat === a.kat || (x.vergleich || []).some(c => (a.vergleich || []).includes(c)))).slice(0, 5);
+  const body = `<div class="wrap legal wissen">${cr.html}<div class="eyebrow">Geld-Ratgeber · ${esc(a.kat)} · aktualisiert ${fmtDay((a.updated || GR.updated) + "T12:00:00", "de")}</div><h1>${esc(a.title)}</h1>
+    <div class="answer"><p>${esc(a.lead)}</p></div>
+    ${a.sections.map(([h, ps]) => `<h2>${esc(h)}</h2>${ps.map(p => `<p>${linkify(p)}</p>`).join("")}`).join("")}
+    ${vg.length ? `<section class="section"><h2>Passende Vergleiche</h2><div class="chips">${vg.map(c => `<a class="chip" href="${geldPath(c)}">${esc(GELD[c][1])}</a>`).join("")}</div></section>` : ""}
+    <section class="section faq"><h2>Häufige Fragen</h2>${a.faq.map(f => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</section>
+    <section class="section"><h2>Quellen</h2>${srcList2(a.sources)}</section>
+    ${grNote}
+    ${rel.length ? `<section class="section"><h2>Weiterlesen</h2><ul class="link-list">${rel.map(x => `<li><a href="${grPath(x)}">${esc(x.title)}</a></li>`).join("")}<li><a href="/geld/ratgeber/">Alle Geld-Ratgeber</a></li></ul></section>` : ""}</div>`;
+  const ld = [faqLd(a.faq), {"@context":"https://schema.org", ...cr.ld}, {"@context":"https://schema.org","@type":"Article","headline":a.title,"description":a.desc,"inLanguage":"de","dateModified":a.updated || GR.updated,"datePublished":a.published || a.updated || GR.updated,"author":{"@type":"Organization","name":"perldeals-Redaktion","url":BASE+"/geld/redaktion/"},"publisher":{"@id":`${BASE}/#org`},"mainEntityOfPage":BASE+grPath(a),"citation":a.sources.map(s => s[1])}];
+  layout({lang:"de", single:true, pathFor:l=>grPath(a), title:`${a.title} · perldeals`, description:a.desc, body, ld, type:"article"});
+}
+function buildGeldRatgeberIndex(){
+  const cr = crumbs("de", [["Start", "/"], ["Geld & Versicherung", "/geld/"], ["Ratgeber"]]);
+  const body = `<div class="wrap legal">${cr.html}<div class="eyebrow">Geld &amp; Versicherung</div><h1>Geld-Ratgeber: Sparen, Konto, Kredit, Versicherung</h1><p class="lead">${GR.items.length} Fachartikel zu Geld und Versicherungen – verständlich erklärt, mit Quellen von Bundesbank, Verbraucherzentralen und Gesetzestexten. Stand ${fmtDay(GR.updated + "T12:00:00", "de")}.</p>
+    ${grKats().map(k => `<section class="section"><h2>${esc(k)}</h2><ul class="link-list">${GR.items.filter(a => a.kat === k).map(a => `<li><a href="${grPath(a)}"><strong>${esc(a.title)}</strong></a><br><span>${esc(a.desc)}</span></li>`).join("")}</ul></section>`).join("")}
+    ${grNote}</div>`;
+  layout({lang:"de", single:true, pathFor:l=>"/geld/ratgeber/", title:"Geld-Ratgeber: Sparen, Konto, Kredit, Versicherung · perldeals", description:`${GR.items.length} Ratgeber zu Altersvorsorgedepot, Tagesgeld, Einlagensicherung, Kontowechsel, Kredit, Schufa, Haftpflicht, Hausrat und Steuern – mit Quellen.`, body, ld:[{"@context":"https://schema.org", ...cr.ld}]});
+}
+function buildGeldRedaktion(){
+  const cr = crumbs("de", [["Start", "/"], ["Geld & Versicherung", "/geld/"], ["So arbeiten wir"]]);
+  const body = `<div class="wrap legal">${cr.html}<h1>Geld &amp; Versicherung: So arbeiten wir</h1>
+    <p class="lead">Im Bereich Geld &amp; Versicherung erklären wir Finanzthemen verständlich und zeigen aktuelle Vergleiche. Hier steht, woher unsere Informationen kommen und wie wir Geld verdienen.</p>
+    <h2>Quellen statt Meinung</h2><p>Jeder Ratgeber stützt sich auf überprüfbare Quellen: Deutsche Bundesbank, Europäische Zentralbank, Verbraucherzentralen, Gesetzestexte und Schreiben des Bundesfinanzministeriums. Die Quellen stehen mit Link unter jedem Artikel. Was wir nicht belegen können, schreiben wir nicht.</p>
+    <h2>Aktualität</h2><p>Jeder Artikel trägt ein Aktualisierungsdatum. Ändern sich Gesetze, Leitzinsen oder Empfehlungen, passen wir die Artikel an. Die Vergleichstabellen laden ihre Daten bei jedem Seiten-Update neu.</p>
+    <h2>Vergleiche und Daten</h2><p>Die Tarife und Konditionen in unseren Vergleichen stammen aus der Produktdatenbank unseres Partners financeAds. Wir übernehmen sie unverändert. Verbindlich sind immer die Angaben beim Anbieter.</p>
+    <h2>Wie wir Geld verdienen</h2><p>perldeals ist kostenlos. Links zu Anbietern sind als <b>Anzeige</b> gekennzeichnet. Schließt du über einen solchen Link einen Vertrag ab, erhalten wir eine Provision. Für dich ändert sich der Preis dadurch nicht. Die Ratgeber-Inhalte sind davon unabhängig: Wir empfehlen keine Produkte, die wir nicht belegen können.</p>
+    <h2>Keine Beratung</h2><p>Unsere Inhalte sind allgemeine Informationen und keine Anlage-, Steuer-, Rechts- oder Versicherungsberatung. Für individuelle Entscheidungen helfen Verbraucherzentralen, Steuerberater oder unabhängige Honorarberater.</p>
+    <p><a href="/geld/ratgeber/">Zu den Geld-Ratgebern</a> · <a href="/geld/">Zur Übersicht Geld &amp; Versicherung</a></p></div>`;
+  layout({lang:"de", single:true, pathFor:l=>"/geld/redaktion/", title:"Geld & Versicherung: Redaktionsgrundsätze · perldeals", description:"Woher die Informationen in unseren Geld-Ratgebern kommen, wie wir Vergleiche erstellen und wie perldeals Geld verdient.", body, ld:[{"@context":"https://schema.org", ...cr.ld}]});
+}
 function buildGeldHub(){
-  const cs = geldCats(); if (!cs.length) return;
+  const cs = geldCats();
   const cr = crumbs("de", [["Start", "/"], ["Geld & Versicherung"]]);
-  const body = `<div class="wrap">${cr.html}<div class="article-head"><div class="eyebrow">Geld &amp; Versicherung</div><h1>Geld &amp; Versicherung: Vergleiche</h1><p class="lead">Konten, Kredite, Geldanlage und Versicherungen im Vergleich – mit Daten aus dem financeAds-Vergleichsrechner, täglich aktualisiert. Stand ${fmtDay(FA.at || DATA.updated, "de")}.</p></div>
-    <ul class="link-list">${cs.map(c => `<li><a href="${geldPath(c)}">${esc(GELD[c][1])}</a> <span class="muted">(${FA.cats[c].products.length} Angebote)</span></li>`).join("")}</ul></div>`;
-  layout({lang:"de", single:true, pathFor:l=>"/geld/", title:"Geld & Versicherung im Vergleich · perldeals", description:`${cs.length} Vergleiche: Girokonto, Tagesgeld, Kreditkarte, Depot, Kredit und Versicherungen – mit aktuellen Konditionen und Bonus-Aktionen.`, body});
+  const body = `<div class="wrap">${cr.html}<div class="article-head"><div class="eyebrow">Geld &amp; Versicherung</div><h1>Geld &amp; Versicherung: Ratgeber und Vergleiche</h1><p class="lead">Verständliche Ratgeber zu Sparen, Konto, Kredit, Altersvorsorge und Versicherungen – mit Quellen von Bundesbank und Verbraucherzentralen.${cs.length ? ` Dazu ${cs.length} aktuelle Vergleiche mit Daten aus dem financeAds-Vergleichsrechner (Stand ${fmtDay(FA.at || DATA.updated, "de")}).` : ""}</p></div>
+    <section class="section"><h2>Neu: Geld-Ratgeber</h2><ul class="link-list">${GR.items.slice(0, 8).map(a => `<li><a href="${grPath(a)}"><strong>${esc(a.title)}</strong></a><br><span>${esc(a.desc)}</span></li>`).join("")}</ul><p><a class="btn" href="/geld/ratgeber/">Alle ${GR.items.length} Ratgeber</a></p></section>
+    ${cs.length ? `<section class="section"><h2>Vergleiche</h2><ul class="link-list">${cs.map(c => `<li><a href="${geldPath(c)}">${esc(GELD[c][1])}</a> <span class="muted">(${FA.cats[c].products.length} Angebote)</span></li>`).join("")}</ul></section>` : ""}
+    <section class="section"><h2>So arbeiten wir</h2><p>Unsere Artikel stützen sich auf überprüfbare Quellen und tragen ein Aktualisierungsdatum. Links zu Anbietern sind als Anzeige gekennzeichnet. <a href="/geld/redaktion/">Mehr zu unseren Redaktionsgrundsätzen</a></p></section></div>`;
+  layout({lang:"de", single:true, pathFor:l=>"/geld/", title:"Geld & Versicherung: Ratgeber und Vergleiche · perldeals", description:`${GR.items.length} Geld-Ratgeber mit Quellen${cs.length ? ` und ${cs.length} Vergleiche` : ""}: Altersvorsorgedepot, Tagesgeld, Girokonto, Kredit, Schufa, Haftpflicht, Hausrat und Steuern.`, body});
 }
 
 /* Gutschein-Alarm (Nico 05.11.): neue Codes je Shop per Mail (kind "codes" in /api/subscribe.php, Versand in cron.php aus /data/codes-live.json) */
@@ -3401,7 +3443,7 @@ for (const lang of LANGS){
   EXPIRED.forEach(a => buildExpired(lang, a));
   buildExpiredHub(lang);
   if (lang === "de") DATA.deals.forEach(buildStatus);
-  if (lang === "de") { geldCats().forEach(buildGeldPage); buildGeldHub(); }
+  if (lang === "de") { geldCats().forEach(buildGeldPage); buildGeldHub(); GR.items.forEach(buildGeldArtikel); buildGeldRatgeberIndex(); buildGeldRedaktion(); }
   Object.keys(GUIDES).forEach(id => buildGuide(lang, id));
   Object.keys(ARTICLES).forEach(k => buildArticle(lang, k));
   Object.keys(BEST).forEach(k => buildBest(lang, k));
@@ -3520,6 +3562,10 @@ ${Object.keys(ARTICLES).map(k => `- [${ARTICLES[k].de.h1}](${BASE}${R.article.de
 
 ## Kaufberatung / Buying guides
 ${Object.keys(GUIDES).map(id => `- [${GUIDES[id].de.h1}](${BASE}${R.guide.de(id)}): ${GUIDES[id].de.answer.split(". ")[0]}.\n- [${GUIDES[id].en.h1}](${BASE}${R.guide.en(id)})`).join("\n")}
+
+## Geld & Versicherung (German)
+- [Geld & Versicherung: Ratgeber und Vergleiche](${BASE}/geld/)
+${GR.items.map(a => `- [${a.title}](${BASE}${grPath(a)}): ${a.desc}`).join("\n")}
 
 ## Pokémon & Reseller (German)
 - [Pokémon für Händler: beste Deals & Leitfaden](${BASE}/reseller/pokemon-haendler/): aktuelle Pokémon-Deals und Leitfaden zum Finden und Bewerten von Karten.

@@ -874,3 +874,4 @@ html.dd-lock,html.dd-lock body{overflow:hidden}
 .geld-ben{margin:.4rem 0;padding-left:1.1rem}.geld-ben .pos::marker{content:"✓ "}.geld-ben .neg::marker{content:"– "}
 @media(max-width:600px){.geld-row{grid-template-columns:1.5rem 1fr}.geld-row>img{grid-column:2}}
 .hs-slide,.hs-slide *{overflow-wrap:anywhere}
+.geld-note{margin:1.5rem 0;padding:1rem 1.1rem;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;background:var(--surface-2);color:var(--ink);font-size:.95rem}
