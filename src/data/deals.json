@@ -3,6 +3,63 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "sony-wh-ch530-kabellose-bluetooth-kopfhoerer-schwarz-leicht-10-sz58",
+      "asin": "B0HBR9SZ58",
+      "brand": "Sony",
+      "cat": "headphones",
+      "now": 39,
+      "was": 59.99,
+      "title": {
+        "de": "Sony WH-CH530 Kabellose Bluetooth Kopfhörer - Schwarz | Leicht, 10-Band-EQ, 360 Reality Audio, AI Clear Calls, bis zu 55 Std. Akku …",
+        "en": "Sony WH-CH530 Kabellose Bluetooth Kopfhörer - Schwarz | Leicht, 10-Band-EQ, 360 Reality Audio, AI Clear Calls, bis zu 55 Std. Akku …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-20T14:22:00+01:00",
+      "checked": "2026-12-20T14:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "vgrpro-haarschneidemaschine-profi-und-trimmer-set-fuer-maenner-m3v8",
+      "asin": "B0D45VM3V8",
+      "brand": "VGRPRO",
+      "cat": "beauty",
+      "now": 44.4,
+      "was": 59.99,
+      "title": {
+        "de": "VGRPRO Haarschneidemaschine profi und Trimmer Set für Männer, mit EVA-Etui | Kabellose Elektrischer Haarschneider Herren und …",
+        "en": "VGRPRO Haarschneidemaschine profi und Trimmer Set für Männer, mit EVA-Etui | Kabellose Elektrischer Haarschneider Herren und …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch VGRPRO Ltd (Marketplace).",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = list price (RRP) per Amazon. Sold by VGRPRO Ltd (marketplace)."
+      },
+      "added": "2026-12-20T14:22:00+01:00",
+      "checked": "2026-12-20T14:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "auto-starthilfe-powerbank-fuer-pkw-9-in-1-starthilfegeraete-mi-m1dl",
+      "asin": "B0GQGBM1DL",
+      "brand": "Lehwey",
+      "cat": "tools",
+      "now": 41.99,
+      "was": 54.99,
+      "title": {
+        "de": "Auto Starthilfe Powerbank für PKW, 9 in 1 Starthilfegeräte mit Luftkompressor 150PSI Autobatterie mit Taschenlampe LCD-Bildschirm …",
+        "en": "Auto Starthilfe Powerbank für PKW, 9 in 1 Starthilfegeräte mit Luftkompressor 150PSI Autobatterie mit Taschenlampe LCD-Bildschirm …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Chuangyouqi  Shop (Marketplace).",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = list price (RRP) per Amazon. Sold by Chuangyouqi  Shop (marketplace)."
+      },
+      "added": "2026-12-20T14:22:00+01:00",
+      "checked": "2026-12-20T14:22:00+01:00",
+      "validUntil": "2026-12-25"
+    },
+    {
       "id": "mancave-duschgel-geschenkset-herren-4-x-500ml-vier-duefte-meer-l7vd",
       "asin": "B08B5WL7VD",
       "brand": "ManCave",
