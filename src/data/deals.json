@@ -3,6 +3,63 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "2stueck-18v-10-0-ah-bl1860b-ersatzakku-fuer-makita-lxt-bl1850b-b3z2",
+      "asin": "B0HPSRB3Z2",
+      "brand": "Venghts",
+      "cat": "tools",
+      "now": 39.79,
+      "was": 148.98,
+      "title": {
+        "de": "2Stück 18V 10,0 Ah BL1860B Ersatzakku für Makita LXT BL1850B BL1850 | 10.0Ah Hohe Kapazität, Für Alle LXT 18V Geräte,Kompatibel BL1830 …",
+        "en": "2Stück 18V 10,0 Ah BL1860B Ersatzakku für Makita LXT BL1850B BL1850 | 10.0Ah Hohe Kapazität, Für Alle LXT 18V Geräte,Kompatibel BL1830 …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Jpshytech (Marketplace).",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = was-price per Amazon. Sold by Jpshytech (marketplace)."
+      },
+      "added": "2026-12-20T20:22:00+01:00",
+      "checked": "2026-12-20T20:22:00+01:00",
+      "validUntil": "2026-12-29"
+    },
+    {
+      "id": "autorennbahn-ab-4-5-6-7-8-jahre-flexibles-diy-gleis-set-flexib-4wsb",
+      "asin": "B0GL7N4WSB",
+      "brand": "Coroiesty",
+      "cat": "toys",
+      "now": 35.99,
+      "was": 59.99,
+      "title": {
+        "de": "Autorennbahn ab 4 5 6 7 8 Jahre, Flexibles DIY Gleis-Set Flexible Track Kran Spiele (360°Dino Rennbahn)",
+        "en": "Autorennbahn ab 4 5 6 7 8 Jahre, Flexibles DIY Gleis-Set Flexible Track Kran Spiele (360°Dino Rennbahn)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch FunPlay Store (Marketplace).",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = list price (RRP) per Amazon. Sold by FunPlay Store (marketplace)."
+      },
+      "added": "2026-12-20T20:22:00+01:00",
+      "checked": "2026-12-20T20:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "tork-120272-jumbo-toilettenpapier-in-advanced-qualitaet-fuer-t-dype",
+      "asin": "B005OKDYPE",
+      "brand": "Tork",
+      "cat": "home",
+      "now": 43.25,
+      "was": 57.99,
+      "title": {
+        "de": "Tork 120272 Jumbo Toilettenpapier in Advanced Qualität für T1 Toilettenpapiersysteme / 2-lagiges WC-Papier angenehm weich und reißfest …",
+        "en": "Tork 120272 Jumbo Toilettenpapier in Advanced Qualität für T1 Toilettenpapiersysteme / 2-lagiges WC-Papier angenehm weich und reißfest …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Altruan de (Marketplace).",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = list price (RRP) per Amazon. Sold by Altruan de (marketplace)."
+      },
+      "added": "2026-12-20T20:22:00+01:00",
+      "checked": "2026-12-20T20:22:00+01:00",
+      "validUntil": "2026-12-25"
+    },
+    {
       "id": "duftkerzen-set-weihnachten-kerzen-4er-weihnachts-duftkerze-ges-tb6q",
       "asin": "B0H78ZTB6Q",
       "brand": "AOTOIE",
