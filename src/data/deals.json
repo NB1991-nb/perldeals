@@ -3,6 +3,63 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "soundcore-by-anker-p31i-kabellose-bluetooth-kopfhoerer-hi-res-xg2w",
+      "asin": "B0FNWFXG2W",
+      "brand": "Soundcore",
+      "cat": "headphones",
+      "now": 37.99,
+      "was": 69.99,
+      "title": {
+        "de": "Soundcore by Anker P31i kabellose Bluetooth-Kopfhörer, Hi-Res Sound, Weiß | adaptives Noise Cancelling in Echtzeit …",
+        "en": "Soundcore by Anker P31i kabellose Bluetooth-Kopfhörer, Hi-Res Sound, Weiß | adaptives Noise Cancelling in Echtzeit …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch AnkerDirect DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = list price (RRP) per Amazon. Sold by AnkerDirect DE (marketplace)."
+      },
+      "added": "2026-12-20T12:22:00+01:00",
+      "checked": "2026-12-20T12:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "amazon-basics-microsd-kartenleser-usb-c-3-0-qpl1",
+      "asin": "B0DB4YQPL1",
+      "brand": "Amazon Basics",
+      "cat": "computer",
+      "now": 7.49,
+      "was": 9.9,
+      "title": {
+        "de": "Amazon Basics microSD-Kartenleser, USB-C 3.0",
+        "en": "Amazon Basics microSD-Kartenleser, USB-C 3.0"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-20T12:22:00+01:00",
+      "checked": "2026-12-20T12:22:00+01:00",
+      "validUntil": "2026-12-25"
+    },
+    {
+      "id": "ketiee-autorennbahn-5m-inklusive-2-autos-flexible-rennbahn-ren-tnxq",
+      "asin": "B0H29BTNXQ",
+      "brand": "KETIEE",
+      "cat": "toys",
+      "now": 16.99,
+      "was": 21.42,
+      "title": {
+        "de": "KETIEE Autorennbahn 5M Inklusive 2 Autos: Flexible Rennbahn Rennstrecke Auto Rennbahn Kinder 3 4 5 6 Jahre Spielzeug Autobahn Rampen …",
+        "en": "KETIEE Autorennbahn 5M Inklusive 2 Autos: Flexible Rennbahn Rennstrecke Auto Rennbahn Kinder 3 4 5 6 Jahre Spielzeug Autobahn Rampen …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch KETIEE (Marketplace).",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = was-price per Amazon. Sold by KETIEE (marketplace)."
+      },
+      "added": "2026-12-20T12:22:00+01:00",
+      "checked": "2026-12-20T12:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
       "id": "bluetooth-kopfhoerer-in-ear-48h-schlafkopfhoerer-seitenschlaef-k9xg",
       "asin": "B0HT5TK9XG",
       "brand": "ZYHKON",
