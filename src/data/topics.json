@@ -2429,5 +2429,138 @@
    "Samsung nutzt Tizen als Betriebssystem mit allen großen Streaming-Apps.",
    "Ältere Modelljahre werden zum Jahresende oft stark reduziert."
   ]
+ },
+ {
+  "slug": "ssd",
+  "kw": "SSD Angebot",
+  "h": "SSDs im Angebot",
+  "re": "\\bSSD\\b|NVMe",
+  "not": "Laptop|Notebook|OmniBook|Mini-PC|Mini PC|GB RAM|Ryzen|Core i",
+  "group": "computer",
+  "intro": "Interne und externe SSDs mit Rabatt – NVMe für PC und PS5, SATA zum Aufrüsten älterer Rechner.",
+  "tips": [
+   "NVMe-SSDs (M.2, PCIe) sind um ein Vielfaches schneller als SATA-SSDs; ältere Laptops brauchen oft noch SATA.",
+   "Für die PS5 empfiehlt Sony eine M.2-NVMe-SSD mit PCIe 4.0 und Kühlkörper.",
+   "PCIe-5.0-SSDs bringen nur auf aktuellen Mainboards mehr Tempo.",
+   "Auf die TBW-Angabe (geschriebene Terabytes) und die Garantie achten."
+  ]
+ },
+ {
+  "slug": "ps5-angebote",
+  "kw": "PS5 Angebote",
+  "h": "PS5-Angebote: Spiele und Zubehör",
+  "re": "PS5|PlayStation 5|PlayStation®5|DualSense",
+  "group": "computer",
+  "intro": "PS5-Spiele, Controller und Zubehör mit Rabatt.",
+  "tips": [
+   "Viele PS5-Spiele werden wenige Monate nach dem Start deutlich günstiger.",
+   "Für mehr Speicher passt eine M.2-NVMe-SSD in den Erweiterungsschacht der PS5.",
+   "Bei Spielen auf „Code in a Box“ achten: Dann liegt nur ein Download-Code bei."
+  ]
+ },
+ {
+  "slug": "duschgel-shampoo",
+  "kw": "Duschgel Shampoo Angebot",
+  "h": "Duschgel und Shampoo im Angebot",
+  "re": "Duschgel|Shampoo|Spülung|Conditioner",
+  "group": "beauty",
+  "intro": "Duschgel, Shampoo und Spülung im Vorrats- und Sparpack.",
+  "tips": [
+   "Im Mehrfachpack ist der Preis pro Liter oft deutlich niedriger – den Grundpreis vergleichen.",
+   "Spar-Abo bei Amazon kann zusätzlich Rabatt bringen, lässt sich aber jederzeit kündigen."
+  ]
+ },
+ {
+  "slug": "zahnpasta",
+  "kw": "Zahnpasta Angebot",
+  "h": "Zahnpasta und Mundpflege im Angebot",
+  "re": "Zahnpasta|Zahncreme|Mundspülung|Zahnseide|Aufsteckbürste",
+  "group": "beauty",
+  "intro": "Zahnpasta, Aufsteckbürsten und Mundpflege günstig im Vorratspack.",
+  "tips": [
+   "Zahnpasta mit Fluorid empfehlen Zahnärzte zur Kariesvorbeugung.",
+   "Kinderzahnpasta hat einen an das Alter angepassten Fluoridgehalt – auf die Altersangabe achten."
+  ]
+ },
+ {
+  "slug": "bettwaesche",
+  "kw": "Bettwäsche Angebot",
+  "h": "Bettwäsche im Angebot",
+  "re": "Bettwäsche|Spannbettlaken|Bettlaken",
+  "group": "haushalt",
+  "intro": "Bettwäsche-Sets und Spannbettlaken aus Baumwolle, Satin und Biber mit Rabatt.",
+  "tips": [
+   "Gängige Größen in Deutschland: 135×200 und 155×220 cm für Bettdecken, 80×80 oder 40×80 cm für Kissen.",
+   "Biber und Flanell wärmen im Winter, Satin und Perkal sind glatter und kühler.",
+   "Das OEKO-TEX-Siegel steht für geprüfte Schadstoffgrenzen."
+  ]
+ },
+ {
+  "slug": "trinkflasche",
+  "kw": "Trinkflasche Angebot",
+  "h": "Trinkflaschen und Thermosflaschen im Angebot",
+  "re": "Trinkflasche|Wasserflasche|Thermosflasche|Isolierflasche|Bottle",
+  "group": "sport",
+  "intro": "Trinkflaschen, Isolierflaschen und Thermobecher mit Rabatt.",
+  "tips": [
+   "Doppelwandige Edelstahlflaschen halten Getränke stundenlang warm oder kalt.",
+   "BPA-freie Kunststoffflaschen sind leichter, Glas ist geschmacksneutral.",
+   "Für Kohlensäure muss die Flasche ausdrücklich geeignet sein."
+  ]
+ },
+ {
+  "slug": "batterien",
+  "kw": "Batterien Angebot",
+  "h": "Batterien und Akkus im Angebot",
+  "re": "Batterien|Batterie\\b|Akkus? AA|AAA",
+  "not": "Ersatzakku|Powerbank|Power Bank|Autobatterie|Staubsauger|Sauger",
+  "group": "haushalt",
+  "intro": "AA-, AAA- und Knopfzellen-Batterien sowie Akkus im Vorratspack.",
+  "tips": [
+   "Alkaline-Batterien eignen sich für Geräte mit wenig Verbrauch wie Fernbedienungen und Uhren.",
+   "Für Spielzeug und Controller mit hohem Verbrauch lohnen sich NiMH-Akkus mit geringer Selbstentladung.",
+   "Den Preis pro Stück vergleichen – Großpackungen sind meist günstiger."
+  ]
+ },
+ {
+  "slug": "ersatzakku-werkzeug",
+  "kw": "Ersatzakku Bosch Makita Angebot",
+  "h": "Ersatzakkus für Akkuwerkzeug im Angebot",
+  "re": "Ersatzakku|Akku für (Bosch|Makita|Dewalt|Einhell)|18V Akku",
+  "not": "Ring|Doorbell|Türklingel",
+  "group": "werkzeug",
+  "intro": "Ersatzakkus für Bosch, Makita, DeWalt und Co. mit Rabatt.",
+  "tips": [
+   "Nachbau-Akkus sind günstiger als Originale, Kapazitätsangaben und Schutzschaltungen variieren aber stark.",
+   "Auf das passende System achten: Bosch Professional (blau) und Bosch Home & Garden (grün) sind nicht immer kompatibel.",
+   "Original-Akkus haben oft eine längere Herstellergarantie."
+  ]
+ },
+ {
+  "slug": "sammelkarten-zubehoer",
+  "kw": "Sammelkarten Zubehör Angebot",
+  "h": "Sammelkarten-Zubehör im Angebot",
+  "re": "Sammelkarten|Toploader|Card Sleeves|Kartenhüllen|Sammelalbum|Deck-Box|Deckbox|Binder",
+  "group": "spielzeug",
+  "intro": "Hüllen, Toploader, Sammelalben und Deckboxen für Pokémon-, Magic- und andere Sammelkarten.",
+  "tips": [
+   "Penny Sleeves plus Toploader schützen wertvolle Karten beim Versand.",
+   "Für Sammelalben auf säurefreie, PVC-freie Seiten achten.",
+   "Ausführlicher: unser Ratgeber zu Sammelkarten-Zubehör."
+  ]
+ },
+ {
+  "slug": "pfannen-toepfe",
+  "kw": "Pfanne Topfset Angebot",
+  "h": "Pfannen und Töpfe im Angebot",
+  "re": "\\bPfanne|Pfannenset|Bratpfanne|Topfset|Kochtopf|\\bBräter|\\bWok\\b",
+  "not": "Pizzaofen",
+  "group": "kueche",
+  "intro": "Pfannen, Topfsets und Bräter für alle Herdarten mit Rabatt.",
+  "tips": [
+   "Für Induktion muss der Boden magnetisch sein – auf das Induktionssymbol achten.",
+   "Edelstahl und Gusseisen halten lange, beschichtete Pfannen sind leichter zu reinigen.",
+   "Beschichtete Pfannen nicht überhitzen und keine Metallwender benutzen."
+  ]
  }
 ]
