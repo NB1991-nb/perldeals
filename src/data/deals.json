@@ -3,6 +3,44 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "old-spice-whitewater-3-in-1-mehrzweck-shampoo-fuer-haar-gesich-lmrq",
+      "asin": "B0BQJ7LMRQ",
+      "brand": "Old Spice",
+      "cat": "beauty",
+      "now": 6.27,
+      "was": 8.99,
+      "title": {
+        "de": "Old Spice Whitewater 3-in-1 Mehrzweck-Shampoo für Haar, Gesicht und Körper 1000 ml, langanhaltende Frische, Duft von Parfümqualität …",
+        "en": "Old Spice Whitewater 3-in-1 Mehrzweck-Shampoo für Haar, Gesicht und Körper 1000 ml, langanhaltende Frische, Duft von Parfümqualität …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-20T17:22:00+01:00",
+      "checked": "2026-12-20T17:22:00+01:00",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "astroai-starthilfe-powerbank-fuer-pkw-mit-kompressor-9000a-aut-lpxs",
+      "asin": "B0G5PPLPXS",
+      "brand": "AstroAI",
+      "cat": "tools",
+      "now": 49.98,
+      "was": 69.99,
+      "title": {
+        "de": "AstroAI Starthilfe Powerbank für pkw mit Kompressor, 9000A Auto starthilfe | Starter powerbank alle Benzin/12L Diesel, Motorräder …",
+        "en": "AstroAI Starthilfe Powerbank für pkw mit Kompressor, 9000A Auto starthilfe | Starter powerbank alle Benzin/12L Diesel, Motorräder …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Fressto (Marketplace).",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = list price (RRP) per Amazon. Sold by Fressto (marketplace)."
+      },
+      "added": "2026-12-20T17:22:00+01:00",
+      "checked": "2026-12-20T17:22:00+01:00",
+      "validUntil": "2026-12-20"
+    },
+    {
       "id": "mortal-kombat-1-premium-edition-playstation-5-1h1h",
       "asin": "B0C6161H1H",
       "brand": "Warner Bros",
