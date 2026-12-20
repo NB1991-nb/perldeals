@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "duftkerzen-set-weihnachten-kerzen-4er-weihnachts-duftkerze-ges-tb6q",
+      "asin": "B0H78ZTB6Q",
+      "brand": "AOTOIE",
+      "cat": "home",
+      "now": 7.25,
+      "was": 9.99,
+      "title": {
+        "de": "Duftkerzen Set Weihnachten Kerzen 4er,Weihnachts Duftkerze Geschenk Frauen | Duftkerzen geschenkset, kleine Weihnachtsgeschenke …",
+        "en": "Duftkerzen Set Weihnachten Kerzen 4er,Weihnachts Duftkerze Geschenk Frauen | Duftkerzen geschenkset, kleine Weihnachtsgeschenke …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch TCANDEL (Marketplace).",
+        "en": "Amazon price via Amazon API on 20.12.2026; reference = was-price per Amazon. Sold by TCANDEL (marketplace)."
+      },
+      "added": "2026-12-20T19:22:00+01:00",
+      "checked": "2026-12-20T19:22:00+01:00",
+      "validUntil": "2026-12-25"
+    },
+    {
       "id": "febreze-bad-lufterfrischer-reine-frische-5-stueck-bekaempft-un-jfh9",
       "asin": "B0CQMJJFH9",
       "brand": "Febreze",
