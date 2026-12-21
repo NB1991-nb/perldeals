@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "amazon-basics-hanteln-set-6kg-neopren-gewichte-sechseckig-cyan-66pf",
+      "asin": "B0DNHW66PF",
+      "brand": "Amazon Basics",
+      "cat": "sport",
+      "now": 24.49,
+      "was": 32.9,
+      "title": {
+        "de": "Amazon Basics Hanteln Set 6kg Neopren Gewichte Sechseckig Cyan 2er-Set",
+        "en": "Amazon Basics Hanteln Set 6kg Neopren Gewichte Sechseckig Cyan 2er-Set"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T15:22:00+01:00",
+      "checked": "2026-12-21T15:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
       "id": "tp-link-m7350-mobiler-4g-lte-wlan-router-bis-150-mbit-s-farb-l-cvhw",
       "asin": "B01EK8CVHW",
       "brand": "TP-Link",
