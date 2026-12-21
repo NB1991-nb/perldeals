@@ -3,6 +3,82 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "tp-link-m7350-mobiler-4g-lte-wlan-router-bis-150-mbit-s-farb-l-cvhw",
+      "asin": "B01EK8CVHW",
+      "brand": "TP-Link",
+      "cat": "computer",
+      "now": 49,
+      "was": 79.99,
+      "title": {
+        "de": "TP-Link M7350 Mobiler 4G LTE WLAN Router, bis 150 Mbit/s, Farb-LCD, 2000-mAh-Akku (bis zu 8 Std.), verbindet bis zu 10 Geräte …",
+        "en": "TP-Link M7350 Mobiler 4G LTE WLAN Router, bis 150 Mbit/s, Farb-LCD, 2000-mAh-Akku (bis zu 8 Std.), verbindet bis zu 10 Geräte …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T14:22:00+01:00",
+      "checked": "2026-12-21T14:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "fachixy-kabelgebundenes-gaming-headset-mit-mic-fuer-ps5-ps4-pc-1f48",
+      "asin": "B0HG841F48",
+      "brand": "Fachixy",
+      "cat": "computer",
+      "now": 19.94,
+      "was": 29.99,
+      "title": {
+        "de": "Fachixy Kabelgebundenes Gaming-Headset mit Mic für PS5 PS4 PC Xbox | Stereo-Surround-Sound, geräuschreduzierendes Mikrofon …",
+        "en": "Fachixy Kabelgebundenes Gaming-Headset mit Mic für PS5 PS4 PC Xbox | Stereo-Surround-Sound, geräuschreduzierendes Mikrofon …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Fachixy Tech Store (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Fachixy Tech Store (marketplace)."
+      },
+      "added": "2026-12-21T14:22:00+01:00",
+      "checked": "2026-12-21T14:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "easine-e20-saugroboter-ohne-wischfunktion-staubsauger-roboter-gg42",
+      "asin": "B0GTP9GG42",
+      "brand": "EASINE",
+      "cat": "home",
+      "now": 159.98,
+      "was": 219.99,
+      "title": {
+        "de": "EASINE E20 Saugroboter ohne Wischfunktion Staubsauger Roboter Schwarz | LiDAR Navigation 10.000Pa Saugkraft, für Teppich, Tierhaare …",
+        "en": "EASINE E20 Saugroboter ohne Wischfunktion Staubsauger Roboter Schwarz | LiDAR Navigation 10.000Pa Saugkraft, für Teppich, Tierhaare …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Easine Life (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Easine Life (marketplace)."
+      },
+      "added": "2026-12-21T14:22:00+01:00",
+      "checked": "2026-12-21T14:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "tcl-55v6d-55-zoll-fernseher-4k-smart-tv-fire-tv-dolby-atmos-hd-gwhx",
+      "asin": "B0GQHGGWHX",
+      "brand": "TCL",
+      "cat": "tv",
+      "now": 299,
+      "was": 379,
+      "title": {
+        "de": "TCL 55V6D 55 Zoll Fernseher, 4K Smart TV, Fire TV, Dolby Atmos, HDR10+ | DTS:X, Game Master, Motion Clarity, Apple AirPlay 2 …",
+        "en": "TCL 55V6D 55 Zoll Fernseher, 4K Smart TV, Fire TV, Dolby Atmos, HDR10+ | DTS:X, Game Master, Motion Clarity, Apple AirPlay 2 …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T14:22:00+01:00",
+      "checked": "2026-12-21T14:22:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
       "id": "lexar-64gb-micro-sd-karte-microsdxc-uhs-i-karte-ohne-sd-adapte-h17w",
       "asin": "B0BX9BH17W",
       "brand": "Lexar",
