@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "beurer-hc-100-excellence-haartrockner-foehn-mit-kraftvollem-di-639b",
+      "asin": "B0C43D639B",
+      "brand": "Beurer",
+      "cat": "beauty",
+      "now": 64.79,
+      "was": 179.99,
+      "title": {
+        "de": "Beurer HC 100 Excellence Haartrockner, Föhn mit kraftvollem Digitalmotor, trocknet bis zu 20% schneller, leichtes Gewicht, besonders …",
+        "en": "Beurer HC 100 Excellence Haartrockner, Föhn mit kraftvollem Digitalmotor, trocknet bis zu 20% schneller, leichtes Gewicht, besonders …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T18:22:00+01:00",
+      "checked": "2026-12-21T18:22:00+01:00",
+      "validUntil": "2026-12-22"
+    },
+    {
       "id": "procter-amp-gamble-10-1-oz-frische-rapids-morgend-mmerung-dire-kdfy",
       "asin": "B00M0GKDFY",
       "brand": "Dawn",
