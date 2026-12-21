@@ -3,6 +3,158 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "lexar-64gb-micro-sd-karte-microsdxc-uhs-i-karte-ohne-sd-adapte-h17w",
+      "asin": "B0BX9BH17W",
+      "brand": "Lexar",
+      "cat": "computer",
+      "now": 12.54,
+      "was": 22.86,
+      "title": {
+        "de": "Lexar 64GB Micro SD Karte, microSDXC UHS-I | Karte ohne SD-Adapter, Bis zu 100 MB/s Lesen, Speicherkarte Micro SD A1, C10, U3, V30",
+        "en": "Lexar 64GB Micro SD Karte, microSDXC UHS-I | Karte ohne SD-Adapter, Bis zu 100 MB/s Lesen, Speicherkarte Micro SD A1, C10, U3, V30"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T13:22:00+01:00",
+      "checked": "2026-12-21T13:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "steelseries-arctis-nova-1-multi-system-gaming-headset-hi-fi-tr-392g",
+      "asin": "B0B7X8392G",
+      "brand": "SteelSeries",
+      "cat": "computer",
+      "now": 39,
+      "was": 69.99,
+      "title": {
+        "de": "SteelSeries Arctis Nova 1 - Multi-System Gaming-Headset – Hi-Fi-Treiber – 360° Surround-Sound – AirWeave Memory Foam-Ohrpolster – …",
+        "en": "SteelSeries Arctis Nova 1 - Multi-System Gaming-Headset – Hi-Fi-Treiber – 360° Surround-Sound – AirWeave Memory Foam-Ohrpolster – …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T13:22:00+01:00",
+      "checked": "2026-12-21T13:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "renpho-springseil-mit-zaehler-intelligentes-gewichtetes-spring-gs4t",
+      "asin": "B09D3DGS4T",
+      "brand": "RENPHO",
+      "cat": "sport",
+      "now": 18.48,
+      "was": 27.49,
+      "title": {
+        "de": "RENPHO Springseil mit Zähler, intelligentes gewichtetes Springseil für Training Fitnessübungen, verstellbares Sprungseil für Anfänger …",
+        "en": "RENPHO Springseil mit Zähler, intelligentes gewichtetes Springseil für Training Fitnessübungen, verstellbares Sprungseil für Anfänger …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T13:22:00+01:00",
+      "checked": "2026-12-21T13:22:00+01:00",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "povasee-starthilfe-powerbank-fuer-pkw-mit-kompressor-150-psi-9-cpm4",
+      "asin": "B0GS93CPM4",
+      "brand": "Povasee",
+      "cat": "tools",
+      "now": 59.98,
+      "was": 89.5,
+      "title": {
+        "de": "Povasee Starthilfe Powerbank für Pkw mit Kompressor 150 PSI, 9000A Starter Powerbank mit Elektrische Luftpumpe, 12V Auto Starthilfe …",
+        "en": "Povasee Starthilfe Powerbank für Pkw mit Kompressor 150 PSI, 9000A Starter Powerbank mit Elektrische Luftpumpe, 12V Auto Starthilfe …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Povasee Direct (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Povasee Direct (marketplace)."
+      },
+      "added": "2026-12-21T13:22:00+01:00",
+      "checked": "2026-12-21T13:22:00+01:00",
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "krups-intuition-experience-hot-cold-kaffeevollautomat-2-tassen-sbh4",
+      "asin": "B0GZH9SBH4",
+      "brand": "KRUPS",
+      "cat": "kitchen",
+      "now": 649,
+      "was": 899.99,
+      "title": {
+        "de": "KRUPS Intuition Experience Hot&Cold Kaffeevollautomat, 2-Tassen-Funktion | 30 individuelle Heiß- und Kaltgetränke, intuitiver …",
+        "en": "KRUPS Intuition Experience Hot&Cold Kaffeevollautomat, 2-Tassen-Funktion | 30 individuelle Heiß- und Kaltgetränke, intuitiver …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T13:22:00+01:00",
+      "checked": "2026-12-21T13:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "medion-kuechenmaschine-fleischwolf-4-6-liter-edelstahlschuesse-6cgd",
+      "asin": "B0DSPR6CGD",
+      "brand": "MEDION",
+      "cat": "kitchen",
+      "now": 79.9,
+      "was": 109.95,
+      "title": {
+        "de": "MEDION Küchenmaschine (Fleischwolf, 4,6 Liter Edelstahlschüssel, leiser Gleichstrommotor, 800 Watt, Reiben Raspeln Schneiden, Digitales …",
+        "en": "MEDION Küchenmaschine (Fleischwolf, 4,6 Liter Edelstahlschüssel, leiser Gleichstrommotor, 800 Watt, Reiben Raspeln Schneiden, Digitales …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch medionshop-deutschland (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = was-price per Amazon. Sold by medionshop-deutschland (marketplace)."
+      },
+      "added": "2026-12-21T13:22:00+01:00",
+      "checked": "2026-12-21T13:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "jacobson-bettwaesche-100-baumwolle-135x200cm-weiss-2-teilig-se-pjm1",
+      "asin": "B0DB5LPJM1",
+      "brand": "JACOBSON",
+      "cat": "home",
+      "now": 18.99,
+      "was": 24.99,
+      "title": {
+        "de": "JACOBSON Bettwäsche 100% Baumwolle (135x200cm, Weiß, 2-teilig) | Set: 1 Bettbezug + 1 Kissenbezug 80 x 80 cm",
+        "en": "JACOBSON Bettwäsche 100% Baumwolle (135x200cm, Weiß, 2-teilig) | Set: 1 Bettbezug + 1 Kissenbezug 80 x 80 cm"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch telegon (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by telegon (marketplace)."
+      },
+      "added": "2026-12-21T13:22:00+01:00",
+      "checked": "2026-12-21T13:22:00+01:00",
+      "validUntil": "2026-12-29"
+    },
+    {
+      "id": "gemful-2-2l-sport-trinkflasche-mit-griff-grosse-wasserflasche-zckq",
+      "asin": "B0B1MFZCKQ",
+      "brand": "GEMFUL",
+      "cat": "sport",
+      "now": 14.78,
+      "was": 18.88,
+      "title": {
+        "de": "GEMFUL 2.2L Sport-Trinkflasche mit Griff Große Wasserflasche | Motivierende Zeitmarker unterstützen täglichen Hydrationsbedarf für …",
+        "en": "GEMFUL 2.2L Sport-Trinkflasche mit Griff Große Wasserflasche | Motivierende Zeitmarker unterstützen täglichen Hydrationsbedarf für …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch DRHOUSE-UK (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by DRHOUSE-UK (marketplace)."
+      },
+      "added": "2026-12-21T13:22:00+01:00",
+      "checked": "2026-12-21T13:22:00+01:00",
+      "validUntil": "2026-12-29"
+    },
+    {
       "id": "smartwatch-herren-damen-1-91-hd-fitnessuhr-sportuhr-mit-blueto-ck6v",
       "asin": "B0HPK7CK6V",
       "brand": "Soudorv",
