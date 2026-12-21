@@ -872,7 +872,8 @@ html.dd-lock,html.dd-lock body{overflow:hidden}
 .geld-rank{font-weight:700;font-size:1.2rem}
 .geld-row img{max-width:120px;height:auto;background:#fff;border-radius:8px;padding:4px}
 .geld-ben{margin:.4rem 0;padding-left:1.1rem}.geld-ben .pos::marker{content:"✓ "}.geld-ben .neg::marker{content:"– "}
-@media(max-width:600px){.geld-row{grid-template-columns:1.5rem 1fr}.geld-row>img{grid-column:2}}
+.geld-row>div{grid-column:3;min-width:0;overflow-wrap:anywhere}.geld-row>div .btn{margin-top:.5rem}
+@media(max-width:600px){.geld-row{grid-template-columns:1.5rem minmax(0,1fr);gap:.5rem .6rem;padding:.9rem}.geld-row>img{grid-column:2;max-width:110px}.geld-row>div{grid-column:1/-1}.geld-row>div .btn{width:100%;justify-content:center}}
 .hs-slide,.hs-slide *{overflow-wrap:anywhere}
 .geld-note{margin:1.5rem 0;padding:1rem 1.1rem;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;background:var(--surface-2);color:var(--ink);font-size:.95rem}
 .gkat-nav{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin:8px 0 8px}
