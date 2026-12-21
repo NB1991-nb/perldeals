@@ -1524,7 +1524,7 @@ const FA_CALC = {
   juniordepots:["brokerageaccounts","target_groups[]=children&order_volume=500&order_count_pa=3"], studentaccounts:["currentaccounts",STUD], studentcards:["creditcards",STUD]
 };
 const faCalcSrc = c => FA_CALC[c] ? `https://comparison.financeads.net/${FA_CALC[c][0]}.php?adspace=${FA_ADSPACE}&country_iso2=DE${FA_CALC[c][1] ? "&" + FA_CALC[c][1] : ""}` : "";
-const faCalc = (c, h2 = true) => FA_CALC[c] ? `<section class="section fa-calc-box">${h2 ? `<h2>Live-Rechner: ${esc(GELD[c][1])}</h2>` : ""}<p class="muted"><small>Vergleichsrechner unseres Partners financeAds mit tagesaktuellen Konditionen. Links im Rechner sind Werbelinks (Anzeige).</small></p><iframe class="fa-calc" src="${esc(faCalcSrc(c))}" title="${esc(GELD[c][1])} – Rechner" loading="lazy" width="100%" frameborder="0" scrolling="no"></iframe><script src="https://facdn.financeads.net/js/financeads-iframe-resizer-modal.min.js" defer></script><script src="/assets/fa-calc.js" defer></script></section>` : "";
+const faCalc = (c, h2 = true) => FA_CALC[c] ? `<section class="section fa-calc-box">${h2 ? `<h2>Live-Rechner: ${esc(GELD[c][1])}</h2>` : ""}<p class="muted"><small>Vergleichsrechner unseres Partners financeAds mit tagesaktuellen Konditionen. Links im Rechner sind Werbelinks (Anzeige).</small></p><iframe class="fa-calc" src="${esc(faCalcSrc(c))}" title="${esc(GELD[c][1])} – Rechner" loading="lazy" width="100%" frameborder="0" scrolling="auto"></iframe></section>` : "";
 const faProducts = c => (FA.cats[c] && FA.cats[c].products) || [];
 const geldCats = () => Object.keys(GELD).filter(c => faProducts(c).length >= 3 || FA_CALC[c]);
 const geldPath = c => `/geld/${GELD[c][0]}/`;
