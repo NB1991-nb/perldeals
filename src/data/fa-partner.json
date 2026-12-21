@@ -6,34 +6,105 @@
    "provKey": "hanseatic-bank",
    "name": "Hanseatic Bank GenialCard",
    "kat": "Kreditkarte",
-   "vergleich": ["creditcards"],
+   "vergleich": [
+    "creditcards"
+   ],
    "title": "Hanseatic Bank GenialCard: Kosten, Zinsen und Haken der kostenlosen Visa-Karte",
    "desc": "GenialCard der Hanseatic Bank im Check: 0 € Jahresgebühr, kostenlos im Ausland abheben, keine Fremdwährungsgebühr – aber Teilzahlung voreingestellt (eff. 19,92 %). Stand Dezember 2026.",
    "lead": "Die GenialCard ist eine Visa-Kreditkarte der Hanseatic Bank ohne Jahresgebühr. Sie eignet sich vor allem für Reisen: Bezahlen in Fremdwährung kostet nichts extra und Abheben im Ausland ist gebührenfrei. Der wichtigste Haken: Die Rückzahlung in Raten ist voreingestellt – wer das nicht ändert bzw. nicht mehr zurückzahlt, zahlt hohe Zinsen.",
    "facts": [
-    ["Jahresgebühr", "0 € ohne Bedingungen"],
-    ["Kartennetz", "Visa"],
-    ["Fremdwährung", "keine Gebühr"],
-    ["Bargeld im Ausland", "gebührenfrei (Automatenbetreiber können eigene Gebühren verlangen)"],
-    ["Bargeld am Automaten in Deutschland", "3,95 € pro Abhebung"],
-    ["Rückzahlung", "Teilzahlung voreingestellt, Mindestrate 3 % (mind. 20 €)"],
-    ["Sollzins / eff. Jahreszins", "18,30 % / 19,92 % p. a.; Neukunden die ersten 3 Monate zinsfrei"],
-    ["Apple Pay / Google Pay", "ja, über die App Hanseatic Bank Mobile"],
-    ["Voraussetzungen", "ab 18, regelmäßiges Einkommen, Wohnsitz in Deutschland, Mobilnummer; kein Kontowechsel nötig"]
+    [
+     "Jahresgebühr",
+     "0 € ohne Bedingungen"
+    ],
+    [
+     "Kartennetz",
+     "Visa"
+    ],
+    [
+     "Fremdwährung",
+     "keine Gebühr"
+    ],
+    [
+     "Bargeld im Ausland",
+     "gebührenfrei (Automatenbetreiber können eigene Gebühren verlangen)"
+    ],
+    [
+     "Bargeld am Automaten in Deutschland",
+     "3,95 € pro Abhebung"
+    ],
+    [
+     "Rückzahlung",
+     "Teilzahlung voreingestellt, Mindestrate 3 % (mind. 20 €)"
+    ],
+    [
+     "Sollzins / eff. Jahreszins",
+     "18,30 % / 19,92 % p. a.; Neukunden die ersten 3 Monate zinsfrei"
+    ],
+    [
+     "Apple Pay / Google Pay",
+     "ja, über die App Hanseatic Bank Mobile"
+    ],
+    [
+     "Voraussetzungen",
+     "ab 18, regelmäßiges Einkommen, Wohnsitz in Deutschland, Mobilnummer; kein Kontowechsel nötig"
+    ]
    ],
-   "pros": ["Keine Jahresgebühr", "Keine Fremdwährungsgebühr – gut für Reisen und Online-Käufe im Ausland", "Abheben im Ausland gebührenfrei", "Apple Pay und Google Pay"],
-   "cons": ["Teilzahlung ist voreingestellt – hohe Zinsen (eff. 19,92 %), wenn man nicht mehr zurückzahlt", "Abheben in Deutschland kostet 3,95 €", "Umrechnungskurs richtet sich nach dem Buchungstag bei der Bank"],
+   "pros": [
+    "Keine Jahresgebühr",
+    "Keine Fremdwährungsgebühr – gut für Reisen und Online-Käufe im Ausland",
+    "Abheben im Ausland gebührenfrei",
+    "Apple Pay und Google Pay"
+   ],
+   "cons": [
+    "Teilzahlung ist voreingestellt – hohe Zinsen (eff. 19,92 %), wenn man nicht mehr zurückzahlt",
+    "Abheben in Deutschland kostet 3,95 €",
+    "Umrechnungskurs richtet sich nach dem Buchungstag bei der Bank"
+   ],
    "sections": [
-    ["Für wen lohnt sich die GenialCard?", ["Für alle, die eine kostenlose Kreditkarte zum Reisen oder für Zahlungen in Fremdwährung suchen und ihre Ausgaben jeden Monat vollständig zurückzahlen. Wer dazu neigt, Rechnungen in Raten abzustottern, sollte eine Karte ohne voreingestellte Teilzahlung wählen – die Zinsen von effektiv 19,92 % sind hoch."]],
-    ["Tipp: Rückzahlung im Blick behalten", ["Laut Hanseatic Bank ist die Teilzahlung mit einer Mindestrate von 3 % (mindestens 20 €) voreingestellt; höhere Rückzahlungen sind möglich. Nur auf den offenen Restbetrag fallen Zinsen an. Neukunden zahlen die ersten 3 Monate auf Umsätze innerhalb des Verfügungsrahmens keine Zinsen."]]
+    [
+     "Für wen lohnt sich die GenialCard?",
+     [
+      "Für alle, die eine kostenlose Kreditkarte zum Reisen oder für Zahlungen in Fremdwährung suchen und ihre Ausgaben jeden Monat vollständig zurückzahlen. Wer dazu neigt, Rechnungen in Raten abzustottern, sollte eine Karte ohne voreingestellte Teilzahlung wählen – die Zinsen von effektiv 19,92 % sind hoch."
+     ]
+    ],
+    [
+     "Tipp: Rückzahlung im Blick behalten",
+     [
+      "Laut Hanseatic Bank ist die Teilzahlung mit einer Mindestrate von 3 % (mindestens 20 €) voreingestellt; höhere Rückzahlungen sind möglich. Nur auf den offenen Restbetrag fallen Zinsen an. Neukunden zahlen die ersten 3 Monate auf Umsätze innerhalb des Verfügungsrahmens keine Zinsen."
+     ]
+    ]
    ],
    "faq": [
-    ["Ist die GenialCard wirklich kostenlos?", "Die Jahresgebühr beträgt 0 € ohne Bedingungen, Zahlungen in Fremdwährung und Abheben im Ausland sind gebührenfrei. Kosten entstehen beim Abheben in Deutschland (3,95 €) und durch Zinsen, wenn man die Teilzahlung nutzt."],
-    ["Muss ich ein Girokonto bei der Hanseatic Bank eröffnen?", "Nein, laut Bank ist kein Wechsel des Girokontos nötig."],
-    ["Wie hoch sind die Zinsen?", "Sollzins 18,30 % p. a., effektiver Jahreszins 19,92 % p. a. (Stand Dezember 2026). Für Neukunden sind die ersten 3 Monate zinsfrei."]
+    [
+     "Ist die GenialCard wirklich kostenlos?",
+     "Die Jahresgebühr beträgt 0 € ohne Bedingungen, Zahlungen in Fremdwährung und Abheben im Ausland sind gebührenfrei. Kosten entstehen beim Abheben in Deutschland (3,95 €) und durch Zinsen, wenn man die Teilzahlung nutzt."
+    ],
+    [
+     "Muss ich ein Girokonto bei der Hanseatic Bank eröffnen?",
+     "Nein, laut Bank ist kein Wechsel des Girokontos nötig."
+    ],
+    [
+     "Wie hoch sind die Zinsen?",
+     "Sollzins 18,30 % p. a., effektiver Jahreszins 19,92 % p. a. (Stand Dezember 2026). Für Neukunden sind die ersten 3 Monate zinsfrei."
+    ]
    ],
-   "ctas": [["GenialCard beantragen", "https://www.financeads.net/tc.php?t=90757C328113084T"]],
-   "sources": [["Hanseatic Bank: Die GenialCard (abgerufen 20.12.2026)", "https://www.hanseaticbank.de/kreditkarte/genialcard"], ["Finanztip: Hanseatic Bank GenialCard (aktualisiert 13.11.2026)", "https://www.finanztip.de/kreditkarten/kostenlose-kreditkarte/hanseatic-bank-genialcard/"]],
+   "ctas": [
+    [
+     "GenialCard beantragen",
+     "https://www.financeads.net/tc.php?t=90757C328113084T"
+    ]
+   ],
+   "sources": [
+    [
+     "Hanseatic Bank: Die GenialCard (abgerufen 20.12.2026)",
+     "https://www.hanseaticbank.de/kreditkarte/genialcard"
+    ],
+    [
+     "Finanztip: Hanseatic Bank GenialCard (aktualisiert 13.11.2026)",
+     "https://www.finanztip.de/kreditkarten/kostenlose-kreditkarte/hanseatic-bank-genialcard/"
+    ]
+   ],
    "ratgeber": [],
    "updated": "2026-12-21"
   },
@@ -42,35 +113,106 @@
    "provKey": "distingo-bank",
    "name": "DISTINGO Bank Tagesgeld",
    "kat": "Tagesgeld",
-   "vergleich": ["savingsaccounts"],
+   "vergleich": [
+    "savingsaccounts"
+   ],
    "title": "DISTINGO Bank Tagesgeld: Zinsen, Einlagensicherung und Steuern im Check",
    "desc": "DISTINGO Bank Tagesgeld (Frankreich): bis 3,95 % für Neukunden für 6 Monate (bis 250.000 €), danach 1,95 % variabel. Einlagensicherung FGDR bis 100.000 €, kein Freistellungsauftrag. Stand 21.12.2026.",
    "lead": "Die DISTINGO Bank ist eine französische Direktbank, die Tagesgeld auch für deutsche Sparer anbietet. Neukunden bekommen einen garantierten Lockzins für 6 Monate, danach gilt ein variabler Zins. Wichtig: Weil die Bank in Frankreich sitzt, gibt es keinen Freistellungsauftrag – die Zinsen müssen in der Steuererklärung angegeben werden.",
    "facts": [
-    ["Zins Neukunden", "bis zu 3,95 % p. a., garantiert 6 Monate, für Anlagen bis 250.000 €"],
-    ["Zins danach / Bestandskunden", "1,95 % p. a. (variabel)"],
-    ["Mindest- / Maximalanlage", "10 € / 10 Mio. €"],
-    ["Zinsgutschrift", "monatlich"],
-    ["Kontoführung", "kostenlos (auch Eröffnung und Auflösung)"],
-    ["Einlagensicherung", "französischer Einlagensicherungsfonds FGDR, bis 100.000 € pro Kunde"],
-    ["Steuern", "keine Quellensteuer; kein Freistellungsauftrag – Zinsen in Anlage KAP angeben"],
-    ["Kontoart", "nur Einzelkonten ab 18 Jahren"],
-    ["Auszahlungen", "maximal 50.000 € pro Woche"]
+    [
+     "Zins Neukunden",
+     "bis zu 3,95 % p. a., garantiert 6 Monate, für Anlagen bis 250.000 €"
+    ],
+    [
+     "Zins danach / Bestandskunden",
+     "1,95 % p. a. (variabel)"
+    ],
+    [
+     "Mindest- / Maximalanlage",
+     "10 € / 10 Mio. €"
+    ],
+    [
+     "Zinsgutschrift",
+     "monatlich"
+    ],
+    [
+     "Kontoführung",
+     "kostenlos (auch Eröffnung und Auflösung)"
+    ],
+    [
+     "Einlagensicherung",
+     "französischer Einlagensicherungsfonds FGDR, bis 100.000 € pro Kunde"
+    ],
+    [
+     "Steuern",
+     "keine Quellensteuer; kein Freistellungsauftrag – Zinsen in Anlage KAP angeben"
+    ],
+    [
+     "Kontoart",
+     "nur Einzelkonten ab 18 Jahren"
+    ],
+    [
+     "Auszahlungen",
+     "maximal 50.000 € pro Woche"
+    ]
    ],
-   "pros": ["Hoher Neukundenzins für 6 Monate garantiert", "Monatliche Zinsgutschrift", "Kostenlose Kontoführung", "Gesetzliche Einlagensicherung bis 100.000 €"],
-   "cons": ["Nach 6 Monaten deutlich niedrigerer variabler Zins", "Kein Freistellungsauftrag – Zinsen selbst in der Steuererklärung angeben", "Keine Gemeinschafts- oder Kinderkonten", "Auszahlungen höchstens 50.000 € pro Woche"],
+   "pros": [
+    "Hoher Neukundenzins für 6 Monate garantiert",
+    "Monatliche Zinsgutschrift",
+    "Kostenlose Kontoführung",
+    "Gesetzliche Einlagensicherung bis 100.000 €"
+   ],
+   "cons": [
+    "Nach 6 Monaten deutlich niedrigerer variabler Zins",
+    "Kein Freistellungsauftrag – Zinsen selbst in der Steuererklärung angeben",
+    "Keine Gemeinschafts- oder Kinderkonten",
+    "Auszahlungen höchstens 50.000 € pro Woche"
+   ],
    "sections": [
-    ["Für wen lohnt sich DISTINGO?", ["Für Sparer, die einen Teil ihres Geldes für einige Monate zum Neukundenzins parken wollen und kein Problem damit haben, die Zinsen in der Steuererklärung (Anlage KAP) selbst anzugeben. Nach Ablauf der 6 Monate lohnt sich ein neuer Vergleich."]],
-    ["Wie sicher ist das Geld?", ["Einlagen sind über den französischen Einlagensicherungsfonds FGDR bis 100.000 € pro Kunde gesetzlich geschützt – das ist der in der EU einheitliche Mindestschutz. Eine zusätzliche freiwillige Sicherung gibt es laut Vergleichsportal nicht. Mehr zur Einlagensicherung in unserem Ratgeber."]]
+    [
+     "Für wen lohnt sich DISTINGO?",
+     [
+      "Für Sparer, die einen Teil ihres Geldes für einige Monate zum Neukundenzins parken wollen und kein Problem damit haben, die Zinsen in der Steuererklärung (Anlage KAP) selbst anzugeben. Nach Ablauf der 6 Monate lohnt sich ein neuer Vergleich."
+     ]
+    ],
+    [
+     "Wie sicher ist das Geld?",
+     [
+      "Einlagen sind über den französischen Einlagensicherungsfonds FGDR bis 100.000 € pro Kunde gesetzlich geschützt – das ist der in der EU einheitliche Mindestschutz. Eine zusätzliche freiwillige Sicherung gibt es laut Vergleichsportal nicht. Mehr zur Einlagensicherung in unserem Ratgeber."
+     ]
+    ]
    ],
    "faq": [
-    ["Wie hoch ist der Zins bei DISTINGO?", "Neukunden: bis zu 3,95 % p. a., 6 Monate garantiert, bis 250.000 €. Danach und für Bestandskunden 1,95 % p. a. variabel (Stand 21.12.2026)."],
-    ["Kann ich bei DISTINGO einen Freistellungsauftrag stellen?", "Nein. Es wird keine Steuer einbehalten; die Zinsen gibst du in der Anlage KAP deiner Steuererklärung an."],
-    ["Wer steht hinter der DISTINGO Bank?", "DISTINGO ist eine Marke der Compagnie Générale de Crédit aux Particuliers; die Bank entstand 2013 aus einem Joint Venture der Banque Stellantis France (PSA Bank) und Santander Consumer Finance."]
+    [
+     "Wie hoch ist der Zins bei DISTINGO?",
+     "Neukunden: bis zu 3,95 % p. a., 6 Monate garantiert, bis 250.000 €. Danach und für Bestandskunden 1,95 % p. a. variabel (Stand 21.12.2026)."
+    ],
+    [
+     "Kann ich bei DISTINGO einen Freistellungsauftrag stellen?",
+     "Nein. Es wird keine Steuer einbehalten; die Zinsen gibst du in der Anlage KAP deiner Steuererklärung an."
+    ],
+    [
+     "Wer steht hinter der DISTINGO Bank?",
+     "DISTINGO ist eine Marke der Compagnie Générale de Crédit aux Particuliers; die Bank entstand 2013 aus einem Joint Venture der Banque Stellantis France (PSA Bank) und Santander Consumer Finance."
+    ]
    ],
-   "ctas": [["Zum DISTINGO Tagesgeld", "https://www.financeads.net/tc.php?t=90757C5423128408T"]],
-   "sources": [["tagesgeldvergleich.net: DISTINGO Bank Tagesgeld (Stand 21.12.2026)", "https://www.tagesgeldvergleich.net/tagesgeldvergleich/distingo-bank-tagesgeld.html"]],
-   "ratgeber": ["einlagensicherung-100000-euro", "notgroschen-tagesgeld"],
+   "ctas": [
+    [
+     "Zum DISTINGO Tagesgeld",
+     "https://www.financeads.net/tc.php?t=90757C5423128408T"
+    ]
+   ],
+   "sources": [
+    [
+     "tagesgeldvergleich.net: DISTINGO Bank Tagesgeld (Stand 21.12.2026)",
+     "https://www.tagesgeldvergleich.net/tagesgeldvergleich/distingo-bank-tagesgeld.html"
+    ]
+   ],
+   "ratgeber": [
+    "einlagensicherung-100000-euro",
+    "notgroschen-tagesgeld"
+   ],
    "updated": "2026-12-21"
   },
   {
@@ -82,27 +224,402 @@
    "desc": "Mietkaution per Bürgschaft: typischerweise 5–10 % der Kautionssumme pro Jahr, kein Geld zurück am Mietende, Vermieter muss zustimmen. Anbieter: Deutsche Mietkaution, kautel.",
    "lead": "Mit einer Mietkautionsbürgschaft musst du die Kaution nicht bar hinterlegen: Ein Versicherer stellt eine Bürgschaftsurkunde aus, die du deinem Vermieter gibst. Dafür zahlst du jedes Jahr einen Beitrag. Das schont die Liquidität beim Umzug – kann über viele Jahre aber teurer werden als eine Barkaution.",
    "facts": [
-    ["So funktioniert es", "Versicherer stellt Bürgschaftsurkunde aus, du gibst sie dem Vermieter"],
-    ["Typische Kosten", "5 bis 10 % der Kautionssumme pro Jahr (z. B. 75–150 € bei 1.500 € Kaution)"],
-    ["Geld zurück am Mietende?", "nein, die Beiträge werden nicht erstattet"],
-    ["Im Schadensfall", "Versicherer zahlt an den Vermieter und fordert den Betrag von dir zurück"],
-    ["Vermieter", "muss die Bürgschaft nicht akzeptieren"],
-    ["Kündigung", "nur mit Zustimmung des Vermieters und wenn eine andere Sicherheit hinterlegt ist"]
+    [
+     "So funktioniert es",
+     "Versicherer stellt Bürgschaftsurkunde aus, du gibst sie dem Vermieter"
+    ],
+    [
+     "Typische Kosten",
+     "5 bis 10 % der Kautionssumme pro Jahr (z. B. 75–150 € bei 1.500 € Kaution)"
+    ],
+    [
+     "Geld zurück am Mietende?",
+     "nein, die Beiträge werden nicht erstattet"
+    ],
+    [
+     "Im Schadensfall",
+     "Versicherer zahlt an den Vermieter und fordert den Betrag von dir zurück"
+    ],
+    [
+     "Vermieter",
+     "muss die Bürgschaft nicht akzeptieren"
+    ],
+    [
+     "Kündigung",
+     "nur mit Zustimmung des Vermieters und wenn eine andere Sicherheit hinterlegt ist"
+    ]
    ],
-   "pros": ["Keine hohe Summe zu Mietbeginn", "Oft schneller Online-Abschluss", "Vermieter bekommt dieselbe Sicherheit wie bei einer Barkaution"],
-   "cons": ["Laufende Kosten jedes Jahr, kein Geld zurück", "Bei langer Mietdauer oft teurer als eine Barkaution", "Nicht alle Vermieter akzeptieren sie", "Im Schadensfall musst du trotzdem zahlen"],
+   "pros": [
+    "Keine hohe Summe zu Mietbeginn",
+    "Oft schneller Online-Abschluss",
+    "Vermieter bekommt dieselbe Sicherheit wie bei einer Barkaution"
+   ],
+   "cons": [
+    "Laufende Kosten jedes Jahr, kein Geld zurück",
+    "Bei langer Mietdauer oft teurer als eine Barkaution",
+    "Nicht alle Vermieter akzeptieren sie",
+    "Im Schadensfall musst du trotzdem zahlen"
+   ],
    "sections": [
-    ["Wann lohnt sich eine Mietkautionsbürgschaft?", ["Vor allem, wenn beim Umzug das Geld knapp ist oder du die Kaution nicht für Jahre binden willst. Rechne nach: Bei 1.500 € Kaution und 5–10 % Beitrag zahlst du 75–150 € pro Jahr – nach fünf Jahren also 375–750 €, die du nicht zurückbekommst. Eine Barkaution bekommst du dagegen (abzüglich berechtigter Forderungen) mit Zinsen zurück. Alternativ darf die Barkaution nach § 551 BGB in drei Monatsraten gezahlt werden – mehr dazu in unserem Ratgeber."]],
-    ["Anbieter", ["Wir arbeiten mit zwei Anbietern von Mietkautionsbürgschaften zusammen: der Deutschen Mietkaution (DMK) und kautel. Beitrag, Mindestbeitrag und Bedingungen unterscheiden sich – vergleiche die Angebote auf den Anbieterseiten und frag vorher deinen Vermieter, ob er eine Bürgschaft akzeptiert."]]
+    [
+     "Wann lohnt sich eine Mietkautionsbürgschaft?",
+     [
+      "Vor allem, wenn beim Umzug das Geld knapp ist oder du die Kaution nicht für Jahre binden willst. Rechne nach: Bei 1.500 € Kaution und 5–10 % Beitrag zahlst du 75–150 € pro Jahr – nach fünf Jahren also 375–750 €, die du nicht zurückbekommst. Eine Barkaution bekommst du dagegen (abzüglich berechtigter Forderungen) mit Zinsen zurück. Alternativ darf die Barkaution nach § 551 BGB in drei Monatsraten gezahlt werden – mehr dazu in unserem Ratgeber."
+     ]
+    ],
+    [
+     "Anbieter",
+     [
+      "Wir arbeiten mit zwei Anbietern von Mietkautionsbürgschaften zusammen: der Deutschen Mietkaution (DMK) und kautel. Beitrag, Mindestbeitrag und Bedingungen unterscheiden sich – vergleiche die Angebote auf den Anbieterseiten und frag vorher deinen Vermieter, ob er eine Bürgschaft akzeptiert."
+     ]
+    ]
    ],
    "faq": [
-    ["Was kostet eine Mietkautionsbürgschaft?", "In der Regel 5 bis 10 % der Kautionssumme pro Jahr, bei 1.500 € Kaution also 75 bis 150 € jährlich (Sparkasse.de). Die genauen Beiträge nennen die Anbieter."],
-    ["Muss mein Vermieter die Bürgschaft akzeptieren?", "Nein. Der Vermieter entscheidet selbst, welche Form der Sicherheit er annimmt."],
-    ["Bekomme ich die Beiträge am Ende zurück?", "Nein. Anders als bei einer Barkaution sind die gezahlten Beiträge weg."]
+    [
+     "Was kostet eine Mietkautionsbürgschaft?",
+     "In der Regel 5 bis 10 % der Kautionssumme pro Jahr, bei 1.500 € Kaution also 75 bis 150 € jährlich (Sparkasse.de). Die genauen Beiträge nennen die Anbieter."
+    ],
+    [
+     "Muss mein Vermieter die Bürgschaft akzeptieren?",
+     "Nein. Der Vermieter entscheidet selbst, welche Form der Sicherheit er annimmt."
+    ],
+    [
+     "Bekomme ich die Beiträge am Ende zurück?",
+     "Nein. Anders als bei einer Barkaution sind die gezahlten Beiträge weg."
+    ]
    ],
-   "ctas": [["Deutsche Mietkaution: Angebot ansehen", "https://www.financeads.net/tc.php?t=90757C5784137286T"], ["kautel: Angebot ansehen", "https://www.financeads.net/tc.php?t=90757C80322157T"]],
-   "sources": [["Sparkasse.de: Mietkautionsversicherung – Vor- und Nachteile (aktualisiert 22.07.2025)", "https://www.sparkasse.de/pk/ratgeber/wohnen/mieten/kautionsversicherung.html"], ["§ 551 BGB – Begrenzung und Anlage von Mietsicherheiten", "https://www.gesetze-im-internet.de/bgb/__551.html"]],
-   "ratgeber": ["mietkaution-hoehe-ratenzahlung"],
+   "ctas": [
+    [
+     "Deutsche Mietkaution: Angebot ansehen",
+     "https://www.financeads.net/tc.php?t=90757C5784137286T"
+    ],
+    [
+     "kautel: Angebot ansehen",
+     "https://www.financeads.net/tc.php?t=90757C80322157T"
+    ]
+   ],
+   "sources": [
+    [
+     "Sparkasse.de: Mietkautionsversicherung – Vor- und Nachteile (aktualisiert 22.07.2025)",
+     "https://www.sparkasse.de/pk/ratgeber/wohnen/mieten/kautionsversicherung.html"
+    ],
+    [
+     "§ 551 BGB – Begrenzung und Anlage von Mietsicherheiten",
+     "https://www.gesetze-im-internet.de/bgb/__551.html"
+    ]
+   ],
+   "ratgeber": [
+    "mietkaution-hoehe-ratenzahlung"
+   ],
+   "updated": "2026-12-21"
+  },
+  {
+   "slug": "umweltbank-tagesgeld",
+   "provKey": "umweltbank",
+   "name": "UmweltBank Tagesgeld",
+   "kat": "Tagesgeld",
+   "vergleich": [
+    "savingsaccounts"
+   ],
+   "title": "UmweltBank Tagesgeld: 3,00 % für Neukunden, Konditionen und Einlagensicherung",
+   "desc": "UmweltBank Tagesgeld: bis 3,00 % für Neukunden für 6 Monate (bis 50.000 €), danach 0,75 % variabel. Gesetzliche Einlagensicherung bis 100.000 €, Freistellungsauftrag möglich. Stand 21.12.2026.",
+   "lead": "Die UmweltBank ist eine deutsche Bank, die laut Vergleichsportal gezielt erneuerbare Energien und Immobilienprojekte mit bestimmten Positiv- und Ausschlusskriterien finanziert. Beim Tagesgeld bekommen Neukunden 6 Monate lang einen Aktionszins, danach gilt ein deutlich niedrigerer variabler Zins.",
+   "facts": [
+    [
+     "Zins Neukunden",
+     "bis zu 3,00 % p. a. für 6 Monate, für Beträge bis 50.000 €"
+    ],
+    [
+     "Zins danach / Bestandskunden",
+     "0,75 % p. a. bis 100.000 €, 0,50 % p. a. darüber (variabel)"
+    ],
+    [
+     "Als Neukunde gilt",
+     "wer in den 3 Monaten vor Eröffnung kein UmweltBank-Tagesgeld hatte"
+    ],
+    [
+     "Mindestanlage",
+     "1 €"
+    ],
+    [
+     "Zinsgutschrift",
+     "vierteljährlich"
+    ],
+    [
+     "Kontoführung",
+     "kostenlos (auch Eröffnung und Auflösung)"
+    ],
+    [
+     "Einlagensicherung",
+     "gesetzlich bis 100.000 € (Entschädigungseinrichtung deutscher Banken)"
+    ],
+    [
+     "Steuern",
+     "Freistellungsauftrag und NV-Bescheinigung möglich"
+    ],
+    [
+     "Kontoarten",
+     "Einzel- und Gemeinschaftskonto ab 18 Jahren"
+    ]
+   ],
+   "pros": [
+    "Aktionszins 3,00 % für 6 Monate",
+    "Deutsche Bank – Freistellungsauftrag möglich",
+    "Gemeinschaftskonto möglich",
+    "Nachhaltiger Fokus der Bank"
+   ],
+   "cons": [
+    "Aktionszins nur bis 50.000 €",
+    "Danach nur 0,75 % bzw. 0,50 % p. a.",
+    "Zinsen nur vierteljährlich",
+    "Keine zusätzliche freiwillige Einlagensicherung"
+   ],
+   "sections": [
+    [
+     "Für wen lohnt sich das UmweltBank Tagesgeld?",
+     [
+      "Für Sparer, die ihr Geld bei einer nachhaltig ausgerichteten deutschen Bank parken und den Neukundenzins für 6 Monate mitnehmen wollen. Danach ist der variable Zins von 0,75 % niedrig – dann lohnt ein neuer Vergleich."
+     ]
+    ],
+    [
+     "Wie sicher ist das Geld?",
+     [
+      "Einlagen sind über die Entschädigungseinrichtung deutscher Banken gesetzlich bis 100.000 € pro Kunde geschützt. Eine erweiterte Sicherung nennt das Vergleichsportal nicht."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Wie hoch ist der Zins beim UmweltBank Tagesgeld?",
+     "Neukunden: bis zu 3,00 % p. a. für 6 Monate bis 50.000 €, danach 0,75 % variabel; Bestandskunden 0,75 % bis 100.000 € und 0,50 % darüber (Stand 21.12.2026)."
+    ],
+    [
+     "Kann ich einen Freistellungsauftrag stellen?",
+     "Ja, Freistellungsauftrag und NV-Bescheinigung sind möglich."
+    ],
+    [
+     "Gibt es ein Gemeinschaftskonto?",
+     "Ja, Einzel- und Gemeinschaftskonten sind möglich, aber keine Konten für Minderjährige."
+    ]
+   ],
+   "ctas": [
+    [
+     "Zum UmweltBank Tagesgeld",
+     "https://www.financeads.net/tc.php?t=90757C4946114904T"
+    ]
+   ],
+   "sources": [
+    [
+     "tagesgeldvergleich.net: UmweltBank Tagesgeld (Stand 21.12.2026)",
+     "https://www.tagesgeldvergleich.net/tagesgeldvergleich/umweltbank-tagesgeld.html"
+    ]
+   ],
+   "ratgeber": [
+    "einlagensicherung-100000-euro",
+    "notgroschen-tagesgeld"
+   ],
+   "updated": "2026-12-21"
+  },
+  {
+   "slug": "jt-direktbank-tagesgeld",
+   "provKey": "j-t-direktbank",
+   "name": "J&T Direktbank Tagesgeld",
+   "kat": "Tagesgeld",
+   "vergleich": [
+    "savingsaccounts"
+   ],
+   "title": "J&T Direktbank Tagesgeld: Zinsen ohne Lockangebot, Sicherheit und Steuern",
+   "desc": "J&T Direktbank Tagesgeld: 2,25 % variabel für Neu- und Bestandskunden, monatliche Zinsen, bis 500.000 €, tschechische Einlagensicherung bis 100.000 €, Freistellungsauftrag möglich. Stand 02.12.2026.",
+   "lead": "Die J&T Direktbank ist die deutsche Zweigniederlassung der tschechischen J&T Banka (gegründet 1998 in Prag). Anders als viele Banken zahlt sie Neu- und Bestandskunden denselben Zins – es gibt also keinen Lockzins, der nach ein paar Monaten abfällt.",
+   "facts": [
+    [
+     "Zins",
+     "2,25 % p. a. für Neu- und Bestandskunden (variabel)"
+    ],
+    [
+     "Höchstbetrag",
+     "500.000 €"
+    ],
+    [
+     "Mindestanlage",
+     "keine"
+    ],
+    [
+     "Zinsgutschrift",
+     "monatlich"
+    ],
+    [
+     "Verfügbarkeit",
+     "täglich, ohne Kündigungsfrist"
+    ],
+    [
+     "Kontoführung",
+     "kostenlos (auch Eröffnung und Auflösung)"
+    ],
+    [
+     "Einlagensicherung",
+     "tschechisches Garantiesystem, bis 100.000 € pro Kunde"
+    ],
+    [
+     "Steuern",
+     "Abgeltungsteuer wird abgeführt; Freistellungsauftrag möglich"
+    ],
+    [
+     "Kontoart",
+     "nur Einzelkonto, ab 18; Online-Banking mit SecureGo plus (Smartphone nötig)"
+    ]
+   ],
+   "pros": [
+    "Gleicher Zins für Neu- und Bestandskunden",
+    "Monatliche Zinsgutschrift",
+    "Freistellungsauftrag möglich – keine Steuererklärungspflicht für die Zinsen",
+    "Hoher Höchstbetrag (500.000 €)"
+   ],
+   "cons": [
+    "Zins ist variabel und nicht garantiert",
+    "Einlagensicherung über Tschechien",
+    "Nur Einzelkonten",
+    "Smartphone für SecureGo plus nötig"
+   ],
+   "sections": [
+    [
+     "Für wen lohnt sich J&T?",
+     [
+      "Für Sparer, die keinen Lockzins wollen, sondern einen dauerhaft ordentlichen Zins ohne ständiges Wechseln. Weil die Bank die Abgeltungsteuer abführt und einen Freistellungsauftrag annimmt, ist die Steuer so einfach wie bei einer deutschen Bank."
+     ]
+    ],
+    [
+     "Wie sicher ist das Geld?",
+     [
+      "Einlagen sind gesetzlich bis 100.000 € pro Kunde über das tschechische Garantiesystem geschützt. Innerhalb der EU gilt dieser Mindestschutz einheitlich; eine erweiterte Sicherung gibt es laut Vergleichsportal nicht."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Wie hoch ist der Zins bei der J&T Direktbank?",
+     "2,25 % p. a. für Neu- und Bestandskunden, variabel (Stand 02.12.2026)."
+    ],
+    [
+     "Kann ich bei J&T einen Freistellungsauftrag stellen?",
+     "Ja. Die Bank führt die Abgeltungsteuer ab, ein Freistellungsauftrag oder eine NV-Bescheinigung kann eingereicht werden."
+    ],
+    [
+     "Wer steht hinter der J&T Direktbank?",
+     "Sie ist die deutsche Zweigniederlassung der tschechischen J&T Banka, gegründet 1998 in Prag."
+    ]
+   ],
+   "ctas": [
+    [
+     "Zum J&T Tagesgeld",
+     "https://www.financeads.net/tc.php?t=90757C4422100650T"
+    ]
+   ],
+   "sources": [
+    [
+     "tagesgeldvergleich.net: J&T Direktbank Tagesgeld (Stand 02.12.2026)",
+     "https://www.tagesgeldvergleich.net/tagesgeldvergleich/jt-direktbank-tagesgeld.html"
+    ]
+   ],
+   "ratgeber": [
+    "einlagensicherung-100000-euro",
+    "notgroschen-tagesgeld"
+   ],
+   "updated": "2026-12-21"
+  },
+  {
+   "slug": "pbb-direkt-tagesgeld",
+   "provKey": "pbb-direkt",
+   "name": "pbb direkt Tagesgeld",
+   "kat": "Tagesgeld",
+   "vergleich": [
+    "savingsaccounts"
+   ],
+   "title": "pbb direkt Tagesgeld: Konditionen, Einlagensicherung und für wen es passt",
+   "desc": "pbb direkt (Deutsche Pfandbriefbank): Tagesgeld mit 0,75 % variabel, Einlagen bis 100.000 € verzinst, Mindestanlage 1.000 €, gesetzliche Sicherung plus Einlagensicherungsfonds des BdB. Stand Dezember 2026.",
+   "lead": "pbb direkt ist die Direktbank-Marke der Deutschen Pfandbriefbank AG, einer Spezialbank für Immobilien- und öffentliche Finanzierungen. Beim Tagesgeld ist der Zins aktuell niedrig – interessant ist pbb direkt eher wegen der zusätzlichen Einlagensicherung und als Sprungbrett zum Festgeld.",
+   "facts": [
+    [
+     "Zins",
+     "0,75 % p. a. für Neu- und Bestandskunden (variabel)"
+    ],
+    [
+     "Verzinster Betrag",
+     "nur Einlagen bis 100.000 €"
+    ],
+    [
+     "Mindestanlage",
+     "1.000 €"
+    ],
+    [
+     "Zinsgutschrift",
+     "vierteljährlich"
+    ],
+    [
+     "Kontoführung",
+     "kostenlos, kein Girokonto nötig"
+    ],
+    [
+     "Einlagensicherung",
+     "gesetzlich bis 100.000 € plus Einlagensicherungsfonds des Bundesverbands deutscher Banken"
+    ],
+    [
+     "Kontoarten",
+     "Einzel- und Gemeinschaftskonto; keine neuen Kinderkonten seit 21.05.2026"
+    ],
+    [
+     "Steuern",
+     "Freistellungsauftrag selbst einreichen (Online-Banking)"
+    ]
+   ],
+   "pros": [
+    "Zusätzliche Sicherung über den Einlagensicherungsfonds der privaten Banken",
+    "Deutsche Bank, Freistellungsauftrag möglich",
+    "Gemeinschaftskonto möglich"
+   ],
+   "cons": [
+    "Niedriger Zins von 0,75 %",
+    "Mindestanlage 1.000 €",
+    "Beträge über 100.000 € werden nicht verzinst",
+    "Zinsen nur vierteljährlich"
+   ],
+   "sections": [
+    [
+     "Für wen lohnt sich pbb direkt?",
+     [
+      "Für Sparer, denen eine zusätzliche freiwillige Einlagensicherung wichtiger ist als der höchste Zins, und für alle, die ohnehin über Festgeld bei der pbb nachdenken. Wer vor allem Zinsen sucht, findet im Tagesgeld-Vergleich derzeit höhere Angebote."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Wie hoch ist der Zins bei pbb direkt Tagesgeld?",
+     "0,75 % p. a. variabel für Neu- und Bestandskunden, verzinst bis 100.000 € (Stand Dezember 2026)."
+    ],
+    [
+     "Wie sicher ist pbb direkt?",
+     "Gesetzliche Einlagensicherung bis 100.000 € pro Person; zusätzlich ist die Bank laut Vergleichsportal Mitglied im Einlagensicherungsfonds des Bundesverbands deutscher Banken."
+    ],
+    [
+     "Gibt es eine Mindestanlage?",
+     "Ja, 1.000 €."
+    ]
+   ],
+   "ctas": [
+    [
+     "Zu pbb direkt",
+     "https://www.financeads.net/tc.php?t=90757C55324208T"
+    ]
+   ],
+   "sources": [
+    [
+     "reisetopia: pbb direkt Tagesgeld (Stand Dezember 2026)",
+     "https://reisetopia.de/tagesgeld/pbb-direkt-tagesgeld/"
+    ]
+   ],
+   "ratgeber": [
+    "einlagensicherung-100000-euro"
+   ],
    "updated": "2026-12-21"
   }
  ]
