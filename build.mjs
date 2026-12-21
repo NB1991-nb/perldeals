@@ -1500,15 +1500,41 @@ const GELD = {
   retirementbrokerageaccounts: ["altersvorsorgedepot-vergleich", "Altersvorsorgedepot-Vergleich", "Altersvorsorgedepot", "Wo eröffne ich ein Altersvorsorgedepot?"],
   taxsoftware: ["steuersoftware-vergleich", "Steuersoftware-Vergleich", "Steuersoftware", "Welche Steuersoftware ist gut und günstig?"]
 };
-const geldCats = () => Object.keys(GELD).filter(c => FA.cats[c] && (FA.cats[c].products || []).length >= 3);
+/* Vergleichsrechner (iFrame) von financeAds, Werbefläche 90757 – freigegeben 21.12.2026. Pfad + Zusatzparameter je Kategorie. */
+const FA_ADSPACE = "90757";
+Object.assign(GELD, {
+  carloans: ["autokredit-vergleich", "Autokredit-Vergleich", "Autokredit", "Wo bekomme ich einen günstigen Autokredit?"],
+  forwardloans: ["forward-darlehen-vergleich", "Forward-Darlehen-Vergleich", "Forward-Darlehen", "Wann lohnt sich ein Forward-Darlehen?"],
+  jointaccounts: ["gemeinschaftskonto-vergleich", "Gemeinschaftskonto-Vergleich", "Gemeinschaftskonto", "Welches Gemeinschaftskonto ist kostenlos?"],
+  juniordepots: ["junior-depot-vergleich", "Junior-Depot-Vergleich", "Junior-Depot", "Welches Kinderdepot ist günstig?"],
+  studentaccounts: ["studentenkonto-vergleich", "Studentenkonto-Vergleich", "Studentenkonto", "Welches Girokonto ist für Studenten und Azubis kostenlos?"],
+  studentcards: ["studenten-kreditkarte-vergleich", "Studenten-Kreditkarte-Vergleich", "Studenten-Kreditkarte", "Welche Kreditkarte bekommen Studenten und Azubis?"]
+});
+const STUD = "target_groups[]=student&target_groups[]=apprentice&target_groups[]=pupil&incoming_monthly=1000&average_balance=500";
+const FA_CALC = {
+  currentaccounts:["currentaccounts"], savingsaccounts:["savingsaccounts"], fixedsavingsaccounts:["fixedsavingsaccounts"], creditcards:["creditcards"],
+  brokerageaccounts:["brokerageaccounts"], businessaccounts:["businessaccounts"], loans:["loans"], mortgages:["mortgages"],
+  liabilityinsurances:["liabilityinsurances"], homeinsurances:["homeinsurances"], legalprotectioninsurances:["legalprotectioninsurances"],
+  supplementarydentalinsurances:["supplementarydentalinsurances"], travelhealthinsurances:["travelhealthinsurances"], pethealthinsurances:["pethealthinsurances"],
+  dogliabilityinsurances:["petliabilityinsurances","animal_type=dog"], petliabilityinsurances:["petliabilityinsurances"], termlifeinsurances:["termlifeinsurances"],
+  funeralexpenseinsurances:["funeralexpenseinsurances"], deviceinsurances:["deviceinsurances"], rentaldepositinsurances:["rentaldepositinsurances"],
+  buildingsavings:["buildingsavings"], crowdinvesting:["crowdinvestings"], cryptos:["cryptos"], roboadvisor:["roboadvisors"],
+  retirementbrokerageaccounts:["retirementbrokerageaccounts"], taxsoftware:["taxsoftwares"],
+  carloans:["loans","type=CAR&usage=CAR&loan=20000&duration_months=72"], forwardloans:["mortgages","forward=1"], jointaccounts:["currentaccounts","target_groups[]=couples"],
+  juniordepots:["brokerageaccounts","target_groups[]=children&order_volume=500&order_count_pa=3"], studentaccounts:["currentaccounts",STUD], studentcards:["creditcards",STUD]
+};
+const faCalcSrc = c => FA_CALC[c] ? `https://comparison.financeads.net/${FA_CALC[c][0]}.php?adspace=${FA_ADSPACE}&country_iso2=DE${FA_CALC[c][1] ? "&" + FA_CALC[c][1] : ""}` : "";
+const faCalc = (c, h2 = true) => FA_CALC[c] ? `<section class="section fa-calc-box">${h2 ? `<h2>Live-Rechner: ${esc(GELD[c][1])}</h2>` : ""}<p class="muted"><small>Vergleichsrechner unseres Partners financeAds mit tagesaktuellen Konditionen. Links im Rechner sind Werbelinks (Anzeige).</small></p><iframe class="fa-calc" src="${esc(faCalcSrc(c))}" title="${esc(GELD[c][1])} – Rechner" loading="lazy" width="100%" frameborder="0" scrolling="no"></iframe><script src="https://facdn.financeads.net/js/financeads-iframe-resizer-modal.min.js" defer></script><script src="/assets/fa-calc.js" defer></script></section>` : "";
+const faProducts = c => (FA.cats[c] && FA.cats[c].products) || [];
+const geldCats = () => Object.keys(GELD).filter(c => faProducts(c).length >= 3 || FA_CALC[c]);
 const geldPath = c => `/geld/${GELD[c][0]}/`;
 function buildGeldPage(c){
-  const [slug, h, short, q] = GELD[c], P = FA.cats[c].products.slice(0, 20), month = new Date(DATA.updated).toLocaleDateString("de-DE", {month:"long", year:"numeric"});
+  const [slug, h, short, q] = GELD[c], P = faProducts(c).length >= 3 ? faProducts(c).slice(0, 20) : [], month = new Date(DATA.updated).toLocaleDateString("de-DE", {month:"long", year:"numeric"});
   const h1 = `${h} ${month}`, top = P.slice(0, 3).map(p => p.name).join(", ");
   const withBonus = P.filter(p => p.incentive && p.incentive.value);
   const cr = crumbs("de", [["Start", "/"], ["Geld & Versicherung", "/geld/"], [h]]);
   const faq = [
-    [q, `Laut dem financeAds-Vergleichsrechner (Stand ${fmtDay(FA.at || DATA.updated, "de")}) stehen gerade ${top} vorn. Welches Angebot passt, hängt von deiner Situation ab: Vergleiche Kosten, Bedingungen und Bewertungen in der Tabelle und lies die Details beim Anbieter.`],
+    [q, P.length ? `Laut dem financeAds-Vergleichsrechner (Stand ${fmtDay(FA.at || DATA.updated, "de")}) stehen gerade ${top} vorn.` + ` Welches Angebot passt, hängt von deiner Situation ab: Vergleiche Kosten, Bedingungen und Bewertungen in der Tabelle und lies die Details beim Anbieter.` : `Im Live-Rechner oben kannst du deine eigenen Werte eingeben und die aktuellen Angebote vergleichen. Welches passt, hängt von deiner Situation ab – verbindlich sind die Angaben beim Anbieter.`],
     [`Woher kommen die Daten?`, `Die Tarife und Konditionen stammen aus der Produktdatenbank unseres Partners financeAds und werden bei jedem Seiten-Update neu geladen. Wir verändern sie nicht. Verbindlich sind immer die Angaben beim Anbieter.`],
     [`Verdient perldeals an den Links?`, `Ja. Die Links sind Werbelinks (Anzeige). Schließt du über einen Link ab, erhalten wir eine Provision vom Anbieter. Für dich ändert sich am Preis nichts. Die Reihenfolge kommt aus dem Vergleichsrechner, nicht aus der Provision.`]
   ];
@@ -1521,14 +1547,15 @@ function buildGeldPage(c){
     <a class="btn btn-primary" href="${esc(p.link)}" ${AFF}>Zum Angebot <span class="ad-tag">Anzeige</span></a></div>${p.view ? `<img src="${esc(p.view)}" width="1" height="1" alt="" loading="lazy" style="position:absolute;opacity:0">` : ""}</li>`;
   const others = geldCats().filter(x => x !== c).map(x => `<a class="chip" href="${geldPath(x)}">${esc(GELD[x][1])}</a>`).join("");
   const body = `<div class="wrap">${cr.html}<div class="article-head"><div class="eyebrow">Geld &amp; Versicherung · Vergleich</div><h1>${esc(h1)}</h1>
-    <div class="updated"><span>${P.length} Angebote</span><span>Stand ${fmtDay(FA.at || DATA.updated, "de")}</span><span>Daten: financeAds</span></div>
-    <div class="answer"><h2>Kurze Antwort</h2><p>${esc(`${q} Im aktuellen Vergleich (${P.length} Angebote) liegen ${top} vorn.${withBonus.length ? ` ${withBonus.length} ${withBonus.length===1?"Anbieter zahlt":"Anbieter zahlen"} gerade einen Bonus.` : ""} Unten siehst du alle Angebote mit Bewertung, Vor- und Nachteilen.`)}</p></div></div>
-    <ol class="geld-list">${P.map(row).join("")}</ol>
-    ${FA.cats[c].footer ? `<p class="muted"><small>${esc(FA.cats[c].footer)}</small></p>` : ""}
+    <div class="updated">${P.length ? `<span>${P.length} Angebote</span>` : ""}<span>Stand ${fmtDay(FA.at || DATA.updated, "de")}</span><span>Daten: financeAds</span></div>
+    <div class="answer"><h2>Kurze Antwort</h2><p>${esc(P.length ? `${q} Im aktuellen Vergleich (${P.length} Angebote) liegen ${top} vorn.${withBonus.length ? ` ${withBonus.length} ${withBonus.length===1?"Anbieter zahlt":"Anbieter zahlen"} gerade einen Bonus.` : ""} Im Live-Rechner kannst du deine eigenen Werte eingeben, darunter siehst du die Top-Angebote mit Bewertung, Vor- und Nachteilen.` : `${q} Gib im Live-Rechner deine Werte ein – er zeigt dir die aktuellen Angebote mit Konditionen, sortiert nach deinen Angaben.`)}</p></div></div>
+    ${faCalc(c)}
+    ${P.length ? `<section class="section"><h2>Top-Angebote im Überblick</h2><ol class="geld-list">${P.map(row).join("")}</ol></section>` : ""}
+    ${FA.cats[c] && FA.cats[c].footer && P.length ? `<p class="muted"><small>${esc(FA.cats[c].footer)}</small></p>` : ""}
     ${(() => { const gr = GR.items.filter(a => (a.vergleich || []).includes(c)); return gr.length ? `<section class="section"><h2>Ratgeber zum Thema</h2><ul class="link-list">${gr.map(a => `<li><a href="${grPath(a)}">${esc(a.title)}</a></li>`).join("")}</ul></section>` : ""; })()}
     ${faqBlock("de", faq)}
     ${others ? `<section class="section"><h2>Weitere Vergleiche</h2><div class="chips">${others}</div></section>` : ""}</div>`;
-  layout({lang:"de", single:true, pathFor:l=>geldPath(c), title:`${h1}: ${P.length} Angebote · perldeals`, description:`${h} ${month}: ${P.length} ${short}-Angebote mit Bewertungen und Bonus im Überblick, täglich aktualisiert. Vorn: ${top}.`.slice(0, 300), body, ld:[faqLd(faq), {"@context":"https://schema.org", ...cr.ld}, {"@context":"https://schema.org","@type":"ItemList","name":h1,"itemListElement":P.map((p,i)=>({"@type":"ListItem","position":i+1,"name":p.name}))}]});
+  layout({lang:"de", single:true, pathFor:l=>geldPath(c), title: P.length ? `${h1}: ${P.length} Angebote · perldeals` : `${h1} mit Live-Rechner · perldeals`, description:(P.length ? `${h} ${month}: Live-Rechner und ${P.length} ${short}-Angebote mit Bewertungen und Bonus im Überblick, täglich aktualisiert. Vorn: ${top}.` : `${h} ${month}: ${short} mit dem Live-Rechner vergleichen – aktuelle Konditionen, eigene Werte eingeben, kostenlos.`).slice(0, 300), body, ld:[faqLd(faq), {"@context":"https://schema.org", ...cr.ld}, {"@context":"https://schema.org","@type":"ItemList","name":h1,"itemListElement":P.map((p,i)=>({"@type":"ListItem","position":i+1,"name":p.name}))}]});
 }
 /* Geld-Ratgeber (Nico 20.12.): eigene Fachartikel mit Quellen (src/data/geld-ratgeber.json) – Voraussetzung für die financeAds-Freigabe. Nur belegte Fakten. */
 const GR = fs.existsSync(`${SRC}/data/geld-ratgeber.json`) ? JSON.parse(fs.readFileSync(`${SRC}/data/geld-ratgeber.json`, "utf8")) : {items:[]};
@@ -1542,6 +1569,7 @@ function buildGeldArtikel(a){
   const body = `<div class="wrap legal wissen">${cr.html}<div class="eyebrow">Geld-Ratgeber · ${esc(a.kat)} · aktualisiert ${fmtDay((a.updated || GR.updated) + "T12:00:00", "de")}</div><h1>${esc(a.title)}</h1>
     <div class="answer"><p>${esc(a.lead)}</p></div>
     ${a.sections.map(([h, ps]) => `<h2>${esc(h)}</h2>${ps.map(p => `<p>${linkify(p)}</p>`).join("")}`).join("")}
+    ${vg.length ? faCalc(vg[0]) : ""}
     ${vg.length ? `<section class="section"><h2>Passende Vergleiche</h2><div class="chips">${vg.map(c => `<a class="chip" href="${geldPath(c)}">${esc(GELD[c][1])}</a>`).join("")}</div></section>` : ""}
     <section class="section faq"><h2>Häufige Fragen</h2>${a.faq.map(f => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</section>
     <section class="section"><h2>Quellen</h2>${srcList2(a.sources)}</section>
@@ -1571,18 +1599,18 @@ function buildGeldRedaktion(){
 }
 /* Kachel-Übersicht (Nico 20.12. 11:18: „übersichtlichere Seite mit Kacheln“) */
 const GKAT = [
-  ["Konto & Karte", "💳", "Girokonto, Kreditkarte, Kontowechsel", ["currentaccounts", "creditcards", "businessaccounts"]],
+  ["Konto & Karte", "💳", "Girokonto, Kreditkarte, Kontowechsel", ["currentaccounts", "creditcards", "businessaccounts", "jointaccounts", "studentaccounts", "studentcards"]],
   ["Zinsen & Sparen", "🏦", "Tagesgeld, Festgeld, Einlagensicherung", ["savingsaccounts", "fixedsavingsaccounts", "buildingsavings"]],
-  ["Geldanlage", "📈", "ETF, Depot, Robo-Advisor, Krypto", ["brokerageaccounts", "roboadvisor", "crowdinvesting", "cryptos"]],
+  ["Geldanlage", "📈", "ETF, Depot, Robo-Advisor, Krypto", ["brokerageaccounts", "roboadvisor", "juniordepots", "crowdinvesting", "cryptos"]],
   ["Altersvorsorge", "🧓", "Altersvorsorgedepot und Vorsorge", ["retirementbrokerageaccounts"]],
-  ["Kredit", "🧾", "Ratenkredit, Baufinanzierung, Schufa", ["loans", "mortgages"]],
+  ["Kredit", "🧾", "Ratenkredit, Baufinanzierung, Schufa", ["loans", "carloans", "mortgages", "forwardloans"]],
   ["Versicherung", "🛡️", "Haftpflicht, Hausrat, BU, Zahn, Tier", ["liabilityinsurances", "homeinsurances", "legalprotectioninsurances", "supplementarydentalinsurances", "travelhealthinsurances", "termlifeinsurances", "funeralexpenseinsurances", "deviceinsurances", "rentaldepositinsurances", "pethealthinsurances", "dogliabilityinsurances", "petliabilityinsurances", "horseliabilityinsurances"]],
   ["Steuern", "🧮", "Sparerpauschbetrag, Krypto-Steuer", ["taxsoftware"]]
 ];
 const gSlug = k => slugify(k);
 const gShort = (t, n = 115) => t.length > n ? t.slice(0, n).replace(/\s+\S*$/, "") + " …" : t;
 const gTileA = a => `<a class="gtile" href="${grPath(a)}"><span class="gtile-eb">Ratgeber</span><strong>${esc(a.title.split(":")[0])}</strong><span class="gtile-d">${esc(gShort(a.desc))}</span><span class="gtile-go">Lesen →</span></a>`;
-const gTileV = c => `<a class="gtile gtile-v" href="${geldPath(c)}"><span class="gtile-eb">Vergleich</span><strong>${esc(GELD[c][1])}</strong><span class="gtile-d">${FA.cats[c].products.length} Angebote, täglich aktualisiert</span><span class="gtile-go">Vergleichen →</span></a>`;
+const gTileV = c => `<a class="gtile gtile-v" href="${geldPath(c)}"><span class="gtile-eb">Vergleich</span><strong>${esc(GELD[c][1])}</strong><span class="gtile-d">${faProducts(c).length >= 3 ? `Live-Rechner + ${faProducts(c).length} Angebote` : "Live-Rechner mit aktuellen Konditionen"}</span><span class="gtile-go">Vergleichen →</span></a>`;
 function buildGeldHub(){
   const cs = geldCats();
   const cr = crumbs("de", [["Start", "/"], ["Geld & Versicherung"]]);
@@ -3640,7 +3668,7 @@ Header always set X-Frame-Options "DENY"
 Header always set Referrer-Policy "strict-origin-when-cross-origin"
 Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
 Header always set Cross-Origin-Opener-Policy "same-origin"
-Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https://m.media-amazon.com https://bilder.financeads.net https://www.financeads.net; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+Header always set Content-Security-Policy "default-src 'self'; script-src 'self' https://facdn.financeads.net; frame-src https://comparison.financeads.net; style-src 'self'; img-src 'self' data: https://m.media-amazon.com https://bilder.financeads.net https://www.financeads.net; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
 Header always unset X-Powered-By
 <FilesMatch "^logo\.png$">
 Header set Access-Control-Allow-Origin "*"

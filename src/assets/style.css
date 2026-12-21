@@ -892,3 +892,6 @@ html.dd-lock,html.dd-lock body{overflow:hidden}
 .gtile-v .gtile-eb{background:var(--accent-soft);color:var(--ink)}
 .gtile-d{color:var(--muted);font-size:14px;line-height:1.45;flex:1}
 .gtile-go{color:var(--accent);font-weight:600;font-size:14px}
+/* financeAds-Live-Rechner (21.12.) */
+.fa-calc-box{margin:1.5rem 0}
+.fa-calc{display:block;width:100%;min-height:1100px;border:1px solid var(--line);border-radius:var(--r);background:#fff}
