@@ -89,6 +89,7 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST' && isset($_GET['confirm'])) {
     $pdo->prepare("DELETE FROM pending_subs WHERE token_hash = ?")->execute([pd_hash($raw)]);
     if ($p['kind'] === 'reseller') $back = PD_SITE . '/reseller/';
     if ($p['kind'] === 'codes') $back = PD_SITE . '/gutschein-alarm/';
+    if ($p['kind'] === 'bf' && strpos((string)$p['source'], 'freebie') === 0) { header('Location: ' . PD_SITE . '/gratis/danke/', true, 303); exit; }
     header('Location: ' . $back . '?bestaetigt=' . ($p['kind'] === 'bf' ? 'newsletter' : ($p['kind'] === 'reseller' ? 'reseller' : ($p['kind'] === 'codes' ? 'codes' : 'alarm'))), true, 303);
     exit;
 }
@@ -156,8 +157,8 @@ if ($kind === 'reseller') {
     $sl = $codeShops === ['all'] ? ($de ? 'alle Shops' : 'all shops') : implode(', ', array_slice($codeShops, 0, 8)) . (count($codeShops) > 8 ? ' …' : '');
     $what = $de ? 'den Gutschein-Alarm (' . $sl . ')' : 'the voucher alert (' . $sl . ')';
 } elseif ($kind === 'bf') {
-    $subject = $de ? 'Bitte bestätigen: Deal-Alarm von perldeals' : 'Please confirm: perldeals deal alarm';
-    $what = $de ? 'den Newsletter „Perlen des Tages“ mit den besten Deals und dem Black-Friday-Deal-Alarm' : 'the "Pearls of the day" newsletter with the best deals and the Black Friday deal alarm';
+    $subject = $de ? (strpos($source, 'freebie') === 0 ? 'Bitte bestätigen: dein Gratis-Download von perldeals' : 'Bitte bestätigen: Newsletter von perldeals') : 'Please confirm: perldeals newsletter';
+    $what = $de ? 'den perldeals-Newsletter „Top 10 Deals der Woche“ (sonntags, mit Deals, Gutscheinen und Partnerlinks)' . (strpos($source, 'freebie') === 0 ? ' – nach der Bestätigung kannst du deine Gratis-Downloads sofort herunterladen' : '') : 'the perldeals newsletter "Top 10 deals of the week" (Sundays, with deals, vouchers and affiliate links)';
 } else {
     $subject = $de ? 'Bitte bestätigen: dein Deal-Alarm von perldeals' : 'Please confirm your perldeals deal alert';
     $what = $de ? 'einen Deal-Alarm für „' . $label . '“' . ($max ? ' unter ' . number_format($max, 2, ',', '.') . ' €' : '') : 'a deal alert for "' . $label . '"' . ($max ? ' below €' . number_format($max, 2) : '');

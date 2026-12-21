@@ -5,7 +5,7 @@ declare(strict_types=1);
  * perldeals mail worker. Läuft alle 15 Min. als IONOS-UnixCron über api/lib/cron-cli.php (PHP CLI).
  *  1. Matches new deals against users' price alerts and queues hits.
  *  2. Sends instant alert mails; sends daily alert digests at 08:00 (Europe/Berlin).
- *  3. Sends the "Tages-Perlen" newsletter at 08:00 to subscribers who opted in.
+ *  3. Sends the weekly "Top 10 Deals der Woche" newsletter on Sundays 08:00 to subscribers who opted in (until 21.12.2026 daily).
  *  Seit 06.11.2026: einmalige Erinnerung an unbestätigte Anmeldungen (2d), Wochen-Überblick sonntags zu den eigenen Themen (2e).
  */
 
@@ -73,7 +73,8 @@ function pd_deal_rows(array $list, string $lang): array {
         if (!empty($d['np'])) {
             $url = PD_SITE . ($lang === 'en' ? '/en/deals/' : '/deals/') . rawurlencode($d['id']) . '/';
             $title = $d['title'][$lang] ?? $d['title']['de'];
-            $html .= '<tr><td style="padding:12px 0;border-top:1px solid #E6ECE9"><a href="' . pd_e($url) . '" style="color:#0E1C1B;font-weight:600;text-decoration:none">' . pd_e($title) . '</a><br><span style="color:#55645F">' . pd_e($lang === 'en' ? 'Current price on Amazon' : 'Aktueller Preis bei Amazon') . '</span></td></tr>';
+            $npPct = (int)($d['pct'] ?? 0);
+            $html .= '<tr><td style="padding:12px 0;border-top:1px solid #E6ECE9"><a href="' . pd_e($url) . '" style="color:#0E1C1B;font-weight:600;text-decoration:none">' . pd_e($title) . '</a><br>' . ($npPct > 0 ? '<span style="color:#D63B23;font-weight:600">' . pd_e($lang === 'en' ? 'last reported −' . $npPct . '%' : 'zuletzt gemeldet −' . $npPct . ' %') . '</span> · ' : '') . '<span style="color:#55645F">' . pd_e($lang === 'en' ? 'Current price on Amazon' : 'Aktueller Preis bei Amazon') . '</span></td></tr>';
             $text .= "- $title\n  $url\n";
             continue;
         }
@@ -316,7 +317,7 @@ if ($sent < PD_MAX_MAILS_PER_RUN) try {
                         ORDER BY p.expires_at LIMIT 80")->fetchAll();
     $seenU = [];
     $kinds = ['reseller' => ['den Reseller-Deal-Alarm', 'the reseller deal alarm'], 'codes' => ['den Gutschein-Alarm', 'the voucher alert'],
-              'bf' => ['den Newsletter mit den besten Deals und den Black-Friday-Alarm', 'the newsletter with the best deals and the Black Friday alarm'],
+              'bf' => ['den Newsletter „Top 10 Deals der Woche“', 'the newsletter "Top 10 deals of the week"'],
               'alert' => ['deinen Deal-Alarm', 'your deal alert']];
     foreach ($rem as $p) {
         if ($sent >= PD_MAX_MAILS_PER_RUN) break;
@@ -425,27 +426,28 @@ if ((int)$berlin->format('N') === 7 && (int)$berlin->format('G') >= 10 && $sent 
     }
 }
 
-/* ---------- 3. daily newsletter ---------- */
-if ($isMorning && $sent < PD_MAX_MAILS_PER_RUN) {
-    $top = $deals['deals'];
-    $top = array_values(array_filter($top, fn($d) => empty($d['np'])));
-    usort($top, fn($a, $b) => (($b['low'] ?? false) <=> ($a['low'] ?? false)) ?: (($b['was'] - $b['now']) / $b['was'] <=> ($a['was'] - $a['now']) / $a['was']));
-    $top = array_slice($top, 0, 6);
+/* ---------- 3. Wochen-Newsletter (seit 21.12.2026, Nico): sonntags 08:00 die Top 10 Deals der Woche ---------- */
+if ($isMorning && $berlin->format('w') === '0' && $sent < PD_MAX_MAILS_PER_RUN) {
+    $weekAgo = time() - 7 * 86400;
+    $dPct = fn($d) => !empty($d['np']) ? (int)($d['pct'] ?? 0) : ((!empty($d['was']) && $d['was'] > 0) ? (int)round((1 - $d['now'] / $d['was']) * 100) : 0);
+    $top = array_values(array_filter($deals['deals'], fn($d) => $dPct($d) > 0 && strtotime((string)($d['added'] ?? '')) >= $weekAgo));
+    if (count($top) < 10) $top = array_values(array_filter($deals['deals'], fn($d) => $dPct($d) > 0));
+    usort($top, fn($a, $b) => $dPct($b) <=> $dPct($a));
+    $top = array_slice($top, 0, 10);
     $st = $pdo->prepare("SELECT * FROM users WHERE newsletter = 1 AND verified_at IS NOT NULL AND (last_newsletter_at IS NULL OR last_newsletter_at < ?) LIMIT ?");
     $st->bindValue(1, $todayStartUtc);
     $st->bindValue(2, PD_MAX_MAILS_PER_RUN - $sent, PDO::PARAM_INT);
     $st->execute();
     foreach ($st->fetchAll() as $u) {
         $en = $u['lang'] === 'en';
-        $subject = $en ? 'Today’s pearls: the best deals of the day' : 'Die Perlen des Tages: die besten Deals von heute';
-        $intro = $en ? 'Here are today’s strongest deals, checked against price history.' : 'Hier sind die stärksten Deals von heute, geprüft gegen den Preisverlauf.';
+        $subject = $en ? 'Top 10 deals of the week' : 'Die Top 10 Deals der Woche';
+        $intro = $en ? 'Here are the 10 strongest deals of the past week. Prices change quickly, so check the current price via the link.' : 'Hier sind die 10 stärksten Deals der letzten Woche. Preise ändern sich schnell – den aktuellen Preis siehst du über den Link.';
         if (pd_send_user_mail($u, 'newsletter', $subject, '<p>' . pd_e($intro) . '</p>', $intro, $top)) {
             $pdo->prepare("UPDATE users SET last_newsletter_at = ? WHERE id = ?")->execute([now_utc(), $u['id']]);
             $sent++;
         }
     }
 }
-
 
 /* ---------- 3b. Rundmails (lib/campaigns.php), nur an bestätigte Newsletter-Abonnenten ---------- */
 $campaigns = is_file(__DIR__ . '/lib/campaigns.php') ? (require __DIR__ . '/lib/campaigns.php') : [];
