@@ -1525,14 +1525,14 @@ const FA_CALC = {
 };
 const faCalcSrc = c => FA_CALC[c] ? `https://comparison.financeads.net/${FA_CALC[c][0]}.php?adspace=${FA_ADSPACE}&country_iso2=DE${FA_CALC[c][1] ? "&" + FA_CALC[c][1] : ""}` : "";
 const faCalc = (c, h2 = true) => FA_CALC[c] ? `<section class="section fa-calc-box">${h2 ? `<h2>Live-Rechner: ${esc(GELD[c][1])}</h2>` : ""}<p class="muted"><small>Vergleichsrechner unseres Partners financeAds mit tagesaktuellen Konditionen. Links im Rechner sind Werbelinks (Anzeige).</small></p><iframe class="fa-calc" src="${esc(faCalcSrc(c))}" title="${esc(GELD[c][1])} – Rechner" loading="lazy" width="100%" frameborder="0" scrolling="auto"></iframe></section>` : "";
-const faProducts = c => (FA.cats[c] && FA.cats[c].products) || [];
+const faProducts = c => ((FA.cats[c] && FA.cats[c].products) || []).map(p => /loans$/.test(c) || c === "mortgages" ? {...p, _loan:true} : p);
 const faTop = c => faProducts(c).length >= 3 ? `<section class="section"><h2>Aktuelle Top-Angebote: ${esc(GELD[c][1])}</h2><ol class="geld-list">${faProducts(c).slice(0, 3).map((p, i) => geldRow(p, i)).join("")}</ol><p><a class="more" href="${geldPath(c)}">Alle Angebote im ${esc(GELD[c][1])} →</a></p></section>` : faCalc(c);
 const geldCats = () => Object.keys(GELD).filter(c => faProducts(c).length >= 3 || FA_CALC[c]);
 const geldPath = c => `/geld/${GELD[c][0]}/`;
 const geldRow = (p, i) => `<li class="geld-row"><span class="geld-rank">${i + 1}</span>${p.logo ? `<img src="${esc(p.logo)}" alt="${esc(p.provider || p.name)}" width="120" height="30" loading="lazy">` : ""}<div><strong>${esc(p.name)}</strong>${p.provider && p.provider !== p.name ? ` <small class="muted">${esc(p.provider)}</small>` : ""}
     ${p.rating && p.rating.score ? `<div class="muted">★ ${String(p.rating.score).replace(".", ",")}${p.rating.count ? ` (${p.rating.count} Bewertungen${p.rating.source ? `, ${esc(p.rating.source)}` : ""})` : ""}</div>` : ""}
     ${p.incentive && p.incentive.value ? `<div><b>Bonus: ${esc(p.incentive.prefix)} ${p.incentive.value} ${p.incentive.currency === "EUR" ? "€" : esc(p.incentive.currency)}</b>${p.incentive.text ? ` – ${esc(p.incentive.text)}` : ""}</div>` : ""}
-    ${p.total && p.total.sum !== null ? `<div class="muted">${p.total.type === "benefit" ? "Ertrag" : "Kosten"} pro Jahr laut financeAds-Rechner (Standardannahmen): <b>${String(p.total.sum.toFixed(2)).replace(".", ",")} €</b></div>` : ""}
+    ${p.total && p.total.sum !== null ? `<div class="muted">${p._loan ? "Monatsrate" : p.total.type === "benefit" ? "Ertrag" : "Kosten"} laut financeAds-Rechner (Standardannahmen des Rechners): <b>${String(p.total.sum.toFixed(2)).replace(".", ",")} €</b></div>` : ""}
     ${p.benefits.length ? `<ul class="geld-ben">${p.benefits.map(b => `<li class="${/neg|disadv|nachteil|malus/i.test(b.type) ? "neg" : "pos"}">${esc(b.text)}</li>`).join("")}</ul>` : ""}
     ${p.notice ? `<p class="muted"><small>${esc(p.notice)}</small></p>` : ""}
     <a class="btn btn-primary" href="${esc(p.link)}" ${AFF}>Zum Angebot <span class="ad-tag">Anzeige</span></a></div>${p.view ? `<img src="${esc(p.view)}" width="1" height="1" alt="" loading="lazy" style="position:absolute;opacity:0">` : ""}</li>`;
