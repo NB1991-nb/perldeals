@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "procter-amp-gamble-10-1-oz-frische-rapids-morgend-mmerung-dire-kdfy",
+      "asin": "B00M0GKDFY",
+      "brand": "Dawn",
+      "cat": "home",
+      "now": 9.99,
+      "was": 15.94,
+      "title": {
+        "de": "Dawn Direct Foam Spülschaum „Fresh Rapids“ (Procter & Gamble), 10,1 oz, 12er Pack",
+        "en": "Dawn Direct Foam Spülschaum „Fresh Rapids“ (Procter & Gamble), 10,1 oz, 12er Pack"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch MALMO (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = was-price per Amazon. Sold by MALMO (marketplace)."
+      },
+      "added": "2026-12-21T16:22:00+01:00",
+      "checked": "2026-12-21T16:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
       "id": "amazon-basics-hanteln-set-6kg-neopren-gewichte-sechseckig-cyan-66pf",
       "asin": "B0DNHW66PF",
       "brand": "Amazon Basics",
