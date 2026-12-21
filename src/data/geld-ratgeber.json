@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "items": [
   {
    "slug": "altersvorsorgedepot-2027",
@@ -958,6 +958,464 @@
     "cryptos",
     "taxsoftware",
     "brokerageaccounts"
+   ]
+  },
+  {
+   "slug": "mietkaution-hoehe-ratenzahlung",
+   "kat": "Versicherung",
+   "updated": "2026-12-21",
+   "title": "Mietkaution: Wie hoch sie sein darf, Ratenzahlung und Alternativen wie die Kautionsbürgschaft",
+   "desc": "Mietkaution nach § 551 BGB: höchstens drei Nettokaltmieten, Zahlung in drei Raten, getrennte Anlage mit Zinsen für den Mieter. Dazu: Mietkautionsbürgschaft und Bankbürgschaft im Vergleich.",
+   "lead": "Beim Umzug wird die neue Kaution oft fällig, bevor die alte zurück ist. Das Gesetz begrenzt die Höhe, erlaubt Ratenzahlung und schreibt vor, wie der Vermieter das Geld anlegen muss. Wer nicht zahlen kann oder will, kann eine Bürgschaft stellen – die kostet aber jedes Jahr Geld.",
+   "sections": [
+    [
+     "Kurz gesagt",
+     [
+      "Die Kaution darf höchstens drei Monatsmieten ohne Betriebskosten betragen (§ 551 BGB). Du darfst sie in drei gleichen Monatsraten zahlen, die erste zu Beginn des Mietverhältnisses. Der Vermieter muss das Geld getrennt von seinem Vermögen anlegen; die Zinsen stehen dir zu."
+     ]
+    ],
+    [
+     "Was § 551 BGB regelt",
+     [
+      "Höhe: höchstens das Dreifache der Monatsmiete ohne Betriebskosten (Nettokaltmiete).",
+      "Ratenzahlung: Der Mieter darf die Geldkaution in drei gleichen monatlichen Teilzahlungen leisten; die erste wird zu Beginn des Mietverhältnisses fällig, die weiteren mit den nächsten Mieten.",
+      "Anlage: Der Vermieter muss eine Geldkaution getrennt von seinem Vermögen bei einem Kreditinstitut zum üblichen Zinssatz für Spareinlagen mit dreimonatiger Kündigungsfrist anlegen. Die Erträge erhöhen die Sicherheit und gehören dem Mieter.",
+      "Abweichende Vereinbarungen zum Nachteil des Mieters sind unwirksam."
+     ]
+    ],
+    [
+     "Kautionsbürgschaft statt Bargeld",
+     [
+      "Statt Geld zu hinterlegen, kann der Mieter – wenn der Vermieter zustimmt – eine Bürgschaft stellen. Bei einer Mietkautionsversicherung (Kautionsbürgschaft) zahlt der Mieter eine jährliche Gebühr an den Versicherer, der gegenüber dem Vermieter bürgt. Laut Stiftung Warentest kostet das bei 700 Euro Nettokaltmiete grob 100 Euro pro Jahr – Geld, das nicht zurückkommt.",
+      "Bankbürgschaften sind laut Stiftung Warentest oft deutlich günstiger. Wichtig: Muss der Bürge zahlen, holt er sich das Geld vom Mieter zurück. Die Bürgschaft ersetzt also nur die Liquidität, nicht die Haftung."
+     ]
+    ],
+    [
+     "Wann sich eine Bürgschaft lohnt",
+     [
+      "Sinnvoll ist sie vor allem als Überbrückung, wenn die alte Kaution noch nicht zurück ist oder Geld für den Umzug gebraucht wird. Wer die Kaution ohne Kredit zahlen kann, fährt auf Dauer meist günstiger mit der klassischen Geldkaution, weil keine laufenden Gebühren anfallen."
+     ]
+    ],
+    [
+     "Mietkautionsbürgschaften vergleichen",
+     [
+      "Im Live-Rechner unten siehst du aktuelle Anbieter von Mietkautionsbürgschaften mit ihren Gebühren. Prüfe vor dem Abschluss, ob dein Vermieter eine Bürgschaft akzeptiert."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Wie hoch darf die Mietkaution maximal sein?",
+     "Höchstens drei Monatsmieten ohne Betriebskosten (§ 551 Abs. 1 BGB)."
+    ],
+    [
+     "Darf ich die Kaution in Raten zahlen?",
+     "Ja. Der Mieter darf die Geldkaution in drei gleichen monatlichen Teilzahlungen leisten (§ 551 Abs. 2 BGB)."
+    ],
+    [
+     "Bekomme ich Zinsen auf meine Kaution?",
+     "Ja. Die Erträge der Anlage stehen dem Mieter zu und erhöhen die Sicherheit (§ 551 Abs. 3 BGB)."
+    ],
+    [
+     "Was kostet eine Mietkautionsbürgschaft?",
+     "Das hängt vom Anbieter und der Kautionshöhe ab. Stiftung Warentest nennt als Beispiel rund 100 Euro pro Jahr bei 700 Euro Nettokaltmiete."
+    ]
+   ],
+   "sources": [
+    [
+     "Bürgerliches Gesetzbuch § 551 – Begrenzung und Anlage von Mietsicherheiten",
+     "https://www.gesetze-im-internet.de/bgb/__551.html"
+    ],
+    [
+     "Stiftung Warentest: Mietkaution und Bürgschaft",
+     "https://www.test.de/thema/mietkaution/"
+    ]
+   ],
+   "vergleich": [
+    "rentaldepositinsurances"
+   ]
+  },
+  {
+   "slug": "hundehaftpflicht-pflicht-bundeslaender",
+   "kat": "Versicherung",
+   "updated": "2026-12-21",
+   "title": "Hundehaftpflicht: In welchen Bundesländern sie Pflicht ist (Stand September 2026)",
+   "desc": "Hundehaftpflicht-Pflicht nach Bundesland: Pflicht für alle Hunde in Berlin, Bremen, Hamburg, Niedersachsen, Sachsen-Anhalt, Schleswig-Holstein und Thüringen; in anderen Ländern nur für bestimmte Hunde.",
+   "lead": "Ob du für deinen Hund eine Haftpflichtversicherung brauchst, regelt jedes Bundesland selbst. In sieben Ländern gilt die Pflicht für alle Hunde, in anderen nur für bestimmte Rassen oder große Hunde. Sinnvoll ist sie überall: Hunde verursachen schnell teure Personen- und Sachschäden.",
+   "sections": [
+    [
+     "Kurz gesagt",
+     [
+      "Laut der Übersicht der Tierversicherung AGILA (Stand September 2026) gilt eine Pflicht für alle Hunde in Berlin, Bremen, Hamburg, Niedersachsen, Sachsen-Anhalt, Schleswig-Holstein und Thüringen. Mecklenburg-Vorpommern hat keine Pflicht, die übrigen Länder nur für bestimmte Hunde."
+     ]
+    ],
+    [
+     "Pflicht für alle Hunde",
+     [
+      "Berlin, Bremen, Hamburg, Niedersachsen, Sachsen-Anhalt, Schleswig-Holstein, Thüringen."
+     ]
+    ],
+    [
+     "Pflicht nur für bestimmte Hunde",
+     [
+      "Baden-Württemberg, Hessen, Nordrhein-Westfalen, Rheinland-Pfalz und Saarland: Pflicht für bestimmte Rassen. In NRW zusätzlich für große Hunde ab 40 cm Widerristhöhe oder 20 kg Gewicht.",
+      "Bayern, Brandenburg und Sachsen: nur in bestimmten Fällen, vor allem bei als gefährlich eingestuften Hunden; in Bayern entscheidet bei Kampfhunden die Gemeinde.",
+      "Mecklenburg-Vorpommern: keine Versicherungspflicht."
+     ]
+    ],
+    [
+     "Warum sie auch ohne Pflicht sinnvoll ist",
+     [
+      "Als Tierhalter haftest du für Schäden deines Hundes auch ohne eigenes Verschulden. Die private Haftpflicht deckt Hundeschäden in der Regel nicht ab. Die Verbraucherzentrale nennt eine Tierhalterhaftpflicht für Hunde- und Pferdehalter ein „absolutes Muss“ und empfiehlt eine Deckungssumme von mindestens 5 Millionen Euro."
+     ]
+    ],
+    [
+     "Worauf du beim Tarif achten solltest",
+     [
+      "Ausreichende Deckungssumme (mindestens 5 Mio. Euro), Mitversicherung von Mietsachschäden und Schäden durch ungewollten Deckakt, Schutz im Ausland und für Hüter (z. B. Freunde, die den Hund ausführen). Listenhunde sind nicht bei jedem Versicherer versicherbar."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Ist die Hundehaftpflicht in Niedersachsen Pflicht?",
+     "Ja, laut AGILA-Übersicht (Stand September 2026) gilt sie dort für alle Hunde."
+    ],
+    [
+     "Ist die Hundehaftpflicht in NRW Pflicht?",
+     "Für bestimmte Rassen sowie für große Hunde ab 40 cm Widerristhöhe oder 20 kg Gewicht."
+    ],
+    [
+     "Zahlt meine Privathaftpflicht für Schäden durch meinen Hund?",
+     "In der Regel nicht. Für Hunde brauchst du eine eigene Tierhalterhaftpflicht."
+    ]
+   ],
+   "sources": [
+    [
+     "AGILA: Übersicht Hundehaftpflicht nach Bundesland (Stand 09/2026, PDF)",
+     "https://www.agila.de/images/Infos-und-Infografiken/agila-info-hundehaftpflicht-tabelle-a4-2026-09.pdf"
+    ],
+    [
+     "Verbraucherzentrale: Krankenversicherungen für Haustiere – sinnvoll oder überflüssig? (Hinweis zur Tierhalterhaftpflicht)",
+     "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/krankenversicherungen-fuer-haustiere-sinnvoll-oder-ueberfluessig-10781"
+    ]
+   ],
+   "vergleich": [
+    "dogliabilityinsurances",
+    "petliabilityinsurances"
+   ]
+  },
+  {
+   "slug": "wohnungsbaupraemie-bausparen",
+   "kat": "Zinsen & Sparen",
+   "updated": "2026-12-21",
+   "title": "Wohnungsbauprämie: Bis zu 70 Euro im Jahr (Paare 140 Euro) für den Bausparvertrag",
+   "desc": "Wohnungsbauprämie 2026: 10 % auf bis zu 700 € (Paare 1.400 €) Sparleistung, Einkommensgrenzen 35.000/70.000 € zu versteuerndes Einkommen, Mindestsparleistung 50 €, wohnwirtschaftliche Verwendung.",
+   "lead": "Wer in einen Bausparvertrag einzahlt und unter bestimmten Einkommensgrenzen bleibt, bekommt vom Staat die Wohnungsbauprämie. Sie ist klein, aber geschenkt – vorausgesetzt, das Geld fließt später in die eigenen vier Wände.",
+   "sections": [
+    [
+     "Kurz gesagt",
+     [
+      "Der Staat zahlt 10 % auf Einzahlungen von bis zu 700 Euro im Jahr (Paare 1.400 Euro), also maximal 70 bzw. 140 Euro. Voraussetzung: zu versteuerndes Einkommen bis 35.000 Euro (Paare 70.000 Euro), mindestens 50 Euro Sparleistung im Jahr und ein Mindestalter von 16 Jahren."
+     ]
+    ],
+    [
+     "So funktioniert die Prämie",
+     [
+      "Die Bausparkasse schickt meist Anfang des Jahres den Antrag für das Vorjahr. Die Prämie wird dem Vertrag gutgeschrieben. Laut vergleich.de kann sie auch noch zwei Jahre rückwirkend beantragt werden."
+     ]
+    ],
+    [
+     "Die Bedingung: wohnwirtschaftliche Verwendung",
+     [
+      "Das Guthaben muss für Bau, Kauf, Modernisierung oder Renovierung einer Immobilie verwendet werden, sonst ist die Prämie zurückzuzahlen. Ausnahmen gibt es unter anderem für Verträge, die vor dem 25. Lebensjahr abgeschlossen wurden (einmalige freie Verfügung nach sieben Jahren), bei Tod oder Erwerbsunfähigkeit sowie bei Arbeitslosigkeit von mehr als zwölf Monaten."
+     ]
+    ],
+    [
+     "Lohnt sich Bausparen?",
+     [
+      "Bausparen lohnt sich vor allem, wenn du in einigen Jahren kaufen, bauen oder modernisieren willst und dir einen festen Darlehenszins sichern möchtest. Achte auf die Abschlussgebühr, die die Rendite in den ersten Jahren schmälert. Vergleiche die Tarife im Live-Rechner unten."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Wie hoch ist die Wohnungsbauprämie?",
+     "10 % auf bis zu 700 Euro (Paare 1.400 Euro) im Jahr, also maximal 70 bzw. 140 Euro."
+    ],
+    [
+     "Welche Einkommensgrenze gilt?",
+     "35.000 Euro zu versteuerndes Einkommen für Alleinstehende, 70.000 Euro für Paare."
+    ],
+    [
+     "Muss ich das Geld für eine Immobilie verwenden?",
+     "Grundsätzlich ja, sonst ist die Prämie zurückzuzahlen. Es gibt Ausnahmen, etwa für Verträge, die vor dem 25. Geburtstag abgeschlossen wurden."
+    ]
+   ],
+   "sources": [
+    [
+     "vergleich.de: Wohnungsbauprämie – Höhe, Voraussetzungen, Einkommensgrenzen",
+     "https://www.vergleich.de/wohnungsbaupraemie.html"
+    ],
+    [
+     "Wohnungsbau-Prämiengesetz (WoPG)",
+     "https://www.gesetze-im-internet.de/wopg/"
+    ]
+   ],
+   "vergleich": [
+    "buildingsavings",
+    "mortgages"
+   ]
+  },
+  {
+   "slug": "zahnzusatzversicherung-worauf-achten",
+   "kat": "Versicherung",
+   "updated": "2026-12-21",
+   "title": "Zahnzusatzversicherung: Worauf du achten solltest und wann sie sich lohnt",
+   "desc": "Zahnzusatzversicherung prüfen: Erstattung beim Zahnersatz, Ausschlüsse für Inlays und Implantate, Wartezeit und Leistungsbegrenzungen, bekannte Schäden. Mit Tipps der Verbraucherzentrale.",
+   "lead": "Die gesetzliche Krankenkasse zahlt beim Zahnersatz nur die Regelversorgung, oft mit spürbarer Eigenbeteiligung. Eine Zahnzusatzversicherung kann die Lücke schließen – wenn der Tarif passt. Die Verbraucherzentrale nennt die wichtigsten Prüfpunkte.",
+   "sections": [
+    [
+     "Kurz gesagt",
+     [
+      "Achte auf eine hohe Erstattung bei Zahnersatz und Implantaten, darauf, dass Inlays und Implantate nicht ausgeschlossen sind, und auf Wartezeiten und Leistungsbegrenzungen in den ersten Jahren. Bereits bekannte Schäden und angeratene Behandlungen sind in der Regel nicht versichert."
+     ]
+    ],
+    [
+     "Die wichtigsten Prüfpunkte",
+     [
+      "Leistungsumfang: Oft wird beim Zahnersatz nicht der volle Betrag erstattet. Bei Implantaten und Zahnersatz sollte der Tarif die Kosten weitgehend übernehmen.",
+      "Ausschlüsse: Manche Tarife schließen Inlays oder Implantate aus.",
+      "Material: Für Gold-Inlays oder keramische Verblendungen sollte der Tarif mindestens 50 % übernehmen.",
+      "Wartezeit und Begrenzungen: Teils gelten Begrenzungen über drei bis fünf Jahre; manche Tarife zahlen in den ersten sechs bis acht Monaten gar nicht.",
+      "Vorschäden: Bekannte Schäden und bereits angeratene Behandlungen sind in der Regel nicht versichert."
+     ]
+    ],
+    [
+     "Für wen sie sich lohnt",
+     [
+      "Die Verbraucherzentrale rät, eher in jüngeren Jahren (etwa 30 bis 40) abzuschließen, solange die Zähne gesund sind. Wer die Regelversorgung der Kasse für ausreichend hält, kann alternativ Geld zurücklegen. Wichtig: Es ist eine Risikoversicherung – bei Kündigung sind die gezahlten Beiträge weg."
+     ]
+    ],
+    [
+     "Tarife vergleichen",
+     [
+      "Im Live-Rechner unten kannst du Tarife nach Leistung und Beitrag vergleichen. Prüfe vor Abschluss, ob du schon eine andere Versicherung mit Zahnleistungen hast."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Gibt es eine Zahnzusatzversicherung ohne Wartezeit?",
+     "Ja, manche Tarife verzichten auf Wartezeit, begrenzen aber oft die Leistung in den ersten Jahren. Prüfe die Staffel im Tarif."
+    ],
+    [
+     "Zahlt die Zahnzusatzversicherung für bereits geplante Behandlungen?",
+     "In der Regel nicht. Bekannte Schäden und angeratene Behandlungen sind meist ausgeschlossen."
+    ],
+    [
+     "Ab welchem Alter lohnt sich der Abschluss?",
+     "Laut Verbraucherzentrale eher früh, etwa zwischen 30 und 40, solange die Zähne gesund sind."
+    ]
+   ],
+   "sources": [
+    [
+     "Verbraucherzentrale: Zahnzusatzversicherungen – lohnt sich ein Abschluss? (Stand 21.02.2024)",
+     "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/zahnzusatzversicherungen-lohnt-sich-ein-abschluss-12943"
+    ]
+   ],
+   "vergleich": [
+    "supplementarydentalinsurances"
+   ]
+  },
+  {
+   "slug": "steuererklaerung-frist-2025",
+   "kat": "Steuern",
+   "updated": "2026-12-21",
+   "title": "Steuererklärung 2025: Frist 31. Juli 2026, mit Berater 1. März 2027 – und was bei Verspätung droht",
+   "desc": "Abgabefristen der Steuererklärung 2025: 31.07.2026 ohne, 01.03.2027 mit Steuerberater. Verspätungszuschlag nach § 152 AO, freiwillige Abgabe bis vier Jahre rückwirkend.",
+   "lead": "Wer zur Abgabe verpflichtet ist, musste die Steuererklärung 2025 bis 31. Juli 2026 abgeben – mit Steuerberater oder Lohnsteuerhilfeverein läuft die Frist bis 1. März 2027. Wer freiwillig abgibt, hat vier Jahre Zeit.",
+   "sections": [
+    [
+     "Kurz gesagt",
+     [
+      "Ohne Berater: 31. Juli des Folgejahres (für 2025 also 31.07.2026). Mit Berater: 1. März 2027 für das Jahr 2025. Freiwillige Abgabe: vier Jahre, für 2025 bis 31.12.2029."
+     ]
+    ],
+    [
+     "Verspätungszuschlag",
+     [
+      "Wer zur Abgabe verpflichtet ist und die Frist versäumt, muss mit einem Verspätungszuschlag rechnen (§ 152 Abgabenordnung). Laut Finanztip beträgt er 0,25 % der festgesetzten Steuer, mindestens 25 Euro je angefangenem Monat."
+     ]
+    ],
+    [
+     "Freiwillig abgeben lohnt sich oft",
+     [
+      "Arbeitnehmer ohne Abgabepflicht bekommen häufig Geld zurück, etwa durch Werbungskosten, Homeoffice-Pauschale oder Handwerkerleistungen. Für freiwillige Erklärungen gilt eine Frist von vier Jahren."
+     ]
+    ],
+    [
+     "Steuersoftware oder Berater?",
+     [
+      "Für einfache Fälle reicht oft eine Steuersoftware oder ELSTER. Steuersoftware führt durch die Formulare und prüft auf Plausibilität. Im Live-Rechner unten vergleichst du aktuelle Programme."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Bis wann muss die Steuererklärung 2025 abgegeben werden?",
+     "Ohne Berater bis 31. Juli 2026, mit Steuerberater oder Lohnsteuerhilfeverein bis 1. März 2027."
+    ],
+    [
+     "Was kostet eine verspätete Steuererklärung?",
+     "Bei Abgabepflicht droht ein Verspätungszuschlag nach § 152 AO, laut Finanztip 0,25 % der festgesetzten Steuer, mindestens 25 Euro je angefangenem Monat."
+    ],
+    [
+     "Wie lange kann ich freiwillig eine Steuererklärung abgeben?",
+     "Vier Jahre – für 2025 bis zum 31. Dezember 2029."
+    ]
+   ],
+   "sources": [
+    [
+     "Finanztip: Steuererklärung Frist (aktualisiert August 2026)",
+     "https://www.finanztip.de/steuererklaerung/steuererklaerung-frist/"
+    ],
+    [
+     "Abgabenordnung § 152 – Verspätungszuschlag",
+     "https://www.gesetze-im-internet.de/ao_1977/__152.html"
+    ]
+   ],
+   "vergleich": [
+    "taxsoftware"
+   ]
+  },
+  {
+   "slug": "auslandskrankenversicherung-warum",
+   "kat": "Versicherung",
+   "updated": "2026-12-21",
+   "title": "Auslandsreisekrankenversicherung: Warum du sie brauchst und worauf du achten musst",
+   "desc": "Auslandsreisekrankenversicherung laut Verbraucherzentrale: Rücktransport zahlt nur die private Police, Jahrespolicen ab unter 10 Euro, auf „medizinisch sinnvollen“ Rücktransport und maximale Reisedauer achten.",
+   "lead": "Auch mit Krankenkassenkarte kann ein Arztbesuch im Urlaub teuer werden – und einen Rücktransport nach Deutschland zahlt die gesetzliche Kasse nie. Eine Auslandsreisekrankenversicherung kostet wenig und schließt diese Lücken.",
+   "sections": [
+    [
+     "Kurz gesagt",
+     [
+      "Laut Verbraucherzentrale gehört der Rücktransport nicht zum Leistungskatalog der gesetzlichen Krankenkasse. Jahrespolicen gibt es schon für unter 10 Euro, Familientarife ab rund 20 Euro."
+     ]
+    ],
+    [
+     "Was die Krankenkasse im Ausland zahlt",
+     [
+      "In der EU und in Ländern mit Sozialversicherungsabkommen hilft die Europäische Krankenversicherungskarte. Akzeptiert ein Arzt sie nicht, wirst du als Privatpatient behandelt und musst sofort zahlen – bei Klinikaufenthalten oft mehrere Tausend Euro."
+     ]
+    ],
+    [
+     "Worauf du beim Tarif achten solltest",
+     [
+      "Rücktransport: besser „medizinisch sinnvoll“ statt nur „medizinisch notwendig“ – letzteres ist kaum erfüllbar.",
+      "Reisedauer: Jahrespolicen gelten je nach Vertrag nur für Reisen bis sechs oder acht Wochen.",
+      "Vorerkrankungen: Manche Tarife zahlen bei bekannten chronischen Erkrankungen nicht.",
+      "Selbstbeteiligung, Ausschlüsse bei Wettkampfsport und Altersgrenzen für Kinder prüfen."
+     ]
+    ],
+    [
+     "Tarife vergleichen",
+     [
+      "Im Live-Rechner unten vergleichst du Jahres- und Familientarife."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Brauche ich in der EU eine Auslandskrankenversicherung?",
+     "Ja, empfehlenswert: Nicht jeder Arzt akzeptiert die Europäische Krankenversicherungskarte, und den Rücktransport zahlt die Kasse nie."
+    ],
+    [
+     "Was kostet eine Auslandsreisekrankenversicherung?",
+     "Jahrespolicen gibt es laut Verbraucherzentrale schon für unter 10 Euro, Familientarife ab rund 20 Euro."
+    ],
+    [
+     "Wie lange darf eine Reise dauern?",
+     "Bei Jahrespolicen meist höchstens sechs bis acht Wochen pro Reise; für längere Reisen braucht es eine Spezialpolice."
+    ]
+   ],
+   "sources": [
+    [
+     "Verbraucherzentrale: Auslandsreisekrankenversicherung – darum ist sie wichtig (Stand 16.02.2026)",
+     "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/krankenversicherung/auslandsreisekrankenversicherung-darum-ist-sie-wichtig-13885"
+    ]
+   ],
+   "vergleich": [
+    "travelhealthinsurances"
+   ]
+  },
+  {
+   "slug": "tierkrankenversicherung-lohnt-sich",
+   "kat": "Versicherung",
+   "updated": "2026-12-21",
+   "title": "Tierkrankenversicherung und OP-Versicherung für Hund und Katze: Lohnt sich das?",
+   "desc": "Tierkrankenversicherung laut Verbraucherzentrale: Erstattung meist bis zum 2-fachen GOT-Satz, Jahreshöchstbeträge, Wartezeit, Altersgrenzen. OP-Versicherung vs. Vollschutz und Rücklage als Alternative.",
+   "lead": "Tierarztrechnungen können schnell vierstellig werden, vor allem bei Operationen. Eine Tierkranken- oder OP-Versicherung fängt das ab – aber nicht immer vollständig. Die Verbraucherzentrale zeigt, wo die Fallstricke liegen.",
+   "sections": [
+    [
+     "Kurz gesagt",
+     [
+      "Tierarztpraxen rechnen laut Verbraucherzentrale oft das Dreifache der Gebührenordnung ab, viele Versicherungen erstatten aber nur bis zum Zweifachen. Eine Vollversicherung kostet etwa das Dreifache einer reinen OP-Versicherung. Alternative: eine Notfall-Rücklage auf dem Konto."
+     ]
+    ],
+    [
+     "OP-Versicherung oder Vollschutz?",
+     [
+      "Die OP-Versicherung zahlt nur bei Operationen und ist deutlich günstiger. Die Krankenvollversicherung deckt auch Behandlungen ohne OP ab, kostet aber etwa dreimal so viel."
+     ]
+    ],
+    [
+     "Worauf du achten solltest",
+     [
+      "Erstattung: oft nur bis zum zweifachen Gebührensatz, häufig 80 % der Kosten (20 % Selbstbeteiligung).",
+      "Jahreshöchstbeträge, zum Beispiel 2.500 Euro.",
+      "Ausschlüsse wie Kastration ohne medizinischen Grund, Impfungen, Chip.",
+      "Wartezeit meist drei Monate bei Krankheit (nicht bei Unfall).",
+      "Mindest- und Höchstalter; ältere Tiere teils nur mit Gutachten.",
+      "Kündigungsrecht des Versicherers nach einem Schadenfall."
+     ]
+    ],
+    [
+     "Haftpflicht ist wichtiger",
+     [
+      "Für Hunde- und Pferdehalter nennt die Verbraucherzentrale die Tierhalterhaftpflicht ein „absolutes Muss“ (Deckung mindestens 5 Mio. Euro). Mehr dazu: /geld/ratgeber/hundehaftpflicht-pflicht-bundeslaender/."
+     ]
+    ],
+    [
+     "Tarife vergleichen",
+     [
+      "Im Live-Rechner unten vergleichst du Kranken- und OP-Tarife für Hund und Katze."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Lohnt sich eine OP-Versicherung für Hunde?",
+     "Sie schützt vor hohen OP-Kosten und ist deutlich günstiger als ein Vollschutz. Prüfe Erstattungssatz, Höchstbeträge und Wartezeit."
+    ],
+    [
+     "Bis zu welchem Satz zahlt die Tierkrankenversicherung?",
+     "Meist bis zum Zweifachen der Gebührenordnung, das Dreifache oft nur in begründeten Fällen wie dem Notdienst."
+    ],
+    [
+     "Gibt es eine Alternative zur Tierkrankenversicherung?",
+     "Eine Rücklage auf dem Konto für Notfälle, empfiehlt die Verbraucherzentrale als Alternative."
+    ]
+   ],
+   "sources": [
+    [
+     "Verbraucherzentrale: Krankenversicherungen für Haustiere – sinnvoll oder überflüssig? (Stand 22.01.2025)",
+     "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/krankenversicherungen-fuer-haustiere-sinnvoll-oder-ueberfluessig-10781"
+    ]
+   ],
+   "vergleich": [
+    "pethealthinsurances",
+    "dogliabilityinsurances"
    ]
   }
  ]
