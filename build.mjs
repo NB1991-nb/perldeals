@@ -388,7 +388,7 @@ function buildShopIndex(lang){
   layout({lang, pathFor: l => l === "en" ? "/en/shop/" : "/shop/", title: de ? `Alle Shops A–Z: Angebote und Gutscheine ${MONTH_DE} · perldeals` : `All shops A–Z: deals and coupons · perldeals`, description: de ? `Alle ${ks.length} Shops bei perldeals von A bis Z: aktuelle Angebote mit Preisverlauf und Gutscheine je Shop, täglich geprüft.` : `All ${ks.length} shops on perldeals from A to Z: current deals with price history and coupons per shop, checked daily.`, body, ld: [{"@context": "https://schema.org", ...cr.ld}]});
 }
 
-function layout({lang, pathFor, title, description, body, ld = [], bodyClass = "", type = "website", noindex = false, scripts = [], image = "", single = false}){
+function layout({lang, pathFor, title, description, body, ld = [], bodyClass = "", type = "website", noindex = false, scripts = [], image = "", single = false, lastmod = ""}){
   // 13.11.: Seiten ohne eigenes Bild bekommen eine Text-Teilen-Karte (scripts/og-pages.mjs rendert sie nach dem Build)
   let img = image;
   if (!img && !noindex) { try { const pth = pathFor(lang) || "/"; const slug = (pth.replace(/^\/|\/$/g, "").replace(/[^a-z0-9]+/gi, "-") || "start").slice(0, 120); img = `/assets/og/page/${slug}.jpg`; OG_PAGES.set(slug, {t: title.replace(/ · perldeals$/, ""), p: pth}); } catch (e) {} }
@@ -407,7 +407,7 @@ function layout({lang, pathFor, title, description, body, ld = [], bodyClass = "
     const i = body.indexOf("<section");
     body = i > 0 ? body.slice(0, i) + box + body.slice(i) : box + body;
   }
-  if (!noindex) pages.push({path:self, alt: single ? {[lang]:self} : {[lang]:self, [other]:alt}});
+  if (!noindex) pages.push({path:self, lastmod, alt: single ? {[lang]:self} : {[lang]:self, [other]:alt}});
   const html = `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -797,7 +797,7 @@ function buildShop(lang, k){
   const ld = [{"@context":"https://schema.org","@type":"CollectionPage","name":h,"description":desc,"url":BASE+R.shop[lang](k)},
     {"@context":"https://schema.org","@type":"FAQPage","mainEntity":faq.map(f=>({"@type":"Question","name":f[0],"acceptedAnswer":{"@type":"Answer","text":f[1]}}))},
     {"@context":"https://schema.org", ...cr.ld}];
-  layout({lang, pathFor:l=>R.shop[l](k), title:`${h} ${de?"heute":"today"} · perldeals`, description:desc, body, ld});
+  layout({lang, single: de, noindex: !de, pathFor:l=>R.shop[l](k), title:`${h} ${de?"heute":"today"} · perldeals`, description:desc, body, ld});
 }
 
 function travelPartners(lang){
@@ -1006,7 +1006,7 @@ function buildDeal(lang, d){
     ${lang==="de" ? exploreBox() : ""}
   </div>
   <div class="mobile-cta">${NP(d) ? "" : `<span class="now">${eur(d.now, lang)}</span>`}<a class="btn btn-primary" href="${dealLink(d)}" ${AFF}>${u.atShop(shopName(d))} <span class="ad-tag">${u.ad}</span></a></div>`;
-  layout({lang, single: lang==="de" && thinEnLive(d), noindex: lang==="en" && thinEnLive(d), pathFor:l=>R.deal[l](d.id), title:`${seoTitle} · perldeals`, description:summary, body, ld:[...(product?[product]:[]), ...(dfaq.length?[faqLd(dfaq)]:[]), {"@context":"https://schema.org", ...cr.ld}], bodyClass:"has-cta", type:"product", image: fs.existsSync(`${SRC}/assets/og/deal/${d.id}.jpg`) ? `/assets/og/deal/${d.id}.jpg` : d.img && d.img.src.startsWith("/assets/products/") ? d.img.src : d.asin && d.img && /^https:\/\/m\.media-amazon\.com\//.test(d.img.src) ? d.img.src : (fs.existsSync(`${SRC}/assets/og/${d.id}.jpg`) ? `/assets/og/${d.id}.jpg` : `/assets/og/cat-${d.cat}.jpg`)});
+  layout({lang, single: lang==="de", noindex: lang==="en", lastmod: String(d.checked || d.added || "").slice(0, 10), pathFor:l=>R.deal[l](d.id), title:`${seoTitle} · perldeals`, description:summary, body, ld:[...(product?[product]:[]), ...(dfaq.length?[faqLd(dfaq)]:[]), {"@context":"https://schema.org", ...cr.ld}], bodyClass:"has-cta", type:"product", image: fs.existsSync(`${SRC}/assets/og/deal/${d.id}.jpg`) ? `/assets/og/deal/${d.id}.jpg` : d.img && d.img.src.startsWith("/assets/products/") ? d.img.src : d.asin && d.img && /^https:\/\/m\.media-amazon\.com\//.test(d.img.src) ? d.img.src : (fs.existsSync(`${SRC}/assets/og/${d.id}.jpg`) ? `/assets/og/${d.id}.jpg` : `/assets/og/cat-${d.cat}.jpg`)});
 }
 
 function buildGuide(lang, id){
@@ -1628,7 +1628,7 @@ function buildGeldArtikel(a){
     ${rel.length ? `<section class="section"><h2>Weiterlesen</h2><ul class="link-list">${rel.map(x => `<li><a href="${grPath(x)}">${esc(x.title)}</a></li>`).join("")}<li><a href="/geld/ratgeber/">Alle Geld-Ratgeber</a></li></ul></section>` : ""}
     ${freebieBox("freebie-geld", "geld-checkliste-2027")}</div>`;
   const ld = [faqLd(a.faq), {"@context":"https://schema.org", ...cr.ld}, {"@context":"https://schema.org","@type":"Article","headline":a.title,"description":a.desc,"inLanguage":"de","dateModified":a.updated || GR.updated,"datePublished":a.published || a.updated || GR.updated,"author":{"@type":"Organization","name":"perldeals-Redaktion","url":BASE+"/geld/redaktion/"},"publisher":{"@id":`${BASE}/#org`},"mainEntityOfPage":BASE+grPath(a),"citation":a.sources.map(s => s[1])}];
-  layout({lang:"de", single:true, pathFor:l=>grPath(a), title:`${a.title} · perldeals`, description:a.desc, body, ld, type:"article"});
+  layout({lang:"de", single:true, lastmod: a.updated || GR.updated, pathFor:l=>grPath(a), title:`${a.title} · perldeals`, description:a.desc, body, ld, type:"article"});
 }
 function buildGeldRatgeberIndex(){
   const cr = crumbs("de", [["Start", "/"], ["Geld & Versicherung", "/geld/"], ["Ratgeber"]]);
@@ -1982,7 +1982,7 @@ function buildBrand(b){
     <div class="wrap">${tps.length ? `<section class="section"><h2>${esc(b.name)} nach Produktart</h2>${topicChips(tps)}</section>` : ""}
     ${oldList(old, 10)}
     <section class="section faq"><h2>Häufige Fragen</h2>${faq.map(f => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</section>${followBox("de")}</div>`;
-  layout({lang:"de", pathFor:l => l === "en" ? BRAND_EN_PATH(b.key) : BRAND_PATH(b.key), title:`${b.name} Angebote ${MONTH_DE} · perldeals`, description: live.length ? `${live.length} geprüfte ${b.name}-Angebote${maxPct?` mit bis zu ${maxPct} % Rabatt`:""}: ${cats.slice(0,4).join(", ")}. Mit Preisverlauf und Preisalarm, täglich aktualisiert.` : `${b.name}-Angebote mit Preisverlauf und Preisalarm. Zuletzt abgelaufene Deals und Preise.`, body, ld:[{"@context":"https://schema.org", ...cr.ld}, faqLd(faq)], noindex: !live.length});
+  layout({lang:"de", single:true, pathFor:l => l === "en" ? BRAND_EN_PATH(b.key) : BRAND_PATH(b.key), title:`${b.name} Angebote ${MONTH_DE} · perldeals`, description: live.length ? `${live.length} geprüfte ${b.name}-Angebote${maxPct?` mit bis zu ${maxPct} % Rabatt`:""}: ${cats.slice(0,4).join(", ")}. Mit Preisverlauf und Preisalarm, täglich aktualisiert.` : `${b.name}-Angebote mit Preisverlauf und Preisalarm. Zuletzt abgelaufene Deals und Preise.`, body, ld:[{"@context":"https://schema.org", ...cr.ld}, faqLd(faq)], noindex: !live.length});
 }
 /* Wissen-Seiten (Ratgeber zu Preisen, Rabatten, Rechten), nur DE */
 const WISSEN = fs.existsSync(`${SRC}/data/wissen.json`) ? JSON.parse(fs.readFileSync(`${SRC}/data/wissen.json`, "utf8")) : {items:[]};
@@ -2024,7 +2024,7 @@ function buildWissen(w){
     <section class="section"><h2>Weiterlesen</h2><ul class="link-list">${(w.links||[]).map(lx => { const l = Array.isArray(lx) ? lx[0] : lx, lab = Array.isArray(lx) ? lx[1] : null; const T = TOPICS.find(x => TOPIC_PATH(x.slug) === l); const W = WISSEN.items.find(x => `/wissen/${x.slug}/` === l); const name = T ? T.h : W ? W.title : ({"/rabatte/":"Rabattcodes und Gutscheine","/konto/":"Preisalarme verwalten","/whatsapp/":"Deals auf WhatsApp","/black-friday/":"Black Friday 2026","/reseller/karten-ankauf/":"Karten verkaufen: Ankauf per WhatsApp","/reseller/pokemon-haendler/":"Pokémon für Händler: Deals & Leitfaden","/reseller/pokemon-haendler/verkaufen-gebuehren/":"Pokémon-Karten verkaufen: Gebühren im Vergleich","/reseller/rechner/":"Reseller-Rechner: Verkaufspreis nach Gebühren","/reseller/lego-eol/":"LEGO-Sets kurz vor EOL","/reseller/ankauf/retro-konsolen/":"Retro-Konsolen verkaufen: Ankauf","/reseller/ankauf/videospiele/":"Videospiele verkaufen: Ankauf","/reseller/ankauf/yugioh-karten/":"Yu-Gi-Oh-Karten verkaufen: Ankauf","/reseller/ankauf/lego/":"LEGO verkaufen: Ankauf","/reseller/ankauf/pokemon-karten/":"Pokémon-Karten verkaufen: Ankauf","/reseller/ankauf/one-piece-karten/":"One-Piece-Karten verkaufen: Ankauf","/reseller/release-kalender/":"Release-Kalender Pokémon & One Piece","/reseller/termine/":"Erscheinungstermine","/bestenliste/":"Alle Bestenlisten","/reseller/ebay-shop/":"Unser eBay-Shop & Live-Auktionen","/gutschein-alarm/":"Gutschein-Alarm: neue Codes per Mail","/abgelaufene-deals/":"Verpasste Deals","/kategorie/vegan/":"Vegane Deals","/vegan-ratgeber/":"Vegan-Ratgeber: alle Artikel","/geschenke/vegane-geschenke/":"Vegane Geschenke","/gutscheine/myprotein/":"Myprotein Gutschein","/gutscheine/otto/":"OTTO Gutschein","/gutscheine/100percentpure/":"100% Pure Gutschein","/wasserdicht/":"Ist das wasserdicht? Alle Modelle","/reseller/lego-eol/":"LEGO EOL-Liste 2026/2027","/reseller/ratgeber/sammelkarten-zubehoer/":"Sammelkarten-Zubehör: Hüllen, Toploader, Ordner","/reseller/ratgeber/reseller-ausruestung/":"Reseller-Ausrüstung: Versand, Waage, Fotos"}[l] || lab || l); return `<li><a href="${l}">${esc(name)}</a></li>`; }).join("")}${others.slice(0,4).map(x => `<li><a href="/wissen/${x.slug}/">${esc(x.title)}</a></li>`).join("")}</ul></section>
     ${followBox("de")}${exploreBox()}</div>`;
   const ld = [{"@context":"https://schema.org", ...cr.ld}, faqLd(w.faq), {"@context":"https://schema.org","@type":"Article","headline":w.title,"description":w.desc,"inLanguage":"de","dateModified":wMod(w),"datePublished":wStand(w),"author":{"@type":"Organization","name":"perldeals","url":BASE+"/"},"publisher":{"@id":`${BASE}/#org`},"mainEntityOfPage":BASE+`/wissen/${w.slug}/`}];
-  layout({lang:"de", single:!WISSEN_EN[w.slug], pathFor:l => l === "en" && WISSEN_EN[w.slug] ? WISSEN_EN_PATH(w.slug) : `/wissen/${w.slug}/`, title:`${w.title} · perldeals`, description:w.desc, body, ld, type:"article"});
+  layout({lang:"de", lastmod: wMod(w), single:!WISSEN_EN[w.slug], pathFor:l => l === "en" && WISSEN_EN[w.slug] ? WISSEN_EN_PATH(w.slug) : `/wissen/${w.slug}/`, title:`${w.title} · perldeals`, description:w.desc, body, ld, type:"article"});
 }
 function buildWissenIndex(){
   const cr = crumbs("de", [["Start", R.home.de], ["Wissen"]]);
@@ -3319,7 +3319,7 @@ function buildBrandEn(b){
     ${live.length ? grid(live, "en", "h2", `Current ${b.name} deals`) : ""}
     <div class="wrap">${oldListEn(old, 10)}
     <section class="section faq"><h2>FAQ</h2>${faq.map(f => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</section>${followBox("en")}</div>`;
-  layout({lang:"en", pathFor:l => l === "de" ? BRAND_PATH(b.key) : BRAND_EN_PATH(b.key), title:`${b.name} deals in Germany ${MONTH_EN} · perldeals`, description: live.length ? `${live.length} checked ${b.name} deals in Germany${maxPct?` with up to ${maxPct}% off`:""}: ${cats.slice(0,4).join(", ")}. With price history and price alerts, updated daily.` : `${b.name} deals in Germany with price history and price alerts. Recently expired deals and prices.`, body, ld:[{"@context":"https://schema.org", ...cr.ld}, faqLd(faq)], noindex: !live.length});
+  layout({lang:"en", pathFor:l => l === "de" ? BRAND_PATH(b.key) : BRAND_EN_PATH(b.key), title:`${b.name} deals in Germany ${MONTH_EN} · perldeals`, description: live.length ? `${live.length} checked ${b.name} deals in Germany${maxPct?` with up to ${maxPct}% off`:""}: ${cats.slice(0,4).join(", ")}. With price history and price alerts, updated daily.` : `${b.name} deals in Germany with price history and price alerts. Recently expired deals and prices.`, body, ld:[{"@context":"https://schema.org", ...cr.ld}, faqLd(faq)], noindex: true});
 }
 function buildWissenEn(w){
   const E = WISSEN_EN[w.slug]; if (!E) return;
@@ -3641,7 +3641,7 @@ Sitemap: ${BASE}/sitemap.xml
 // sitemap with hreflang
 const today = DATA.updated.slice(0,10);
 const sm = pages.filter(p => p.alt.de && p.path === p.alt[Object.keys(p.alt).find(k => p.alt[k] === p.path)])
-  .map(p => p.alt.en ? `<url><loc>${BASE}${p.path}</loc><lastmod>${today}</lastmod><xhtml:link rel="alternate" hreflang="de" href="${BASE}${p.alt.de}"/><xhtml:link rel="alternate" hreflang="en" href="${BASE}${p.alt.en}"/><xhtml:link rel="alternate" hreflang="x-default" href="${BASE}${p.alt.de}"/></url>` : `<url><loc>${BASE}${p.path}</loc><lastmod>${today}</lastmod></url>`);
+  .map(p => p.alt.en ? `<url><loc>${BASE}${p.path}</loc><lastmod>${/^\d{4}-\d{2}-\d{2}$/.test(p.lastmod || "") ? p.lastmod : today}</lastmod><xhtml:link rel="alternate" hreflang="de" href="${BASE}${p.alt.de}"/><xhtml:link rel="alternate" hreflang="en" href="${BASE}${p.alt.en}"/><xhtml:link rel="alternate" hreflang="x-default" href="${BASE}${p.alt.de}"/></url>` : `<url><loc>${BASE}${p.path}</loc><lastmod>${/^\d{4}-\d{2}-\d{2}$/.test(p.lastmod || "") ? p.lastmod : today}</lastmod></url>`);
 fs.writeFileSync(`${OUT}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${sm.join("\n")}\n</urlset>\n`);
 
 fs.writeFileSync(`${OUT}/og-pages.json`, JSON.stringify([...OG_PAGES].map(([s, v]) => ({s, ...v}))));
