@@ -3,6 +3,424 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "kopfhoerer-kabellos-bluetooth-5-4-2026-bluetooth-kopfhoerer-6d-14tp",
+      "asin": "B0CHYP14TP",
+      "brand": "Kuizil",
+      "cat": "headphones",
+      "now": 26.99,
+      "was": 129.99,
+      "title": {
+        "de": "Kopfhörer Kabellos Bluetooth 5.4, 2026 Bluetooth Kopfhörer, 6D Bass mit APP | 48 EQ, 60 Std Spielzeit, HiFi Stereo, In Ear Kabellose …",
+        "en": "Kopfhörer Kabellos Bluetooth 5.4, 2026 Bluetooth Kopfhörer, 6D Bass mit APP | 48 EQ, 60 Std Spielzeit, HiFi Stereo, In Ear Kabellose …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Kuizil (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = was-price per Amazon. Sold by Kuizil (marketplace)."
+      },
+      "added": "2026-12-21T08:22:00+01:00",
+      "checked": "2026-12-21T08:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "zertifiziert-und-generalueberholt-amazon-fire-tv-stick-4k-mit-6hrc",
+      "asin": "B0CJLV6HRC",
+      "brand": "Amazon",
+      "cat": "tv",
+      "now": 35.99,
+      "was": 62.99,
+      "title": {
+        "de": "Zertifiziert und generalüberholt Amazon Fire TV Stick 4K, mit Unterstützung für Wi-Fi 6 sowie Streaming in Dolby Vision/Atmos und HDR10+",
+        "en": "Zertifiziert und generalüberholt Amazon Fire TV Stick 4K, mit Unterstützung für Wi-Fi 6 sowie Streaming in Dolby Vision/Atmos und HDR10+"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T08:22:00+01:00",
+      "checked": "2026-12-21T08:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "logitech-g-pro-x-2-lightspeed-wireless-gaming-pc-headset-weiss-jdcw",
+      "asin": "B07W4DJDCW",
+      "brand": "Logitech G",
+      "cat": "computer",
+      "now": 144.1,
+      "was": 239.99,
+      "title": {
+        "de": "Logitech G PRO X 2 Lightspeed Wireless Gaming-PC-Headset, Weiß | Abnehmbares Mic, 50mm-graphentreiber, DTS:X 2.0–7.1 Surround …",
+        "en": "Logitech G PRO X 2 Lightspeed Wireless Gaming-PC-Headset, Weiß | Abnehmbares Mic, 50mm-graphentreiber, DTS:X 2.0–7.1 Surround …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T08:22:00+01:00",
+      "checked": "2026-12-21T08:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "easine-e3-pro-saugroboter-ohne-wischfunktion-gyroskop-navigati-vvjl",
+      "asin": "B0HD6MVVJL",
+      "brand": "EASINE",
+      "cat": "home",
+      "now": 109.99,
+      "was": 169.99,
+      "title": {
+        "de": "EASINE E3 Pro Saugroboter ohne Wischfunktion Gyroskop-Navigation Flaches | 150 Min Laufzeit, Automatische Rückkehr zur Ladestation …",
+        "en": "EASINE E3 Pro Saugroboter ohne Wischfunktion Gyroskop-Navigation Flaches | 150 Min Laufzeit, Automatische Rückkehr zur Ladestation …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Easine Life (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Easine Life (marketplace)."
+      },
+      "added": "2026-12-21T08:22:00+01:00",
+      "checked": "2026-12-21T08:22:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "fieety-90min-65kpa-650w-akku-staubsauger-mit-1-8l-grosser-stau-yk5s",
+      "asin": "B0HN6WYK5S",
+      "brand": "Fieety",
+      "cat": "home",
+      "now": 139.98,
+      "was": 209.99,
+      "title": {
+        "de": "Fieety 90Min/65KPa/650W Akku Staubsauger mit 1,8L Großer | Staubsauger Kabellos mit 1,5M Schlauch, Anti-Tangle-Bürste, Wandladestation …",
+        "en": "Fieety 90Min/65KPa/650W Akku Staubsauger mit 1,8L Großer | Staubsauger Kabellos mit 1,5M Schlauch, Anti-Tangle-Bürste, Wandladestation …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Zackyde (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Zackyde (marketplace)."
+      },
+      "added": "2026-12-21T08:22:00+01:00",
+      "checked": "2026-12-21T08:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "ldhthopi-akku-hochdruckreiniger-mit-16l-wassertank-51-7bar-4-d-w7fh",
+      "asin": "B0GYS5W7FH",
+      "brand": "LDHTHOPI",
+      "cat": "garden",
+      "now": 129.99,
+      "was": 189.99,
+      "title": {
+        "de": "LDHTHOPI Akku Hochdruckreiniger mit 16L Wassertank, 51.7Bar 4 Druckstufen Kabelloser Druckreiniger 2×5000mAh Akku, für Auto Fahrrad …",
+        "en": "LDHTHOPI Akku Hochdruckreiniger mit 16L Wassertank, 51.7Bar 4 Druckstufen Kabelloser Druckreiniger 2×5000mAh Akku, für Auto Fahrrad …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch LDHTHOPI STORE (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by LDHTHOPI STORE (marketplace)."
+      },
+      "added": "2026-12-21T08:22:00+01:00",
+      "checked": "2026-12-21T08:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "denon-dht-s218",
+      "asin": "B0CYTGQR74",
+      "brand": "Denon",
+      "cat": "speaker",
+      "now": 190,
+      "was": 279,
+      "title": {
+        "de": "Denon DHT-S218 Dolby Atmos 2.1 Soundbar, Schwarz | Bluetooth LE Audio, Integrierte Subwoofer, HDMI eARC, Dialog Enhancer, 4K UHD …",
+        "en": "Denon DHT-S218 Dolby Atmos 2.1 Soundbar, Schwarz | Bluetooth LE Audio, Integrierte Subwoofer, HDMI eARC, Dialog Enhancer, 4K UHD …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch LB Trading (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by LB Trading (marketplace)."
+      },
+      "added": "2026-12-21T08:22:00+01:00",
+      "checked": "2026-12-21T08:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "drsaec-bluetooth-kopfhoerer-in-ear-kopfhoerer-kabellos-bluetoo-wjyy",
+      "asin": "B0BHWFWJYY",
+      "brand": "Drsaec",
+      "cat": "headphones",
+      "now": 22.79,
+      "was": 32.99,
+      "title": {
+        "de": "Drsaec Bluetooth Kopfhörer, In Ear Kopfhörer Kabellos Bluetooth 5.4 | Neue 4 Mic Kabellose Kopfhörer ENC Noise Cancelling Wireless …",
+        "en": "Drsaec Bluetooth Kopfhörer, In Ear Kopfhörer Kabellos Bluetooth 5.4 | Neue 4 Mic Kabellose Kopfhörer ENC Noise Cancelling Wireless …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Drsaec (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Drsaec (marketplace)."
+      },
+      "added": "2026-12-21T08:22:00+01:00",
+      "checked": "2026-12-21T08:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "yinet-eu-soundbar-fuer-tv-90-w-2-in-1-abnehmbar-soundbar-mit-a-87gb",
+      "asin": "B0GFW487GB",
+      "brand": "Yinet-EU",
+      "cat": "speaker",
+      "now": 54.9,
+      "was": 79.99,
+      "title": {
+        "de": "Yinet-EU Soundbar für TV, 90 W 2-in-1 Abnehmbar Soundbar mit Auto Volume Boost, TV-Lautsprecher mit Bluetooth …",
+        "en": "Yinet-EU Soundbar für TV, 90 W 2-in-1 Abnehmbar Soundbar mit Auto Volume Boost, TV-Lautsprecher mit Bluetooth …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch zhanhaodianzichang (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by zhanhaodianzichang (marketplace)."
+      },
+      "added": "2026-12-21T08:22:00+01:00",
+      "checked": "2026-12-21T08:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "bedsure-bettwaesche-135x200-baumwolle-4teilig-grau-ginkgo-baum-tblt",
+      "asin": "B09VGQTBLT",
+      "brand": "BEDSURE",
+      "cat": "home",
+      "now": 35.95,
+      "was": 51.99,
+      "title": {
+        "de": "BEDSURE Bettwäsche 135x200 Baumwolle 4teilig - Grau Ginkgo | Baumwolle Bettwäsche mit Reißverschluss, ÖKO-TEX Wendbar, 2 Bettbezug …",
+        "en": "BEDSURE Bettwäsche 135x200 Baumwolle 4teilig - Grau Ginkgo | Baumwolle Bettwäsche mit Reißverschluss, ÖKO-TEX Wendbar, 2 Bettbezug …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Bedsure EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Bedsure EU (marketplace)."
+      },
+      "added": "2026-12-21T08:22:00+01:00",
+      "checked": "2026-12-21T08:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "bluetooth-kopfhoerer-sport-in-ear-kopfhoerer-kabellos-bluetoot-1v75",
+      "asin": "B0C5351V75",
+      "brand": "Jesebang",
+      "cat": "headphones",
+      "now": 22.99,
+      "was": 32.99,
+      "title": {
+        "de": "Bluetooth Kopfhörer Sport, In Ear Kopfhörer Kabellos Bluetooth 5.4, Laufen | HD Mic, Herausragender Sound, 40 Std Spielzeit, Comfort …",
+        "en": "Bluetooth Kopfhörer Sport, In Ear Kopfhörer Kabellos Bluetooth 5.4, Laufen | HD Mic, Herausragender Sound, 40 Std Spielzeit, Comfort …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch QILIXIANG (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by QILIXIANG (marketplace)."
+      },
+      "added": "2026-12-21T08:22:00+01:00",
+      "checked": "2026-12-21T08:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "aidtips-akku-staubsauger-kabellos-65kpa-650w-80min-selbststehe-q1q2",
+      "asin": "B0FP49Q1Q2",
+      "brand": "AIDTIPS",
+      "cat": "home",
+      "now": 129.99,
+      "was": 186.99,
+      "title": {
+        "de": "AIDTIPS Akku Staubsauger Kabellos, 65KPA/650W/80Min, Selbststehend, 1,8L | Akku Staubsauger mit Display, Anti-Tangle-Bürste …",
+        "en": "AIDTIPS Akku Staubsauger Kabellos, 65KPA/650W/80Min, Selbststehend, 1,8L | Akku Staubsauger mit Display, Anti-Tangle-Bürste …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch ZUCOVER (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by ZUCOVER (marketplace)."
+      },
+      "added": "2026-12-21T08:22:00+01:00",
+      "checked": "2026-12-21T08:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "ashanlan-bettwaesche-135x200-baumwolle-rot-herz-bettbezug-kiss-9frn",
+      "asin": "B0D9RN9FRN",
+      "brand": "AShanlan",
+      "cat": "home",
+      "now": 25.98,
+      "was": 35.99,
+      "title": {
+        "de": "AShanlan Bettwäsche 135x200 Baumwolle Rot Herz Bettbezug Kissenbezug 80x80 | Aesthetic Herzchen Rot Weiß Bettwäsche, ÖKO-TEX …",
+        "en": "AShanlan Bettwäsche 135x200 Baumwolle Rot Herz Bettbezug Kissenbezug 80x80 | Aesthetic Herzchen Rot Weiß Bettwäsche, ÖKO-TEX …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch AlertWear Store (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by AlertWear Store (marketplace)."
+      },
+      "added": "2026-12-21T08:22:00+01:00",
+      "checked": "2026-12-21T08:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "xiaomi-poco-x8-smartphone-6-128-gb-orange-8340mah-akku-67w-lad-z21p",
+      "asin": "B0HJX3Z21P",
+      "brand": "Xiaomi",
+      "cat": "phone",
+      "now": 269.9,
+      "was": 369.9,
+      "title": {
+        "de": "Xiaomi Poco X8, Smartphone 6+128 GB, Orange, 8340mAh Akku, 67W Laden | 6,83\"-1,5K-AMOLED-Display, Snapdragon® 6s Gen 4, 50-MP-Kamera …",
+        "en": "Xiaomi Poco X8, Smartphone 6+128 GB, Orange, 8340mAh Akku, 67W Laden | 6,83\"-1,5K-AMOLED-Display, Snapdragon® 6s Gen 4, 50-MP-Kamera …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T08:22:00+01:00",
+      "checked": "2026-12-21T08:22:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "soundcore-2-by-anker-bluetooth-lautspreche-burgundy-mit-eingeb-w774",
+      "asin": "B0HGY9W774",
+      "brand": "Anker",
+      "cat": "speaker",
+      "now": 36.99,
+      "was": 49.99,
+      "title": {
+        "de": "Soundcore 2 by Anker Bluetooth Lautspreche(Burgundy) | mit eingebautem Mikrofon,12W Stereo Sound, Duale Bass-Treiber, 24h Akku, 20m …",
+        "en": "Soundcore 2 by Anker Bluetooth Lautspreche(Burgundy) | mit eingebautem Mikrofon,12W Stereo Sound, Duale Bass-Treiber, 24h Akku, 20m …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch AnkerDirect DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by AnkerDirect DE (marketplace)."
+      },
+      "added": "2026-12-21T08:22:00+01:00",
+      "checked": "2026-12-21T08:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "valuetoner-302-xl-druckerpatronen-ersatz-fuer-hp-302-druckerpa-dp85",
+      "asin": "B097C5DP85",
+      "brand": "Valuetoner",
+      "cat": "computer",
+      "now": 27.99,
+      "was": 37.99,
+      "title": {
+        "de": "Valuetoner 302 XL Druckerpatronen Ersatz für HP 302 Druckerpatronen | 302XL für HP Envy 4525 4520 4522 4523 4524 Officejet 3830 3831 …",
+        "en": "Valuetoner 302 XL Druckerpatronen Ersatz für HP 302 Druckerpatronen | 302XL für HP Envy 4525 4520 4522 4523 4524 Officejet 3830 3831 …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch HENGWANG (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by HENGWANG (marketplace)."
+      },
+      "added": "2026-12-21T08:22:00+01:00",
+      "checked": "2026-12-21T08:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "jeeber-wlan-babyphone-mit-kamera-app-1080p-4-zoll-ips-baby-mon-vv29",
+      "asin": "B0F8QMVV29",
+      "brand": "jeeber",
+      "cat": "toys",
+      "now": 69.99,
+      "was": 89.99,
+      "title": {
+        "de": "jeeber WLAN Babyphone mit Kamera App,1080P,4-Zoll-IPS Baby Monitor,PTZ 360° | HDR-Nachtsicht, 2-Wege-Audio, VOX, Temperatur …",
+        "en": "jeeber WLAN Babyphone mit Kamera App,1080P,4-Zoll-IPS Baby Monitor,PTZ 360° | HDR-Nachtsicht, 2-Wege-Audio, VOX, Temperatur …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Jeeber DE-HTYY (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Jeeber DE-HTYY (marketplace)."
+      },
+      "added": "2026-12-21T08:22:00+01:00",
+      "checked": "2026-12-21T08:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "amzfast-curved-gaming-monitor-27-zoll-qhd-2560x1440-180hz-1500-4mx7",
+      "asin": "B0F32V4MX7",
+      "brand": "Amzfast",
+      "cat": "computer",
+      "now": 151.99,
+      "was": 189.99,
+      "title": {
+        "de": "Amzfast Curved Gaming Monitor 27 Zoll, QHD 2560x1440 180Hz,1500R | 1ms MPRT, Adaptive Sync, 98% DCI-P3 | 5000:1 Kontrast, HDR, 300 …",
+        "en": "Amzfast Curved Gaming Monitor 27 Zoll, QHD 2560x1440 180Hz,1500R | 1ms MPRT, Adaptive Sync, 98% DCI-P3 | 5000:1 Kontrast, HDR, 300 …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amzfast  Official (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amzfast  Official (marketplace)."
+      },
+      "added": "2026-12-21T08:22:00+01:00",
+      "checked": "2026-12-21T08:22:00+01:00",
+      "validUntil": "2026-12-24"
+    },
+    {
+      "id": "mould-king-technik-orient-express-dampflokomotive-bausatz-fern-pyt6",
+      "asin": "B0FWRGPYT6",
+      "brand": "Mould King",
+      "cat": "toys",
+      "now": 143.99,
+      "was": 179.99,
+      "title": {
+        "de": "Mould King Technik Orient Express Dampflokomotive Bausatz | Ferngesteuerter Technik Zug mit LED-Beleuchtung, Eisenbahn Modellbausatz …",
+        "en": "Mould King Technik Orient Express Dampflokomotive Bausatz | Ferngesteuerter Technik Zug mit LED-Beleuchtung, Eisenbahn Modellbausatz …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Mould King MasterBuild (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Mould King MasterBuild (marketplace)."
+      },
+      "added": "2026-12-21T08:22:00+01:00",
+      "checked": "2026-12-21T08:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "nex-playground-das-aktive-spielsystem-fuer-kinder-und-familien-01ba",
+      "asin": "B00CWY01BA",
+      "brand": "Nex",
+      "cat": "computer",
+      "now": 255,
+      "was": 319,
+      "title": {
+        "de": "Nex Playground – Das aktive Spielsystem für Kinder und Familien, bei dem Indoor-Bewegung auf interaktiven Familienspaß trifft, ideal …",
+        "en": "Nex Playground – Das aktive Spielsystem für Kinder und Familien, bei dem Indoor-Bewegung auf interaktiven Familienspaß trifft, ideal …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T08:22:00+01:00",
+      "checked": "2026-12-21T08:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "ejd-h13-hepa-luftreiniger-fuer-schlafzimmer-30-m2-12-db-leise-nt4c",
+      "asin": "B0FMKNNT4C",
+      "brand": "EJD",
+      "cat": "home",
+      "now": 39.99,
+      "was": 49.99,
+      "title": {
+        "de": "EJD H13 HEPA Luftreiniger für Schlafzimmer, 30 m², 12 dB leise | Für Allergiker, filtert Pollen, Hausstaub, Tierhaare …",
+        "en": "EJD H13 HEPA Luftreiniger für Schlafzimmer, 30 m², 12 dB leise | Für Allergiker, filtert Pollen, Hausstaub, Tierhaare …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Kuiyu Store (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Kuiyu Store (marketplace)."
+      },
+      "added": "2026-12-21T08:22:00+01:00",
+      "checked": "2026-12-21T08:22:00+01:00",
+      "validUntil": "2026-12-25"
+    },
+    {
+      "id": "herbal-essences-repair-marokkanisches-arganoel-shampoo-650ml-f-5szy",
+      "asin": "B0GGB75SZY",
+      "brand": "Herbal Essences",
+      "cat": "beauty",
+      "now": 5.19,
+      "was": 6.49,
+      "title": {
+        "de": "Herbal Essences Repair Marokkanisches Arganöl Shampoo 650ml | für Geschädigtes Haar, mit Reinem Arganöl, ohne Silikone, Vegan und …",
+        "en": "Herbal Essences Repair Marokkanisches Arganöl Shampoo 650ml | für Geschädigtes Haar, mit Reinem Arganöl, ohne Silikone, Vegan und …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T08:22:00+01:00",
+      "checked": "2026-12-21T08:22:00+01:00",
+      "validUntil": "2026-12-22"
+    },
+    {
       "id": "bluetooth-lautsprecher-mit-licht-20w-spitzenleistung-tragbare-lm7s",
       "asin": "B0HLDZLM7S",
       "brand": "Hupoaf",
@@ -39,25 +457,6 @@
       "added": "2026-12-21T07:22:00+01:00",
       "checked": "2026-12-21T07:22:00+01:00",
       "validUntil": "2026-12-30"
-    },
-    {
-      "id": "garnier-ambre-solaire-super-uv-uv-water-fluid-lsf-50-unsichtba-czq6",
-      "asin": "B0FY6CCZQ6",
-      "brand": "Garnier",
-      "cat": "beauty",
-      "now": 5.4,
-      "was": 12.99,
-      "title": {
-        "de": "Garnier Ambre Solaire Super UV UV-Water-Fluid LSF 50 unsichtbar, 40 ml | UV-Water-Technologie, LSF 50, 12H Frische, Dry-Touch Finish …",
-        "en": "Garnier Ambre Solaire Super UV UV-Water-Fluid LSF 50 unsichtbar, 40 ml | UV-Water-Technologie, LSF 50, 12H Frische, Dry-Touch Finish …"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
-      },
-      "added": "2026-12-21T07:22:00+01:00",
-      "checked": "2026-12-21T07:22:00+01:00",
-      "validUntil": "2026-12-26"
     },
     {
       "id": "amazon-echo-show-8-neueste-gen-graphit-ring-intercom-video-geb-6d2d",
@@ -1179,25 +1578,6 @@
       "added": "2026-12-20T18:22:00+01:00",
       "checked": "2026-12-20T18:22:00+01:00",
       "validUntil": "2026-12-22"
-    },
-    {
-      "id": "piz-buin-sonnenpflege-sonnenschutz-lotion-lsf15-1er-pack-1-x-2-lkbt",
-      "asin": "B07NKGLKBT",
-      "brand": "Piz Buin",
-      "cat": "beauty",
-      "now": 11.15,
-      "was": 13.94,
-      "title": {
-        "de": "Piz Buin Sonnenpflege Sonnenschutz Lotion LSF15, 1er Pack (1 x 200 ml)",
-        "en": "Piz Buin Sonnenpflege Sonnenschutz Lotion LSF15, 1er Pack (1 x 200 ml)"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 20.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch winwingoods (Marketplace).",
-        "en": "Amazon price via Amazon API on 20.12.2026; reference = was-price per Amazon. Sold by winwingoods (marketplace)."
-      },
-      "added": "2026-12-20T18:22:00+01:00",
-      "checked": "2026-12-20T18:22:00+01:00",
-      "validUntil": "2026-12-25"
     },
     {
       "id": "astroai-starthilfe-powerbank-fuer-pkw-mit-kompressor-9000a-aut-lpxs",
@@ -7642,24 +8022,6 @@
       "validUntil": "2026-12-21"
     },
     {
-      "id": "kneipp-duschbalsam-mandelblueten-hautzart-feuchtigkeitsspendende-dusch-ksmo",
-      "asin": "B00169KSMO",
-      "brand": "Kneipp",
-      "cat": "beauty",
-      "now": 2.2,
-      "was": 3.99,
-      "title": {
-        "de": "Kneipp Duschbalsam Mandelblüten Hautzart - feuchtigkeitsspendende Duschcreme mit Mandelmilch & Mandelöl für geschmeidige Haut - 200ml",
-        "en": "Kneipp Duschbalsam Mandelblüten Hautzart - feuchtigkeitsspendende Duschcreme mit Mandelmilch & Mandelöl für geschmeidige Haut - 200ml"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
-      },
-      "added": "2026-12-15T11:45:00Z",
-      "checked": "2026-12-15T11:45:00Z"
-    },
-    {
       "id": "amazon-ember-4-serie-mit-fire-tv-neueste-c8pw",
       "asin": "B0DFNWC8PW",
       "brand": "Amazon",
@@ -11108,25 +11470,6 @@
       "added": "2026-12-15T11:45:00Z",
       "checked": "2026-12-15T11:45:00Z",
       "validUntil": "2026-12-22"
-    },
-    {
-      "id": "garnier-ambre-solaire-sensitive-expert-uv-water-spray-vg75",
-      "asin": "B0FZVSVG75",
-      "brand": "Garnier",
-      "cat": "beauty",
-      "now": 9.4,
-      "was": 12.99,
-      "title": {
-        "de": "Garnier Ambre Solaire Sensitive Expert UV Water Spray LSF 50, 150 ml",
-        "en": "Garnier Ambre Solaire Sensitive Expert UV Water Spray LSF 50, 150 ml"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
-      },
-      "added": "2026-12-15T11:45:00Z",
-      "checked": "2026-12-15T11:45:00Z",
-      "validUntil": "2026-12-26"
     },
     {
       "id": "canpick-540xl-541xl-multipack-ersatz-fuer-canon-druckerpatronen-1dbc",

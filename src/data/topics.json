@@ -37,7 +37,7 @@
   "slug": "akku-staubsauger",
   "kw": "Akku-Staubsauger",
   "h": "Akku-Staubsauger-Angebote",
-  "re": "Akku-Staubsauger|Akku-Sauger|Akku-Handstaubsauger|WandVac|Bodenstaubsauger|V8|V10|V12",
+  "re": "Akku-Staubsauger|Akku-Sauger|Akku-Handstaubsauger|WandVac|Bodenstaubsauger|V8|V10|V12|Akku Staubsauger|Akkustaubsauger|Akkusauger|Stabstaubsauger",
   "group": "haushalt",
   "best": "bester-akkustaubsauger",
   "intro": "Akkusauger von Dyson, Shark, AEG und Philips sind regelmäßig stark reduziert, vor allem ältere Generationen. Wir zeigen nur Deals, deren Preis wir gegen den Verlauf geprüft haben.",
@@ -200,7 +200,7 @@
   "slug": "kaffeemaschine",
   "kw": "Kaffeemaschine",
   "h": "Kaffeemaschinen im Angebot: Siebträger, Kapsel & mehr",
-  "re": "Siebträger|Kapselmaschine|Nespresso|Vertuo|Kaffeebohnen|Milchaufschäumer|Luxe Café",
+  "re": "Siebträger|Kapselmaschine|Nespresso|Vertuo|Kaffeebohnen|Milchaufschäumer|Luxe Café|Senseo|Kaffeepad",
   "group": "kueche",
   "intro": "Siebträger, Kapselmaschinen, Milchaufschäumer und Kaffeebohnen im Angebot. Kaffeevollautomaten findest du auf einer eigenen Seite.",
   "tips": [
@@ -2711,6 +2711,20 @@
    "Tierversuchsfrei ist nicht automatisch vegan – für beides auf zwei Siegel achten, z. B. Vegan plus Leaping Bunny.",
    "Komplett vegane Marken wie Faith in Nature, Ben & Anna, Wild oder i+m ersparen das Prüfen jeder Zutatenliste.",
    "Großpackungen und Nachfüllpacks sind pro Liter meist deutlich günstiger."
+  ]
+ },
+ {
+  "slug": "ladegeraet",
+  "kw": "Ladegerät",
+  "h": "Ladegeräte und Ladepads im Angebot",
+  "re": "Ladegerät|Ladepad|Wireless Charger|Netzteil|Ladestation",
+  "not": "Powerbank|Power Bank|Echo|Ersatzakku|Staubsauger|Akku Professional|Doorbell|ohne Ladegerät|mit \\d+ Akkus|Akku-Schlag|Drohne",
+  "group": "phone",
+  "intro": "USB-C-Schnellladegeräte, kabellose Ladepads und Netzteile mit Rabatt.",
+  "tips": [
+   "Für Laptops und schnelles Laden auf die Leistung achten: 65 W reichen für die meisten Notebooks.",
+   "Mehrere Anschlüsse teilen sich die Gesamtleistung – Angabe pro Port prüfen.",
+   "Kabellose Ladepads mit Qi2 bzw. MagSafe richten das iPhone magnetisch aus."
   ]
  }
 ]
