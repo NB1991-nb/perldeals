@@ -3,6 +3,63 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "heimtrainer-fahrrad-klappbar-slunse-fitness-neu-hometrainer-fa-5jt8",
+      "asin": "B0HR5C5JT8",
+      "brand": "SLUNSE FITNESS",
+      "cat": "sport",
+      "now": 109.99,
+      "was": 229.99,
+      "title": {
+        "de": "Heimtrainer Fahrrad Klappbar, SLUNSE FITNESS Neu Hometrainer Fahrrad mit 16-stufiger Magnetwiderstand, Ergometer Heimtrainer mit 10dB …",
+        "en": "Heimtrainer Fahrrad Klappbar, SLUNSE FITNESS Neu Hometrainer Fahrrad mit 16-stufiger Magnetwiderstand, Ergometer Heimtrainer mit 10dB …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch SLUNSE FITNESS EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = was-price per Amazon. Sold by SLUNSE FITNESS EU (marketplace)."
+      },
+      "added": "2026-12-21T11:22:00+01:00",
+      "checked": "2026-12-21T11:22:00+01:00",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "the-crew-motorfest-nintendo-switch-2-key-card-4g78",
+      "asin": "B0H8784G78",
+      "brand": "Ubisoft",
+      "cat": "computer",
+      "now": 29.99,
+      "was": 49.99,
+      "title": {
+        "de": "The Crew Motorfest - [Nintendo Switch 2 - Key Card]",
+        "en": "The Crew Motorfest - [Nintendo Switch 2 - Key Card]"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T11:22:00+01:00",
+      "checked": "2026-12-21T11:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "smoture-akku-staubsauger-65000pa-650w-80min-staubsauger-kabell-j5mq",
+      "asin": "B0G64ZJ5MQ",
+      "brand": "SMOTURE",
+      "cat": "home",
+      "now": 139.99,
+      "was": 229,
+      "title": {
+        "de": "SMOTURE Akku Staubsauger 65000Pa/650W/80Min, Staubsauger Kabellos mit Mini-Elektrobürste, 1,5M Schlauch, Aromafunktion, Touchscreen …",
+        "en": "SMOTURE Akku Staubsauger 65000Pa/650W/80Min, Staubsauger Kabellos mit Mini-Elektrobürste, 1,5M Schlauch, Aromafunktion, Touchscreen …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch PEFIVE (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by PEFIVE (marketplace)."
+      },
+      "added": "2026-12-21T11:22:00+01:00",
+      "checked": "2026-12-21T11:22:00+01:00",
+      "validUntil": "2026-12-23"
+    },
+    {
       "id": "soundcore-by-anker-p30i-kabellose-ohrhoerer-smarter-geraeuschu-3pmf",
       "asin": "B0CRTR3PMF",
       "brand": "Soundcore",
