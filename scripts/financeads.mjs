@@ -1,9 +1,9 @@
 // financeAds Produktdaten-API (Vergleichsrechner) -> src/data/financeads.json (veröffentlicht als /data/financeads-status.json nur mit Zählern)
-// Key im Secret FINANCEADS_API_KEY (Bearer), Werbefläche (adspace) 90599. Der Key wird nie geschrieben oder geloggt.
+// Key im Secret FINANCEADS_API_KEY (Bearer), Werbefläche (adspace) 90757 (freigegeben 21.12.2026; 90599 abgelehnt). Der Key wird nie geschrieben oder geloggt.
 import fs from "node:fs";
 
 const KEY = (process.env.FINANCEADS_API_KEY || "").trim();
-const ADSPACE = process.env.FINANCEADS_ADSPACE || "90599";
+const ADSPACE = process.env.FINANCEADS_ADSPACE || "90757";
 const OUT = new URL("../src/data/", import.meta.url);
 const status = { at: new Date().toISOString(), key: !!KEY, adspace: ADSPACE, cats: {} };
 
