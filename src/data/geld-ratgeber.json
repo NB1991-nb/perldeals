@@ -1417,6 +1417,413 @@
     "pethealthinsurances",
     "dogliabilityinsurances"
    ]
+  },
+  {
+   "slug": "fruehstartrente-2027",
+   "kat": "Altersvorsorge",
+   "updated": "2026-12-21",
+   "title": "Frühstartrente ab 2027: 10 Euro im Monat für Kinder – was Eltern jetzt wissen müssen",
+   "desc": "Frühstartrente ab 1.1.2027: 10 € monatlich für Kinder vom 6. bis 18. Geburtstag (zuerst Jahrgänge 2020/2021), 1.440 € insgesamt, Anlage im Standarddepot oder bei der Bundesbank, Kosten max. 1 %, Eigeneinzahlung bis 6.840 €.",
+   "lead": "Ab 2027 zahlt der Staat für Kinder zwölf Jahre lang 10 Euro im Monat in ein Altersvorsorgekonto. Bundestag und Bundesrat haben zugestimmt. Die Verbraucherzentrale erklärt, wie das Geld angelegt wird – und warum Eltern Zuzahlungen genau prüfen sollten.",
+   "sections": [
+    [
+     "Kurz gesagt",
+     [
+      "Die Frühstartrente tritt am 1. Januar 2027 in Kraft. Gefördert werden Kinder vom 6. bis zum 18. Geburtstag mit Wohnsitz in Deutschland und Steuer-ID – zuerst die Jahrgänge 2020 und 2021, danach jedes Jahr der neue Sechsjährigen-Jahrgang. Insgesamt sind es 1.440 Euro."
+     ]
+    ],
+    [
+     "Wer bekommt sie – und wie viel?",
+     [
+      "10 Euro pro Monat, zwölf Jahre lang. Die Zentrale Zulagenstelle (ZfA) prüft und zahlt aus, laut Verbraucherzentrale vierteljährlich und rückwirkend. Für den Jahrgang 2020 wird die Förderung für 2026 rückwirkend gezahlt. Früher geborene Kinder erhalten nichts."
+     ]
+    ],
+    [
+     "Wo das Geld angelegt wird",
+     [
+      "Mit eigenem Vertrag fließt das Geld in ein zertifiziertes Standarddepot. Ohne Vertrag legt die Deutsche Bundesbank das Geld je Jahrgang gesammelt an, breit gestreut vor allem in Aktien und Aktienfonds. Die Gesamtkosten dürfen höchstens 1 % pro Jahr betragen; bis zum 18. Geburtstag dürfen keine Abschluss- und Vertriebskosten anfallen."
+     ]
+    ],
+    [
+     "Eigene Einzahlungen und Steuern",
+     [
+      "Eltern können bis 6.840 Euro pro Jahr selbst einzahlen – dafür gibt es aber keine zusätzliche Förderung. Kinder haben eigene Freibeträge (Sparer-Pauschbetrag, Grundfreibetrag), sodass oft keine Abgeltungsteuer anfällt. Auszahlungen im Rentenalter sind voll einkommensteuerpflichtig."
+     ]
+    ],
+    [
+     "Kritik der Verbraucherzentrale",
+     [
+      "Die Kostendeckelung wird begrüßt, aber 1 % Kosten schmälern das Ergebnis über Jahrzehnte spürbar: In der Beispielrechnung der Verbraucherzentrale (7,5 % Rendite vor Kosten) liegen nach 68 Jahren 27.781,10 Euro zwischen 0,2 % und 1 % Kosten. Vor Zuzahlungen sollten Eltern mit einem günstigen Junior-Depot vergleichen."
+     ]
+    ],
+    [
+     "Junior-Depot als Ergänzung",
+     [
+      "Wer zusätzlich für sein Kind sparen will, kann ein Junior-Depot mit ETF-Sparplan eröffnen. Im Live-Rechner unten vergleichst du Junior-Depots nach Kosten."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Ab wann gibt es die Frühstartrente?",
+     "Ab 1. Januar 2027."
+    ],
+    [
+     "Welche Kinder bekommen die Frühstartrente?",
+     "Kinder vom 6. bis zum 18. Geburtstag mit Wohnsitz in Deutschland und Steuer-ID, zuerst die Jahrgänge 2020 und 2021."
+    ],
+    [
+     "Wie viel zahlt der Staat insgesamt?",
+     "10 Euro monatlich über zwölf Jahre, zusammen 1.440 Euro."
+    ],
+    [
+     "Kann ich selbst einzahlen?",
+     "Ja, bis 6.840 Euro pro Jahr, allerdings ohne zusätzliche Förderung."
+    ]
+   ],
+   "sources": [
+    [
+     "Verbraucherzentrale: Frühstartrente – Was müssen Eltern jetzt wissen? (Stand 01.12.2026)",
+     "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/altersvorsorge/fruehstartrente-was-muessen-eltern-jetzt-wissen-125744"
+    ],
+    [
+     "Verbraucherzentrale: Neue Gesetze 2027 (Stand 04.12.2026)",
+     "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791"
+    ]
+   ],
+   "vergleich": [
+    "juniordepots",
+    "retirementbrokerageaccounts",
+    "brokerageaccounts"
+   ]
+  },
+  {
+   "slug": "was-aendert-sich-2027-geld",
+   "kat": "Steuern",
+   "updated": "2026-12-21",
+   "title": "Was ändert sich 2027 bei Geld, Steuern und Rente? Die wichtigsten Neuerungen",
+   "desc": "Neu 2027: Kindergeld 267 €, Grundfreibetrag 12.564 €, Arbeitnehmer-Pauschbetrag 1.430 €, Mindestlohn 14,60 €, Minijob 633 €, Riester-Aus und Altersvorsorgedepot, Frühstartrente, höhere Zuzahlungen.",
+   "lead": "Zum Jahreswechsel ändert sich einiges rund ums Geld: mehr Kindergeld, höhere Freibeträge, ein neues Altersvorsorgedepot statt Riester und die Frühstartrente für Kinder. Hier die wichtigsten beschlossenen Punkte laut Verbraucherzentrale (Stand 4. Dezember 2026).",
+   "sections": [
+    [
+     "Steuern und Einkommen",
+     [
+      "Grundfreibetrag: 12.564 Euro (2027), 12.900 Euro (2028).",
+      "Arbeitnehmer-Pauschbetrag: plus 200 Euro auf 1.430 Euro im Jahr.",
+      "Kindergeld: 267 Euro im Monat (+8 Euro); Kinderfreibetrag 7.128 Euro.",
+      "Handwerkerleistungen: nur noch 15 % statt 20 % absetzbar, höchstens 900 statt 1.200 Euro.",
+      "Mindestlohn: 14,60 Euro pro Stunde; Minijob-Grenze 633 Euro im Monat."
+     ]
+    ],
+    [
+     "Rente und Altersvorsorge",
+     [
+      "Riester: keine neuen Verträge ab 1.1.2027, bestehende Verträge haben Bestandsschutz.",
+      "Altersvorsorgedepot: Mindestbeitrag 120 Euro/Jahr, 50 % Förderung auf 120–360 Euro, 25 % auf weitere Beiträge bis 1.800 Euro, Grundzulage höchstens 540 Euro/Jahr, 200 Euro Bonus für Berufseinsteiger unter 25. Mehr: /geld/ratgeber/altersvorsorgedepot-2027/.",
+      "Frühstartrente: 10 Euro monatlich für Kinder ab 6 Jahren (zuerst Jahrgänge 2020 und 2021). Mehr: /geld/ratgeber/fruehstartrente-2027/.",
+      "Beitragsbemessungsgrenze Kranken-/Pflegeversicherung: 6.375 Euro im Monat; Rentenversicherung 8.850 Euro."
+     ]
+    ],
+    [
+     "Konto und Kredit",
+     [
+      "Neue Verbraucherkredit-Regeln gelten seit 20.11.2026: Bonitätsprüfung auch für Kleinkredite unter 200 Euro und unter drei Monaten Laufzeit. Mehr: /geld/ratgeber/neues-kreditrecht-2026/.",
+      "Bargeld-Obergrenze von 10.000 Euro für geschäftliche Barzahlungen ab 10.07.2027 (Privatgeschäfte ausgenommen)."
+     ]
+    ],
+    [
+     "Gesundheit und Versicherung",
+     [
+      "Zuzahlungen: Krankenhaus und Kur 15 Euro pro Tag (bisher 10 Euro).",
+      "Zahnersatz: Bonus-Zuschuss sinkt von 70 auf 60 % (5 Jahre Bonusheft) bzw. von 75 auf 65 % (10 Jahre). Eine Zahnzusatzversicherung kann die Lücke schließen: /geld/ratgeber/zahnzusatzversicherung-worauf-achten/.",
+      "Pflegeversicherung: Kinderlosenzuschlag steigt auf 0,9 %."
+     ]
+    ],
+    [
+     "Was du jetzt tun kannst",
+     [
+      "Freistellungsauftrag prüfen, Steuererklärung 2026 vorbereiten, Kfz- und Zusatzversicherungen vergleichen und für Kinder über Frühstartrente und Junior-Depot nachdenken."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Wie hoch ist das Kindergeld 2027?",
+     "267 Euro pro Monat und Kind."
+    ],
+    [
+     "Wie hoch ist der Grundfreibetrag 2027?",
+     "12.564 Euro."
+    ],
+    [
+     "Kann ich 2027 noch einen Riester-Vertrag abschließen?",
+     "Nein, ab 1.1.2027 gibt es keine neuen Riester-Verträge. Bestehende Verträge laufen weiter."
+    ],
+    [
+     "Wie hoch ist der Mindestlohn 2027?",
+     "14,60 Euro brutto pro Stunde."
+    ]
+   ],
+   "sources": [
+    [
+     "Verbraucherzentrale: Neue Gesetze 2027 – Was ändert sich für Verbraucher:innen? (Stand 04.12.2026)",
+     "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791"
+    ]
+   ],
+   "vergleich": [
+    "retirementbrokerageaccounts",
+    "juniordepots",
+    "supplementarydentalinsurances",
+    "taxsoftware"
+   ]
+  },
+  {
+   "slug": "handyversicherung-lohnt-sich",
+   "kat": "Versicherung",
+   "updated": "2026-12-21",
+   "title": "Handyversicherung: Lohnt sich eine Geräteversicherung für Smartphone und Tablet?",
+   "desc": "Geräteversicherung laut Verbraucherzentrale meist überflüssig: 10–30 % des Kaufpreises pro Jahr, Selbstbeteiligung, Nachtklauseln, oft kein Diebstahlschutz. Gewährleistung, Garantie und Hausrat als Alternativen.",
+   "lead": "Im Laden wird zum neuen Smartphone gern eine Versicherung angeboten. Die Verbraucherzentrale hält sie in vielen Fällen für überflüssig – vor allem, weil sie teuer ist und viele Schäden ausschließt.",
+   "sections": [
+    [
+     "Kurz gesagt",
+     [
+      "Laut Verbraucherzentrale kostet eine Geräteversicherung pro Jahr 10 bis 30 % des Kaufpreises. Häufig gibt es hohe Selbstbeteiligungen, Diebstahl ist bei einfachen Tarifen oft nicht versichert. Sinnvoll ist sie meist nur, wenn ein Verlust finanziell kaum zu verkraften wäre."
+     ]
+    ],
+    [
+     "Typische Einschränkungen",
+     [
+      "Diebstahl oft nur gegen Aufpreis versichert.",
+      "Selbstbeteiligung, zum Beispiel 100 Euro.",
+      "Statt Reparatur oft nur ein vergleichbares Ersatzgerät.",
+      "Nachtklauseln: Diebstahl teils nur zwischen 6 und 22 Uhr versichert.",
+      "Kein Schutz, wenn das Gerät kurz unbeaufsichtigt war."
+     ]
+    ],
+    [
+     "Was du ohnehin hast",
+     [
+      "Gesetzliche Gewährleistung: Bei Mängeln musst du im ersten Jahr nicht beweisen, dass der Mangel schon beim Kauf bestand. Danach hilft oft die Herstellergarantie. Die Hausratversicherung zahlt bei Einbruchdiebstahl und Raub, aber meist nicht bei Taschendiebstahl."
+     ]
+    ],
+    [
+     "Wenn du doch abschließen willst",
+     [
+      "Nicht unter Druck setzen lassen: Die Police lässt sich oft noch bis zu 30 Tage nach dem Kauf abschließen und innerhalb von 14 Tagen widerrufen. Bedingungen vollständig lesen und Angebote vergleichen – zum Beispiel im Live-Rechner unten."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Lohnt sich eine Handyversicherung?",
+     "Laut Verbraucherzentrale in vielen Fällen nicht, weil sie 10 bis 30 % des Kaufpreises pro Jahr kostet und viele Schäden ausschließt."
+    ],
+    [
+     "Zahlt die Hausratversicherung bei Handydiebstahl?",
+     "Bei Einbruchdiebstahl und Raub ja, bei einfachem Diebstahl wie Taschendiebstahl meist nicht."
+    ],
+    [
+     "Kann ich eine Handyversicherung widerrufen?",
+     "Ja, innerhalb von 14 Tagen."
+    ]
+   ],
+   "sources": [
+    [
+     "Verbraucherzentrale: Geräteversicherung für Smartphone & Tablet – teuer und oft überflüssig (Stand 21.07.2023)",
+     "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/geraeteversicherung-fuer-smartphone-tablet-teuer-und-oft-ueberfluessig-11562"
+    ]
+   ],
+   "vergleich": [
+    "deviceinsurances",
+    "homeinsurances"
+   ]
+  },
+  {
+   "slug": "sterbegeldversicherung-lohnt-sich",
+   "kat": "Versicherung",
+   "updated": "2026-12-21",
+   "title": "Sterbegeldversicherung: Warum sie sich oft nicht rechnet – und welche Alternativen es gibt",
+   "desc": "Sterbegeldversicherung laut Verbraucherzentrale: Summen meist 4.000–10.000 €, bei Älteren oft mehr Beiträge als Leistung. Alternativen: Ansparen, Bestattungsvorsorge mit Treuhandkonto, Sterbekasse.",
+   "lead": "Eine einfache Beerdigung kostet laut Verbraucherzentrale schnell 3.000 bis 5.000 Euro. Sterbegeldversicherungen versprechen, das abzusichern – rechnen sich aber gerade für ältere Menschen oft nicht.",
+   "sections": [
+    [
+     "Kurz gesagt",
+     [
+      "Die Beiträge richten sich nach dem Sterberisiko und steigen mit dem Alter. Bei Älteren fließen oft mehr Beiträge, als später ausgezahlt wird. Die Versicherungssummen liegen typischerweise bei 4.000 bis 10.000 Euro."
+     ]
+    ],
+    [
+     "Alternativen",
+     [
+      "Monatlich ansparen, etwa auf Tagesgeld, in Geldmarktfonds oder mit einem Banksparplan.",
+      "Bestattungsvorsorgevertrag mit dem Bestatter – aber nur mit Einzahlung auf ein Treuhandkonto.",
+      "Sterbekassen bieten möglicherweise bessere Renditechancen, aber keinen Insolvenzschutz wie Versicherer."
+     ]
+    ],
+    [
+     "Sozialamt",
+     [
+      "Beiträge können oft als Bedarf anerkannt werden, wenn die Versicherung vor der Hilfebedürftigkeit abgeschlossen wurde. Die Rechtsprechung nennt laut Verbraucherzentrale eine Grenze von etwa 5.400 Euro."
+     ]
+    ],
+    [
+     "Vergleichen, wenn du abschließt",
+     [
+      "Wer sich trotzdem für eine Sterbegeldversicherung entscheidet, sollte Beiträge und Leistungen genau vergleichen – zum Beispiel im Live-Rechner unten – und auf Wartezeiten achten."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Lohnt sich eine Sterbegeldversicherung?",
+     "Laut Verbraucherzentrale oft nicht, weil bei Älteren die Beiträge die Leistung übersteigen können."
+    ],
+    [
+     "Was kostet eine einfache Beerdigung?",
+     "Laut Verbraucherzentrale schnell 3.000 bis 5.000 Euro."
+    ],
+    [
+     "Welche Alternativen gibt es?",
+     "Ansparen auf Tagesgeld oder im Sparplan, ein Bestattungsvorsorgevertrag mit Treuhandkonto oder eine Sterbekasse."
+    ]
+   ],
+   "sources": [
+    [
+     "Verbraucherzentrale: Sterbegeldversicherungen rechnen sich oft nicht (Stand 12.08.2026)",
+     "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/sterbegeldversicherungen-rechnen-sich-oft-nicht-24283"
+    ]
+   ],
+   "vergleich": [
+    "funeralexpenseinsurances",
+    "savingsaccounts"
+   ]
+  },
+  {
+   "slug": "risikolebensversicherung-versicherungssumme",
+   "kat": "Versicherung",
+   "updated": "2026-12-21",
+   "title": "Risikolebensversicherung: Wie hoch die Versicherungssumme sein sollte und wer sie braucht",
+   "desc": "Risikolebensversicherung laut Verbraucherzentrale: Familien mit kleinen Kindern mindestens 4-faches Jahresnetto, ältere Kinder 3-fach, kinderlose Paare 1-fach. Laufzeit, Gesundheitsfragen, Beitragsverrechnung.",
+   "lead": "Eine Risikolebensversicherung zahlt, wenn die versicherte Person stirbt – und schützt so Partner und Kinder vor dem finanziellen Absturz. Wichtig sind die richtige Summe und Laufzeit.",
+   "sections": [
+    [
+     "Kurz gesagt",
+     [
+      "Sinnvoll ist sie vor allem, wenn der Tod eine finanzielle Lücke reißen würde, etwa bei Alleinverdienern oder Familien mit Kredit. Faustregel der Verbraucherzentrale für Hauptverdiener: mit kleinen Kindern mindestens das Vierfache des Jahresnettoeinkommens, mit älteren Kindern das Dreifache, kinderlose Paare mindestens das Einfache."
+     ]
+    ],
+    [
+     "Laufzeit",
+     [
+      "Bei Kindern meist, bis das jüngste Kind etwa 20 bis 25 Jahre alt ist – oder bis andere Rentenansprüche greifen."
+     ]
+    ],
+    [
+     "Gesundheitsfragen und Ausschlüsse",
+     [
+      "Bekannte schwere Erkrankungen müssen angegeben werden, sonst zahlt die Versicherung nicht. Ausgeschlossen sind unter anderem Suizid in den ersten drei Jahren und je nach Versicherer bestimmte Extremsportarten."
+     ]
+    ],
+    [
+     "Konstante oder fallende Summe?",
+     [
+      "Eine fallende Summe passt zur Absicherung eines Darlehens. Zur Familienabsicherung ist meist eine gleichbleibende Summe sinnvoll. Bei der Überschussverwendung empfehlen die Verbraucherzentralen die Beitragsverrechnung statt Todesfallbonus."
+     ]
+    ],
+    [
+     "Tarife vergleichen",
+     [
+      "Die Beiträge sind im Vergleich zur Kapitallebensversicherung relativ gering. Im Live-Rechner unten vergleichst du Tarife nach Summe und Laufzeit."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Wie hoch sollte die Versicherungssumme sein?",
+     "Laut Verbraucherzentrale für Hauptverdiener mit kleinen Kindern mindestens das Vierfache des Jahresnettoeinkommens."
+    ],
+    [
+     "Wie lange sollte die Laufzeit sein?",
+     "Bei Kindern meist, bis das jüngste Kind etwa 20 bis 25 Jahre alt ist."
+    ],
+    [
+     "Was ist besser: Beitragsverrechnung oder Todesfallbonus?",
+     "Die Verbraucherzentralen empfehlen die Beitragsverrechnung, weil die Summe dann garantiert ist."
+    ]
+   ],
+   "sources": [
+    [
+     "Verbraucherzentrale: Risiko-Lebensversicherung – Schutz im Todesfall (Stand 16.02.2026)",
+     "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/risikolebensversicherung-schutz-im-todesfall-102965"
+    ]
+   ],
+   "vergleich": [
+    "termlifeinsurances"
+   ]
+  },
+  {
+   "slug": "rechtsschutzversicherung-sinnvoll",
+   "kat": "Versicherung",
+   "updated": "2026-12-21",
+   "title": "Rechtsschutzversicherung: Wann sie sinnvoll ist, Wartezeit und typische Ausschlüsse",
+   "desc": "Rechtsschutz laut Verbraucherzentrale: sinnvoll bei Arbeits-, Verkehrs- und Mietstreit; Wartezeit meist 3 Monate; Ausschlüsse wie Scheidung, Erbe, Hausbau; Deckung mindestens 300.000 €. Alternativen: Gewerkschaft, Mieterverein.",
+   "lead": "Ein Rechtsstreit kann teuer werden. Eine Rechtsschutzversicherung übernimmt Anwalts- und Gerichtskosten – aber nur in den versicherten Bereichen und erst nach der Wartezeit.",
+   "sections": [
+    [
+     "Kurz gesagt",
+     [
+      "Sinnvoll kann sie sein bei Streit mit dem Arbeitgeber, bei viel Autofahren, bei Streit mit Kranken- oder BU-Versicherern und bei Mietstreitigkeiten. Die Wartezeit beträgt meist drei Monate, teils sechs; Streit, der bei Abschluss schon absehbar war, ist nicht versichert."
+     ]
+    ],
+    [
+     "Bausteine",
+     [
+      "Verkehr, Wohnen/Miete und Eigentum, Privat und Beruf (für Arbeitnehmer bzw. Selbstständige) lassen sich kombinieren. Wähle nur, was du wirklich brauchst."
+     ]
+    ],
+    [
+     "Typische Ausschlüsse",
+     [
+      "Scheidung, Erbstreitigkeiten, Hausbau sowie Immobilienkauf und -finanzierung, spekulative Geldanlagen und Glücksspiel. Streit um Anlageberatung ist in neueren Tarifen oft ausgeschlossen."
+     ]
+    ],
+    [
+     "Darauf achten",
+     [
+      "Deckungssumme mindestens 300.000 Euro (besser 1 Mio. oder unbegrenzt), Stichentscheid-Klausel und Verzicht auf den Einwand der Vorvertraglichkeit."
+     ]
+    ],
+    [
+     "Alternativen",
+     [
+      "Gewerkschaftsmitglieder haben oft kostenlosen Rechtsschutz im Arbeitsrecht, Mietervereine helfen bei Mietstreit. Gegen unberechtigte Forderungen Dritter hilft die Haftpflichtversicherung."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Wie lange ist die Wartezeit bei der Rechtsschutzversicherung?",
+     "Meist drei Monate ab Vertragsbeginn, teils sechs Monate."
+    ],
+    [
+     "Zahlt die Rechtsschutzversicherung bei Scheidung?",
+     "Nein, Scheidungen sind typischerweise ausgeschlossen."
+    ],
+    [
+     "Welche Deckungssumme ist sinnvoll?",
+     "Mindestens 300.000 Euro, besser 1 Million Euro oder unbegrenzt."
+    ]
+   ],
+   "sources": [
+    [
+     "Verbraucherzentrale: Rechtsschutzversicherung – überflüssig oder sinnvoll? (Stand 21.08.2026)",
+     "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/rechtsschutzversicherung-ueberfluessig-oder-sinnvoll-32194"
+    ]
+   ],
+   "vergleich": [
+    "legalprotectioninsurances"
+   ]
   }
  ]
 }
