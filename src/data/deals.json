@@ -3,6 +3,63 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "soundcore-by-anker-p30i-kabellose-ohrhoerer-smarter-geraeuschu-3pmf",
+      "asin": "B0CRTR3PMF",
+      "brand": "Soundcore",
+      "cat": "headphones",
+      "now": 29.99,
+      "was": 59.99,
+      "title": {
+        "de": "Soundcore by Anker P30i Kabellose Ohrhörer Smarter Geräuschunterdrückung | kraftvollem Bass, 10h/45h Akku, 2-in-1-Schutzhülle und …",
+        "en": "Soundcore by Anker P30i Kabellose Ohrhörer Smarter Geräuschunterdrückung | kraftvollem Bass, 10h/45h Akku, 2-in-1-Schutzhülle und …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch AnkerDirect DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by AnkerDirect DE (marketplace)."
+      },
+      "added": "2026-12-21T10:22:00+01:00",
+      "checked": "2026-12-21T10:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "digitalkamera-4k-mit-wlan-64mp-kompakte-kamera-fotokamera-3-18-n493",
+      "asin": "B0H39RN493",
+      "brand": "Oiadek",
+      "cat": "computer",
+      "now": 72.99,
+      "was": 109.99,
+      "title": {
+        "de": "Digitalkamera 4K mit WLAN 64MP Kompakte Kamera Fotokamera | 3\" 180° Klappbildschirm, 16X Digitalzoom, Anti-Shake, Webcam, 32GB Karte, 2 …",
+        "en": "Digitalkamera 4K mit WLAN 64MP Kompakte Kamera Fotokamera | 3\" 180° Klappbildschirm, 16X Digitalzoom, Anti-Shake, Webcam, 32GB Karte, 2 …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Oiadek (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Oiadek (marketplace)."
+      },
+      "added": "2026-12-21T10:22:00+01:00",
+      "checked": "2026-12-21T10:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "iniu-45w-power-bank-ultra-klein-10000mah-mit-integriertem-usb-1tpg",
+      "asin": "B0DCJT1TPG",
+      "brand": "INIU",
+      "cat": "phone",
+      "now": 18.99,
+      "was": 27.99,
+      "title": {
+        "de": "INIU 45W Power Bank, Ultra Klein 10000mAh mit Integriertem USB-C Kabel | 45W Schnellladen Externe Handyakkus, Flugzeug Geeignet …",
+        "en": "INIU 45W Power Bank, Ultra Klein 10000mAh mit Integriertem USB-C Kabel | 45W Schnellladen Externe Handyakkus, Flugzeug Geeignet …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T10:22:00+01:00",
+      "checked": "2026-12-21T10:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
       "id": "kopfhoerer-kabellos-bluetooth-5-4-2026-bluetooth-kopfhoerer-6d-14tp",
       "asin": "B0CHYP14TP",
       "brand": "Kuizil",
