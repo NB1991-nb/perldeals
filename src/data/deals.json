@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "bierbaum-bettwaesche-6277-fein-biber-designed-in-germany-mokka-ec5g",
+      "asin": "B008VOEC5G",
+      "brand": "Bierbaum",
+      "cat": "home",
+      "now": 30.17,
+      "was": 38.29,
+      "title": {
+        "de": "Bierbaum Bettwäsche 6277, Fein-Biber, Designed In Germany, Mokka 04, 155 X 220 + 80x80 Cm, KomfortgröÃŸe",
+        "en": "Bierbaum Bettwäsche 6277, Fein-Biber, Designed In Germany, Mokka 04, 155 X 220 + 80x80 Cm, KomfortgröÃŸe"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T21:22:00+01:00",
+      "checked": "2026-12-21T21:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
       "id": "playmobil-pirates-myfigures-kreatives-zusammenstellen-eigener-ph95",
       "asin": "B0CK2GPH95",
       "brand": "PLAYMOBIL",
