@@ -2698,5 +2698,19 @@
    "Selbstreinigende Katzentoiletten brauchen meist spezielles Streu oder Beutel – Folgekosten einrechnen.",
    "Futterumstellung langsam über mehrere Tage machen."
   ]
+ },
+ {
+  "slug": "vegane-koerperpflege",
+  "kw": "vegane Körperpflege",
+  "h": "Vegane Körperpflege im Angebot",
+  "re": "^(?=.*(vegan|Faith in Nature|Ben ?& ?Anna|i\\+m Naturkosmetik|\\bWild\\b.*Deo))(?=.*(Shampoo|Duschgel|Pflegedusche|Seife|Spülung|Conditioner|Deo|Zahnpasta|Zahncreme|Bodylotion|Handcreme|Duschöl|Haarkur))",
+  "group": "vegan",
+  "intro": "Shampoo, Duschgel, Seife, Deo und Zahnpasta – nur vegane und tierleidfreie Produkte, mit Rabatt.",
+  "tips": [
+   "Nur ein Vegan-Siegel (V-Label, Veganblume, Vegan Trademark) oder ein ausdrücklicher Vegan-Hinweis zeigt sicher, dass keine tierischen Stoffe enthalten sind.",
+   "Tierversuchsfrei ist nicht automatisch vegan – für beides auf zwei Siegel achten, z. B. Vegan plus Leaping Bunny.",
+   "Komplett vegane Marken wie Faith in Nature, Ben & Anna, Wild oder i+m ersparen das Prüfen jeder Zutatenliste.",
+   "Großpackungen und Nachfüllpacks sind pro Liter meist deutlich günstiger."
+  ]
  }
 ]
