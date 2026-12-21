@@ -621,6 +621,200 @@
     "einlagensicherung-100000-euro"
    ],
    "updated": "2026-12-21"
+  },
+  {
+   "slug": "joe-broker-depot",
+   "provKey": "joe-broker",
+   "name": "Joe Broker Depot",
+   "kat": "Depot",
+   "vergleich": [
+    "brokerageaccounts"
+   ],
+   "title": "Joe Broker: Kosten, Sparpläne und Handelsplätze des TARGOBANK-Brokers",
+   "desc": "Joe Broker (Neo-Broker der TARGOBANK): Depot 0 €, Order über gettex 1 €, über 430 ETF-Sparpläne ab 25 €, Handel ca. 7:15–23:15 Uhr, kein Payment for Order Flow. Stand 28.01.2026.",
+   "lead": "Joe Broker ist der Neo-Broker der TARGOBANK. Das Depot ist kostenlos, Orders über den Handelsplatz gettex kosten 1 €. Wer ETFs regelmäßig besparen will, findet über 430 Sparpläne ab 25 € pro Ausführung.",
+   "facts": [
+    [
+     "Anbieter",
+     "Neo-Broker der TARGOBANK; Abwicklung über Partner wie die Baader Bank"
+    ],
+    [
+     "Depotführung",
+     "0 € pro Jahr"
+    ],
+    [
+     "Order Aktien/ETFs/Fonds über gettex",
+     "1,00 € pro Order"
+    ],
+    [
+     "Derivate über gettex",
+     "4,90 € pro Order"
+    ],
+    [
+     "Xetra",
+     "2,90 € + 0,01 % des Volumens (mind. 1,50 €)"
+    ],
+    [
+     "Frankfurt, Stuttgart, Düsseldorf",
+     "4,90 € pro Order plus Börsengebühren"
+    ],
+    [
+     "Sparpläne",
+     "über 430 ETF-Sparpläne, Mindestrate 25 €"
+    ],
+    [
+     "Handelszeiten",
+     "ca. 7:15 bis 23:15 Uhr"
+    ],
+    [
+     "Wertpapiere",
+     "werden als Sondervermögen verwahrt"
+    ]
+   ],
+   "pros": [
+    "Kostenloses Depot",
+    "1 € pro Order über gettex",
+    "Große Sparplanauswahl",
+    "Kein Payment for Order Flow (laut Anbieter-FAQ)",
+    "Bank im Hintergrund: TARGOBANK"
+   ],
+   "cons": [
+    "Xetra und Regionalbörsen deutlich teurer",
+    "Sparplan-Kosten je nach ETF unterschiedlich – vorher prüfen",
+    "Derivate 4,90 € pro Order"
+   ],
+   "sections": [
+    [
+     "Für wen lohnt sich Joe Broker?",
+     [
+      "Für ETF-Sparer und Einsteiger, die günstig über gettex handeln und eine App mit großer Sparplanauswahl suchen – mit einer etablierten Bank im Hintergrund. Wer viel an Xetra oder Regionalbörsen handelt, zahlt deutlich mehr."
+     ]
+    ],
+    [
+     "Wichtig vor der Eröffnung",
+     [
+      "Die Kostenübersichten nennen bei Sparplänen teils 0,50 € pro Ausführung, teils kostenlose Sparpläne bei Premium-Partnern. Prüfe den konkreten ETF im Preis- und Leistungsverzeichnis beim Anbieter."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Was kostet eine Order bei Joe Broker?",
+     "Über gettex 1,00 € für Aktien, ETFs, Fonds und Anleihen; Derivate 4,90 €. Xetra kostet 2,90 € plus 0,01 % des Volumens (Stand 28.01.2026)."
+    ],
+    [
+     "Wer steht hinter Joe Broker?",
+     "Joe Broker ist der Neo-Broker der TARGOBANK; die Abwicklung läuft über Partner wie die Baader Bank."
+    ],
+    [
+     "Gibt es Sparpläne?",
+     "Ja, über 430 ETF-Sparpläne mit einer Mindestrate von 25 € pro Ausführung."
+    ]
+   ],
+   "ctas": [
+    [
+     "Zu Joe Broker",
+     "https://www.financeads.net/tc.php?t=90757C5496129308T"
+    ]
+   ],
+   "sources": [
+    [
+     "etf.capital: Joe Broker Kosten & Gebühren (Stand 28.01.2026)",
+     "https://etf.capital/broker/joe-broker/kosten/"
+    ]
+   ],
+   "ratgeber": [
+    "geldanlage-fuer-kinder"
+   ],
+   "updated": "2026-12-21"
+  },
+  {
+   "slug": "captrader-depot",
+   "provKey": "captrader",
+   "name": "CapTrader Depot",
+   "kat": "Depot",
+   "vergleich": [
+    "brokerageaccounts"
+   ],
+   "title": "CapTrader: Depot für den weltweiten Handel – Kosten und Konditionen",
+   "desc": "CapTrader (Introducing Broker von Interactive Brokers): Aktien und ETFs in Deutschland ab 2 €, US-Aktien ab 2 $, über 175 Börsenplätze, kostenlose Kontoführung, Kontoeröffnung ab 2.000 €. Stand 19.11.2026.",
+   "lead": "CapTrader ist ein Broker für aktive Anleger, die weltweit handeln wollen. Er arbeitet als Introducing Broker von Interactive Brokers und hält selbst kein Kundenvermögen. Zugang gibt es zu über 175 Börsenplätzen und mehr als 1,2 Millionen Wertpapieren.",
+   "facts": [
+    [
+     "Modell",
+     "Introducing Broker von Interactive Brokers; hält kein Kundenvermögen"
+    ],
+    [
+     "Aktien / ETFs Deutschland",
+     "ab 2,00 €"
+    ],
+    [
+     "Aktien / ETFs USA",
+     "ab 2,00 $"
+    ],
+    [
+     "Konto- und Depotführung",
+     "kostenfrei"
+    ],
+    [
+     "Kontoeröffnung",
+     "ab 2.000 € (oder Gegenwert in Fremdwährung)"
+    ],
+    [
+     "Märkte",
+     "über 175 Börsenplätze, über 80 Aktienbörsen, ETFs an 30 Börsen in 14 Ländern"
+    ],
+    [
+     "Wertpapiere",
+     "über 1,2 Mio."
+    ]
+   ],
+   "pros": [
+    "Sehr großes Angebot an Börsen und Wertpapieren",
+    "Günstiger Handel in Deutschland und den USA",
+    "Kostenlose Konto- und Depotführung"
+   ],
+   "cons": [
+    "Kontoeröffnung erst ab 2.000 €",
+    "Eher für erfahrene, aktive Anleger",
+    "Details zur Einlagensicherung nur auf der Anbieterseite"
+   ],
+   "sections": [
+    [
+     "Für wen lohnt sich CapTrader?",
+     [
+      "Für Anleger, die an vielen internationalen Börsen handeln möchten – etwa direkt an US- oder asiatischen Börsen – und die Infrastruktur von Interactive Brokers nutzen wollen. Für reine ETF-Sparer mit kleinen Beträgen sind Neo-Broker mit niedriger Einstiegshürde oft einfacher."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Was kostet eine Order bei CapTrader?",
+     "Aktien und ETFs in Deutschland ab 2,00 €, in den USA ab 2,00 $ (Stand 19.11.2026). Die genaue Staffel steht im Preisverzeichnis von CapTrader."
+    ],
+    [
+     "Wo liegt mein Geld bei CapTrader?",
+     "CapTrader arbeitet als Introducing Broker von Interactive Brokers und hält selbst kein Kundenvermögen."
+    ],
+    [
+     "Gibt es eine Mindesteinlage?",
+     "Die Kontoeröffnung ist ab 2.000 € (oder Gegenwert in Fremdwährung) möglich."
+    ]
+   ],
+   "ctas": [
+    [
+     "Zu CapTrader",
+     "https://www.financeads.net/tc.php?t=90757C46917042T"
+    ]
+   ],
+   "sources": [
+    [
+     "CapTrader: Konditionen (aktualisiert 19.11.2026)",
+     "https://www.captrader.com/de/konto/konditionen/"
+    ]
+   ],
+   "ratgeber": [],
+   "updated": "2026-12-21"
   }
  ]
 }
