@@ -1528,6 +1528,13 @@ const faCalc = (c, h2 = true) => FA_CALC[c] ? `<section class="section fa-calc-b
 const faProducts = c => (FA.cats[c] && FA.cats[c].products) || [];
 const geldCats = () => Object.keys(GELD).filter(c => faProducts(c).length >= 3 || FA_CALC[c]);
 const geldPath = c => `/geld/${GELD[c][0]}/`;
+const geldRow = (p, i) => `<li class="geld-row"><span class="geld-rank">${i + 1}</span>${p.logo ? `<img src="${esc(p.logo)}" alt="${esc(p.provider || p.name)}" width="120" height="30" loading="lazy">` : ""}<div><strong>${esc(p.name)}</strong>${p.provider && p.provider !== p.name ? ` <small class="muted">${esc(p.provider)}</small>` : ""}
+    ${p.rating && p.rating.score ? `<div class="muted">★ ${String(p.rating.score).replace(".", ",")}${p.rating.count ? ` (${p.rating.count} Bewertungen${p.rating.source ? `, ${esc(p.rating.source)}` : ""})` : ""}</div>` : ""}
+    ${p.incentive && p.incentive.value ? `<div><b>Bonus: ${esc(p.incentive.prefix)} ${p.incentive.value} ${p.incentive.currency === "EUR" ? "€" : esc(p.incentive.currency)}</b>${p.incentive.text ? ` – ${esc(p.incentive.text)}` : ""}</div>` : ""}
+    ${p.total && p.total.sum !== null ? `<div class="muted">${p.total.type === "benefit" ? "Ertrag" : "Kosten"} pro Jahr laut financeAds-Rechner (Standardannahmen): <b>${String(p.total.sum.toFixed(2)).replace(".", ",")} €</b></div>` : ""}
+    ${p.benefits.length ? `<ul class="geld-ben">${p.benefits.map(b => `<li class="${/neg|disadv|nachteil|malus/i.test(b.type) ? "neg" : "pos"}">${esc(b.text)}</li>`).join("")}</ul>` : ""}
+    ${p.notice ? `<p class="muted"><small>${esc(p.notice)}</small></p>` : ""}
+    <a class="btn btn-primary" href="${esc(p.link)}" ${AFF}>Zum Angebot <span class="ad-tag">Anzeige</span></a></div>${p.view ? `<img src="${esc(p.view)}" width="1" height="1" alt="" loading="lazy" style="position:absolute;opacity:0">` : ""}</li>`;
 function buildGeldPage(c){
   const [slug, h, short, q] = GELD[c], P = faProducts(c).length >= 3 ? faProducts(c).slice(0, 20) : [], month = new Date(DATA.updated).toLocaleDateString("de-DE", {month:"long", year:"numeric"});
   const h1 = `${h} ${month}`, top = P.slice(0, 3).map(p => p.name).join(", ");
@@ -1538,13 +1545,7 @@ function buildGeldPage(c){
     [`Woher kommen die Daten?`, `Die Tarife und Konditionen stammen aus der Produktdatenbank unseres Partners financeAds und werden bei jedem Seiten-Update neu geladen. Wir verändern sie nicht. Verbindlich sind immer die Angaben beim Anbieter.`],
     [`Verdient perldeals an den Links?`, `Ja. Die Links sind Werbelinks (Anzeige). Schließt du über einen Link ab, erhalten wir eine Provision vom Anbieter. Für dich ändert sich am Preis nichts. Die Reihenfolge kommt aus dem Vergleichsrechner, nicht aus der Provision.`]
   ];
-  const row = (p, i) => `<li class="geld-row"><span class="geld-rank">${i + 1}</span>${p.logo ? `<img src="${esc(p.logo)}" alt="${esc(p.provider || p.name)}" width="120" height="30" loading="lazy">` : ""}<div><strong>${esc(p.name)}</strong>${p.provider && p.provider !== p.name ? ` <small class="muted">${esc(p.provider)}</small>` : ""}
-    ${p.rating && p.rating.score ? `<div class="muted">★ ${String(p.rating.score).replace(".", ",")}${p.rating.count ? ` (${p.rating.count} Bewertungen${p.rating.source ? `, ${esc(p.rating.source)}` : ""})` : ""}</div>` : ""}
-    ${p.incentive && p.incentive.value ? `<div><b>Bonus: ${esc(p.incentive.prefix)} ${p.incentive.value} ${p.incentive.currency === "EUR" ? "€" : esc(p.incentive.currency)}</b>${p.incentive.text ? ` – ${esc(p.incentive.text)}` : ""}</div>` : ""}
-    ${p.total && p.total.sum !== null ? `<div class="muted">${p.total.type === "benefit" ? "Ertrag" : "Kosten"} pro Jahr laut financeAds-Rechner (Standardannahmen): <b>${String(p.total.sum.toFixed(2)).replace(".", ",")} €</b></div>` : ""}
-    ${p.benefits.length ? `<ul class="geld-ben">${p.benefits.map(b => `<li class="${/neg|disadv|nachteil|malus/i.test(b.type) ? "neg" : "pos"}">${esc(b.text)}</li>`).join("")}</ul>` : ""}
-    ${p.notice ? `<p class="muted"><small>${esc(p.notice)}</small></p>` : ""}
-    <a class="btn btn-primary" href="${esc(p.link)}" ${AFF}>Zum Angebot <span class="ad-tag">Anzeige</span></a></div>${p.view ? `<img src="${esc(p.view)}" width="1" height="1" alt="" loading="lazy" style="position:absolute;opacity:0">` : ""}</li>`;
+  const row = geldRow;
   const others = geldCats().filter(x => x !== c).map(x => `<a class="chip" href="${geldPath(x)}">${esc(GELD[x][1])}</a>`).join("");
   const body = `<div class="wrap">${cr.html}<div class="article-head"><div class="eyebrow">Geld &amp; Versicherung · Vergleich</div><h1>${esc(h1)}</h1>
     <div class="updated">${P.length ? `<span>${P.length} Angebote</span>` : ""}<span>Stand ${fmtDay(FA.at || DATA.updated, "de")}</span><span>Daten: financeAds</span></div>
@@ -1556,6 +1557,31 @@ function buildGeldPage(c){
     ${faqBlock("de", faq)}
     ${others ? `<section class="section"><h2>Weitere Vergleiche</h2><div class="chips">${others}</div></section>` : ""}</div>`;
   layout({lang:"de", single:true, pathFor:l=>geldPath(c), title: P.length ? `${h1}: ${P.length} Angebote · perldeals` : `${h1} mit Live-Rechner · perldeals`, description:(P.length ? `${h} ${month}: Live-Rechner und ${P.length} ${short}-Angebote mit Bewertungen und Bonus im Überblick, täglich aktualisiert. Vorn: ${top}.` : `${h} ${month}: ${short} mit dem Live-Rechner vergleichen – aktuelle Konditionen, eigene Werte eingeben, kostenlos.`).slice(0, 300), body, ld:[faqLd(faq), {"@context":"https://schema.org", ...cr.ld}, {"@context":"https://schema.org","@type":"ItemList","name":h1,"itemListElement":P.map((p,i)=>({"@type":"ListItem","position":i+1,"name":p.name}))}]});
+}
+
+/* Anbieter-Seiten (21.12.): alle Produkte eines Anbieters aus den financeAds-Daten, gruppiert nach Kategorie */
+let _gp = null; const geldProv = () => _gp || (_gp = (() => { const m = {}; for (const c of Object.keys(GELD)) { if (faProducts(c).length < 3) continue; for (const p of faProducts(c)) { const n = (p.provider || "").trim(); if (!n) continue; const k = slugify(n); if (!k) continue; (m[k] = m[k] || {key:k, name:n, items:[]}).items.push({c, p}); } } return Object.values(m).filter(x => x.items.length >= 1); })());
+const provPath = k => `/geld/anbieter/${k}/`;
+function buildGeldProvider(P){
+  const month = new Date(DATA.updated).toLocaleDateString("de-DE", {month:"long", year:"numeric"});
+  const cats = [...new Set(P.items.map(x => x.c))];
+  const cr = crumbs("de", [["Start", "/"], ["Geld & Versicherung", "/geld/"], ["Anbieter", "/geld/anbieter/"], [P.name]]);
+  const faq = [[`Welche Produkte bietet ${P.name} an?`, `In unseren Vergleichen ist ${P.name} aktuell mit ${P.items.length} ${P.items.length === 1 ? "Angebot" : "Angeboten"} vertreten: ${cats.map(c => GELD[c][2]).join(", ")}. Die Konditionen stammen aus der Produktdatenbank unseres Partners financeAds (Stand ${fmtDay(FA.at || DATA.updated, "de")}).`],
+    [`Ist ${P.name} seriös?`, `Prüfe Einlagensicherung bzw. Aufsicht des Anbieters und lies die Bedingungen beim Anbieter. Hinweise zur Einlagensicherung: /geld/ratgeber/einlagensicherung-100000-euro/.`]];
+  const body = `<div class="wrap">${cr.html}<div class="article-head"><div class="eyebrow">Geld &amp; Versicherung · Anbieter</div><h1>${esc(P.name)}: Konditionen und Angebote ${esc(month)}</h1>
+    <div class="updated"><span>${P.items.length} ${P.items.length === 1 ? "Angebot" : "Angebote"}</span><span>Stand ${fmtDay(FA.at || DATA.updated, "de")}</span><span>Daten: financeAds</span></div>
+    <div class="answer"><p>${esc(`${P.name} im Vergleich: ${cats.map(c => GELD[c][2]).join(", ")}. Unten siehst du die aktuellen Konditionen, Bewertungen und Boni – und den direkten Vergleich mit anderen Anbietern.`)}</p></div></div>
+    ${cats.map(c => `<section class="section"><h2>${esc(GELD[c][2])} von ${esc(P.name)}</h2><ol class="geld-list">${P.items.filter(x => x.c === c).map((x, i) => geldRow(x.p, i)).join("")}</ol><p><a class="more" href="${geldPath(c)}">Mit allen Anbietern vergleichen: ${esc(GELD[c][1])} →</a></p></section>`).join("")}
+    ${faqBlock("de", faq)}</div>`;
+  layout({lang:"de", single:true, pathFor:l=>provPath(P.key), title:`${P.name}: Konditionen ${month} · perldeals`, description:`${P.name} im Vergleich (${month}): ${cats.map(c => GELD[c][2]).join(", ")} – aktuelle Konditionen, Bewertungen und Bonus, täglich aktualisiert.`.slice(0, 300), body, ld:[faqLd(faq), {"@context":"https://schema.org", ...cr.ld}]});
+}
+function buildGeldProviderIndex(){
+  if (!geldProv().length) return;
+  const cr = crumbs("de", [["Start", "/"], ["Geld & Versicherung", "/geld/"], ["Anbieter"]]);
+  const L = geldProv().slice().sort((a, b) => a.name.localeCompare(b.name, "de"));
+  const body = `<div class="wrap">${cr.html}<div class="article-head"><div class="eyebrow">Geld &amp; Versicherung</div><h1>Banken, Broker und Versicherer im Überblick</h1><p class="lead">${L.length} Anbieter mit ihren aktuellen Konditionen aus unseren Vergleichen.</p></div>
+    <div class="gtiles">${L.map(P => `<a class="gtile" href="${provPath(P.key)}"><span class="gtile-eb">Anbieter</span><strong>${esc(P.name)}</strong><span class="gtile-d">${esc([...new Set(P.items.map(x => GELD[x.c][2]))].join(", "))}</span><span class="gtile-go">Konditionen →</span></a>`).join("")}</div></div>`;
+  layout({lang:"de", single:true, pathFor:l=>"/geld/anbieter/", title:"Banken, Broker und Versicherer im Überblick · perldeals", description:`${L.length} Banken, Broker und Versicherer mit aktuellen Konditionen: Girokonto, Tagesgeld, Depot, Kredit und Versicherungen.`, body, ld:[{"@context":"https://schema.org", ...cr.ld}]});
 }
 /* Geld-Ratgeber (Nico 20.12.): eigene Fachartikel mit Quellen (src/data/geld-ratgeber.json) – Voraussetzung für die financeAds-Freigabe. Nur belegte Fakten. */
 const GR = fs.existsSync(`${SRC}/data/geld-ratgeber.json`) ? JSON.parse(fs.readFileSync(`${SRC}/data/geld-ratgeber.json`, "utf8")) : {items:[]};
@@ -1619,7 +1645,7 @@ function buildGeldHub(){
   const secs = kats.map(k => `<section class="section gsec" id="${gSlug(k.name)}"><h2><span aria-hidden="true">${k.ic}</span> ${esc(k.name)}</h2><div class="gtiles">${k.arts.map(gTileA).join("")}${k.vgl.map(gTileV).join("")}</div></section>`).join("");
   const body = `<div class="wrap">${cr.html}<div class="article-head"><div class="eyebrow">Geld &amp; Versicherung</div><h1>Geld &amp; Versicherung</h1><p class="lead">Verständliche Ratgeber mit Quellen von Bundesbank und Verbraucherzentralen${cs.length ? ` – und ${cs.length} Vergleiche mit aktuellen Konditionen` : ""}. Wähle ein Thema:</p></div>
     ${nav}${secs}
-    <section class="section"><div class="geld-note"><strong>So arbeiten wir:</strong> Jeder Ratgeber nennt seine Quellen und trägt ein Aktualisierungsdatum. Links zu Anbietern sind als Anzeige gekennzeichnet. <a href="/geld/redaktion/">Unsere Redaktionsgrundsätze</a> · <a href="/geld/ratgeber/">Alle Ratgeber als Liste</a></div></section></div>`;
+    <section class="section"><div class="geld-note"><strong>So arbeiten wir:</strong> Jeder Ratgeber nennt seine Quellen und trägt ein Aktualisierungsdatum. Links zu Anbietern sind als Anzeige gekennzeichnet. <a href="/geld/redaktion/">Unsere Redaktionsgrundsätze</a> · <a href="/geld/ratgeber/">Alle Ratgeber als Liste</a>${geldProv().length ? ` · <a href="/geld/anbieter/">Alle Anbieter</a>` : ""}</div></section></div>`;
   layout({lang:"de", single:true, pathFor:l=>"/geld/", title:"Geld & Versicherung: Ratgeber und Vergleiche · perldeals", description:`${GR.items.length} Geld-Ratgeber mit Quellen${cs.length ? ` und ${cs.length} Vergleiche` : ""}: Altersvorsorgedepot, Tagesgeld, Girokonto, Kredit, Schufa, Haftpflicht, Hausrat und Steuern.`, body});
 }
 
@@ -3487,7 +3513,7 @@ for (const lang of LANGS){
   EXPIRED.forEach(a => buildExpired(lang, a));
   buildExpiredHub(lang);
   if (lang === "de") DATA.deals.forEach(buildStatus);
-  if (lang === "de") { geldCats().forEach(buildGeldPage); buildGeldHub(); GR.items.forEach(buildGeldArtikel); buildGeldRatgeberIndex(); buildGeldRedaktion(); }
+  if (lang === "de") { geldCats().forEach(buildGeldPage); buildGeldHub(); GR.items.forEach(buildGeldArtikel); buildGeldRatgeberIndex(); buildGeldRedaktion(); geldProv().forEach(buildGeldProvider); buildGeldProviderIndex(); }
   Object.keys(GUIDES).forEach(id => buildGuide(lang, id));
   Object.keys(ARTICLES).forEach(k => buildArticle(lang, k));
   Object.keys(BEST).forEach(k => buildBest(lang, k));
