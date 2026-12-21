@@ -18,7 +18,18 @@ export const FA_CATS = {
   roboadvisor: "v1", retirementbrokerageaccounts: "v1"
 };
 
-const url = (cat, v) => `https://api.financeads.net/api/${v}/affiliate/products/comparison/${cat}?adspace=${encodeURIComponent(ADSPACE)}&limit=25`;
+const url = (cat, v, extra = "") => `https://api.financeads.net/api/${v}/affiliate/products/comparison/${cat}?adspace=${encodeURIComponent(ADSPACE)}&limit=25${extra ? "&" + extra : ""}`;
+// Varianten (21.12.): eigene Seiten mit Filtern wie im Rechner; Schlüssel = Seitenschlüssel in build.mjs
+const STUD = "target_groups[]=student&target_groups[]=apprentice&target_groups[]=pupil&incoming_monthly=1000&average_balance=500";
+const FA_VARIANTS = {
+  carloans: ["loans", "v1", "type=CAR&usage=CAR&loan=20000&duration_months=72"],
+  forwardloans: ["mortgages", "v1.02", "forward=1"],
+  jointaccounts: ["currentaccounts", "v1.02", "target_groups[]=couples"],
+  juniordepots: ["brokerageaccounts", "v1.02", "target_groups[]=children&order_volume=500&order_count_pa=3"],
+  studentaccounts: ["currentaccounts", "v1.02", STUD],
+  studentcards: ["creditcards", "v1.02", STUD],
+  cryptos: ["cryptos", "v1", "coin_symbol=BTC"]
+};
 const abs = u => !u ? null : String(u).startsWith("//") ? "https:" + u : String(u);
 const num = x => x === null || x === undefined || x === "" || isNaN(+x) ? null : +x;
 
@@ -45,9 +56,9 @@ function slim(p) {
 
 const result = { at: status.at, cats: {} };
 if (!KEY) status.error = "FINANCEADS_API_KEY fehlt";
-else for (const [cat, v] of Object.entries(FA_CATS)) {
+else for (const [cat, v, extra, api] of [...Object.entries(FA_CATS).filter(([c]) => !FA_VARIANTS[c]).map(([c, v]) => [c, v, "", c]), ...Object.entries(FA_VARIANTS).map(([k, [c, v, x]]) => [k, v, x, c])]) {
   try {
-    const r = await fetch(url(cat, v), { headers: { Authorization: `Bearer ${KEY}`, Accept: "application/json" }, signal: AbortSignal.timeout(20000) });
+    const r = await fetch(url(api, v, extra), { headers: { Authorization: `Bearer ${KEY}`, Accept: "application/json" }, signal: AbortSignal.timeout(20000) });
     const text = await r.text();
     if (!r.ok) { status.cats[cat] = `HTTP ${r.status} ${text.replace(/\s+/g, " ").slice(0, 150)}`; continue; }
     const j = JSON.parse(text), d = j.data || {};

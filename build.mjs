@@ -1526,6 +1526,7 @@ const FA_CALC = {
 const faCalcSrc = c => FA_CALC[c] ? `https://comparison.financeads.net/${FA_CALC[c][0]}.php?adspace=${FA_ADSPACE}&country_iso2=DE${FA_CALC[c][1] ? "&" + FA_CALC[c][1] : ""}` : "";
 const faCalc = (c, h2 = true) => FA_CALC[c] ? `<section class="section fa-calc-box">${h2 ? `<h2>Live-Rechner: ${esc(GELD[c][1])}</h2>` : ""}<p class="muted"><small>Vergleichsrechner unseres Partners financeAds mit tagesaktuellen Konditionen. Links im Rechner sind Werbelinks (Anzeige).</small></p><iframe class="fa-calc" src="${esc(faCalcSrc(c))}" title="${esc(GELD[c][1])} – Rechner" loading="lazy" width="100%" frameborder="0" scrolling="auto"></iframe></section>` : "";
 const faProducts = c => (FA.cats[c] && FA.cats[c].products) || [];
+const faTop = c => faProducts(c).length >= 3 ? `<section class="section"><h2>Aktuelle Top-Angebote: ${esc(GELD[c][1])}</h2><ol class="geld-list">${faProducts(c).slice(0, 3).map((p, i) => geldRow(p, i)).join("")}</ol><p><a class="more" href="${geldPath(c)}">Alle Angebote im ${esc(GELD[c][1])} →</a></p></section>` : faCalc(c);
 const geldCats = () => Object.keys(GELD).filter(c => faProducts(c).length >= 3 || FA_CALC[c]);
 const geldPath = c => `/geld/${GELD[c][0]}/`;
 const geldRow = (p, i) => `<li class="geld-row"><span class="geld-rank">${i + 1}</span>${p.logo ? `<img src="${esc(p.logo)}" alt="${esc(p.provider || p.name)}" width="120" height="30" loading="lazy">` : ""}<div><strong>${esc(p.name)}</strong>${p.provider && p.provider !== p.name ? ` <small class="muted">${esc(p.provider)}</small>` : ""}
@@ -1549,14 +1550,14 @@ function buildGeldPage(c){
   const others = geldCats().filter(x => x !== c).map(x => `<a class="chip" href="${geldPath(x)}">${esc(GELD[x][1])}</a>`).join("");
   const body = `<div class="wrap">${cr.html}<div class="article-head"><div class="eyebrow">Geld &amp; Versicherung · Vergleich</div><h1>${esc(h1)}</h1>
     <div class="updated">${P.length ? `<span>${P.length} Angebote</span>` : ""}<span>Stand ${fmtDay(FA.at || DATA.updated, "de")}</span><span>Daten: financeAds</span></div>
-    <div class="answer"><h2>Kurze Antwort</h2><p>${esc(P.length ? `${q} Im aktuellen Vergleich (${P.length} Angebote) liegen ${top} vorn.${withBonus.length ? ` ${withBonus.length} ${withBonus.length===1?"Anbieter zahlt":"Anbieter zahlen"} gerade einen Bonus.` : ""} Im Live-Rechner kannst du deine eigenen Werte eingeben, darunter siehst du die Top-Angebote mit Bewertung, Vor- und Nachteilen.` : `${q} Gib im Live-Rechner deine Werte ein – er zeigt dir die aktuellen Angebote mit Konditionen, sortiert nach deinen Angaben.`)}</p></div></div>
-    ${faCalc(c)}
+    <div class="answer"><h2>Kurze Antwort</h2><p>${esc(P.length ? `${q} Im aktuellen Vergleich (${P.length} Angebote) liegen ${top} vorn.${withBonus.length ? ` ${withBonus.length} ${withBonus.length===1?"Anbieter zahlt":"Anbieter zahlen"} gerade einen Bonus.` : ""} Unten siehst du die Top-Angebote mit Bewertung, Vor- und Nachteilen.` : `${q} Gib im Live-Rechner deine Werte ein – er zeigt dir die aktuellen Angebote mit Konditionen, sortiert nach deinen Angaben.`)}</p></div></div>
+    ${P.length ? "" : faCalc(c)}
     ${P.length ? `<section class="section"><h2>Top-Angebote im Überblick</h2><ol class="geld-list">${P.map(row).join("")}</ol></section>` : ""}
     ${FA.cats[c] && FA.cats[c].footer && P.length ? `<p class="muted"><small>${esc(FA.cats[c].footer)}</small></p>` : ""}
     ${(() => { const gr = GR.items.filter(a => (a.vergleich || []).includes(c)); return gr.length ? `<section class="section"><h2>Ratgeber zum Thema</h2><ul class="link-list">${gr.map(a => `<li><a href="${grPath(a)}">${esc(a.title)}</a></li>`).join("")}</ul></section>` : ""; })()}
     ${faqBlock("de", faq)}
     ${others ? `<section class="section"><h2>Weitere Vergleiche</h2><div class="chips">${others}</div></section>` : ""}</div>`;
-  layout({lang:"de", single:true, pathFor:l=>geldPath(c), title: P.length ? `${h1}: ${P.length} Angebote · perldeals` : `${h1} mit Live-Rechner · perldeals`, description:(P.length ? `${h} ${month}: Live-Rechner und ${P.length} ${short}-Angebote mit Bewertungen und Bonus im Überblick, täglich aktualisiert. Vorn: ${top}.` : `${h} ${month}: ${short} mit dem Live-Rechner vergleichen – aktuelle Konditionen, eigene Werte eingeben, kostenlos.`).slice(0, 300), body, ld:[faqLd(faq), {"@context":"https://schema.org", ...cr.ld}, {"@context":"https://schema.org","@type":"ItemList","name":h1,"itemListElement":P.map((p,i)=>({"@type":"ListItem","position":i+1,"name":p.name}))}]});
+  layout({lang:"de", single:true, pathFor:l=>geldPath(c), title: P.length ? `${h1}: ${P.length} Angebote · perldeals` : `${h1} mit Live-Rechner · perldeals`, description:(P.length ? `${h} ${month}: ${P.length} ${short}-Angebote mit Bewertungen und Bonus im Überblick, täglich aktualisiert. Vorn: ${top}.` : `${h} ${month}: ${short} mit dem Live-Rechner vergleichen – aktuelle Konditionen, eigene Werte eingeben, kostenlos.`).slice(0, 300), body, ld:[faqLd(faq), {"@context":"https://schema.org", ...cr.ld}, {"@context":"https://schema.org","@type":"ItemList","name":h1,"itemListElement":P.map((p,i)=>({"@type":"ListItem","position":i+1,"name":p.name}))}]});
 }
 
 /* Anbieter-Seiten (21.12.): alle Produkte eines Anbieters aus den financeAds-Daten, gruppiert nach Kategorie */
@@ -1595,7 +1596,7 @@ function buildGeldArtikel(a){
   const body = `<div class="wrap legal wissen">${cr.html}<div class="eyebrow">Geld-Ratgeber · ${esc(a.kat)} · aktualisiert ${fmtDay((a.updated || GR.updated) + "T12:00:00", "de")}</div><h1>${esc(a.title)}</h1>
     <div class="answer"><p>${esc(a.lead)}</p></div>
     ${a.sections.map(([h, ps]) => `<h2>${esc(h)}</h2>${ps.map(p => `<p>${linkify(p)}</p>`).join("")}`).join("")}
-    ${vg.length ? faCalc(vg[0]) : ""}
+    ${vg.length ? faTop(vg[0]) : ""}
     ${vg.length ? `<section class="section"><h2>Passende Vergleiche</h2><div class="chips">${vg.map(c => `<a class="chip" href="${geldPath(c)}">${esc(GELD[c][1])}</a>`).join("")}</div></section>` : ""}
     <section class="section faq"><h2>Häufige Fragen</h2>${a.faq.map(f => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</section>
     <section class="section"><h2>Quellen</h2>${srcList2(a.sources)}</section>
@@ -1636,7 +1637,7 @@ const GKAT = [
 const gSlug = k => slugify(k);
 const gShort = (t, n = 115) => t.length > n ? t.slice(0, n).replace(/\s+\S*$/, "") + " …" : t;
 const gTileA = a => `<a class="gtile" href="${grPath(a)}"><span class="gtile-eb">Ratgeber</span><strong>${esc(a.title.split(":")[0])}</strong><span class="gtile-d">${esc(gShort(a.desc))}</span><span class="gtile-go">Lesen →</span></a>`;
-const gTileV = c => `<a class="gtile gtile-v" href="${geldPath(c)}"><span class="gtile-eb">Vergleich</span><strong>${esc(GELD[c][1])}</strong><span class="gtile-d">${faProducts(c).length >= 3 ? `Live-Rechner + ${faProducts(c).length} Angebote` : "Live-Rechner mit aktuellen Konditionen"}</span><span class="gtile-go">Vergleichen →</span></a>`;
+const gTileV = c => `<a class="gtile gtile-v" href="${geldPath(c)}"><span class="gtile-eb">Vergleich</span><strong>${esc(GELD[c][1])}</strong><span class="gtile-d">${faProducts(c).length >= 3 ? `${faProducts(c).length} Angebote, täglich aktualisiert` : "Live-Rechner mit aktuellen Konditionen"}</span><span class="gtile-go">Vergleichen →</span></a>`;
 function buildGeldHub(){
   const cs = geldCats();
   const cr = crumbs("de", [["Start", "/"], ["Geld & Versicherung"]]);
