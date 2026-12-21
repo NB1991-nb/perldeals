@@ -3,6 +3,101 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "playmobil-pirates-myfigures-kreatives-zusammenstellen-eigener-ph95",
+      "asin": "B0CK2GPH95",
+      "brand": "PLAYMOBIL",
+      "cat": "toys",
+      "now": 10,
+      "was": 17.99,
+      "title": {
+        "de": "PLAYMOBIL | Pirates | MyFigures | kreatives Zusammenstellen eigener Piratenfiguren | Spielzeug für Kinder ab 5 Jahren | 71533",
+        "en": "PLAYMOBIL | Pirates | MyFigures | kreatives Zusammenstellen eigener Piratenfiguren | Spielzeug für Kinder ab 5 Jahren | 71533"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T20:22:00+01:00",
+      "checked": "2026-12-21T20:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "cosori-airfryer-neue-generation-2026-chip-testsieger-turboblaz-q78d",
+      "asin": "B0FXFWQ78D",
+      "brand": "Cosori",
+      "cat": "kitchen",
+      "now": 179.99,
+      "was": 280.96,
+      "title": {
+        "de": "Cosori Airfryer, neue Generation 2026, Chip Testsieger, TurboBlaze-Tech | NTC-Tech, XL-Heizring, PFAS-freie Keramikbeschichtung, 8,6L …",
+        "en": "Cosori Airfryer, neue Generation 2026, Chip Testsieger, TurboBlaze-Tech | NTC-Tech, XL-Heizring, PFAS-freie Keramikbeschichtung, 8,6L …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T20:22:00+01:00",
+      "checked": "2026-12-21T20:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "ninja-heissluftfritteuse-max-pro-6-2-l-antihaftbeschichtung-gr-191b",
+      "asin": "B0CPFT191B",
+      "brand": "Ninja",
+      "cat": "kitchen",
+      "now": 101.37,
+      "was": 149.99,
+      "title": {
+        "de": "Ninja Heißluftfritteuse MAX PRO, 6,2 L, Antihaftbeschichtung, Grau | Spülmaschinenfester Korb & Crisper-Gittereinsatz, ohne Öl …",
+        "en": "Ninja Heißluftfritteuse MAX PRO, 6,2 L, Antihaftbeschichtung, Grau | Spülmaschinenfester Korb & Crisper-Gittereinsatz, ohne Öl …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T20:22:00+01:00",
+      "checked": "2026-12-21T20:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "sahara-sailor-trinkflasche-1000-ml-tritan-wasserflasche-mit-ze-1kgn",
+      "asin": "B08Z2Y1KGN",
+      "brand": "Sahara Sailor",
+      "cat": "sport",
+      "now": 9.99,
+      "was": 13.99,
+      "title": {
+        "de": "Sahara Sailor Trinkflasche 1000 ml, Tritan Wasserflasche mit Zeitmarkierung | BPA-frei Auslaufsicher Sport Trinkflasche, Sportflasche …",
+        "en": "Sahara Sailor Trinkflasche 1000 ml, Tritan Wasserflasche mit Zeitmarkierung | BPA-frei Auslaufsicher Sport Trinkflasche, Sportflasche …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Canchen-US (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = was-price per Amazon. Sold by Canchen-US (marketplace)."
+      },
+      "added": "2026-12-21T20:22:00+01:00",
+      "checked": "2026-12-21T20:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "tcl-75q6c-75-zoll-qd-mini-led-fernseher-4k-hdr-premium-1000nit-8pd9",
+      "asin": "B0DXQ48PD9",
+      "brand": "TCL",
+      "cat": "tv",
+      "now": 746.1,
+      "was": 999,
+      "title": {
+        "de": "TCL 75Q6C 75 Zoll QD-Mini LED Fernseher, 4K HDR Premium 1000nits, Smart TV mit Google TV (Dolby Vision IQ & Atmos, Onkyo 2.1 …",
+        "en": "TCL 75Q6C 75 Zoll QD-Mini LED Fernseher, 4K HDR Premium 1000nits, Smart TV mit Google TV (Dolby Vision IQ & Atmos, Onkyo 2.1 …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T20:22:00+01:00",
+      "checked": "2026-12-21T20:22:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
       "id": "timu-bluetooth-kopfhoerer-mit-touchscreen-2026-in-ear-kopfhoer-1jx9",
       "asin": "B0HQTJ1JX9",
       "brand": "TIMU",
