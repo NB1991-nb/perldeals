@@ -1575,6 +1575,7 @@ function buildGeldPage(c){
     ${P.length ? "" : faCalc(c)}
     ${P.length ? `<section class="section"><h2>Top-Angebote im Überblick</h2>${(() => { const loan = P.some(p => p._loan), ben = P.some(p => p.total && p.total.type === "benefit"); return `<div class="geld-finder" data-for="#gl-${c}"><strong>Schnell-Check: Was ist dir bei ${esc(short)} am wichtigsten?</strong><div class="chips"><button class="chip" type="button" data-mode="all" aria-pressed="true">Alle</button>${P.some(p => p.total && p.total.sum !== null && p.total.sum !== undefined) ? `<button class="chip" type="button" data-mode="best" aria-pressed="false">${loan ? "Niedrigste Rate" : ben ? "Höchster Ertrag" : "Niedrigste Kosten"}</button>` : ""}${P.some(p => p.incentive && p.incentive.value) ? `<button class="chip" type="button" data-mode="bonus" aria-pressed="false">Mit Bonus</button>` : ""}${P.some(p => p.rating && p.rating.score) ? `<button class="chip" type="button" data-mode="rating" aria-pressed="false">Beste Bewertung</button>` : ""}</div><p class="gf-out muted" role="status" aria-live="polite"></p></div>`; })()}<ol class="geld-list" id="gl-${c}">${P.map(row).join("")}</ol></section>` : ""}
     ${FA.cats[c] && FA.cats[c].footer && P.length ? `<p class="muted"><small>${esc(FA.cats[c].footer)}</small></p>` : ""}
+    ${fapChips(fapForCat(c), "Anbieter im ausführlichen Check")}
     ${(() => { const pv = [...new Set(P.map(p => (p.provider || "").trim()).filter(Boolean))].map(n => geldProv().find(Q => Q.name === n)).filter(Boolean).slice(0, 12); return pv.length ? `<section class="section"><h2>Anbieter im Detail</h2><div class="chips">${pv.map(Q => `<a class="chip" href="${provPath(Q.key)}">${esc(Q.name)}</a>`).join("")}</div></section>` : ""; })()}
     ${(() => { const gr = GR.items.filter(a => (a.vergleich || []).includes(c)); return gr.length ? `<section class="section"><h2>Ratgeber zum Thema</h2><ul class="link-list">${gr.map(a => `<li><a href="${grPath(a)}">${esc(a.title)}</a></li>`).join("")}</ul></section>` : ""; })()}
     ${faqBlock("de", faq)}
@@ -1597,15 +1598,16 @@ function buildGeldProvider(P){
     ${cats.map(c => `<section class="section"><h2>${esc(GELD[c][2])} von ${esc(P.name)}</h2><ol class="geld-list">${P.items.filter(x => x.c === c).map((x, i) => geldRow(x.p, i)).join("")}</ol><p><a class="more" href="${geldPath(c)}">Mit allen Anbietern vergleichen: ${esc(GELD[c][1])} →</a></p></section>`).join("")}
     ${(() => { const gr = GR.items.filter(a => (a.vergleich || []).some(c => cats.includes(c))).slice(0, 6); return gr.length ? `<section class="section"><h2>Ratgeber zum Thema</h2><ul class="link-list">${gr.map(a => `<li><a href="${grPath(a)}">${esc(a.title)}</a></li>`).join("")}</ul></section>` : ""; })()}
     ${(() => { const oth = geldProv().filter(Q => Q.key !== P.key && Q.items.some(x => cats.includes(x.c))).slice(0, 10); return oth.length ? `<section class="section"><h2>Andere Anbieter im Vergleich</h2><div class="chips">${oth.map(Q => `<a class="chip" href="${provPath(Q.key)}">${esc(Q.name)}</a>`).join("")}</div></section>` : ""; })()}
+    ${fapChips(FAP.filter(x => x.provKey === P.key), "Ausführlicher Check")}
     ${faqBlock("de", faq)}${freebieBox("freebie-geld", "geld-checkliste-2027")}</div>`;
   layout({lang:"de", single:true, pathFor:l=>provPath(P.key), title:`${P.name}: Konditionen ${month} · perldeals`, description:`${P.name} im Vergleich (${month}): ${cats.map(c => GELD[c][2]).join(", ")} – aktuelle Konditionen, Bewertungen und Bonus, täglich aktualisiert.`.slice(0, 300), body, ld:[faqLd(faq), {"@context":"https://schema.org", ...cr.ld}]});
 }
 function buildGeldProviderIndex(){
-  if (!geldProv().length) return;
+  if (!geldProv().length && !FAP.length) return;
   const cr = crumbs("de", [["Start", "/"], ["Geld & Versicherung", "/geld/"], ["Anbieter"]]);
   const L = geldProv().slice().sort((a, b) => a.name.localeCompare(b.name, "de"));
   const body = `<div class="wrap">${cr.html}<div class="article-head"><div class="eyebrow">Geld &amp; Versicherung</div><h1>Banken, Broker und Versicherer im Überblick</h1><p class="lead">${L.length} Anbieter mit ihren aktuellen Konditionen aus unseren Vergleichen.</p></div>
-    <div class="gtiles">${L.map(P => `<a class="gtile" href="${provPath(P.key)}"><span class="gtile-eb">Anbieter</span><strong>${esc(P.name)}</strong><span class="gtile-d">${esc([...new Set(P.items.map(x => GELD[x.c][2]))].join(", "))}</span><span class="gtile-go">Konditionen →</span></a>`).join("")}</div></div>`;
+    ${FAP.length ? `<section class="section"><h2>Anbieter im ausführlichen Check</h2><div class="gtiles">${FAP.map(x => `<a class="gtile" href="${fapPath(x)}"><span class="gtile-eb">${esc(x.kat)}</span><strong>${esc(x.name)}</strong><span class="gtile-d">${esc(x.desc.slice(0, 110))} …</span><span class="gtile-go">Zum Check →</span></a>`).join("")}</div></section><h2>Alle Anbieter aus unseren Vergleichen</h2>` : ""}<div class="gtiles">${L.map(P => `<a class="gtile" href="${provPath(P.key)}"><span class="gtile-eb">Anbieter</span><strong>${esc(P.name)}</strong><span class="gtile-d">${esc([...new Set(P.items.map(x => GELD[x.c][2]))].join(", "))}</span><span class="gtile-go">Konditionen →</span></a>`).join("")}</div></div>`;
   layout({lang:"de", single:true, pathFor:l=>"/geld/anbieter/", title:"Banken, Broker und Versicherer im Überblick · perldeals", description:`${L.length} Banken, Broker und Versicherer mit aktuellen Konditionen: Girokonto, Tagesgeld, Depot, Kredit und Versicherungen.`, body, ld:[{"@context":"https://schema.org", ...cr.ld}]});
 }
 /* Geld-Ratgeber (Nico 20.12.): eigene Fachartikel mit Quellen (src/data/geld-ratgeber.json) – Voraussetzung für die financeAds-Freigabe. Nur belegte Fakten. */
@@ -1626,6 +1628,7 @@ function buildGeldArtikel(a){
     <section class="section"><h2>Quellen</h2>${srcList2(a.sources)}</section>
     ${grNote}
     ${rel.length ? `<section class="section"><h2>Weiterlesen</h2><ul class="link-list">${rel.map(x => `<li><a href="${grPath(x)}">${esc(x.title)}</a></li>`).join("")}<li><a href="/geld/ratgeber/">Alle Geld-Ratgeber</a></li></ul></section>` : ""}
+    ${fapChips(fapForGr(a), "Passende Anbieter im Check")}
     ${freebieBox("freebie-geld", "geld-checkliste-2027")}</div>`;
   const ld = [faqLd(a.faq), {"@context":"https://schema.org", ...cr.ld}, {"@context":"https://schema.org","@type":"Article","headline":a.title,"description":a.desc,"inLanguage":"de","dateModified":a.updated || GR.updated,"datePublished":a.published || a.updated || GR.updated,"author":{"@type":"Organization","name":"perldeals-Redaktion","url":BASE+"/geld/redaktion/"},"publisher":{"@id":`${BASE}/#org`},"mainEntityOfPage":BASE+grPath(a),"citation":a.sources.map(s => s[1])}];
   layout({lang:"de", single:true, lastmod: a.updated || GR.updated, pathFor:l=>grPath(a), title:`${a.title} · perldeals`, description:a.desc, body, ld, type:"article"});
@@ -1663,6 +1666,36 @@ const gSlug = k => slugify(k);
 const gShort = (t, n = 115) => t.length > n ? t.slice(0, n).replace(/\s+\S*$/, "") + " …" : t;
 const gTileA = a => `<a class="gtile" href="${grPath(a)}"><span class="gtile-eb">Ratgeber</span><strong>${esc(a.title.split(":")[0])}</strong><span class="gtile-d">${esc(gShort(a.desc))}</span><span class="gtile-go">Lesen →</span></a>`;
 const gTileV = c => `<a class="gtile gtile-v" href="${geldPath(c)}"><span class="gtile-eb">Vergleich</span><strong>${esc(GELD[c][1])}</strong><span class="gtile-d">${faProducts(c).length >= 3 ? `${faProducts(c).length} Angebote, täglich aktualisiert` : "Live-Rechner mit aktuellen Konditionen"}</span><span class="gtile-go">Vergleichen →</span></a>`;
+/* financeAds-Partner-Landingpages (21.12., Nico: „für freigegebene Programme Landingpages, die über KI und Google gefunden werden und auf die Rechner verweisen“) – src/data/fa-partner.json */
+const FAP = fs.existsSync(`${SRC}/data/fa-partner.json`) ? JSON.parse(fs.readFileSync(`${SRC}/data/fa-partner.json`, "utf8")).items : [];
+const fapPath = x => `/geld/anbieter/${x.slug}/`;
+const fapForCat = c => FAP.filter(x => (x.vergleich || []).includes(c));
+const fapForGr = a => FAP.filter(x => (x.ratgeber || []).includes(a.slug) || (x.vergleich || []).some(c => (a.vergleich || []).includes(c)));
+const fapChips = (L, h = "Anbieter im Check") => L.length ? `<section class="section"><h2>${esc(h)}</h2><div class="chips">${L.map(x => `<a class="chip" href="${fapPath(x)}">${esc(x.name)}</a>`).join("")}</div></section>` : "";
+function buildPartner(x){
+  const cr = crumbs("de", [["Start", "/"], ["Geld & Versicherung", "/geld/"], ["Anbieter", "/geld/anbieter/"], [x.name]]);
+  const vg = (x.vergleich || []).filter(c => GELD[c] && geldCats().includes(c));
+  const rg = (x.ratgeber || []).map(sl => GR.items.find(a => a.slug === sl)).filter(Boolean);
+  const cta = `<p class="lp-cta">${x.ctas.map(([l, u]) => `<a class="btn btn-primary" href="${esc(u)}" ${AFF}>${esc(l)} <span class="ad-tag">Anzeige</span></a>`).join(" ")}</p>`;
+  const others = FAP.filter(y => y.slug !== x.slug && (y.kat === x.kat || (y.vergleich || []).some(c => (x.vergleich || []).includes(c))));
+  const body = `<div class="wrap legal wissen">${cr.html}<div class="eyebrow">Anbieter im Check · ${esc(x.kat)} · Stand ${fmtDay(x.updated + "T12:00:00", "de")}</div><h1>${esc(x.title)}</h1>
+    <div class="answer"><h2>Kurz gesagt</h2><p>${esc(x.lead)}</p></div>
+    ${cta}
+    <section class="section"><h2>Die wichtigsten Fakten</h2><div class="tbl-wrap"><table class="fap-facts"><tbody>${x.facts.map(([k, v]) => `<tr><th scope="row">${esc(k)}</th><td>${esc(v)}</td></tr>`).join("")}</tbody></table></div></section>
+    <section class="section fap-pc"><div><h2>Vorteile</h2><ul class="geld-ben">${x.pros.map(t => `<li class="pos">${esc(t)}</li>`).join("")}</ul></div><div><h2>Nachteile</h2><ul class="geld-ben">${x.cons.map(t => `<li class="neg">${esc(t)}</li>`).join("")}</ul></div></section>
+    ${x.sections.map(([h, ps], i) => `<h2>${esc(h)}</h2>${ps.map(p => `<p>${linkify(p)}</p>`).join("")}${i === 0 ? alsoBox([...vg.map(c => [geldPath(c), `Vergleich: ${GELD[c][1]}`]), ...rg.map(a => [grPath(a), a.title.split(":")[0]]), ...others.map(y => [fapPath(y), y.name])]) : ""}`).join("")}
+    ${cta}
+    ${vg.length ? faTop(vg[0]) : ""}
+    ${rg.length ? `<section class="section"><h2>Passende Ratgeber</h2><ul class="link-list">${rg.map(a => `<li><a href="${grPath(a)}">${esc(a.title)}</a></li>`).join("")}</ul></section>` : ""}
+    <section class="section faq"><h2>Häufige Fragen</h2>${x.faq.map(f => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</section>
+    <section class="section"><h2>Quellen</h2>${srcList2(x.sources)}</section>
+    ${grNote}
+    <p class="muted"><small>Die Buttons sind Werbelinks (Anzeige): Schließt du darüber ab, erhalten wir eine Provision. Für dich ändert sich am Preis nichts. Verbindlich sind die Angaben des Anbieters.</small></p>
+    ${fapChips(others, "Weitere Anbieter im Check")}
+    ${freebieBox("freebie-geld", "geld-checkliste-2027")}</div>`;
+  const ld = [faqLd(x.faq), {"@context":"https://schema.org", ...cr.ld}, {"@context":"https://schema.org","@type":"Article","headline":x.title,"description":x.desc,"inLanguage":"de","dateModified":x.updated,"author":{"@type":"Organization","name":"perldeals-Redaktion","url":BASE+"/geld/redaktion/"},"publisher":{"@id":`${BASE}/#org`},"mainEntityOfPage":BASE+fapPath(x),"citation":x.sources.map(q => q[1])}];
+  layout({lang:"de", single:true, lastmod:x.updated, pathFor:() => fapPath(x), title:`${x.title} · perldeals`, description:x.desc, body, ld, type:"article"});
+}
 function buildGeldHub(){
   const cs = geldCats();
   const cr = crumbs("de", [["Start", "/"], ["Geld & Versicherung"]]);
@@ -1671,7 +1704,7 @@ function buildGeldHub(){
   const secs = kats.map(k => `<section class="section gsec" id="${gSlug(k.name)}"><h2><span aria-hidden="true">${k.ic}</span> ${esc(k.name)}</h2><div class="gtiles">${k.arts.map(gTileA).join("")}${k.vgl.map(gTileV).join("")}</div></section>`).join("");
   const body = `<div class="wrap">${cr.html}<div class="article-head"><div class="eyebrow">Geld &amp; Versicherung</div><h1>Geld &amp; Versicherung</h1><p class="lead">Verständliche Ratgeber mit Quellen von Bundesbank und Verbraucherzentralen${cs.length ? ` – und ${cs.length} Vergleiche mit aktuellen Konditionen` : ""}. Wähle ein Thema:</p></div>
     ${nav}${secs}
-    <section class="section"><div class="geld-note"><strong>So arbeiten wir:</strong> Jeder Ratgeber nennt seine Quellen und trägt ein Aktualisierungsdatum. Links zu Anbietern sind als Anzeige gekennzeichnet. <a href="/geld/redaktion/">Unsere Redaktionsgrundsätze</a> · <a href="/geld/ratgeber/">Alle Ratgeber als Liste</a>${geldProv().length ? ` · <a href="/geld/anbieter/">Alle Anbieter</a>` : ""}</div></section></div>`;
+    <section class="section"><div class="geld-note"><strong>So arbeiten wir:</strong> Jeder Ratgeber nennt seine Quellen und trägt ein Aktualisierungsdatum. Links zu Anbietern sind als Anzeige gekennzeichnet. <a href="/geld/redaktion/">Unsere Redaktionsgrundsätze</a> · <a href="/geld/ratgeber/">Alle Ratgeber als Liste</a>${geldProv().length || FAP.length ? ` · <a href="/geld/anbieter/">Alle Anbieter</a>` : ""}</div></section></div>`;
   layout({lang:"de", single:true, pathFor:l=>"/geld/", title:"Geld & Versicherung: Ratgeber und Vergleiche · perldeals", description:`${GR.items.length} Geld-Ratgeber mit Quellen${cs.length ? ` und ${cs.length} Vergleiche` : ""}: Altersvorsorgedepot, Tagesgeld, Girokonto, Kredit, Schufa, Haftpflicht, Hausrat und Steuern.`, body});
 }
 
@@ -3561,7 +3594,7 @@ for (const lang of LANGS){
   EXPIRED.forEach(a => buildExpired(lang, a));
   buildExpiredHub(lang);
   if (lang === "de") DATA.deals.forEach(buildStatus);
-  if (lang === "de") { geldCats().forEach(buildGeldPage); buildGeldHub(); GR.items.forEach(buildGeldArtikel); buildGeldRatgeberIndex(); buildGeldRedaktion(); geldProv().forEach(buildGeldProvider); buildGeldProviderIndex(); }
+  if (lang === "de") { geldCats().forEach(buildGeldPage); buildGeldHub(); GR.items.forEach(buildGeldArtikel); buildGeldRatgeberIndex(); buildGeldRedaktion(); geldProv().forEach(buildGeldProvider); buildGeldProviderIndex(); FAP.forEach(buildPartner); }
   Object.keys(GUIDES).forEach(id => buildGuide(lang, id));
   Object.keys(ARTICLES).forEach(k => buildArticle(lang, k));
   Object.keys(BEST).forEach(k => buildBest(lang, k));

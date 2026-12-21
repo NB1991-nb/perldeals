@@ -1,0 +1,109 @@
+{
+ "note": "Landingpages für freigegebene financeAds-Partnerprogramme (WF 90757). Nur belegte Fakten mit Quelle und Stand. Links = financeAds-Tracking-Links (Anzeige).",
+ "items": [
+  {
+   "slug": "hanseatic-bank-genialcard",
+   "provKey": "hanseatic-bank",
+   "name": "Hanseatic Bank GenialCard",
+   "kat": "Kreditkarte",
+   "vergleich": ["creditcards"],
+   "title": "Hanseatic Bank GenialCard: Kosten, Zinsen und Haken der kostenlosen Visa-Karte",
+   "desc": "GenialCard der Hanseatic Bank im Check: 0 € Jahresgebühr, kostenlos im Ausland abheben, keine Fremdwährungsgebühr – aber Teilzahlung voreingestellt (eff. 19,92 %). Stand Dezember 2026.",
+   "lead": "Die GenialCard ist eine Visa-Kreditkarte der Hanseatic Bank ohne Jahresgebühr. Sie eignet sich vor allem für Reisen: Bezahlen in Fremdwährung kostet nichts extra und Abheben im Ausland ist gebührenfrei. Der wichtigste Haken: Die Rückzahlung in Raten ist voreingestellt – wer das nicht ändert bzw. nicht mehr zurückzahlt, zahlt hohe Zinsen.",
+   "facts": [
+    ["Jahresgebühr", "0 € ohne Bedingungen"],
+    ["Kartennetz", "Visa"],
+    ["Fremdwährung", "keine Gebühr"],
+    ["Bargeld im Ausland", "gebührenfrei (Automatenbetreiber können eigene Gebühren verlangen)"],
+    ["Bargeld am Automaten in Deutschland", "3,95 € pro Abhebung"],
+    ["Rückzahlung", "Teilzahlung voreingestellt, Mindestrate 3 % (mind. 20 €)"],
+    ["Sollzins / eff. Jahreszins", "18,30 % / 19,92 % p. a.; Neukunden die ersten 3 Monate zinsfrei"],
+    ["Apple Pay / Google Pay", "ja, über die App Hanseatic Bank Mobile"],
+    ["Voraussetzungen", "ab 18, regelmäßiges Einkommen, Wohnsitz in Deutschland, Mobilnummer; kein Kontowechsel nötig"]
+   ],
+   "pros": ["Keine Jahresgebühr", "Keine Fremdwährungsgebühr – gut für Reisen und Online-Käufe im Ausland", "Abheben im Ausland gebührenfrei", "Apple Pay und Google Pay"],
+   "cons": ["Teilzahlung ist voreingestellt – hohe Zinsen (eff. 19,92 %), wenn man nicht mehr zurückzahlt", "Abheben in Deutschland kostet 3,95 €", "Umrechnungskurs richtet sich nach dem Buchungstag bei der Bank"],
+   "sections": [
+    ["Für wen lohnt sich die GenialCard?", ["Für alle, die eine kostenlose Kreditkarte zum Reisen oder für Zahlungen in Fremdwährung suchen und ihre Ausgaben jeden Monat vollständig zurückzahlen. Wer dazu neigt, Rechnungen in Raten abzustottern, sollte eine Karte ohne voreingestellte Teilzahlung wählen – die Zinsen von effektiv 19,92 % sind hoch."]],
+    ["Tipp: Rückzahlung im Blick behalten", ["Laut Hanseatic Bank ist die Teilzahlung mit einer Mindestrate von 3 % (mindestens 20 €) voreingestellt; höhere Rückzahlungen sind möglich. Nur auf den offenen Restbetrag fallen Zinsen an. Neukunden zahlen die ersten 3 Monate auf Umsätze innerhalb des Verfügungsrahmens keine Zinsen."]]
+   ],
+   "faq": [
+    ["Ist die GenialCard wirklich kostenlos?", "Die Jahresgebühr beträgt 0 € ohne Bedingungen, Zahlungen in Fremdwährung und Abheben im Ausland sind gebührenfrei. Kosten entstehen beim Abheben in Deutschland (3,95 €) und durch Zinsen, wenn man die Teilzahlung nutzt."],
+    ["Muss ich ein Girokonto bei der Hanseatic Bank eröffnen?", "Nein, laut Bank ist kein Wechsel des Girokontos nötig."],
+    ["Wie hoch sind die Zinsen?", "Sollzins 18,30 % p. a., effektiver Jahreszins 19,92 % p. a. (Stand Dezember 2026). Für Neukunden sind die ersten 3 Monate zinsfrei."]
+   ],
+   "ctas": [["GenialCard beantragen", "https://www.financeads.net/tc.php?t=90757C328113084T"]],
+   "sources": [["Hanseatic Bank: Die GenialCard (abgerufen 20.12.2026)", "https://www.hanseaticbank.de/kreditkarte/genialcard"], ["Finanztip: Hanseatic Bank GenialCard (aktualisiert 13.11.2026)", "https://www.finanztip.de/kreditkarten/kostenlose-kreditkarte/hanseatic-bank-genialcard/"]],
+   "ratgeber": [],
+   "updated": "2026-12-21"
+  },
+  {
+   "slug": "distingo-bank-tagesgeld",
+   "provKey": "distingo-bank",
+   "name": "DISTINGO Bank Tagesgeld",
+   "kat": "Tagesgeld",
+   "vergleich": ["savingsaccounts"],
+   "title": "DISTINGO Bank Tagesgeld: Zinsen, Einlagensicherung und Steuern im Check",
+   "desc": "DISTINGO Bank Tagesgeld (Frankreich): bis 3,95 % für Neukunden für 6 Monate (bis 250.000 €), danach 1,95 % variabel. Einlagensicherung FGDR bis 100.000 €, kein Freistellungsauftrag. Stand 21.12.2026.",
+   "lead": "Die DISTINGO Bank ist eine französische Direktbank, die Tagesgeld auch für deutsche Sparer anbietet. Neukunden bekommen einen garantierten Lockzins für 6 Monate, danach gilt ein variabler Zins. Wichtig: Weil die Bank in Frankreich sitzt, gibt es keinen Freistellungsauftrag – die Zinsen müssen in der Steuererklärung angegeben werden.",
+   "facts": [
+    ["Zins Neukunden", "bis zu 3,95 % p. a., garantiert 6 Monate, für Anlagen bis 250.000 €"],
+    ["Zins danach / Bestandskunden", "1,95 % p. a. (variabel)"],
+    ["Mindest- / Maximalanlage", "10 € / 10 Mio. €"],
+    ["Zinsgutschrift", "monatlich"],
+    ["Kontoführung", "kostenlos (auch Eröffnung und Auflösung)"],
+    ["Einlagensicherung", "französischer Einlagensicherungsfonds FGDR, bis 100.000 € pro Kunde"],
+    ["Steuern", "keine Quellensteuer; kein Freistellungsauftrag – Zinsen in Anlage KAP angeben"],
+    ["Kontoart", "nur Einzelkonten ab 18 Jahren"],
+    ["Auszahlungen", "maximal 50.000 € pro Woche"]
+   ],
+   "pros": ["Hoher Neukundenzins für 6 Monate garantiert", "Monatliche Zinsgutschrift", "Kostenlose Kontoführung", "Gesetzliche Einlagensicherung bis 100.000 €"],
+   "cons": ["Nach 6 Monaten deutlich niedrigerer variabler Zins", "Kein Freistellungsauftrag – Zinsen selbst in der Steuererklärung angeben", "Keine Gemeinschafts- oder Kinderkonten", "Auszahlungen höchstens 50.000 € pro Woche"],
+   "sections": [
+    ["Für wen lohnt sich DISTINGO?", ["Für Sparer, die einen Teil ihres Geldes für einige Monate zum Neukundenzins parken wollen und kein Problem damit haben, die Zinsen in der Steuererklärung (Anlage KAP) selbst anzugeben. Nach Ablauf der 6 Monate lohnt sich ein neuer Vergleich."]],
+    ["Wie sicher ist das Geld?", ["Einlagen sind über den französischen Einlagensicherungsfonds FGDR bis 100.000 € pro Kunde gesetzlich geschützt – das ist der in der EU einheitliche Mindestschutz. Eine zusätzliche freiwillige Sicherung gibt es laut Vergleichsportal nicht. Mehr zur Einlagensicherung in unserem Ratgeber."]]
+   ],
+   "faq": [
+    ["Wie hoch ist der Zins bei DISTINGO?", "Neukunden: bis zu 3,95 % p. a., 6 Monate garantiert, bis 250.000 €. Danach und für Bestandskunden 1,95 % p. a. variabel (Stand 21.12.2026)."],
+    ["Kann ich bei DISTINGO einen Freistellungsauftrag stellen?", "Nein. Es wird keine Steuer einbehalten; die Zinsen gibst du in der Anlage KAP deiner Steuererklärung an."],
+    ["Wer steht hinter der DISTINGO Bank?", "DISTINGO ist eine Marke der Compagnie Générale de Crédit aux Particuliers; die Bank entstand 2013 aus einem Joint Venture der Banque Stellantis France (PSA Bank) und Santander Consumer Finance."]
+   ],
+   "ctas": [["Zum DISTINGO Tagesgeld", "https://www.financeads.net/tc.php?t=90757C5423128408T"]],
+   "sources": [["tagesgeldvergleich.net: DISTINGO Bank Tagesgeld (Stand 21.12.2026)", "https://www.tagesgeldvergleich.net/tagesgeldvergleich/distingo-bank-tagesgeld.html"]],
+   "ratgeber": ["einlagensicherung-100000-euro", "notgroschen-tagesgeld"],
+   "updated": "2026-12-21"
+  },
+  {
+   "slug": "mietkautionsbuergschaft-anbieter",
+   "name": "Mietkautionsbürgschaft: Deutsche Mietkaution und kautel",
+   "kat": "Mietkaution",
+   "vergleich": [],
+   "title": "Mietkautionsbürgschaft statt Barkaution: Kosten, Haken und Anbieter",
+   "desc": "Mietkaution per Bürgschaft: typischerweise 5–10 % der Kautionssumme pro Jahr, kein Geld zurück am Mietende, Vermieter muss zustimmen. Anbieter: Deutsche Mietkaution, kautel.",
+   "lead": "Mit einer Mietkautionsbürgschaft musst du die Kaution nicht bar hinterlegen: Ein Versicherer stellt eine Bürgschaftsurkunde aus, die du deinem Vermieter gibst. Dafür zahlst du jedes Jahr einen Beitrag. Das schont die Liquidität beim Umzug – kann über viele Jahre aber teurer werden als eine Barkaution.",
+   "facts": [
+    ["So funktioniert es", "Versicherer stellt Bürgschaftsurkunde aus, du gibst sie dem Vermieter"],
+    ["Typische Kosten", "5 bis 10 % der Kautionssumme pro Jahr (z. B. 75–150 € bei 1.500 € Kaution)"],
+    ["Geld zurück am Mietende?", "nein, die Beiträge werden nicht erstattet"],
+    ["Im Schadensfall", "Versicherer zahlt an den Vermieter und fordert den Betrag von dir zurück"],
+    ["Vermieter", "muss die Bürgschaft nicht akzeptieren"],
+    ["Kündigung", "nur mit Zustimmung des Vermieters und wenn eine andere Sicherheit hinterlegt ist"]
+   ],
+   "pros": ["Keine hohe Summe zu Mietbeginn", "Oft schneller Online-Abschluss", "Vermieter bekommt dieselbe Sicherheit wie bei einer Barkaution"],
+   "cons": ["Laufende Kosten jedes Jahr, kein Geld zurück", "Bei langer Mietdauer oft teurer als eine Barkaution", "Nicht alle Vermieter akzeptieren sie", "Im Schadensfall musst du trotzdem zahlen"],
+   "sections": [
+    ["Wann lohnt sich eine Mietkautionsbürgschaft?", ["Vor allem, wenn beim Umzug das Geld knapp ist oder du die Kaution nicht für Jahre binden willst. Rechne nach: Bei 1.500 € Kaution und 5–10 % Beitrag zahlst du 75–150 € pro Jahr – nach fünf Jahren also 375–750 €, die du nicht zurückbekommst. Eine Barkaution bekommst du dagegen (abzüglich berechtigter Forderungen) mit Zinsen zurück. Alternativ darf die Barkaution nach § 551 BGB in drei Monatsraten gezahlt werden – mehr dazu in unserem Ratgeber."]],
+    ["Anbieter", ["Wir arbeiten mit zwei Anbietern von Mietkautionsbürgschaften zusammen: der Deutschen Mietkaution (DMK) und kautel. Beitrag, Mindestbeitrag und Bedingungen unterscheiden sich – vergleiche die Angebote auf den Anbieterseiten und frag vorher deinen Vermieter, ob er eine Bürgschaft akzeptiert."]]
+   ],
+   "faq": [
+    ["Was kostet eine Mietkautionsbürgschaft?", "In der Regel 5 bis 10 % der Kautionssumme pro Jahr, bei 1.500 € Kaution also 75 bis 150 € jährlich (Sparkasse.de). Die genauen Beiträge nennen die Anbieter."],
+    ["Muss mein Vermieter die Bürgschaft akzeptieren?", "Nein. Der Vermieter entscheidet selbst, welche Form der Sicherheit er annimmt."],
+    ["Bekomme ich die Beiträge am Ende zurück?", "Nein. Anders als bei einer Barkaution sind die gezahlten Beiträge weg."]
+   ],
+   "ctas": [["Deutsche Mietkaution: Angebot ansehen", "https://www.financeads.net/tc.php?t=90757C5784137286T"], ["kautel: Angebot ansehen", "https://www.financeads.net/tc.php?t=90757C80322157T"]],
+   "sources": [["Sparkasse.de: Mietkautionsversicherung – Vor- und Nachteile (aktualisiert 22.07.2025)", "https://www.sparkasse.de/pk/ratgeber/wohnen/mieten/kautionsversicherung.html"], ["§ 551 BGB – Begrenzung und Anlage von Mietsicherheiten", "https://www.gesetze-im-internet.de/bgb/__551.html"]],
+   "ratgeber": ["mietkaution-hoehe-ratenzahlung"],
+   "updated": "2026-12-21"
+  }
+ ]
+}

@@ -918,3 +918,6 @@ html.dd-lock,html.dd-lock body{overflow:hidden}
 .geld-finder .gf-out{margin:8px 0 0;min-height:1.2em}
 .geld-row[hidden]{display:none}
 @media(max-width:600px){.deal-nav{grid-template-columns:1fr}.deal-nav-next{grid-column:1;text-align:left}}
+.fap-facts{width:100%;border-collapse:collapse}.fap-facts th,.fap-facts td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.fap-facts th{width:38%;color:var(--muted);font-weight:600;overflow-wrap:normal;-webkit-hyphens:auto;hyphens:auto}
+.fap-pc{display:grid;grid-template-columns:1fr 1fr;gap:18px}.fap-pc h2{margin-top:0}
+@media(max-width:600px){.fap-pc{grid-template-columns:1fr}.fap-facts th{width:42%}}
