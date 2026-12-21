@@ -3,6 +3,1108 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "bluetooth-lautsprecher-mit-licht-20w-spitzenleistung-tragbare-lm7s",
+      "asin": "B0HLDZLM7S",
+      "brand": "Hupoaf",
+      "cat": "speaker",
+      "now": 19.99,
+      "was": 79.99,
+      "title": {
+        "de": "Bluetooth Lautsprecher mit Licht, 20W Spitzenleistung, Tragbare Musikbox | RGB-Lichteffekte, Bluetooth 5.3, Zwei 52-mm-Treiber, IPX7 …",
+        "en": "Bluetooth Lautsprecher mit Licht, 20W Spitzenleistung, Tragbare Musikbox | RGB-Lichteffekte, Bluetooth 5.3, Zwei 52-mm-Treiber, IPX7 …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Hupoaf (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = was-price per Amazon. Sold by Hupoaf (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-29"
+    },
+    {
+      "id": "laptop-15-6-zoll-core-i3-12gb-ram-256-gb-ssd-ips-display-1920-1nww",
+      "asin": "B0HP231NWW",
+      "brand": "LPNAWZ",
+      "cat": "computer",
+      "now": 329.99,
+      "was": 799.99,
+      "title": {
+        "de": "Laptop 15,6 Zoll Core i3, 12GB RAM, 256 GB SSD, IPS-Display (1920*1080),WLAN 6, Bluetooth 5.0, Win 11Pro office365, 5000-mAh-Akku …",
+        "en": "Laptop 15,6 Zoll Core i3, 12GB RAM, 256 GB SSD, IPS-Display (1920*1080),WLAN 6, Bluetooth 5.0, Win 11Pro office365, 5000-mAh-Akku …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch LPNAWZ-EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = was-price per Amazon. Sold by LPNAWZ-EU (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-30"
+    },
+    {
+      "id": "garnier-ambre-solaire-super-uv-uv-water-fluid-lsf-50-unsichtba-czq6",
+      "asin": "B0FY6CCZQ6",
+      "brand": "Garnier",
+      "cat": "beauty",
+      "now": 5.4,
+      "was": 12.99,
+      "title": {
+        "de": "Garnier Ambre Solaire Super UV UV-Water-Fluid LSF 50 unsichtbar, 40 ml | UV-Water-Technologie, LSF 50, 12H Frische, Dry-Touch Finish …",
+        "en": "Garnier Ambre Solaire Super UV UV-Water-Fluid LSF 50 unsichtbar, 40 ml | UV-Water-Technologie, LSF 50, 12H Frische, Dry-Touch Finish …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "amazon-echo-show-8-neueste-gen-graphit-ring-intercom-video-geb-6d2d",
+      "asin": "B0GBX56D2D",
+      "brand": "Amazon",
+      "cat": "smarthome",
+      "now": 137.99,
+      "was": 319.98,
+      "title": {
+        "de": "Amazon Echo Show 8 (neueste Gen.), Graphit + Ring Intercom Video, Gebäudeeingang auf dem Echo Show sehen, Alexa+ Early Access",
+        "en": "Amazon Echo Show 8 (neueste Gen.), Graphit + Ring Intercom Video, Gebäudeeingang auf dem Echo Show sehen, Alexa+ Early Access"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "lego-star-wars-der-astromech-droide-bb-8-75452-spielzeug-ab-10-w6pm",
+      "asin": "B0FPXFW6PM",
+      "brand": "LEGO",
+      "cat": "toys",
+      "now": 44.7,
+      "was": 89.99,
+      "title": {
+        "de": "LEGO Star Wars Der Astromech-Droide BB-8 75452 | Spielzeug ab 10 Jahren für Jungen & Mädchen, Sammelbares Spielzeug zum Spielen und …",
+        "en": "LEGO Star Wars Der Astromech-Droide BB-8 75452 | Spielzeug ab 10 Jahren für Jungen & Mädchen, Sammelbares Spielzeug zum Spielen und …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "dreame-a2-3000-maehroboter-kabellos-ohne-rtk-fuer-flaechen-bis-56nx",
+      "asin": "B0DWFW56NX",
+      "brand": "dreame",
+      "cat": "garden",
+      "now": 999,
+      "was": 1999,
+      "title": {
+        "de": "DREAME A2 3000 Mähroboter – Kabellos ohne RTK, für Flächen bis zu 3000 m² | Mit 360° 3D-LiDAR & KI-Vision, Steigfähigkeit bis zu 50 % …",
+        "en": "DREAME A2 3000 Mähroboter – Kabellos ohne RTK, für Flächen bis zu 3000 m² | Mit 360° 3D-LiDAR & KI-Vision, Steigfähigkeit bis zu 50 % …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch MOVA_Official (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by MOVA_Official (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "turtle-beach-vulcan-ii-tactile-mechanische-rgb-gaming-tastatur-3whw",
+      "asin": "B0DJX23WHW",
+      "brand": "Turtle Beach",
+      "cat": "computer",
+      "now": 69.99,
+      "was": 139.99,
+      "title": {
+        "de": "Turtle Beach Vulcan II Tactile mechanische RGB-Gaming-Tastatur DE layout | Schwarz, TITAN-Mechanikschalter, RGB-Tasten, abnehmbare …",
+        "en": "Turtle Beach Vulcan II Tactile mechanische RGB-Gaming-Tastatur DE layout | Schwarz, TITAN-Mechanikschalter, RGB-Tasten, abnehmbare …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "playmobil-city-action-grosse-feuerwehrstation-mehrstoeckige-ei-2lvy",
+      "asin": "B0G7LN2LVY",
+      "brand": "PLAYMOBIL",
+      "cat": "toys",
+      "now": 47.5,
+      "was": 89.99,
+      "title": {
+        "de": "PLAYMOBIL | City Action | Große Feuerwehrstation | Mehrstöckige Einsatzstation mit Kommandozentrale, Rutschstange, Trainingsareal & …",
+        "en": "PLAYMOBIL | City Action | Große Feuerwehrstation | Mehrstöckige Einsatzstation mit Kommandozentrale, Rutschstange, Trainingsareal & …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "kitchenaid-5kek1222eob-wasserkocher-onyx-schwarz-j8fq",
+      "asin": "B00PY3J8FQ",
+      "brand": "KitchenAid",
+      "cat": "kitchen",
+      "now": 64.24,
+      "was": 118.99,
+      "title": {
+        "de": "KitchenAid 5KEK1222EOB Wasserkocher Onyx, schwarz",
+        "en": "KitchenAid 5KEK1222EOB Wasserkocher Onyx, schwarz"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "jbl-tune-buds-2-kabellose-kopfhoerer-mit-noise-cancelling-schw-xtw4",
+      "asin": "B0DK3RXTW4",
+      "brand": "JBL",
+      "cat": "headphones",
+      "now": 55,
+      "was": 99.99,
+      "title": {
+        "de": "JBL Tune Buds 2, Kabellose Kopfhörer mit Noise-Cancelling, Schwarz | 48 h Wiedergabezeit, IP54 Wasser- und staubgeschützt …",
+        "en": "JBL Tune Buds 2, Kabellose Kopfhörer mit Noise-Cancelling, Schwarz | 48 h Wiedergabezeit, IP54 Wasser- und staubgeschützt …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "amazon-ember-mini-led-serie-4k-uhd-qled-smart-tv-mit-65-zoll-1-zmzh",
+      "asin": "B0C1TPZMZH",
+      "brand": "Amazon",
+      "cat": "tv",
+      "now": 729.99,
+      "was": 1299.99,
+      "title": {
+        "de": "Amazon Ember Mini-LED-Serie, 4K UHD QLED-Smart-TV mit 65 Zoll (165 cm) | Dolby Vision IQ, Ambient-TV, 144-Hz-Spielmodus, Local Dimming …",
+        "en": "Amazon Ember Mini-LED-Serie, 4K UHD QLED-Smart-TV mit 65 Zoll (165 cm) | Dolby Vision IQ, Ambient-TV, 144-Hz-Spielmodus, Local Dimming …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-29"
+    },
+    {
+      "id": "tefal-comfort-max-2-tlg-pfannen-set",
+      "asin": "B092VZL9WH",
+      "brand": "Tefal",
+      "cat": "kitchen",
+      "now": 42.74,
+      "was": 74.99,
+      "title": {
+        "de": "Tefal Comfort Max 2-tlg. Pfannen-Set, Power Resist Versiegelung | Thermo-Signal, Thermo-Fusion Boden, alle Herdarten, ergonomisch …",
+        "en": "Tefal Comfort Max 2-tlg. Pfannen-Set, Power Resist Versiegelung | Thermo-Signal, Thermo-Fusion Boden, alle Herdarten, ergonomisch …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "spielzeug-ab-3-jahre-junge-autorennbahn-ab-4-5-6-7-8-jahre-fle-drln",
+      "asin": "B0FDB2DRLN",
+      "brand": "Coroiesty",
+      "cat": "toys",
+      "now": 35.98,
+      "was": 59.99,
+      "title": {
+        "de": "Spielzeug ab 3 Jahre Junge, Autorennbahn ab 4 5 6 7 8 Jahre, Flexibles DIY Gleis-Set Flexible Rennstrecke von 2 Unicorn Cars …",
+        "en": "Spielzeug ab 3 Jahre Junge, Autorennbahn ab 4 5 6 7 8 Jahre, Flexibles DIY Gleis-Set Flexible Rennstrecke von 2 Unicorn Cars …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch FunPlay Store (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by FunPlay Store (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "redchef-3-teilig-pfannenset-keramik-bratpfanne-20-24-28cm-indu-qxsw",
+      "asin": "B0DSVZQXSW",
+      "brand": "Redchef",
+      "cat": "kitchen",
+      "now": 59.99,
+      "was": 99.99,
+      "title": {
+        "de": "Redchef 3-teilig Pfannenset Keramik Bratpfanne 20/24/28cm Induktion, Beige | Pfannen 20/24/28cm, keramisch antihaft …",
+        "en": "Redchef 3-teilig Pfannenset Keramik Bratpfanne 20/24/28cm Induktion, Beige | Pfannen 20/24/28cm, keramisch antihaft …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Redchef Direkt (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Redchef Direkt (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "yinet-eu-soundbar-mit-subwoofer-fuer-tv-geraete-tv-lautspreche-9bqw",
+      "asin": "B0H4R69BQW",
+      "brand": "Yinet-EU",
+      "cat": "speaker",
+      "now": 85.49,
+      "was": 139.99,
+      "title": {
+        "de": "Yinet-EU Soundbar mit Subwoofer für TV Geräte, TV Lautsprecher Systeme 2-in-1 abnehmbare Sound bar, 120W, kräftiger Bass, 3 Modi …",
+        "en": "Yinet-EU Soundbar mit Subwoofer für TV Geräte, TV Lautsprecher Systeme 2-in-1 abnehmbare Sound bar, 120W, kräftiger Bass, 3 Modi …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch zhanhaodianzichang (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by zhanhaodianzichang (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "powerbank-fuer-magsafe-12000mah-externe-handyakkus-mit-staende-kldn",
+      "asin": "B0H69MKLDN",
+      "brand": "FNFDKDK",
+      "cat": "phone",
+      "now": 23.77,
+      "was": 38.59,
+      "title": {
+        "de": "Powerbank für MagSafe 12000mAh, Externe Handyakkus mit Ständer, Tiefblau | 22,5W Schnellladen PowerBank mit LED-Anzeige &15W …",
+        "en": "Powerbank für MagSafe 12000mAh, Externe Handyakkus mit Ständer, Tiefblau | 22,5W Schnellladen PowerBank mit LED-Anzeige &15W …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Longzhu shop (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Longzhu shop (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "yankee-candle-duftkerze-im-glas-gross-red-apple-wreath-kerze-m-sujo",
+      "asin": "B016MPSUJO",
+      "brand": "Yankee Candle",
+      "cat": "home",
+      "now": 22.49,
+      "was": 34.99,
+      "title": {
+        "de": "Yankee Candle Duftkerze im Glas (groß) | Red Apple Wreath | Kerze mit langer Brenndauer bis zu 150 Stunden | Perfekte Geschenke für Frauen",
+        "en": "Yankee Candle Duftkerze im Glas (groß) | Red Apple Wreath | Kerze mit langer Brenndauer bis zu 150 Stunden | Perfekte Geschenke für Frauen"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "golden-icepure-kuehlschrank-wasserfilter-fuer-samsung-da29-101-j6ng",
+      "asin": "B0CF8VJ6NG",
+      "brand": "GOLDEN ICEPURE",
+      "cat": "kitchen",
+      "now": 19.99,
+      "was": 30.99,
+      "title": {
+        "de": "GOLDEN ICEPURE Kühlschrank-Wasserfilter für Samsung DA29-10105J, 4er Pack | Ersatz für Samsung DA29-10105J, HAFEX/EXP & DA99-02116 – …",
+        "en": "GOLDEN ICEPURE Kühlschrank-Wasserfilter für Samsung DA29-10105J, 4er Pack | Ersatz für Samsung DA29-10105J, HAFEX/EXP & DA99-02116 – …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch FIRST FILTER (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = was-price per Amazon. Sold by FIRST FILTER (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "kopfhoerer-kabellos-bluetooth-bluetooth-5-4-kopfhoerer-tiefer-qgjn",
+      "asin": "B0BCKHQGJN",
+      "brand": "Btootos",
+      "cat": "headphones",
+      "now": 26.59,
+      "was": 39.99,
+      "title": {
+        "de": "Kopfhörer Kabellos Bluetooth, Bluetooth 5.4 Kopfhörer, Tiefer Bass Ohrhörer | 4 ENC Lärmreduzierung Mikrofon, LED-Anzeige, 40 std …",
+        "en": "Kopfhörer Kabellos Bluetooth, Bluetooth 5.4 Kopfhörer, Tiefer Bass Ohrhörer | 4 ENC Lärmreduzierung Mikrofon, LED-Anzeige, 40 std …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch QCaida (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by QCaida (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "ruzava-2027-laptop-15-6-zoll-win11-pro-core-i3-2-9-ghz-8-gb-ra-t2bj",
+      "asin": "B0HJZWT2BJ",
+      "brand": "Ruzava",
+      "cat": "computer",
+      "now": 269.99,
+      "was": 399.99,
+      "title": {
+        "de": "Ruzava 2027 Laptop 15,6 Zoll Win11 Pro Core i3 2,9 GHz 8 GB RAM 256 GB SSD | Computer 1920x1080 HDMI WiFi Notebook mit Beleuchteter …",
+        "en": "Ruzava 2027 Laptop 15,6 Zoll Win11 Pro Core i3 2,9 GHz 8 GB RAM 256 GB SSD | Computer 1920x1080 HDMI WiFi Notebook mit Beleuchteter …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch PRODUCTS SELL SP. Z O.O (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by PRODUCTS SELL SP. Z O.O (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "t-sun-led-baustrahler-akku-wiederaufladbar-5-lichtmodi-cob-arb-6ntd",
+      "asin": "B0H71B6NTD",
+      "brand": "T T-SUN",
+      "cat": "home",
+      "now": 21.99,
+      "was": 32.99,
+      "title": {
+        "de": "T-SUN LED Baustrahler Akku Wiederaufladbar,5 Lichtmodi COB Arbeitsleuchte | USB, Superhell, Haken,180°Drehung,Tragbare Campinglampe …",
+        "en": "T-SUN LED Baustrahler Akku Wiederaufladbar,5 Lichtmodi COB Arbeitsleuchte | USB, Superhell, Haken,180°Drehung,Tragbare Campinglampe …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch T-SUNLED (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by T-SUNLED (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "tork-472139-extra-weiches-huelsenloses-midi-toilettenpapier-in-rxvq",
+      "asin": "B00N6YRXVQ",
+      "brand": "Tork",
+      "cat": "home",
+      "now": 45,
+      "was": 66.99,
+      "title": {
+        "de": "Tork 472139 extra weiches hülsenloses Midi Toilettenpapier in Premium Qualität für Tork T7 Doppelrollenspender / WC-Papier 3 lagig / …",
+        "en": "Tork 472139 extra weiches hülsenloses Midi Toilettenpapier in Premium Qualität für Tork T7 Doppelrollenspender / WC-Papier 3 lagig / …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Herrmann Betriebshygiene (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Herrmann Betriebshygiene (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "ultimea-skywave-x40-5-1-2ch-wireless-surround-sound-system-530-d5nj",
+      "asin": "B0FLK9D5NJ",
+      "brand": "ULTIMEA",
+      "cat": "speaker",
+      "now": 284.99,
+      "was": 419,
+      "title": {
+        "de": "ULTIMEA Skywave X40 5.1.2ch Wireless Surround Sound System 530W, HDMI eARC | Soundbar für TV Geräte mit Dolby Atmos, Soundbar mit …",
+        "en": "ULTIMEA Skywave X40 5.1.2ch Wireless Surround Sound System 530W, HDMI eARC | Soundbar für TV Geräte mit Dolby Atmos, Soundbar mit …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Ultimea GmbH (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Ultimea GmbH (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "botslab-4k-dashcam-auto-vorne-hinten-mit-starvis-2-hardwire-ki-g52w",
+      "asin": "B0HGB4G52W",
+      "brand": "BOTSLAB",
+      "cat": "tools",
+      "now": 129.99,
+      "was": 189.99,
+      "title": {
+        "de": "BOTSLAB 4K Dashcam Auto Vorne Hinten mit STARVIS 2,Hardwire-Kit, WiFi 6 | Dual Dash Cam 4K+1080P, GPS,24/7 Parküberwachung, HDR Super …",
+        "en": "BOTSLAB 4K Dashcam Auto Vorne Hinten mit STARVIS 2,Hardwire-Kit, WiFi 6 | Dual Dash Cam 4K+1080P, GPS,24/7 Parküberwachung, HDR Super …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch BOTSLAB Direct EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by BOTSLAB Direct EU (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-23"
+    },
+    {
+      "id": "sensarte-17teiliges-keramik-antihaft-kochgeschirrset-mit-abneh-jfy7",
+      "asin": "B0FCM6JFY7",
+      "brand": "SENSARTE",
+      "cat": "kitchen",
+      "now": 89.97,
+      "was": 129.99,
+      "title": {
+        "de": "SENSARTE 17Teiliges Keramik Antihaft-Kochgeschirrset mit Abnehmbare Griffe | Induktions Topfsets, Keramik-Naturschicht Pfannenset, Für …",
+        "en": "SENSARTE 17Teiliges Keramik Antihaft-Kochgeschirrset mit Abnehmbare Griffe | Induktions Topfsets, Keramik-Naturschicht Pfannenset, Für …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch sensarte-EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by sensarte-EU (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-23"
+    },
+    {
+      "id": "gardebruk-flexibler-gartenschlauch-15m-8-sprueharten-3-fach-la-hsjd",
+      "asin": "B0B4F2HSJD",
+      "brand": "Gardebruk",
+      "cat": "garden",
+      "now": 25.45,
+      "was": 36.95,
+      "title": {
+        "de": "GARDEBRUK® Flexibler Gartenschlauch 15m | 8 Sprüharten, 3-fach Latexkern, 1/2\" 3/4\" Zoll, Messing Adapter, 3750D Polyester …",
+        "en": "GARDEBRUK® Flexibler Gartenschlauch 15m | 8 Sprüharten, 3-fach Latexkern, 1/2\" 3/4\" Zoll, Messing Adapter, 3750D Polyester …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Deuba (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Deuba (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "canon-eos-r100-rf-s-18-45mm-f4-5-6-3-is-stm-objektiv-kameratas-y7tg",
+      "asin": "B0CVYLY7TG",
+      "brand": "Canon",
+      "cat": "computer",
+      "now": 409,
+      "was": 585.66,
+      "title": {
+        "de": "Canon EOS R100 + RF-S 18-45mm F4.5-6.3 is STM Objektiv + Kameratasche + 64GB SD-Karte (Spiegellose Digitalkamera, 4k Videokamera, 24,1 …",
+        "en": "Canon EOS R100 + RF-S 18-45mm F4.5-6.3 is STM Objektiv + Kameratasche + 64GB SD-Karte (Spiegellose Digitalkamera, 4k Videokamera, 24,1 …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "bedsure-bettwaesche-135x200-4teilig-baumwolle-bettwaesche-sets-p88d",
+      "asin": "B0CJ2SP88D",
+      "brand": "BEDSURE",
+      "cat": "home",
+      "now": 36.39,
+      "was": 51.99,
+      "title": {
+        "de": "BEDSURE Bettwäsche 135x200 4teilig Baumwolle - Bettwäsche-Sets Grün Bettbezug 2er Set mit 2 Kissenbezüge 80x80 cm, ÖKO-TEX …",
+        "en": "BEDSURE Bettwäsche 135x200 4teilig Baumwolle - Bettwäsche-Sets Grün Bettbezug 2er Set mit 2 Kissenbezüge 80x80 cm, ÖKO-TEX …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Bedsure EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Bedsure EU (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "cecotec-elektrischer-hochdruckreiniger-hydroboost-1400-x-treme-1frg",
+      "asin": "B0FL2P1FRG",
+      "brand": "Cecotec",
+      "cat": "garden",
+      "now": 46.99,
+      "was": 66.9,
+      "title": {
+        "de": "Cecotec Elektrischer Hochdruckreiniger HydroBoost 1400 X-Treme. 1400 W, Max. 105 bar, Aluminium-HardPump, Aktionsradius 9 m, Lanze + …",
+        "en": "Cecotec Elektrischer Hochdruckreiniger HydroBoost 1400 X-Treme. 1400 W, Max. 105 bar, Aluminium-HardPump, Aktionsradius 9 m, Lanze + …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "bellaluce-waschmittel-blaetter-lavendelduft-240-waschgaenge-12-3cc8",
+      "asin": "B0DF6K3CC8",
+      "brand": "Bellaluce",
+      "cat": "home",
+      "now": 16.14,
+      "was": 22.99,
+      "title": {
+        "de": "BellaLuce Waschmittel Blätter, Lavendelduft, 240 Waschgänge | 120 Blätter, 240 Waschgänge, Lavendelduft, hochkonzentriert, plastikfrei …",
+        "en": "BellaLuce Waschmittel Blätter, Lavendelduft, 240 Waschgänge | 120 Blätter, 240 Waschgänge, Lavendelduft, hochkonzentriert, plastikfrei …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Bellaluce (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = was-price per Amazon. Sold by Bellaluce (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "bellaluce-waschmittel-blaetter-sandelholzduft-240-waschgaenge-rtp6",
+      "asin": "B0DF6JRTP6",
+      "brand": "Bellaluce",
+      "cat": "home",
+      "now": 16.14,
+      "was": 22.99,
+      "title": {
+        "de": "BellaLuce Waschmittel Blätter, Sandelholzduft, 240 Waschgänge | 120 Blätter, 240 Waschgänge, Sandelholzduft, hochkonzentriert …",
+        "en": "BellaLuce Waschmittel Blätter, Sandelholzduft, 240 Waschgänge | 120 Blätter, 240 Waschgänge, Sandelholzduft, hochkonzentriert …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Bellaluce (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = was-price per Amazon. Sold by Bellaluce (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "lamicall-tablet-stativ-halterung-tablet-staender-boden-bodenst-gwt5",
+      "asin": "B0B3HVGWT5",
+      "brand": "Lamicall",
+      "cat": "computer",
+      "now": 28.35,
+      "was": 39.99,
+      "title": {
+        "de": "Lamicall Tablet Stativ Halterung, Tablet Ständer Boden Bodenständer | 65” Höhenverstellbar Tablet Halter Stativ für iPad Air Mini 7 6 …",
+        "en": "Lamicall Tablet Stativ Halterung, Tablet Ständer Boden Bodenständer | 65” Höhenverstellbar Tablet Halter Stativ für iPad Air Mini 7 6 …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch LA-Malta-Store (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by LA-Malta-Store (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "backpapier-fuer-heissluftfritteuse-125-stueck-20-cm-rund-einwe-n1vr",
+      "asin": "B0C6Y6N1VR",
+      "brand": "Baker's Signature",
+      "cat": "kitchen",
+      "now": 9.99,
+      "was": 13.99,
+      "title": {
+        "de": "Backpapier für Heißluftfritteuse 125 Stück, 20 cm Rund, Einweg | Papiereinsätze für müheloses Aufräumen; ideal zum Rösten und Backen …",
+        "en": "Backpapier für Heißluftfritteuse 125 Stück, 20 cm Rund, Einweg | Papiereinsätze für müheloses Aufräumen; ideal zum Rösten und Backen …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Gerbi Direct DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Gerbi Direct DE (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "asus-tuf-gaming-be9400-tri-band-wifi-7-802-11be-extendable-gam-z115",
+      "asin": "B0FNWXZ115",
+      "brand": "ASUS",
+      "cat": "computer",
+      "now": 128.28,
+      "was": 179,
+      "title": {
+        "de": "ASUS TUF Gaming BE9400 Tri Band WiFi 7 (802.11be) Extendable Gaming Router | vier 2.5G Ports, 3-stufige Portweiterleitung, Smart Home …",
+        "en": "ASUS TUF Gaming BE9400 Tri Band WiFi 7 (802.11be) Extendable Gaming Router | vier 2.5G Ports, 3-stufige Portweiterleitung, Smart Home …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Kluwe Commerce (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Kluwe Commerce (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "sahara-sailor-trinkflasche-1000-ml-tritan-wasserflasche-mit-ze-dlkr",
+      "asin": "B09FPXDLKR",
+      "brand": "Sahara Sailor",
+      "cat": "sport",
+      "now": 10.82,
+      "was": 14.99,
+      "title": {
+        "de": "Sahara Sailor Trinkflasche 1000 ml, Tritan Wasserflasche mit Zeitmarkierung | BPA-frei Auslaufsicher Sport Trinkflasche, Sportflasche …",
+        "en": "Sahara Sailor Trinkflasche 1000 ml, Tritan Wasserflasche mit Zeitmarkierung | BPA-frei Auslaufsicher Sport Trinkflasche, Sportflasche …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Canchen-US (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = was-price per Amazon. Sold by Canchen-US (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "oppo-reno16-pro-5g-200mp-6-32-144hz-6000mah-12-512gb-starlight-f3l9",
+      "asin": "B0H1RLF3L9",
+      "brand": "OPPO",
+      "cat": "phone",
+      "now": 625.7,
+      "was": 859,
+      "title": {
+        "de": "Oppo Reno16 Pro 5G, 200MP, 6,32\" 144Hz, 6000mAh, 12+512GB, Starlight Black | 3 Jahre Herstellergarantie, 6,32\" 144Hz AMOLED, 6000mAh …",
+        "en": "Oppo Reno16 Pro 5G, 200MP, 6,32\" 144Hz, 6000mAh, 12+512GB, Starlight Black | 3 Jahre Herstellergarantie, 6,32\" 144Hz AMOLED, 6000mAh …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "xiaomi-poco-x8-smartphone-6-128-gb-schwarz-8340mah-akku-67w-la-2n6b",
+      "asin": "B0HJX72N6B",
+      "brand": "Xiaomi",
+      "cat": "phone",
+      "now": 269.9,
+      "was": 369.9,
+      "title": {
+        "de": "Xiaomi Poco X8, Smartphone 6+128 GB, Schwarz, 8340mAh Akku, 67W Laden | 6,83\"-1,5K-AMOLED-Display, Snapdragon® 6s Gen 4, 50-MP-Kamera …",
+        "en": "Xiaomi Poco X8, Smartphone 6+128 GB, Schwarz, 8340mAh Akku, 67W Laden | 6,83\"-1,5K-AMOLED-Display, Snapdragon® 6s Gen 4, 50-MP-Kamera …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "tikom-g8000max-saugroboter-mit-wischfunktion-5000pa-150mins-la-hffs",
+      "asin": "B0DTHSHFFS",
+      "brand": "Tikom",
+      "cat": "home",
+      "now": 123.45,
+      "was": 169.99,
+      "title": {
+        "de": "Tikom G8000Max Saugroboter mit Wischfunktion, 5000Pa & 150mins Laufzeit | 2-in-1, 7,8cm Ultraflaches, App, Sprach & Fernbedienung …",
+        "en": "Tikom G8000Max Saugroboter mit Wischfunktion, 5000Pa & 150mins Laufzeit | 2-in-1, 7,8cm Ultraflaches, App, Sprach & Fernbedienung …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Tikom DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Tikom DE (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "tozo-nc9-pro-bluetooth-in-ear-kopfhoerer-mit-hybrid-anc-45-db-t5nf",
+      "asin": "B0HCPBT5NF",
+      "brand": "TOZO",
+      "cat": "headphones",
+      "now": 44.64,
+      "was": 59.99,
+      "title": {
+        "de": "TOZO NC9 Pro Bluetooth In-Ear-Kopfhörer mit Hybrid ANC, 45 dB, 60 Std. IPX8 | Aktiver Noise Cancelling, LDAC Hi-Res Audio, 6 Mikrofone …",
+        "en": "TOZO NC9 Pro Bluetooth In-Ear-Kopfhörer mit Hybrid ANC, 45 dB, 60 Std. IPX8 | Aktiver Noise Cancelling, LDAC Hi-Res Audio, 6 Mikrofone …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Hibeau EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Hibeau EU (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "viofo-a119m-pro-4k-hdr-dashcam-wi-fi-6-gps-nachtsicht-cpl-park-zhzp",
+      "asin": "B0FY51ZHZP",
+      "brand": "VIOFO",
+      "cat": "tools",
+      "now": 139.99,
+      "was": 189.99,
+      "title": {
+        "de": "VIOFO A119M Pro 4K HDR Dashcam, Wi-Fi 6, GPS, Nachtsicht, CPL, Parkmodus | Kristallklare 4K HDR, Wi-Fi 6 für schnelle Daten …",
+        "en": "VIOFO A119M Pro 4K HDR Dashcam, Wi-Fi 6, GPS, Nachtsicht, CPL, Parkmodus | Kristallklare 4K HDR, Wi-Fi 6 für schnelle Daten …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch VIOFO Ltd (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by VIOFO Ltd (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "waterdrop-filterkartuschen-ersatz-fuer-brita-maxtra-plus-8-pac-wsc7",
+      "asin": "B08M5LWSC7",
+      "brand": "Waterdrop",
+      "cat": "kitchen",
+      "now": 19.99,
+      "was": 26.99,
+      "title": {
+        "de": "Waterdrop Filterkartuschen, Ersatz für Brita® Maxtra+® Plus, 8 Pack | Ersatz für Maxtra Pro® All-in-1 Wasserfilter, Kompatibel mit …",
+        "en": "Waterdrop Filterkartuschen, Ersatz für Brita® Maxtra+® Plus, 8 Pack | Ersatz für Maxtra Pro® All-in-1 Wasserfilter, Kompatibel mit …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Waterdrop direct (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Waterdrop direct (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "nice-babywipes-72-stueck-mit-deckel-talkum-duft-natuerliche-ma-y8l1",
+      "asin": "B07Y73Y8L1",
+      "brand": "NICE COSMETICS",
+      "cat": "toys",
+      "now": 2.6,
+      "was": 3.53,
+      "title": {
+        "de": "NICE Babywipes 72 Stück mit Deckel, Talkum Duft, Natürliche Materialien, Sanfte Reinigung, Baby, 1 Stück",
+        "en": "NICE Babywipes 72 Stück mit Deckel, Talkum Duft, Natürliche Materialien, Sanfte Reinigung, Baby, 1 Stück"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "astroai-scheibenreiniger-auto-mit-4-mikrofaserpads-ausziehbare-99ww",
+      "asin": "B08C7K99WW",
+      "brand": "AstroAI",
+      "cat": "tools",
+      "now": 19.98,
+      "was": 26.99,
+      "title": {
+        "de": "AstroAI Scheibenreiniger Auto mit 4 Mikrofaserpads, ausziehbarer Griff | Windschutzscheiben Reiniger, Fensterwischer-Kit, Autoscheiben …",
+        "en": "AstroAI Scheibenreiniger Auto mit 4 Mikrofaserpads, ausziehbarer Griff | Windschutzscheiben Reiniger, Fensterwischer-Kit, Autoscheiben …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Fressto (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Fressto (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "jyx-40w-rgb-light-ipx7-stereo-sound-partycast-bluetooth-speake-rr1x",
+      "asin": "B0GX5GRR1X",
+      "brand": "JYX",
+      "cat": "speaker",
+      "now": 14.99,
+      "was": 19.99,
+      "title": {
+        "de": "JYX 40W RGB Light IPX7 Stereo Sound PartyCast Bluetooth Speaker | Bluetooth 5.4, Laufzeit 24 Stunden, doppelter Bass-Treiber …",
+        "en": "JYX 40W RGB Light IPX7 Stereo Sound PartyCast Bluetooth Speaker | Bluetooth 5.4, Laufzeit 24 Stunden, doppelter Bass-Treiber …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch VistaFull (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by VistaFull (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "intenso-ssd-performance-2-5-slc-500gb-interne-solid-state-driv-21pp",
+      "asin": "B09ZDF21PP",
+      "brand": "Intenso",
+      "cat": "computer",
+      "now": 59.99,
+      "was": 79.99,
+      "title": {
+        "de": "Intenso SSD Performance 2.5 SLC 500GB | Interne Solid-State-Drive für Notebook & PC - 500 MB/s Schreiben, 7 mm Bauhöhe, stoßresistent …",
+        "en": "Intenso SSD Performance 2.5 SLC 500GB | Interne Solid-State-Drive für Notebook & PC - 500 MB/s Schreiben, 7 mm Bauhöhe, stoßresistent …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "midea-glas-wasserkocher-1-7-l-2200-watt-blaue-led-bpa-frei-bor-726l",
+      "asin": "B0GMNG726L",
+      "brand": "Midea",
+      "cat": "kitchen",
+      "now": 20.24,
+      "was": 26.99,
+      "title": {
+        "de": "Midea Glas Wasserkocher 1,7 L, 2200 Watt, Blaue LED, BPA frei | Borosilikatglas, 360° Basis, herausnehmbarer Kalkfilter …",
+        "en": "Midea Glas Wasserkocher 1,7 L, 2200 Watt, Blaue LED, BPA frei | Borosilikatglas, 360° Basis, herausnehmbarer Kalkfilter …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "old-spice-night-panther-deostick-fuer-maenner-85ml-ohne-alumin-fqmk",
+      "asin": "B0FH4ZFQMK",
+      "brand": "Old Spice",
+      "cat": "beauty",
+      "now": 4.5,
+      "was": 5.99,
+      "title": {
+        "de": "Old Spice Night Panther Deostick für Männer 85ml ohne Aluminiumsalze | 24/7 Frisch bei täglicher Anwendung, lang anhaltender Duft in …",
+        "en": "Old Spice Night Panther Deostick für Männer 85ml ohne Aluminiumsalze | 24/7 Frisch bei täglicher Anwendung, lang anhaltender Duft in …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "lifewit-gross-katzenklo-edelstahl-mit-schaufel-fuer-alle-katze-fpxk",
+      "asin": "B0GC25FPXK",
+      "brand": "Lifewit",
+      "cat": "home",
+      "now": 33.97,
+      "was": 44.99,
+      "title": {
+        "de": "Lifewit Groß Katzenklo Edelstahl mit Schaufel für alle Katzen, 58x37x26cm | Geruchsarme Katzentoilette, Leicht zu reinigen, Rostfrei …",
+        "en": "Lifewit Groß Katzenklo Edelstahl mit Schaufel für alle Katzen, 58x37x26cm | Geruchsarme Katzentoilette, Leicht zu reinigen, Rostfrei …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Lifewit Home DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Lifewit Home DE (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "gillette-mach-3-klingen-herren-25-original-rasierklingen-blau-7bs5",
+      "asin": "B08FB87BS5",
+      "brand": "Gillette",
+      "cat": "beauty",
+      "now": 35.12,
+      "was": 45.95,
+      "title": {
+        "de": "Gillette Mach 3 Klingen Herren, 25 Original Rasierklingen, Blau | Ersatzklingen Männer für Nassrasierer mit Gleitstreifen für Ein …",
+        "en": "Gillette Mach 3 Klingen Herren, 25 Original Rasierklingen, Blau | Ersatzklingen Männer für Nassrasierer mit Gleitstreifen für Ein …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "soundcore-by-anker-q20i-kabelloser-bluetooth-over-ear-kopfhoer-t5v6",
+      "asin": "B0C3KWT5V6",
+      "brand": "Soundcore",
+      "cat": "headphones",
+      "now": 32.99,
+      "was": 42.99,
+      "title": {
+        "de": "Soundcore by Anker Q20i kabelloser Bluetooth Over-Ear-Kopfhörer | mit Hybrid Active Noise Cancelling, 40h im ANC-Modus, Hi-Res Audio …",
+        "en": "Soundcore by Anker Q20i kabelloser Bluetooth Over-Ear-Kopfhörer | mit Hybrid Active Noise Cancelling, 40h im ANC-Modus, Hi-Res Audio …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch AnkerDirect DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by AnkerDirect DE (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "yardcare-v100-maehroboter-ohne-begrenzungskabel-mit-vision-nav-3y7q",
+      "asin": "B0FX253Y7Q",
+      "brand": "YARDCARE",
+      "cat": "garden",
+      "now": 309.99,
+      "was": 399.99,
+      "title": {
+        "de": "YARDCARE V100 Mähroboter ohne Begrenzungskabel, mit Vision Navigation, 150 Hinderniserkennung, Rasenroboter bis zu 150 m², Akku …",
+        "en": "YARDCARE V100 Mähroboter ohne Begrenzungskabel, mit Vision Navigation, 150 Hinderniserkennung, Rasenroboter bis zu 150 m², Akku …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch YARDCARE Direct US (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = was-price per Amazon. Sold by YARDCARE Direct US (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-25"
+    },
+    {
+      "id": "redtiger-f7n-touch-4k-starvis-2-dashcam-auto-vorne-hinten-spra-hkj5",
+      "asin": "B0C6YBHKJ5",
+      "brand": "REDTIGER",
+      "cat": "tools",
+      "now": 169.99,
+      "was": 219.99,
+      "title": {
+        "de": "REDTIGER F7N Touch 4K STARVIS 2 Dashcam Auto Vorne Hinten, Sprachsteuerung | Dash Cam Auto 5.8GHz WiFi, Touchscreen 3,18'', GPS …",
+        "en": "REDTIGER F7N Touch 4K STARVIS 2 Dashcam Auto Vorne Hinten, Sprachsteuerung | Dash Cam Auto 5.8GHz WiFi, Touchscreen 3,18'', GPS …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch TANLINK-EUR (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by TANLINK-EUR (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "redkey-e6-saugroboter-mit-7000-pa-saugkraft-dynamische-navigat-j1t4",
+      "asin": "B0H2PZJ1T4",
+      "brand": "Redkey",
+      "cat": "home",
+      "now": 99.99,
+      "was": 128.99,
+      "title": {
+        "de": "Redkey E6 Saugroboter mit 7000 Pa Saugkraft, Dynamische Navigation, Bis zu 170 Min Laufzeit, Roboterstaubsauger mit Ladestation …",
+        "en": "Redkey E6 Saugroboter mit 7000 Pa Saugkraft, Dynamische Navigation, Bis zu 170 Min Laufzeit, Roboterstaubsauger mit Ladestation …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "saiyin-90w-spitzenleistung-bluetooth-soundbar-fuer-tv-geraete-jbc6",
+      "asin": "B0HJ4YJBC6",
+      "brand": "Saiyin",
+      "cat": "speaker",
+      "now": 45.59,
+      "was": 57.99,
+      "title": {
+        "de": "Saiyin 90W Spitzenleistung Bluetooth-Soundbar für TV Geräte, 17 Zoll | TV-ARC/BT/Optisch/AUX, Klare Stimmwiedergabe & …",
+        "en": "Saiyin 90W Spitzenleistung Bluetooth-Soundbar für TV Geräte, 17 Zoll | TV-ARC/BT/Optisch/AUX, Klare Stimmwiedergabe & …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch SineAudio (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by SineAudio (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "gardebruk-flexibler-gartenschlauch-7-5m-8-sprueharten-3-fach-l-yv3q",
+      "asin": "B0B4F1YV3Q",
+      "brand": "Gardebruk",
+      "cat": "garden",
+      "now": 22.9,
+      "was": 28.95,
+      "title": {
+        "de": "GARDEBRUK® Flexibler Gartenschlauch 7,5m | 8 Sprüharten, 3-fach Latexkern, 1/2\" 3/4\" Zoll, Messing Adapter, 3750D Polyester …",
+        "en": "GARDEBRUK® Flexibler Gartenschlauch 7,5m | 8 Sprüharten, 3-fach Latexkern, 1/2\" 3/4\" Zoll, Messing Adapter, 3750D Polyester …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Deuba (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Deuba (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "lanchez-hochdruckreiniger-max-druck-180-bar-480-l-h-foerdermen-z6lr",
+      "asin": "B0H2GYZ6LR",
+      "brand": "LANCHEZ",
+      "cat": "garden",
+      "now": 79.99,
+      "was": 99.99,
+      "title": {
+        "de": "LANCHEZ Hochdruckreiniger, max Druck 180 bar, 480 l/h Fördermenge, 7-in-1-Zubehör Kit, 500ml Schaumsprüher | Schnellkupplungen …",
+        "en": "LANCHEZ Hochdruckreiniger, max Druck 180 bar, 480 l/h Fördermenge, 7-in-1-Zubehör Kit, 500ml Schaumsprüher | Schnellkupplungen …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Lanchess Pumps Industry Inc. (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = was-price per Amazon. Sold by Lanchess Pumps Industry Inc. (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "hellobaby-babyphone-mit-kamera-kein-wlan-5-ips-hb6550-3500-mah-xc28",
+      "asin": "B0CC98XC28",
+      "brand": "HelloBaby",
+      "cat": "toys",
+      "now": 75.99,
+      "was": 94.99,
+      "title": {
+        "de": "HelloBaby Babyphone mit Kamera, Kein WLAN, 5\" IPS, HB6550, 3500 mAh | 355° Schwenken-120° Neige-Zoomen, Babyfon ohne WLAN, 2 Wege …",
+        "en": "HelloBaby Babyphone mit Kamera, Kein WLAN, 5\" IPS, HB6550, 3500 mAh | 355° Schwenken-120° Neige-Zoomen, Babyfon ohne WLAN, 2 Wege …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch AnCeKJ (Marketplace).",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by AnCeKJ (marketplace)."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "feandrea-katzenklo-edelstahl-mit-hohem-rand-treppe-und-schaufe-ky78",
+      "asin": "B0H3NWKY78",
+      "brand": "Feandrea",
+      "cat": "home",
+      "now": 27.99,
+      "was": 34.99,
+      "title": {
+        "de": "Feandrea Katzenklo Edelstahl, mit Hohem Rand, Treppe und Schaufel | Offene Katzentoilette für Große Katzen, Geruchsneutral, 51 x 36 x …",
+        "en": "Feandrea Katzenklo Edelstahl, mit Hohem Rand, Treppe und Schaufel | Offene Katzentoilette für Große Katzen, Geruchsneutral, 51 x 36 x …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 21.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 21.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-21T07:22:00+01:00",
+      "checked": "2026-12-21T07:22:00+01:00",
+      "validUntil": "2026-12-22"
+    },
+    {
       "id": "2stueck-18v-10-0-ah-bl1860b-ersatzakku-fuer-makita-lxt-bl1850b-b3z2",
       "asin": "B0HPSRB3Z2",
       "brand": "Venghts",

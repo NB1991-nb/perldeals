@@ -255,7 +255,7 @@
   "slug": "elektrische-zahnbuerste",
   "kw": "elektrische Zahnbürste",
   "h": "Elektrische Zahnbürsten im Angebot",
-  "re": "Zahnbürste|Aufsteckbürsten",
+  "re": "Zahnbürste|Aufsteckbürsten|Ersatzbürstenköpfe|Bürstenköpfe|Sonicare",
   "group": "haushalt",
   "best": "beste-elektrische-zahnbuerste",
   "intro": "Elektrische Zahnbürsten und Aufsteckbürsten von Oral-B und Philips im Angebot. Teure Top-Modelle sind oft um mehr als die Hälfte reduziert.",
@@ -2561,6 +2561,142 @@
    "Für Induktion muss der Boden magnetisch sein – auf das Induktionssymbol achten.",
    "Edelstahl und Gusseisen halten lange, beschichtete Pfannen sind leichter zu reinigen.",
    "Beschichtete Pfannen nicht überhitzen und keine Metallwender benutzen."
+  ]
+ },
+ {
+  "slug": "waschmaschine",
+  "kw": "Waschmaschine",
+  "h": "Waschmaschinen im Angebot",
+  "re": "Waschmaschine|Toplader|Frontlader",
+  "not": "Waschtrockner|Reiniger|Tabs|Pulver",
+  "group": "haushalt",
+  "intro": "Frontlader und Toplader mit echtem Rabatt – geprüft gegen den Preisverlauf.",
+  "tips": [
+   "Fassungsvermögen nach Haushaltsgröße wählen: 7 kg reichen für 1–2 Personen, ab 4 Personen eher 9 kg.",
+   "Energielabel A spart über die Jahre oft mehr als der Rabatt beim Kauf.",
+   "Schleuderdrehzahl ab 1.400 U/min sorgt für trockenere Wäsche und kürzere Trocknerzeiten.",
+   "Maße und Türanschlag vor dem Kauf mit dem Aufstellort abgleichen."
+  ]
+ },
+ {
+  "slug": "duftkerzen",
+  "kw": "Duftkerzen",
+  "h": "Duftkerzen und Kerzen-Sets im Angebot",
+  "re": "Duftkerze|Kerzen ?-?Set|Kerzen\\b|Teelicht",
+  "not": "Kerzenständer",
+  "group": "geschenke",
+  "intro": "Duftkerzen, Kerzen-Sets und Geschenkboxen mit Rabatt – beliebt als kleines Geschenk.",
+  "tips": [
+   "Soja- oder Rapswachs brennt sauberer als Paraffin.",
+   "Brenndauer pro Kerze vergleichen, nicht nur den Preis pro Set.",
+   "Beim ersten Anzünden so lange brennen lassen, bis die ganze Oberfläche flüssig ist – sonst tunnelt die Kerze.",
+   "Docht vor jedem Anzünden auf etwa 5 mm kürzen."
+  ]
+ },
+ {
+  "slug": "gartenschlauch",
+  "kw": "Gartenschlauch",
+  "h": "Gartenschläuche und Brausen im Angebot",
+  "re": "Gartenschlauch|Wasserschlauch|flexibler Schlauch|Gartenbrause|Schlauchtrommel|Schlauchwagen",
+  "not": "Hochdruckreiniger|Kaffeemaschine",
+  "group": "garten",
+  "intro": "Flexible Gartenschläuche, Schlauchwagen und Brausen mit Rabatt.",
+  "tips": [
+   "Flexible (dehnbare) Schläuche sind leicht, aber nicht für dauerhaften Hochdruck gedacht.",
+   "Auf passende Anschlüsse achten (meist 1/2 Zoll bzw. Klicksystem).",
+   "Im Winter entleeren und frostfrei lagern, damit der Schlauch nicht platzt."
+  ]
+ },
+ {
+  "slug": "haarschneider",
+  "kw": "Haarschneider",
+  "h": "Haarschneider und Trimmer im Angebot",
+  "re": "Haarschneider|Haarschneidemaschine|Haartrimmer|Trimmer",
+  "not": "Heckenschere|Rasentrimmer",
+  "group": "haushalt",
+  "intro": "Haarschneidemaschinen, Bart- und Körpertrimmer mit Rabatt.",
+  "tips": [
+   "Kabellose Geräte mit Akkuanzeige sind im Alltag praktischer.",
+   "Auf die Anzahl und Länge der Aufsätze achten.",
+   "Klingen regelmäßig reinigen und ölen, dann bleiben sie länger scharf."
+  ]
+ },
+ {
+  "slug": "filterkaffeemaschine",
+  "kw": "Filterkaffeemaschine",
+  "h": "Filterkaffeemaschinen im Angebot",
+  "re": "Filterkaffeemaschine|Filter-Kaffeemaschine|Filterkaffee-Maschine|Kaffeemaschine mit (Glas|Thermo)kanne|Glaskanne|Thermokanne|Kaffeemaschine \\[|Kaffeemaschine.*Brausekopf",
+  "group": "kueche",
+  "intro": "Filterkaffeemaschinen mit Glas- oder Thermokanne mit Rabatt.",
+  "tips": [
+   "Eine Thermokanne hält Kaffee warm, ohne dass er auf der Heizplatte bitter wird.",
+   "Timer-Funktion lohnt sich, wenn der Kaffee morgens fertig sein soll.",
+   "Regelmäßig entkalken, das verlängert die Lebensdauer."
+  ]
+ },
+ {
+  "slug": "vakuumierer",
+  "kw": "Vakuumierer",
+  "h": "Vakuumierer und Vakuumierbeutel im Angebot",
+  "re": "Vakuumierer|Vakuumiergerät|Vakuumierbeutel|Vakuumierfolie|Vakuumrollen",
+  "group": "kueche",
+  "intro": "Vakuumiergeräte sowie Beutel und Folienrollen mit Rabatt.",
+  "tips": [
+   "Beutel mit Waffelstruktur funktionieren mit fast allen Balkengeräten.",
+   "Vakuumiert halten Lebensmittel im Kühlschrank und Gefrierfach deutlich länger.",
+   "Für Sous-vide auf kochfeste Beutel achten."
+  ]
+ },
+ {
+  "slug": "putzmittel",
+  "kw": "Putzmittel",
+  "h": "Putzmittel und Reiniger im Angebot",
+  "re": "Toilettenreiniger|Kloreiniger|WC-Reiniger|Scheuermilch|Allzweckreiniger|Badreiniger|Glasreiniger|Entkalker",
+  "group": "haushalt",
+  "intro": "Reiniger für Bad, WC und Küche zum Vorratspreis.",
+  "tips": [
+   "Großpackungen lohnen sich vor allem bei Produkten, die man ohnehin regelmäßig braucht.",
+   "Preis pro Liter bzw. pro Anwendung vergleichen.",
+   "Chlor- und säurehaltige Reiniger nie mischen."
+  ]
+ },
+ {
+  "slug": "vpn",
+  "kw": "VPN",
+  "h": "VPN-Angebote",
+  "re": "NordVPN|Surfshark|CyberGhost|\\bVPN\\b",
+  "group": "computer",
+  "intro": "VPN-Abos mit Rabatt – meist günstiger bei längerer Laufzeit.",
+  "tips": [
+   "Lange Laufzeiten sind pro Monat billiger, verlängern sich aber oft zum Normalpreis – Kündigungsfrist notieren.",
+   "Auf die Anzahl gleichzeitig nutzbarer Geräte achten.",
+   "Eine No-Log-Richtlinie mit unabhängigem Audit ist ein gutes Zeichen."
+  ]
+ },
+ {
+  "slug": "sporternaehrung",
+  "kw": "Sporternährung",
+  "h": "Sporternährung im Angebot",
+  "re": "Myprotein|Whey|Proteinriegel|Kreatin|Creatine|Clear Whey|Protein ?pulver",
+  "group": "sport",
+  "intro": "Proteinpulver, Riegel und Kreatin mit Rabatt.",
+  "tips": [
+   "Preis pro Kilogramm bzw. pro Portion vergleichen.",
+   "Kreatin-Monohydrat ist die am besten untersuchte Form.",
+   "Auf Zutatenliste und Zuckergehalt achten, besonders bei Riegeln."
+  ]
+ },
+ {
+  "slug": "haustierbedarf",
+  "kw": "Haustierbedarf",
+  "h": "Haustierbedarf im Angebot",
+  "re": "Katzentoilette|Katzenstreu|Katzenfutter|Hundefutter|Kratzbaum|Hundespielzeug|Hundebett|Katzenklo",
+  "group": "haushalt",
+  "intro": "Katzentoiletten, Streu, Futter und Zubehör für Hund und Katze mit Rabatt.",
+  "tips": [
+   "Bei Futter auf den Preis pro Kilogramm achten.",
+   "Selbstreinigende Katzentoiletten brauchen meist spezielles Streu oder Beutel – Folgekosten einrechnen.",
+   "Futterumstellung langsam über mehrere Tage machen."
   ]
  }
 ]
