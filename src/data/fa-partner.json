@@ -1015,6 +1015,96 @@
     "notgroschen-tagesgeld"
    ],
    "updated": "2026-12-22"
+  },
+  {
+   "slug": "roland-rechtsschutz",
+   "provKey": "roland-rechtsschutz",
+   "name": "ROLAND Rechtsschutz",
+   "kat": "Rechtsschutz",
+   "vergleich": [],
+   "title": "ROLAND Rechtsschutz: Tarife, Selbstbeteiligung und was Tests sagen",
+   "desc": "ROLAND Rechtsschutz: einer der größten Rechtsschutzversicherer in Deutschland, Tarife Basis, Komfort und Premium für Privat, Beruf, Verkehr und Immobilien. Selbstbeteiligung mindestens 300 € (Stand Finanztip 10/2023).",
+   "lead": "ROLAND gehört zu den größten Rechtsschutzversicherern in Deutschland und gehört seit 2018 zu 60 % der AXA und zu 40 % der Gothaer. Es gibt drei Tarifstufen, die sich für Privat-, Berufs- und Verkehrs-Rechtsschutz kombinieren lassen. Laut Finanztip bietet ROLAND solide Leistungen – aber mit einer eher hohen Selbstbeteiligung.",
+   "facts": [
+    [
+     "Tarife",
+     "Basis, Komfort, Premium"
+    ],
+    [
+     "Bereiche",
+     "Privat, Beruf, Verkehr, Immobilien – Privat, Beruf und Verkehr kombinierbar"
+    ],
+    [
+     "Selbstbeteiligung",
+     "mindestens 300 € (über der von Finanztip empfohlenen Höchstgrenze)"
+    ],
+    [
+     "Eigentümer",
+     "seit 2018 zu 60 % AXA, zu 40 % Gothaer"
+    ],
+    [
+     "Marktgröße",
+     "rund 536 Mio. € Rechtsschutz-Beiträge (2022)"
+    ],
+    [
+     "Beschwerden (BaFin 2022)",
+     "20 Beschwerden bei rund 1,7 Mio. Verträgen – Branchenmittelfeld"
+    ]
+   ],
+   "pros": [
+    "Großer, etablierter Anbieter",
+    "Bausteine Privat, Beruf, Verkehr frei kombinierbar",
+    "Komfort-Tarif laut Finanztip mit guten Leistungen zu wettbewerbsfähigen Beiträgen"
+   ],
+   "cons": [
+    "Selbstbeteiligung mindestens 300 €",
+    "Premium-Tarif laut Finanztip vergleichsweise teuer",
+    "Finanztip-Bewertung von 2023 – aktuelle Konditionen beim Anbieter prüfen"
+   ],
+   "sections": [
+    [
+     "Für wen lohnt sich ROLAND?",
+     [
+      "Für alle, die einen Rechtsschutz von einem großen Anbieter wollen und eine Selbstbeteiligung von mindestens 300 € in Kauf nehmen. Ob sich eine Rechtsschutzversicherung überhaupt lohnt, erklären wir in unserem Ratgeber: /geld/ratgeber/rechtsschutzversicherung-sinnvoll/."
+     ]
+    ],
+    [
+     "Was Tests sagen",
+     [
+      "In der Auswertung von Finanztip (Sommer 2023) bot der Komfort-Tarif gute Leistungen zu wettbewerbsfähigen Beiträgen; der Premium-Tarif hatte gute Leistungen, aber höhere Beiträge als vergleichbare Tarife. Die Leistungen insgesamt bewertet Finanztip als sehr gut."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Welche Tarife hat ROLAND Rechtsschutz?",
+     "Basis, Komfort und Premium; abgedeckt werden Privat, Beruf, Verkehr und Immobilien (Stand Finanztip 10/2023)."
+    ],
+    [
+     "Wie hoch ist die Selbstbeteiligung?",
+     "Laut Finanztip mindestens 300 €."
+    ],
+    [
+     "Wem gehört ROLAND Rechtsschutz?",
+     "Seit 2018 zu 60 % der AXA und zu 40 % der Gothaer."
+    ]
+   ],
+   "ctas": [
+    [
+     "ROLAND Rechtsschutz berechnen",
+     "https://www.financeads.net/tc.php?t=90757C223740495T"
+    ]
+   ],
+   "sources": [
+    [
+     "Finanztip: Roland Rechtsschutz – solide Leistungen von einem soliden Anbieter (zuletzt geändert 27.10.2023)",
+     "https://www.finanztip.de/rechtsschutzversicherung/roland-rechtsschutz/"
+    ]
+   ],
+   "ratgeber": [
+    "rechtsschutzversicherung-sinnvoll"
+   ],
+   "updated": "2026-12-22"
   }
  ]
 }
