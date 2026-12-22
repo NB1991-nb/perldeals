@@ -1303,6 +1303,206 @@
     "fruehstartrente-2027"
    ],
    "updated": "2026-12-22"
+  },
+  {
+   "slug": "trezor-hardware-wallet",
+   "provKey": "trezor",
+   "name": "Trezor Hardware-Wallet",
+   "kat": "Krypto-Wallet",
+   "vergleich": [],
+   "title": "Trezor Safe 3 und Safe 5: Hardware-Wallet für Krypto – Preise, Unterschiede, Sicherheit",
+   "desc": "Trezor Safe 3 (59 €) und Safe 5 (129 €) im Überblick: EAL6+-Secure-Element, Open-Source-Firmware, USB-C, Multi-Share-Backup. Unterschiede bei Display und Bedienung. Stand November 2026.",
+   "lead": "Eine Hardware-Wallet bewahrt die privaten Schlüssel deiner Kryptowährungen offline auf. Trezor (Trezor Company s.r.o., Teil der SatoshiLabs-Gruppe) bietet mit dem Safe 3 ein günstiges Einstiegsmodell und mit dem Safe 5 eine Variante mit Farb-Touchscreen.",
+   "facts": [
+    [
+     "Preise (Hersteller)",
+     "Safe 3: 59 €, Safe 5: 129 € (Stand 01.11.2026, zeitweise rabattiert)"
+    ],
+    [
+     "Secure Element",
+     "beide EAL6+ zertifiziert"
+    ],
+    [
+     "Display Safe 3",
+     "0,96″ OLED monochrom, Bedienung über zwei Tasten"
+    ],
+    [
+     "Display Safe 5",
+     "1,54″ Farb-Touchscreen, Gorilla Glas 3, haptisches Feedback"
+    ],
+    [
+     "Anschluss",
+     "USB-C, kein Bluetooth"
+    ],
+    [
+     "Backup",
+     "12/20/24-Wort-Backup plus Multi-Share-Backup (Shamir)"
+    ],
+    [
+     "Software",
+     "Open-Source-Firmware, App Trezor Suite"
+    ],
+    [
+     "Lieferumfang Safe 5",
+     "Wallet, USB-C-Kabel, 2 Backup-Karten, Startanleitung"
+    ]
+   ],
+   "pros": [
+    "Schlüssel bleiben offline auf dem Gerät",
+    "Open-Source-Firmware und -Software",
+    "Multi-Share-Backup für mehr Ausfallsicherheit",
+    "Safe 3 schon für 59 €"
+   ],
+   "cons": [
+    "Keine iOS-Einrichtung, kein Senden/Tauschen unter iOS",
+    "Kein Bluetooth (erst beim Safe 7)",
+    "Datenleck im September 2026: rund 347.000 E-Mail-Adressen von Newsletter-Abonnenten (Geräte nicht betroffen)",
+    "Nur beim Hersteller oder offiziellen Händlern kaufen – Warnung vom 30.10.2026 zu manipulierten Geräten eines Ex-Händlers"
+   ],
+   "sections": [
+    [
+     "Safe 3 oder Safe 5?",
+     [
+      "Der Safe 3 genügt, wenn du nur selten Transaktionen bestätigst – Sicherheitschip und Backup-Funktionen sind gleich. Der Safe 5 lohnt sich, wenn dir ein großer Touchscreen bei der Kontrolle von Adressen wichtig ist."
+     ]
+    ],
+    [
+     "Krypto und Steuern",
+     [
+      "Gewinne aus Kryptowährungen sind in Deutschland nach einem Jahr Haltedauer steuerfrei; mehr dazu in /geld/ratgeber/krypto-steuer-haltefrist/. Kryptowährungen sind stark schwankend – investiere nur Geld, dessen Verlust du verkraften kannst."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Was kostet ein Trezor?",
+     "Beim Hersteller kostet der Safe 3 59 € und der Safe 5 129 € (Stand 01.11.2026)."
+    ],
+    [
+     "Was ist der Unterschied zwischen Safe 3 und Safe 5?",
+     "Der Safe 5 hat einen 1,54-Zoll-Farb-Touchscreen mit haptischem Feedback, der Safe 3 ein kleines OLED-Display mit zwei Tasten. Secure Element (EAL6+) und Backup-Funktionen sind gleich."
+    ],
+    [
+     "Funktioniert Trezor mit dem iPhone?",
+     "Laut Vergleich sind Einrichtung, Senden und Tauschen unter iOS nicht möglich."
+    ]
+   ],
+   "ctas": [
+    [
+     "Zu Trezor",
+     "https://www.financeads.net/tc.php?t=90757C5431127829T"
+    ]
+   ],
+   "sources": [
+    [
+     "Trezor: Produktseite Safe 5",
+     "https://trezor.io/de/trezor-safe-5"
+    ],
+    [
+     "cryptoticker.io: Trezor Safe 3 vs. Safe 5 (Anbieterdaten geprüft November 2026)",
+     "https://cryptoticker.io/de/vergleich/trezor-safe-3-vs-trezor-safe-5/"
+    ]
+   ],
+   "ratgeber": [
+    "krypto-steuer-haltefrist"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "slug": "woolsocks-cashback-app",
+   "provKey": "woolsocks",
+   "name": "Woolsocks Cashback-App",
+   "kat": "Cashback-App",
+   "vergleich": [],
+   "title": "Woolsocks: Cashback-App im Überblick – so funktioniert das Geld-zurück beim Einkaufen",
+   "desc": "Woolsocks ist eine kostenlose Cashback-App mit Finanzübersicht: automatisches Cashback über das verknüpfte Bankkonto, Extra-Cashback bei Online-Shops, über 35.000 Geschäfte (Stand 16.03.2026).",
+   "lead": "Woolsocks gibt dir einen kleinen Teil deiner Einkäufe zurück. Das Cashback wird über dein verknüpftes Bankkonto erkannt oder über Online-Bestellungen per App gutgeschrieben – eine Ergänzung zu Gutscheinen und Deals, keine Möglichkeit, reich zu werden.",
+   "facts": [
+    [
+     "Kosten",
+     "App kostenlos, keine monatlichen Gebühren"
+    ],
+    [
+     "Geschäfte",
+     "über 35.000, z. B. Aldi, Edeka, Lidl, Booking, Nike, H&M, Decathlon"
+    ],
+    [
+     "Cashback-Beispiel",
+     "Lidl: 0,5 % im Laden, 2,5 % im Online-Shop"
+    ],
+    [
+     "So funktioniert es",
+     "automatisch über das verknüpfte Bankkonto; Extra-Cashback bei Online-Bestellungen über die App"
+    ],
+    [
+     "Fehlt eine Gutschrift",
+     "Kassenbon in der App einreichen"
+    ],
+    [
+     "Auszahlung",
+     "auf das verbundene Bankkonto"
+    ],
+    [
+     "Kontoverknüpfung",
+     "PSD2-Schnittstelle über den Partner BudgetBakers, laut Anbieter optional; nur Lesezugriff"
+    ]
+   ],
+   "pros": [
+    "Kostenlos, keine Abogebühr",
+    "Viele Supermärkte und Ketten dabei",
+    "Cashback teils automatisch, ohne Codes",
+    "Zusätzliche Ausgabenübersicht"
+   ],
+   "cons": [
+    "Cashback-Sätze oft nur wenige Prozent",
+    "Gutschriften können dauern oder ausbleiben (z. B. bei Gutscheinen, Tracking-Fehlern)",
+    "Kontoverknüpfung mit Drittanbieter ist nicht jedermanns Sache"
+   ],
+   "sections": [
+    [
+     "Was bringt Woolsocks realistisch?",
+     [
+      "Laut Rechenbeispiel ergeben 500 € Ausgaben im Monat bei rund 2 % Cashback etwa 10 € im Monat. Kombiniert mit den Gutscheinen und Deals auf perldeals lässt sich so zusätzlich sparen."
+     ]
+    ],
+    [
+     "Datenschutz",
+     [
+      "Für das automatische Cashback liest die App Kontoumsätze über eine PSD2-Schnittstelle mit deiner Zustimmung aus. Überweisungen kann die App darüber nicht ausführen. Wer das nicht möchte, nutzt nur das Online-Cashback."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Kostet Woolsocks etwas?",
+     "Nein, die App ist laut Erfahrungsbericht (16.03.2026) kostenlos und hat keine monatlichen Gebühren."
+    ],
+    [
+     "Wie bekomme ich mein Cashback?",
+     "Das gesammelte Cashback lässt sich auf das verbundene Bankkonto überweisen."
+    ],
+    [
+     "Muss ich mein Bankkonto verknüpfen?",
+     "Die Verknüpfung ist laut Anbieter optional; ohne sie gibt es kein automatisches Cashback im Laden."
+    ]
+   ],
+   "ctas": [
+    [
+     "Zu Woolsocks",
+     "https://www.financeads.net/tc.php?t=90757C4412102382T"
+    ]
+   ],
+   "sources": [
+    [
+     "depotstudent.de: Woolsocks Erfahrungen (16.03.2026)",
+     "https://depotstudent.de/woolsocks-erfahrungen/"
+    ]
+   ],
+   "ratgeber": [
+    "notgroschen-tagesgeld",
+    "kreditkarte-oder-debitkarte"
+   ],
+   "updated": "2026-12-22"
   }
  ]
 }
