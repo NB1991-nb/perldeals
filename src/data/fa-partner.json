@@ -1204,6 +1204,105 @@
     "zahnzusatzversicherung-worauf-achten"
    ],
    "updated": "2026-12-22"
+  },
+  {
+   "slug": "oskar-kinderdepot",
+   "provKey": "oskar",
+   "name": "OSKAR Kinderdepot",
+   "kat": "Junior-Depot",
+   "vergleich": [
+    "juniordepots"
+   ],
+   "title": "OSKAR: Robo-Advisor fürs Kinderdepot – Kosten, Strategien, Sicherheit",
+   "desc": "OSKAR (Robo-Advisor, Abwicklung über Scalable Capital, Depot bei der Baader Bank): ETF-Sparplan ab 25 €/Monat, Servicegebühr 1,00 % p. a. (ab 10.000 € 0,80 %) plus ca. 0,14 % ETF-Kosten, echtes Junior-Depot. Stand 04.02.2026.",
+   "lead": "OSKAR ist ein Robo-Advisor, der vor allem Familien anspricht: Eltern legen ein echtes Depot auf den Namen des Kindes an, OSKAR verwaltet ein breit gestreutes ETF-Portfolio. Dafür zahlst du eine Servicegebühr, die deutlich über einem selbst verwalteten ETF-Sparplan liegt.",
+   "facts": [
+    [
+     "Modell",
+     "Robo-Advisor; Vermögensverwaltung technisch über Scalable Capital"
+    ],
+    [
+     "Depotbank",
+     "Baader Bank AG; Wertpapiere sind Sondervermögen"
+    ],
+    [
+     "Servicegebühr",
+     "1,00 % p. a. unter 10.000 €, 0,80 % ab 10.000 €, 0,70 % ab 50.000 €"
+    ],
+    [
+     "Produktkosten",
+     "ca. 0,14 % p. a. für ETFs/ETCs"
+    ],
+    [
+     "Sparplan",
+     "ab 25 € im Monat; Einmalanlage ab 1.000 €"
+    ],
+    [
+     "Strategien",
+     "OSKAR 50 bis 90 (50–90 % Aktienanteil) plus OSKAR Pro"
+    ],
+    [
+     "Kinderdepot",
+     "echtes Junior-Depot auf den Namen des Kindes; Großeltern-Login ohne Auszahlungsvollmacht"
+    ]
+   ],
+   "pros": [
+    "Echtes Junior-Depot – Freibeträge des Kindes nutzbar",
+    "Breit gestreute ETF-Strategien ohne eigenen Aufwand",
+    "Großeltern können direkt einzahlen",
+    "Sparplan schon ab 25 €"
+   ],
+   "cons": [
+    "Servicegebühr von bis zu 1,00 % p. a. plus ETF-Kosten",
+    "Bei 5.000 € Guthaben rund 50 € Gebühren im Jahr",
+    "Günstiger geht es mit einem selbst verwalteten ETF-Sparplan"
+   ],
+   "sections": [
+    [
+     "Für wen lohnt sich OSKAR?",
+     [
+      "Für Eltern und Großeltern, die für ein Kind langfristig in ETFs anlegen wollen, ohne sich selbst um Auswahl und Umschichtung zu kümmern. Wer bereit ist, selbst einen oder zwei ETFs auszuwählen, zahlt mit einem Junior-Depot und eigenem Sparplan deutlich weniger. Grundlagen dazu: /geld/ratgeber/geldanlage-fuer-kinder/ und /geld/ratgeber/etf-sparplan-fuer-einsteiger/."
+     ]
+    ],
+    [
+     "Kosten im Beispiel",
+     [
+      "Bei 5.000 € Guthaben fallen laut Rechenbeispiel etwa 50 € Servicegebühr pro Jahr an, dazu kommen die laufenden Kosten der ETFs von rund 0,14 % p. a."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Was kostet OSKAR?",
+     "Servicegebühr 1,00 % p. a. unter 10.000 €, 0,80 % ab 10.000 € und 0,70 % ab 50.000 €, plus ca. 0,14 % ETF-Kosten (Stand 04.02.2026)."
+    ],
+    [
+     "Wo liegt das Geld bei OSKAR?",
+     "Die Depots werden bei der Baader Bank AG geführt; Wertpapiere sind Sondervermögen."
+    ],
+    [
+     "Ab wie viel Euro kann ich anlegen?",
+     "Sparplan ab 25 € im Monat, Einmalanlage ab 1.000 €."
+    ]
+   ],
+   "ctas": [
+    [
+     "Zu OSKAR",
+     "https://www.financeads.net/tc.php?t=90757C250048936T"
+    ]
+   ],
+   "sources": [
+    [
+     "etf.capital: OSKAR Sparplan im Test (aktualisiert 04.02.2026)",
+     "https://etf.capital/oskar-etf-sparplan-im-test/"
+    ]
+   ],
+   "ratgeber": [
+    "geldanlage-fuer-kinder",
+    "etf-sparplan-fuer-einsteiger",
+    "fruehstartrente-2027"
+   ],
+   "updated": "2026-12-22"
   }
  ]
 }
