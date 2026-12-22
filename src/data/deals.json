@@ -3,6 +3,671 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "acclafit-smartwatch-damen-herren-1-38-zoll-hd-display-smart-wa-tcnz",
+      "asin": "B0HP9MTCNZ",
+      "brand": "AcclaFit",
+      "cat": "watch",
+      "now": 39.99,
+      "was": 149.99,
+      "title": {
+        "de": "AcclaFit Smartwatch Damen Herren, 1.38 Zoll HD-Display Smart Watch mit Bluetooth Anrufe, Fitness Tracker mit Herzfrequenz SpO2 …",
+        "en": "AcclaFit Smartwatch Damen Herren, 1.38 Zoll HD-Display Smart Watch mit Bluetooth Anrufe, Fitness Tracker mit Herzfrequenz SpO2 …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Nancent (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = was-price per Amazon. Sold by Nancent (marketplace)."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "pengbu-rc-klemmbausteine-weihnachten-anhaenger-christmas-tree-63s3",
+      "asin": "B0HCBQ63S3",
+      "brand": "PENGBU RC",
+      "cat": "toys",
+      "now": 12.99,
+      "was": 45.99,
+      "title": {
+        "de": "PENGBU RC Klemmbausteine Weihnachten Anhänger Christmas Tree Decorations | weihnachtsanhänger, 6 Mini anhänger Weihnachten mit LED …",
+        "en": "PENGBU RC Klemmbausteine Weihnachten Anhänger Christmas Tree Decorations | weihnachtsanhänger, 6 Mini anhänger Weihnachten mit LED …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Esun Europe (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by Esun Europe (marketplace)."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "tosy-flying-disc-108-rgb-leds-16-mio-farben-sehr-hell-smart-mo-krgx",
+      "asin": "B0C3ZTKRGX",
+      "brand": "TOSY",
+      "cat": "toys",
+      "now": 19.99,
+      "was": 39.99,
+      "title": {
+        "de": "TOSY Flying Disc – 108 RGB-LEDs, 16 Mio. Farben, sehr hell, Smart-Modi, Auto-Licht, aufladbar, wasserdicht, Weihnachts- & …",
+        "en": "TOSY Flying Disc – 108 RGB-LEDs, 16 Mio. Farben, sehr hell, Smart-Modi, Auto-Licht, aufladbar, wasserdicht, Weihnachts- & …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch TOSY DE Store (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by TOSY DE Store (marketplace)."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "zertifiziert-und-generalueberholt-amazon-fire-tv-cube-streamin-dk7j",
+      "asin": "B09TLGDK7J",
+      "brand": "Amazon",
+      "cat": "tv",
+      "now": 107.99,
+      "was": 205.99,
+      "title": {
+        "de": "Zertifiziert und generalüberholt Amazon Fire TV Cube | Streaming-Mediaplayer mit Sprachsteuerung mit Alexa, Wi-Fi 6E, 4K Ultra HD",
+        "en": "Zertifiziert und generalüberholt Amazon Fire TV Cube | Streaming-Mediaplayer mit Sprachsteuerung mit Alexa, Wi-Fi 6E, 4K Ultra HD"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "hot-wheels-premium-mclaren-mastercard-formel-1-team-rennwagen-lylz",
+      "asin": "B0F9Z1LYLZ",
+      "brand": "Hot Wheels",
+      "cat": "toys",
+      "now": 6.99,
+      "was": 12.99,
+      "title": {
+        "de": "Hot Wheels Premium McLaren MasterCard Formel 1 Team Rennwagen | Lando Norris Sammlerauto mit Real Riders Reifen & Metall-Karosserie & …",
+        "en": "Hot Wheels Premium McLaren MasterCard Formel 1 Team Rennwagen | Lando Norris Sammlerauto mit Real Riders Reifen & Metall-Karosserie & …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "russell-hobbs-heissluftfritteuse-satisfry-9-l-2-kammern-rapid-dwws",
+      "asin": "B0DWNFDWWS",
+      "brand": "Russell Hobbs",
+      "cat": "kitchen",
+      "now": 89.7,
+      "was": 159.95,
+      "title": {
+        "de": "Russell Hobbs Heißluftfritteuse, Satisfry 9 L, 2 Kammern, Rapid Air Fryer | 2 Fächer je 4,5 l, Sehr leiser Betrieb, 9 Programme …",
+        "en": "Russell Hobbs Heißluftfritteuse, Satisfry 9 L, 2 Kammern, Rapid Air Fryer | 2 Fächer je 4,5 l, Sehr leiser Betrieb, 9 Programme …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "zyhkon-bluetooth-kopfhoerer-mit-touchscreen-in-ear-kopfhoerer-jlk8",
+      "asin": "B0H2GSJLK8",
+      "brand": "ZYHKON",
+      "cat": "headphones",
+      "now": 19.99,
+      "was": 34.99,
+      "title": {
+        "de": "ZYHKON Bluetooth Kopfhörer mit Touchscreen, In Ear Kopfhörer Kabellos Bluetooth 5.4 mit ANC/ENC Mic mit Geräuschunterdrückung, 48H HiFi …",
+        "en": "ZYHKON Bluetooth Kopfhörer mit Touchscreen, In Ear Kopfhörer Kabellos Bluetooth 5.4 mit ANC/ENC Mic mit Geräuschunterdrückung, 48H HiFi …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch YuYalan02 (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by YuYalan02 (marketplace)."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "oral-b-io-aufsteckbuersten-kids-6-marvel-spiderman-schwarz-8-s-qw71",
+      "asin": "B0GCMLQW71",
+      "brand": "Oral-B",
+      "cat": "beauty",
+      "now": 34.98,
+      "was": 59.99,
+      "title": {
+        "de": "Oral-B iO Aufsteckbürsten Kids 6+ Marvel Spiderman, Schwarz, 8 Stück | Original Zahnbürstenaufsatz für Elektrische Zahnbürste Kinder ab …",
+        "en": "Oral-B iO Aufsteckbürsten Kids 6+ Marvel Spiderman, Schwarz, 8 Stück | Original Zahnbürstenaufsatz für Elektrische Zahnbürste Kinder ab …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "nbd-5k-digitalkamera-64mp-autofokus-16x-digitalzoom-3-zoll-180-qs8x",
+      "asin": "B0HFR9QS8X",
+      "brand": "NBD",
+      "cat": "computer",
+      "now": 118.78,
+      "was": 199.99,
+      "title": {
+        "de": "NBD 5K Digitalkamera 64MP, Autofokus, 16X Digitalzoom | 3 Zoll 180° Klappdisplay, WLAN, Mikrofon, Weitwinkel/Makro, 2 Akkus, 32GB …",
+        "en": "NBD 5K Digitalkamera 64MP, Autofokus, 16X Digitalzoom | 3 Zoll 180° Klappdisplay, WLAN, Mikrofon, Weitwinkel/Makro, 2 Akkus, 32GB …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch NiuBi (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by NiuBi (marketplace)."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
+      "id": "ultimea-2-1-soundbar-fuer-tv-geraete-mit-integriertem-subwoofe-1c8q",
+      "asin": "B0G6BT1C8Q",
+      "brand": "ULTIMEA",
+      "cat": "speaker",
+      "now": 59.98,
+      "was": 98.49,
+      "title": {
+        "de": "ULTIMEA 2.1 Soundbar für TV Geräte mit integriertem Subwoofer, APP-Steuerung, 132W All-in-One PC Soundbar für Gaming, TV Lautsprecher …",
+        "en": "ULTIMEA 2.1 Soundbar für TV Geräte mit integriertem Subwoofer, APP-Steuerung, 132W All-in-One PC Soundbar für Gaming, TV Lautsprecher …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Ultimea GmbH (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by Ultimea GmbH (marketplace)."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
+      "id": "dreame-l50s-pro-ultra-saugroboter-mit-wischfunktion-30-000-pa-yptn",
+      "asin": "B0H2F5YPTN",
+      "brand": "dreame",
+      "cat": "home",
+      "now": 499,
+      "was": 749,
+      "title": {
+        "de": "dreame L50s Pro Ultra Saugroboter mit Wischfunktion, 30.000 Pa | Mopp-Selbstreinigung 100 °C, Ecken/Kanten-Tiefenreinigung, DuoBrush …",
+        "en": "dreame L50s Pro Ultra Saugroboter mit Wischfunktion, 30.000 Pa | Mopp-Selbstreinigung 100 °C, Ecken/Kanten-Tiefenreinigung, DuoBrush …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "haarschneider-herren-barttrimmer-wiederaufladbar-haarschneidem-qsv6",
+      "asin": "B0CZ6QQSV6",
+      "brand": "CKCLR",
+      "cat": "beauty",
+      "now": 9.99,
+      "was": 14.99,
+      "title": {
+        "de": "Haarschneider Herren,Barttrimmer,Wiederaufladbar Haarschneidemaschine Profi",
+        "en": "Haarschneider Herren,Barttrimmer,Wiederaufladbar Haarschneidemaschine Profi"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch KAIHONGZHOU17-US (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by KAIHONGZHOU17-US (marketplace)."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "roborock-q7-l5-saugroboter-mit-wischfunktion-8-000-pa-saugkraf-nxxt",
+      "asin": "B0DWK7NXXT",
+      "brand": "roborock",
+      "cat": "home",
+      "now": 169.99,
+      "was": 249.99,
+      "title": {
+        "de": "roborock Q7 L5+ Saugroboter mit Wischfunktion, 8.000 Pa Saugkraft | Dual Anti-Tangle System, LiDAR-Navigation, Elektronischer …",
+        "en": "roborock Q7 L5+ Saugroboter mit Wischfunktion, 8.000 Pa Saugkraft | Dual Anti-Tangle System, LiDAR-Navigation, Elektronischer …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Roborock Official EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by Roborock Official EU (marketplace)."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "twister-armtrainer-13-27kg-verstellbarer-brusttrainer-maenner-2pln",
+      "asin": "B0FPCT2PLN",
+      "brand": "NOONCRAZY",
+      "cat": "sport",
+      "now": 16.99,
+      "was": 24.99,
+      "title": {
+        "de": "Twister Armtrainer, 13-27kg Verstellbarer Brusttrainer Männer & Frauen | Arm Chest Trainer mit Poster, Brusttrainer zur Verbesserung …",
+        "en": "Twister Armtrainer, 13-27kg Verstellbarer Brusttrainer Männer & Frauen | Arm Chest Trainer mit Poster, Brusttrainer zur Verbesserung …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch NOONCRAZY STORE (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by NOONCRAZY STORE (marketplace)."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "dhyala-luftreiniger-fuer-allergiker-haustiere-cadr-450m3-h-gro-thcp",
+      "asin": "B0HNK1THCP",
+      "brand": "Dhyala",
+      "cat": "home",
+      "now": 129.99,
+      "was": 189.99,
+      "title": {
+        "de": "Dhyala Luftreiniger für Allergiker & Haustiere, CADR 450m³/h, große Räume | Waschbarer HEPA-Doppelfilter entfernt 99,97% Pollen …",
+        "en": "Dhyala Luftreiniger für Allergiker & Haustiere, CADR 450m³/h, große Räume | Waschbarer HEPA-Doppelfilter entfernt 99,97% Pollen …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Clean Light (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by Clean Light (marketplace)."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "huion-inspiroy-h1060p-grafiktablett-10x6-25-zoll-12-hotkeys-ba-frew",
+      "asin": "B01HT0FREW",
+      "brand": "HUION",
+      "cat": "computer",
+      "now": 50.59,
+      "was": 72.99,
+      "title": {
+        "de": "HUION Inspiroy H1060P Grafiktablett, 10x6.25 Zoll, 12 Hotkeys | Batterieloser Stift, Für Win Mac Android, Ideal zum Zeichnen und …",
+        "en": "HUION Inspiroy H1060P Grafiktablett, 10x6.25 Zoll, 12 Hotkeys | Batterieloser Stift, Für Win Mac Android, Ideal zum Zeichnen und …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch HawkForceDirect (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by HawkForceDirect (marketplace)."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "hot-wheels-1-64-die-cast-20er-geschenkset-sortiment-stile-koen-645o",
+      "asin": "B01BMW645O",
+      "brand": "Hot Wheels",
+      "cat": "toys",
+      "now": 21.49,
+      "was": 30.99,
+      "title": {
+        "de": "Hot Wheels 1:64 Die-Cast 20er Geschenkset Sortiment (Stile können variieren)",
+        "en": "Hot Wheels 1:64 Die-Cast 20er Geschenkset Sortiment (Stile können variieren)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "akku-staubsauger-kabellos-50mins-40kpa-450w-akkustaubsauger-st-dy1k",
+      "asin": "B0DJKRDY1K",
+      "brand": "Ivormentico",
+      "cat": "home",
+      "now": 69.99,
+      "was": 99.99,
+      "title": {
+        "de": "Akku Staubsauger Kabellos 50Mins/40KPA/450W, Akkustaubsauger, Staubsauger | Akku Staubsauger mit Geen LED, Kabelloser Staubsauger mit …",
+        "en": "Akku Staubsauger Kabellos 50Mins/40KPA/450W, Akkustaubsauger, Staubsauger | Akku Staubsauger mit Geen LED, Kabelloser Staubsauger mit …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Langka tec (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by Langka tec (marketplace)."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
+      "id": "15-6-portable-monitor-mit-kickstand-1080p-fhd-laptop-monitor-e-d977",
+      "asin": "B0HCNJD977",
+      "brand": "KEEPTIME",
+      "cat": "computer",
+      "now": 56.98,
+      "was": 79.99,
+      "title": {
+        "de": "15,6\" Portable Monitor mit Kickstand, 1080P FHD Laptop Monitor Erweiterung | Tragbarer Monitor USB-C/HDMI, Laptop Bildschirm …",
+        "en": "15,6\" Portable Monitor mit Kickstand, 1080P FHD Laptop Monitor Erweiterung | Tragbarer Monitor USB-C/HDMI, Laptop Bildschirm …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Dianyi-US (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by Dianyi-US (marketplace)."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "auralome-duftkerzen-geschenkset-duft-kerzen-set-geschenke-kerz-7rgd",
+      "asin": "B0FHGQ7RGD",
+      "brand": "Auralome",
+      "cat": "home",
+      "now": 9.99,
+      "was": 13.99,
+      "title": {
+        "de": "Auralome Duftkerzen Geschenkset Duft Kerzen Set - Geschenke Kerze Geschenk Kerzenset Weihnachten Klein Weihnachtsgeschenke Kerzen in …",
+        "en": "Auralome Duftkerzen Geschenkset Duft Kerzen Set - Geschenke Kerze Geschenk Kerzenset Weihnachten Klein Weihnachtsgeschenke Kerzen in …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Auralome (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by Auralome (marketplace)."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "ultimea-soundbar-fuer-tv-geraete-mit-kabellosem-subwoofer-blue-sl5v",
+      "asin": "B0GVJHSL5V",
+      "brand": "ULTIMEA",
+      "cat": "speaker",
+      "now": 84.97,
+      "was": 117.99,
+      "title": {
+        "de": "ULTIMEA Soundbar für TV Geräte mit kabellosem Subwoofer, Bluetooth® 6.0 | 2.1-Kanal TV Lautsprecher mit VoiceMX, BassMX, App-Steuerung …",
+        "en": "ULTIMEA Soundbar für TV Geräte mit kabellosem Subwoofer, Bluetooth® 6.0 | 2.1-Kanal TV Lautsprecher mit VoiceMX, BassMX, App-Steuerung …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Ultimea GmbH (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by Ultimea GmbH (marketplace)."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
+      "id": "einhell-akku-bohrschrauber-te-cd-18-40-li-2x1-5-ah-pxc-18-v-40-81n9",
+      "asin": "B086N681N9",
+      "brand": "Einhell",
+      "cat": "tools",
+      "now": 90,
+      "was": 124.95,
+      "title": {
+        "de": "Einhell Akku-Bohrschrauber TE-CD 18/40 Li (2x1,5 Ah) | PXC | 18 V | 40 Nm | 13-mm-Bohrfutter | 2-Gang | Drehzahlelektronik | LED | 2x …",
+        "en": "Einhell Akku-Bohrschrauber TE-CD 18/40 Li (2x1,5 Ah) | PXC | 18 V | 40 Nm | 13-mm-Bohrfutter | 2-Gang | Drehzahlelektronik | LED | 2x …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "aimapow-9000a-starthilfe-powerbank-12v-fuer-benziner-10-0l-die-2fr7",
+      "asin": "B0FWR22FR7",
+      "brand": "AIMAPOW",
+      "cat": "tools",
+      "now": 36.12,
+      "was": 49.99,
+      "title": {
+        "de": "AIMAPOW 9000A Starthilfe Powerbank 12V für Benziner & 10,0L Diesel | Auto Starthilfe mit LED-Taschenlampe, großen Bildschirm …",
+        "en": "AIMAPOW 9000A Starthilfe Powerbank 12V für Benziner & 10,0L Diesel | Auto Starthilfe mit LED-Taschenlampe, großen Bildschirm …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch STZCEU (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = was-price per Amazon. Sold by STZCEU (marketplace)."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
+      "id": "xiaomi-poco-x8-smartphone-6-128-gb-weiss-8340mah-akku-67w-lade-p1jk",
+      "asin": "B0HJWTP1JK",
+      "brand": "Xiaomi",
+      "cat": "phone",
+      "now": 269.9,
+      "was": 369.9,
+      "title": {
+        "de": "Xiaomi Poco X8, Smartphone 6+128 GB, Weiß, 8340mAh Akku, 67W Laden | 6,83\"-1,5K-AMOLED-Display, Snapdragon® 6s Gen 4, 50-MP-Kamera mit …",
+        "en": "Xiaomi Poco X8, Smartphone 6+128 GB, Weiß, 8340mAh Akku, 67W Laden | 6,83\"-1,5K-AMOLED-Display, Snapdragon® 6s Gen 4, 50-MP-Kamera mit …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "ecosa-wasserkocher-mit-temperatureinstellung-glas-edelstahl-te-gmyy",
+      "asin": "B0FMYBGMYY",
+      "brand": "ecosa",
+      "cat": "kitchen",
+      "now": 25.42,
+      "was": 34.9,
+      "title": {
+        "de": "Ecosa® Wasserkocher mit Temperatureinstellung Glas Edelstahl - Teekocher - 1,7 Liter 2.200 Watt - BPA Frei mit Temperaturwahl …",
+        "en": "Ecosa® Wasserkocher mit Temperatureinstellung Glas Edelstahl - Teekocher - 1,7 Liter 2.200 Watt - BPA Frei mit Temperaturwahl …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Enstore Deutschland (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = was-price per Amazon. Sold by Enstore Deutschland (marketplace)."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
+      "id": "ruikasi-flanell-winter-bettwaesche-135x200-grau-warm-winterbet-bqdp",
+      "asin": "B0GSZ7BQDP",
+      "brand": "RUIKASI",
+      "cat": "home",
+      "now": 20.38,
+      "was": 27.97,
+      "title": {
+        "de": "RUIKASI Flanell Winter Bettwäsche 135x200 Grau Warm WinterBettwäsche | 2tlg Kuschel Plüsch Fleece 1 Bettbezug 1 Kissenbezüge 80x80 mit …",
+        "en": "RUIKASI Flanell Winter Bettwäsche 135x200 Grau Warm WinterBettwäsche | 2tlg Kuschel Plüsch Fleece 1 Bettbezug 1 Kissenbezüge 80x80 mit …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch RUIKASI (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by RUIKASI (marketplace)."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
+      "id": "nackeo-starthilfe-powerbank-fuer-pkw-12v-batterie-booster-bis-l5gw",
+      "asin": "B0FN85L5GW",
+      "brand": "NACKEO",
+      "cat": "tools",
+      "now": 38.24,
+      "was": 49.99,
+      "title": {
+        "de": "NACKEO Starthilfe Powerbank für PKW, 12V Batterie Booster (bis zu Allen Benzinmotoren und 10L Diesel), Starter Powerbank mit …",
+        "en": "NACKEO Starthilfe Powerbank für PKW, 12V Batterie Booster (bis zu Allen Benzinmotoren und 10L Diesel), Starter Powerbank mit …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch NACKEO AUTO (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = was-price per Amazon. Sold by NACKEO AUTO (marketplace)."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
+      "id": "16-stueck-precision-clean-aufsteckbuersten-kompatibel-mit-oral-wkfm",
+      "asin": "B083BCWKFM",
+      "brand": "Betterchoi",
+      "cat": "beauty",
+      "now": 7.64,
+      "was": 9.99,
+      "title": {
+        "de": "16 Stück Precision Clean Aufsteckbürsten Kompatibel mit Oral B Elektrische Zahnbürsten, Schwarz",
+        "en": "16 Stück Precision Clean Aufsteckbürsten Kompatibel mit Oral B Elektrische Zahnbürsten, Schwarz"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch DailyMeet (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = was-price per Amazon. Sold by DailyMeet (marketplace)."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "winter-pluesch-bettwaesche-flanell-fleece-warm-135x200-2teilig-h4mj",
+      "asin": "B0GSQMH4MJ",
+      "brand": "Tifschlaf",
+      "cat": "home",
+      "now": 19.98,
+      "was": 25.99,
+      "title": {
+        "de": "Winter Plüsch Bettwäsche Flanell Fleece Warm 135x200 2teilig, Beige | Thermo Winterbettwäsche Samt Bettbezug + 1 Kissenbezug 80x80 mit …",
+        "en": "Winter Plüsch Bettwäsche Flanell Fleece Warm 135x200 2teilig, Beige | Thermo Winterbettwäsche Samt Bettbezug + 1 Kissenbezug 80x80 mit …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Tifschlaf (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by Tifschlaf (marketplace)."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
+      "id": "bedsure-bettwaesche-200x200-baumwolle-3teilig-grau-beige-baumw-53my",
+      "asin": "B07G3153MY",
+      "brand": "BEDSURE",
+      "cat": "home",
+      "now": 31.23,
+      "was": 39.99,
+      "title": {
+        "de": "BEDSURE Bettwäsche 200x200 Baumwolle 3teilig - Grau-Beige | Baumwolle Bettwäsche mit Reißverschluss, ÖKO-TEX Wendbar, Bettbezug …",
+        "en": "BEDSURE Bettwäsche 200x200 Baumwolle 3teilig - Grau-Beige | Baumwolle Bettwäsche mit Reißverschluss, ÖKO-TEX Wendbar, Bettbezug …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Bedsure EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by Bedsure EU (marketplace)."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "accenter-vakuumierbeutel-23x33-cm-100-beutel-210-microns-profi-w628",
+      "asin": "B08D77W628",
+      "brand": "Accenter",
+      "cat": "kitchen",
+      "now": 19.54,
+      "was": 24.99,
+      "title": {
+        "de": "Accenter Vakuumierbeutel 23x33 cm/100 Beutel 210 Microns Profi fur Vakuumierer & Lebensmittel Vakuumiergerat, BPA-frei, Sehr Stark …",
+        "en": "Accenter Vakuumierbeutel 23x33 cm/100 Beutel 210 Microns Profi fur Vakuumierer & Lebensmittel Vakuumiergerat, BPA-frei, Sehr Stark …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch BoxLegend EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = was-price per Amazon. Sold by BoxLegend EU (marketplace)."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2026-12-29"
+    },
+    {
+      "id": "hot-wheels-formula-1-2025-10er-pack-set-aus-10-druckguss-renna-vfjk",
+      "asin": "B0G3QKVFJK",
+      "brand": "Hot Wheels",
+      "cat": "toys",
+      "now": 19.99,
+      "was": 24.99,
+      "title": {
+        "de": "Hot Wheels Formula 1 2025 10er-Pack | Set aus 10 Druckguss-Rennautos im Maßstab 1:64, eins für jedes F1-Team, authentische Details, JMM24",
+        "en": "Hot Wheels Formula 1 2025 10er-Pack | Set aus 10 Druckguss-Rennautos im Maßstab 1:64, eins für jedes F1-Team, authentische Details, JMM24"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "8-stueck-interspace-und-8-stueck-ortho-care-essentials-aufstec-vz7w",
+      "asin": "B09YXFVZ7W",
+      "brand": "valuabletry",
+      "cat": "beauty",
+      "now": 7.99,
+      "was": 9.99,
+      "title": {
+        "de": "8 Stück Interspace und 8 Stück Ortho Care Essentials Aufsteckbürsten, Kompatibel mit Oral B elektrische Zahnbürste",
+        "en": "8 Stück Interspace und 8 Stück Ortho Care Essentials Aufsteckbürsten, Kompatibel mit Oral B elektrische Zahnbürste"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch WanErUKshop (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = was-price per Amazon. Sold by WanErUKshop (marketplace)."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "120-stueck-backpapier-fuer-heissluftfritteuse-ninja-dual-stone-tpwn",
+      "asin": "B0BW3NTPWN",
+      "brand": "Stone TH",
+      "cat": "kitchen",
+      "now": 7.99,
+      "was": 9.99,
+      "title": {
+        "de": "120 Stück Backpapier für Heißluftfritteuse Ninja Dual, Stone TH Airfryer mit Doppelkammer Pergamentpapier Liner Kompatibel mit Ninja …",
+        "en": "120 Stück Backpapier für Heißluftfritteuse Ninja Dual, Stone TH Airfryer mit Doppelkammer Pergamentpapier Liner Kompatibel mit Ninja …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch MooMeyo (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = was-price per Amazon. Sold by MooMeyo (marketplace)."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "100-stueck-backpapier-fuer-heissluftfritteuse-4-5l-8l-stone-th-jg7j",
+      "asin": "B0BV6TJG7J",
+      "brand": "Stone TH",
+      "cat": "kitchen",
+      "now": 7.99,
+      "was": 9.99,
+      "title": {
+        "de": "100 Stück Backpapier für Heißluftfritteuse 4,5L-8L, Stone TH 20-24cm Airfryer Backpapier Pergamentpapier Liner Kompatibel mit COSORI …",
+        "en": "100 Stück Backpapier für Heißluftfritteuse 4,5L-8L, Stone TH 20-24cm Airfryer Backpapier Pergamentpapier Liner Kompatibel mit COSORI …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch MooMeyo (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = was-price per Amazon. Sold by MooMeyo (marketplace)."
+      },
+      "added": "2026-12-22T08:22:00+01:00",
+      "checked": "2026-12-22T08:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
       "id": "botanique-whitening-simply-peppermint-prevents-germs-and-impro-o9za",
       "asin": "B00755O9ZA",
       "brand": "Himalaya",
