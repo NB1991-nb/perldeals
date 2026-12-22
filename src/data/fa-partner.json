@@ -1105,6 +1105,105 @@
     "rechtsschutzversicherung-sinnvoll"
    ],
    "updated": "2026-12-22"
+  },
+  {
+   "slug": "barmenia-zahnzusatzversicherung",
+   "provKey": "barmeniadirekt",
+   "name": "Barmenia Zahnzusatzversicherung",
+   "kat": "Zahnzusatzversicherung",
+   "vergleich": [],
+   "title": "Barmenia „Mehr Zahn Kompakt“: Zahnzusatzversicherung mit 4 Stufen im Check",
+   "desc": "Barmenia Mehr Zahn Kompakt (seit 1.11.2026): Zahnersatz, Behandlung, Prophylaxe und Kieferorthopädie in Stufen 70/80/90/100 %, keine Wartezeit, Leistungsstaffel in den ersten 4 Jahren. Stand 05.10.2026.",
+   "lead": "Seit dem 1. November 2026 bündelt die Barmenia Krankenversicherung ihre Zahnzusatzversicherung im Tarif „Mehr Zahn Kompakt“. Zahnersatz, Zahnbehandlung, Prophylaxe und Kieferorthopädie stecken in einem Tarif – du wählst nur die Leistungsstufe 70, 80, 90 oder 100 Prozent.",
+   "facts": [
+    [
+     "Tarif",
+     "Mehr Zahn Kompakt (seit 01.11.2026)"
+    ],
+    [
+     "Stufen",
+     "70, 80, 90 oder 100 %"
+    ],
+    [
+     "Zahnbehandlung und Prophylaxe",
+     "100 % in den Stufen 80, 90, 100; 70 % in Stufe 70"
+    ],
+    [
+     "Zahnersatz",
+     "je nach Stufe; Regelversorgung in allen Stufen vollständig versichert"
+    ],
+    [
+     "Wartezeit",
+     "keine"
+    ],
+    [
+     "Leistungsstaffel",
+     "Höchstgrenzen in den ersten 4 Kalenderjahren (Prophylaxe ausgenommen); entfällt bei Unfällen"
+    ],
+    [
+     "Zahnaufhellung",
+     "alle zwei Jahre bis 250 €"
+    ],
+    [
+     "Kieferorthopädie",
+     "Kinder/Jugendliche unabhängig vom Schweregrad bei Beginn vor 18; Erwachsene nur bei Unfall oder schwerer Erkrankung"
+    ]
+   ],
+   "pros": [
+    "Keine Wartezeit",
+    "Alles in einem Tarif, nur Stufe wählen",
+    "Regelversorgung beim Zahnersatz in allen Stufen voll versichert",
+    "Wechselvorteil: Staffel endet schon ab dem 3. Jahr nach mind. 6 Monaten Vorversicherung"
+   ],
+   "cons": [
+    "Leistungsstaffel in den ersten 4 Jahren",
+    "Kieferorthopädie für Erwachsene nur bei Unfall oder schwerer Erkrankung",
+    "Beitrag hängt von Alter und Stufe ab – vorher berechnen"
+   ],
+   "sections": [
+    [
+     "Für wen lohnt sich Mehr Zahn Kompakt?",
+     [
+      "Für gesetzlich Versicherte, die bei Zahnersatz und Prophylaxe weniger selbst zahlen wollen und eine Lösung ohne Wartezeit suchen. Wer schon länger eine Zahnzusatzversicherung hatte, profitiert vom Wechselvorteil. Worauf du bei Zahnzusatzversicherungen generell achten solltest: /geld/ratgeber/zahnzusatzversicherung-worauf-achten/."
+     ]
+    ],
+    [
+     "Einstieg mit Stufe 70",
+     [
+      "Die Stufe 70 lässt sich laut Barmenia ohne erneute Gesundheitsprüfung und ohne Wartezeiten aufstocken – zum 21. Geburtstag oder einmalig nach sieben Versicherungsjahren."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Hat die Barmenia Zahnzusatzversicherung eine Wartezeit?",
+     "Nein. Leistungen sind direkt nach Vertragsschluss im Rahmen der Leistungsstaffel nutzbar."
+    ],
+    [
+     "Welche Stufen gibt es?",
+     "70, 80, 90 und 100 Prozent."
+    ],
+    [
+     "Was ist die Leistungsstaffel?",
+     "In den ersten vier Kalenderjahren gelten Höchstgrenzen für die Erstattung; ab dem fünften Jahr entfallen sie (Prophylaxe ausgenommen)."
+    ]
+   ],
+   "ctas": [
+    [
+     "Beitrag bei BarmeniaDirekt berechnen",
+     "https://www.financeads.net/tc.php?t=90757C116927101T"
+    ]
+   ],
+   "sources": [
+    [
+     "Cash.: Barmenia Kranken ordnet Zahnzusatzversicherung mit vier Tarifstufen neu (05.10.2026)",
+     "https://www.cash-online.de/a/barmenia-kranken-ordnet-zahnzusatzversicherung-mit-vier-tarifstufen-neu-726988/"
+    ]
+   ],
+   "ratgeber": [
+    "zahnzusatzversicherung-worauf-achten"
+   ],
+   "updated": "2026-12-22"
   }
  ]
 }
