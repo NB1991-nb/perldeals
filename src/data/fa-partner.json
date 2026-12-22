@@ -1503,6 +1503,106 @@
     "kreditkarte-oder-debitkarte"
    ],
    "updated": "2026-12-22"
+  },
+  {
+   "slug": "accountable-steuer-app",
+   "provKey": "accountable",
+   "name": "Accountable Steuer-App",
+   "kat": "Buchhaltung für Selbstständige",
+   "vergleich": [],
+   "title": "Accountable: Buchhaltungs- und Steuer-App für Selbstständige – Preise und Funktionen",
+   "desc": "Accountable für Selbstständige: Rechnungen und E-Rechnungen, Belegerkennung, Umsatzsteuer-, Gewerbesteuer- und Einkommensteuererklärung direkt ans Finanzamt. Kostenloses Paket, bezahlte Tarife ab 1,50 €/Monat (laut Anbieter).",
+   "lead": "Accountable richtet sich an Selbstständige und Freiberufler in Deutschland, die ihre Buchhaltung und Steuererklärungen ohne Steuerberater per App erledigen wollen. Alle Angaben stammen von der Anbieterseite – Aktionspreise ändern sich häufig.",
+   "facts": [
+    [
+     "Zielgruppe",
+     "Selbstständige und Freiberufler in Deutschland (laut Anbieter über 40.000 Nutzer)"
+    ],
+    [
+     "Preise",
+     "kostenloses Paket; bezahlte Tarife ab 1,50 € im Monat (Aktionspreis laut Anbieter)"
+    ],
+    [
+     "Testphase",
+     "14 Tage kostenlos und unverbindlich"
+    ],
+    [
+     "Rechnungen",
+     "unbegrenzt, inkl. E-Rechnung (XRechnung, ZUGFeRD)"
+    ],
+    [
+     "Belege",
+     "Texterkennung mit Vorschlägen für absetzbare Ausgaben"
+    ],
+    [
+     "Steuern",
+     "Einkommensteuer-, Umsatzsteuer- und Gewerbesteuererklärung direkt ans Finanzamt"
+    ],
+    [
+     "Hilfe",
+     "Steuer-Coaches per Telefon, Chat, E-Mail; KI-Steuerassistent"
+    ],
+    [
+     "Garantie",
+     "Erstattung von Nachzahlungen durch eigene Fehler bis 500 €"
+    ]
+   ],
+   "pros": [
+    "Kostenloser Einstieg möglich",
+    "E-Rechnungen direkt integriert",
+    "Steuererklärungen ohne Steuerberater",
+    "Persönliche Steuer-Coaches"
+   ],
+   "cons": [
+    "Ersetzt bei komplexen Fällen keinen Steuerberater",
+    "Aktionspreise – reguläre Preise vor Abschluss prüfen",
+    "Nur für Selbstständige in Deutschland"
+   ],
+   "sections": [
+    [
+     "Für wen lohnt sich Accountable?",
+     [
+      "Für Freiberufler und kleine Selbstständige mit überschaubarer Buchhaltung, die Rechnungen schreiben, Belege sammeln und Steuererklärungen selbst abgeben wollen. Termine und Fristen findest du in /geld/ratgeber/steuererklaerung-frist-2025/."
+     ]
+    ],
+    [
+     "Was du vorher prüfen solltest",
+     [
+      "Vergleiche den regulären Preis nach Ablauf der Aktion und ob dein Fall (z. B. Bilanzierung, Mitarbeitende) abgedeckt ist. Bei Unsicherheit ist ein Steuerberater die sichere Wahl."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Was kostet Accountable?",
+     "Es gibt ein kostenloses Paket; bezahlte Tarife starten laut Anbieter ab 1,50 € im Monat (Aktionspreis)."
+    ],
+    [
+     "Kann ich mit Accountable die Steuererklärung abgeben?",
+     "Ja, laut Anbieter lassen sich Einkommensteuer-, Umsatzsteuer- und Gewerbesteuererklärung direkt ans Finanzamt senden."
+    ],
+    [
+     "Kann ich Accountable testen?",
+     "Ja, 14 Tage kostenlos und unverbindlich."
+    ]
+   ],
+   "ctas": [
+    [
+     "Zu Accountable",
+     "https://www.financeads.net/tc.php?t=90757C365471448T"
+    ]
+   ],
+   "sources": [
+    [
+     "Accountable: Buchhaltungsvergleich x Accountable (Anbieterseite, abgerufen 22.12.2026)",
+     "https://www.accountable.de/buchhaltungsvergleich-x-accountable/"
+    ]
+   ],
+   "ratgeber": [
+    "steuererklaerung-frist-2025",
+    "was-aendert-sich-2027-geld"
+   ],
+   "updated": "2026-12-22"
   }
  ]
 }
