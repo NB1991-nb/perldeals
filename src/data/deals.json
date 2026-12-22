@@ -3,6 +3,63 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "soudorv-smartwatch-herren-damen-1-57-hd-mit-telefonfunktion-wa-c3yl",
+      "asin": "B0HPK4C3YL",
+      "brand": "Soudorv",
+      "cat": "watch",
+      "now": 18.99,
+      "was": 89.99,
+      "title": {
+        "de": "Soudorv Smartwatch Herren Damen 1,57\" HD mit Telefonfunktion Wasserdicht | 110+ Sportmodi, Aktivitätstracker, Schlafmonitor …",
+        "en": "Soudorv Smartwatch Herren Damen 1,57\" HD mit Telefonfunktion Wasserdicht | 110+ Sportmodi, Aktivitätstracker, Schlafmonitor …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Linswee (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = was-price per Amazon. Sold by Linswee (marketplace)."
+      },
+      "added": "2026-12-22T15:22:00+01:00",
+      "checked": "2026-12-22T15:22:00+01:00",
+      "validUntil": "2026-12-24"
+    },
+    {
+      "id": "soundcore-by-anker-p30i-kabellose-ohrhoerer-smarter-geraeuschu-7c8c",
+      "asin": "B0CRTN7C8C",
+      "brand": "Soundcore",
+      "cat": "headphones",
+      "now": 29.99,
+      "was": 59.99,
+      "title": {
+        "de": "Soundcore by Anker P30i Kabellose Ohrhörer Smarter Geräuschunterdrückung | kraftvollem Bass, 10h/45h Akku, 2-in-1-Schutzhülle und …",
+        "en": "Soundcore by Anker P30i Kabellose Ohrhörer Smarter Geräuschunterdrückung | kraftvollem Bass, 10h/45h Akku, 2-in-1-Schutzhülle und …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch AnkerDirect DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by AnkerDirect DE (marketplace)."
+      },
+      "added": "2026-12-22T15:22:00+01:00",
+      "checked": "2026-12-22T15:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "xppen-artist-13-3-pro-v2-grafikdisplay-fuer-pc-13-3-zoll-grafi-cwwf",
+      "asin": "B0DM1SCWWF",
+      "brand": "XP-Pen",
+      "cat": "computer",
+      "now": 199.99,
+      "was": 299.99,
+      "title": {
+        "de": "XPPen Artist 13.3 Pro V2 Grafikdisplay für PC, 13.3 Zoll Grafiktablett mit 16K Stift, 99% sRGB, kompatibel mit Windows, macOS, Android …",
+        "en": "XPPen Artist 13.3 Pro V2 Grafikdisplay für PC, 13.3 Zoll Grafiktablett mit 16K Stift, 99% sRGB, kompatibel mit Windows, macOS, Android …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch XPPEN Direct DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by XPPEN Direct DE (marketplace)."
+      },
+      "added": "2026-12-22T15:22:00+01:00",
+      "checked": "2026-12-22T15:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
       "id": "kopfhoerer-kabellos-bluetooth-5-4-bluetooth-kopfhoerer-sport-h-8szy",
       "asin": "B0HPVQ8SZY",
       "brand": "IKT",
