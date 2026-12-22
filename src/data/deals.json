@@ -3,6 +3,215 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "kopfhoerer-kabellos-bluetooth-5-4-bluetooth-kopfhoerer-sport-h-8szy",
+      "asin": "B0HPVQ8SZY",
+      "brand": "IKT",
+      "cat": "headphones",
+      "now": 14.99,
+      "was": 49.99,
+      "title": {
+        "de": "Kopfhörer Kabellos Bluetooth 5.4, Bluetooth Kopfhörer Sport HiFi Stereo, In Ear Kopfhörer mit 4 ENC Noise Cancelling Mics,Tiefer Bass …",
+        "en": "Kopfhörer Kabellos Bluetooth 5.4, Bluetooth Kopfhörer Sport HiFi Stereo, In Ear Kopfhörer mit 4 ENC Noise Cancelling Mics,Tiefer Bass …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch IKT Direktverkauf (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = was-price per Amazon. Sold by IKT Direktverkauf (marketplace)."
+      },
+      "added": "2026-12-22T13:22:00+01:00",
+      "checked": "2026-12-22T13:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
+      "id": "roborock-qrevo-edge-2-saugroboter-mit-wischfunktion-25-000pa-s-2cgg",
+      "asin": "B0GMH82CGG",
+      "brand": "roborock",
+      "cat": "home",
+      "now": 499.99,
+      "was": 889.99,
+      "title": {
+        "de": "roborock Qrevo Edge 2 Saugroboter mit Wischfunktion, 25.000Pa Saugkraft | 80 °C Heißwasser-Moppwäsche, FlexiArm-Technologie …",
+        "en": "roborock Qrevo Edge 2 Saugroboter mit Wischfunktion, 25.000Pa Saugkraft | 80 °C Heißwasser-Moppwäsche, FlexiArm-Technologie …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Roborock Official EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by Roborock Official EU (marketplace)."
+      },
+      "added": "2026-12-22T13:22:00+01:00",
+      "checked": "2026-12-22T13:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "severin-kaffeemaschine-kaffeeautomat-mit-glaskanne-1-25-l-durc-fsx7",
+      "asin": "B0FV88FSX7",
+      "brand": "SEVERIN",
+      "cat": "kitchen",
+      "now": 33.99,
+      "was": 59.99,
+      "title": {
+        "de": "Severin Kaffeemaschine, Kaffeeautomat mit Glaskanne, 1,25 L | Durchbrühdeckel, Tropfstopp, Schwenkfilter, Abschaltautomatik …",
+        "en": "Severin Kaffeemaschine, Kaffeeautomat mit Glaskanne, 1,25 L | Durchbrühdeckel, Tropfstopp, Schwenkfilter, Abschaltautomatik …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-22T13:22:00+01:00",
+      "checked": "2026-12-22T13:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "roborock-qrevo-2-pro-saugroboter-mit-wischfunktion-25-000-pa-s-g9vs",
+      "asin": "B0GZZTG9VS",
+      "brand": "roborock",
+      "cat": "home",
+      "now": 399.98,
+      "was": 689.99,
+      "title": {
+        "de": "roborock Qrevo 2 Pro Saugroboter mit Wischfunktion, 25.000 Pa Saugkraft | Dual Anti-Tangle-System, Automatisches Entfernen des Mopps …",
+        "en": "roborock Qrevo 2 Pro Saugroboter mit Wischfunktion, 25.000 Pa Saugkraft | Dual Anti-Tangle-System, Automatisches Entfernen des Mopps …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Roborock Official EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by Roborock Official EU (marketplace)."
+      },
+      "added": "2026-12-22T13:22:00+01:00",
+      "checked": "2026-12-22T13:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "yangbaga-edelstahl-katzenklo-mit-hohem-rand-offenes-katzenklo-v1t4",
+      "asin": "B0F9PBV1T4",
+      "brand": "Yangbaga",
+      "cat": "home",
+      "now": 39.89,
+      "was": 65.99,
+      "title": {
+        "de": "Yangbaga Edelstahl Katzenklo mit Hohem Rand: Offenes Katzenklo mit Schaufel | 60x40x30cm Größe-Geruchsfreie-Auslaufsicher-Griff …",
+        "en": "Yangbaga Edelstahl Katzenklo mit Hohem Rand: Offenes Katzenklo mit Schaufel | 60x40x30cm Größe-Geruchsfreie-Auslaufsicher-Griff …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Advancing Cat (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by Advancing Cat (marketplace)."
+      },
+      "added": "2026-12-22T13:22:00+01:00",
+      "checked": "2026-12-22T13:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "bruno-banani-bb-energy-deodorant-body-spray-holziger-maskuline-fl8c",
+      "asin": "B0FJ2KFL8C",
+      "brand": "bruno banani",
+      "cat": "beauty",
+      "now": 2.65,
+      "was": 3.99,
+      "title": {
+        "de": "bruno banani bb Energy Deodorant Body Spray, holziger, maskuliner Fougère-Duft, vegane Formel, langanhaltendes Deo, 150 ml",
+        "en": "bruno banani bb Energy Deodorant Body Spray, holziger, maskuliner Fougère-Duft, vegane Formel, langanhaltendes Deo, 150 ml"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-22T13:22:00+01:00",
+      "checked": "2026-12-22T13:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "hot-wheels-monster-trucks-rc-tiger-shark-climber-grosser-ferng-97xf",
+      "asin": "B0DMWF97XF",
+      "brand": "Hot Wheels",
+      "cat": "toys",
+      "now": 52.8,
+      "was": 74.99,
+      "title": {
+        "de": "Hot Wheels Monster Trucks RC Tiger Shark Climber | Großer ferngesteuerter Spielzeug-LKW mit 3 Fahrmodi: Rennen, Klettern & Stunts, JFR39",
+        "en": "Hot Wheels Monster Trucks RC Tiger Shark Climber | Großer ferngesteuerter Spielzeug-LKW mit 3 Fahrmodi: Rennen, Klettern & Stunts, JFR39"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch blitz.versand (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by blitz.versand (marketplace)."
+      },
+      "added": "2026-12-22T13:22:00+01:00",
+      "checked": "2026-12-22T13:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "yankee-candle-duftkerze-im-glas-gross-vanilla-kerze-mit-langer-ikhy",
+      "asin": "B01AWIIKHY",
+      "brand": "Yankee Candle",
+      "cat": "home",
+      "now": 24.48,
+      "was": 34.99,
+      "title": {
+        "de": "Yankee Candle Duftkerze im Glas (groß) | Vanilla | Kerze mit langer Brenndauer bis zu 150 Stunden | Perfekte Geschenke für Frauen",
+        "en": "Yankee Candle Duftkerze im Glas (groß) | Vanilla | Kerze mit langer Brenndauer bis zu 150 Stunden | Perfekte Geschenke für Frauen"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-22T13:22:00+01:00",
+      "checked": "2026-12-22T13:22:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "dr-wack-cw1-100-super-scheibenreiniger-40-ml-i-premium-scheibe-so84",
+      "asin": "B003FSSO84",
+      "brand": "Dr. Wack",
+      "cat": "tools",
+      "now": 4,
+      "was": 5.6,
+      "title": {
+        "de": "Dr. Wack – CW1:100 Super Scheibenreiniger 40 ml I Premium Scheibenreiniger-Konzentrat für alle Scheibenwaschanlagen & …",
+        "en": "Dr. Wack – CW1:100 Super Scheibenreiniger 40 ml I Premium Scheibenreiniger-Konzentrat für alle Scheibenwaschanlagen & …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-22T13:22:00+01:00",
+      "checked": "2026-12-22T13:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "wolfang-dashcam-mini-2-5k-wi-fi-dash-cam-2-ips-versteckte-dash-4fjq",
+      "asin": "B0F2MX4FJQ",
+      "brand": "WOLFANG",
+      "cat": "tools",
+      "now": 25.92,
+      "was": 33.98,
+      "title": {
+        "de": "WOLFANG Dashcam, Mini 2.5K Wi-Fi Dash Cam, 2\" IPS-Versteckte Dash Cam Auto | Ultra-Nachtsicht, Auto-Kamera mit 170°-Weitwinkel, WDR, 24 …",
+        "en": "WOLFANG Dashcam, Mini 2.5K Wi-Fi Dash Cam, 2\" IPS-Versteckte Dash Cam Auto | Ultra-Nachtsicht, Auto-Kamera mit 170°-Weitwinkel, WDR, 24 …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-22T13:22:00+01:00",
+      "checked": "2026-12-22T13:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "accmuzzy-9l-waschmittel-pods-aufbewahrung-grosse-waschmittelbo-rvc5",
+      "asin": "B0DJQMRVC5",
+      "brand": "Accmuzzy",
+      "cat": "home",
+      "now": 14.39,
+      "was": 17.99,
+      "title": {
+        "de": "Accmuzzy 9L Waschmittel Pods Aufbewahrung, große Waschmittelbox für Waschpods und Waschpulver mit Schiebedeckel, Messbecher und …",
+        "en": "Accmuzzy 9L Waschmittel Pods Aufbewahrung, große Waschmittelbox für Waschpods und Waschpulver mit Schiebedeckel, Messbecher und …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Accmuzzy (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = was-price per Amazon. Sold by Accmuzzy (marketplace)."
+      },
+      "added": "2026-12-22T13:22:00+01:00",
+      "checked": "2026-12-22T13:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
       "id": "smartwatch-mit-telefonfunktion-smartwatch-fuer-damen-herren-1-2hmn",
       "asin": "B0CVX92HMN",
       "brand": "RUIMEN",
