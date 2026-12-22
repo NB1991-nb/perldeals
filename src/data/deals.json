@@ -3,6 +3,44 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "botanique-whitening-simply-peppermint-prevents-germs-and-impro-o9za",
+      "asin": "B00755O9ZA",
+      "brand": "Himalaya",
+      "cat": "beauty",
+      "now": 5.47,
+      "was": 9.99,
+      "title": {
+        "de": "Botanique Whitening simply Peppermint |Prevents germs and improves Oral & Dental health |Strenghtens teeth| All Natural, Fluoride & SLS …",
+        "en": "Botanique Whitening simply Peppermint |Prevents germs and improves Oral & Dental health |Strenghtens teeth| All Natural, Fluoride & SLS …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-22T07:22:00+01:00",
+      "checked": "2026-12-22T07:22:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "knka-hepa-luftreiniger-fuer-allergiker-pollen-allergene-kompak-6by4",
+      "asin": "B0H8Z86BY4",
+      "brand": "KNKA",
+      "cat": "home",
+      "now": 39.99,
+      "was": 59.99,
+      "title": {
+        "de": "KNKA HEPA Luftreiniger für Allergiker, Pollen & Allergene, kompakt, Weiß | HEPA Air Purifier, 100 m³/h CADR, 4 Stufen, 2/4/8h Timer …",
+        "en": "KNKA HEPA Luftreiniger für Allergiker, Pollen & Allergene, kompakt, Weiß | HEPA Air Purifier, 100 m³/h CADR, 4 Stufen, 2/4/8h Timer …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch KNKA Global (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by KNKA Global (marketplace)."
+      },
+      "added": "2026-12-22T07:22:00+01:00",
+      "checked": "2026-12-22T07:22:00+01:00",
+      "validUntil": "2027-01-01"
+    },
+    {
       "id": "bierbaum-bettwaesche-6277-fein-biber-designed-in-germany-mokka-ec5g",
       "asin": "B008VOEC5G",
       "brand": "Bierbaum",
