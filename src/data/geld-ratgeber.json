@@ -2250,6 +2250,71 @@
    "vergleich": [
     "creditcards"
    ]
+  },
+  {
+   "slug": "tagesgeld-neukundenzinsen-januar-2027",
+   "kat": "Zinsen & Sparen",
+   "updated": "2026-12-22",
+   "title": "Tagesgeld bis 6 %: Neukundenzinsen Anfang 2027 und ihre Haken",
+   "desc": "Scalable Capital 6 %, Trade Republic 5 %, XTB 4,5 %: Laut Verivox bieten 14 Anbieter mindestens 4 % Tagesgeld für Neukunden – befristet und mit Höchstbeträgen. Bestandskunden bekommen im Schnitt 1,59 %. Stand 17.12.2026.",
+   "lead": "Die Tagesgeldzinsen sind zum Jahreswechsel so hoch wie lange nicht. Die Spitzenzinsen gelten aber fast immer nur für Neukunden, nur für wenige Monate und nur bis zu einem Höchstbetrag. Hier die Angebote laut Verivox-Daten (Stand 17.12.2026) und worauf du achten musst.",
+   "sections": [
+    [
+     "Die höchsten Neukundenzinsen",
+     [
+      "Scalable Capital: 6 % vom 1.1. bis 1.3.2027, nur mit Wertpapierdepot, bis 10.000 €. Trade Republic: 5 % bis 1.2.2027, ohne Zusatzbedingung, bis 20.000 €. XTB: 4,5 % für bis zu 90 Tage, mit mindestens einer Wertpapiertransaktion pro Monat, bis 20.000 €. Revolut: 4,25 % für bis zu vier Monate, mit Girokonto und regelmäßiger Kartennutzung, bis 25.000 €.",
+      "Ohne Zusatzbedingung und mit hohen Höchstbeträgen: Opel Direktbank 4,01 % für drei Monate und Stellantis Direktbank 4,01 % für vier Monate (zusammen bis 1 Mio. €), Openbank, Chase und Ayvens Bank je 4 % für drei bis vier Monate bis 500.000 €."
+     ]
+    ],
+    [
+     "Der Haken: Was danach kommt",
+     [
+      "Nach dem Aktionszeitraum gilt der Bestandskundenzins. Er liegt laut Verivox im Schnitt bei 1,59 %; den höchsten zahlt die Ascory Bank mit 2,75 %. Bei Trade Republic entspricht der reguläre Satz traditionell dem EZB-Einlagezins, Scalable Capital zahlt ab Jahreswechsel 2,85 %. Rechne also mit dem Zins nach der Aktion, nicht nur mit dem Lockzins – mehr dazu in /geld/ratgeber/festgeld-oder-tagesgeld/."
+     ]
+    ],
+    [
+     "Lohnt sich Zinshopping?",
+     [
+      "Wer die Bedingungen erfüllt, kann mehrere Angebote nacheinander nutzen. Beachte die Höchstbeträge: Über dem Limit gibt es meist nur den normalen Zins. Und behalte den Freistellungsauftrag im Blick, damit Zinsen bis zum Sparerpauschbetrag steuerfrei bleiben: /geld/ratgeber/sparerpauschbetrag-freistellungsauftrag/."
+     ]
+    ],
+    [
+     "Festgeld als Alternative",
+     [
+      "Wer sich den Zins sichern will, schaut aufs Festgeld: Zweijähriges Festgeld bringt laut Verivox im Schnitt 2,89 % (Bestwert 3,77 %), zehnjähriges im Schnitt 3,35 % – der höchste Stand seit 2012."
+     ]
+    ],
+    [
+     "Sicherheit",
+     [
+      "Einlagen sind EU-weit gesetzlich bis 100.000 € pro Bank und Kunde geschützt. Mehr: /geld/ratgeber/einlagensicherung-100000-euro/."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Wo gibt es aktuell die höchsten Tagesgeldzinsen?",
+     "Laut Verivox (Stand 17.12.2026) bei Scalable Capital mit 6 % vom 1.1. bis 1.3.2027 für Neukunden mit Wertpapierdepot, bis 10.000 €."
+    ],
+    [
+     "Wie viel Tagesgeldzins bekommen Bestandskunden?",
+     "Im Schnitt 1,59 %; den höchsten Bestandskundenzins zahlt laut Verivox die Ascory Bank mit 2,75 %."
+    ],
+    [
+     "Wie sicher ist Tagesgeld?",
+     "Einlagen sind EU-weit gesetzlich bis 100.000 € pro Bank und Kunde abgesichert."
+    ]
+   ],
+   "sources": [
+    [
+     "Cash.: Tagesgeld-Zinsen-Vergleich – Scalable Capital kontert Trade Republic mit sechs Prozent (17.12.2026, Daten: Verivox)",
+     "https://www.cash-online.de/a/tagesgeld-zinsen-vergleich-scalable-capital-kontert-trade-republic-mit-sechs-prozent-733763/"
+    ]
+   ],
+   "vergleich": [
+    "savingsaccounts",
+    "fixedsavingsaccounts"
+   ]
   }
  ]
 }
