@@ -3,6 +3,44 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "severin-duo-filterkaffeemaschine-mit-thermokanne-bis-zu-16-tas-fvfn",
+      "asin": "B0C8YVFVFN",
+      "brand": "SEVERIN",
+      "cat": "kitchen",
+      "now": 80.24,
+      "was": 179.9,
+      "title": {
+        "de": "SEVERIN Duo-Filterkaffeemaschine mit Thermokanne, bis zu 16 Tassen | Ansprechende Filtermaschine mit 2 Isolierkannen, schwarz, 9315",
+        "en": "SEVERIN Duo-Filterkaffeemaschine mit Thermokanne, bis zu 16 Tassen | Ansprechende Filtermaschine mit 2 Isolierkannen, schwarz, 9315"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-22T11:22:00+01:00",
+      "checked": "2026-12-22T11:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "qunreda-ferngesteuertes-stunt-auto-pink-4wd-2-4ghz-maedchen-rc-rjjy",
+      "asin": "B0CTTYRJJY",
+      "brand": "QUNREDA",
+      "cat": "toys",
+      "now": 25.49,
+      "was": 39.99,
+      "title": {
+        "de": "QUNREDA Ferngesteuertes Stunt Auto Pink 4WD 2.4GHz Mädchen RC Car Doppelseitig 360° Flip Rotation LED Licht Modularer Akku Robustes …",
+        "en": "QUNREDA Ferngesteuertes Stunt Auto Pink 4WD 2.4GHz Mädchen RC Car Doppelseitig 360° Flip Rotation LED Licht Modularer Akku Robustes …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch QUNREDA-DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by QUNREDA-DE (marketplace)."
+      },
+      "added": "2026-12-22T11:22:00+01:00",
+      "checked": "2026-12-22T11:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
       "id": "vonko-s6-pro-saugroboter-mit-wischfunktion-und-absaugstation-1-7mcx",
       "asin": "B0H8CJ7MCX",
       "brand": "VONKO",
