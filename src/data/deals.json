@@ -3,6 +3,44 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "economink-545-546-xl-multipack-patronen-545-546-kompatibel-fue-jws7",
+      "asin": "B08XX3JWS7",
+      "brand": "Economink",
+      "cat": "computer",
+      "now": 27.43,
+      "was": 39.13,
+      "title": {
+        "de": "Economink 545 546 XL Multipack, Patronen 545 546 Kompatibel für Canon Druckerpatrone 545 546, PG-545XL Schwarz, CL-546XL Farbe. …",
+        "en": "Economink 545 546 XL Multipack, Patronen 545 546 Kompatibel für Canon Druckerpatrone 545 546, PG-545XL Schwarz, CL-546XL Farbe. …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Print--Expert (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by Print--Expert (marketplace)."
+      },
+      "added": "2026-12-22T18:22:00+01:00",
+      "checked": "2026-12-22T18:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
+      "id": "handy-ohne-vertrag-android-15-smartphone-18gb-ram-256gb-speich-2z2z",
+      "asin": "B0H4Q42Z2Z",
+      "brand": "NexiPosket",
+      "cat": "phone",
+      "now": 129.99,
+      "was": 174,
+      "title": {
+        "de": "Handy Ohne Vertrag, Android 15 Smartphone, 18GB RAM 256GB Speicher, 6,56 Zoll 90Hz Display, 5000mAh Akku, 4G, Dual SIM, GPS …",
+        "en": "Handy Ohne Vertrag, Android 15 Smartphone, 18GB RAM 256GB Speicher, 6,56 Zoll 90Hz Display, 5000mAh Akku, 4G, Dual SIM, GPS …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch CLOUDMATRIX TECHNOLOGY (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by CLOUDMATRIX TECHNOLOGY (marketplace)."
+      },
+      "added": "2026-12-22T18:22:00+01:00",
+      "checked": "2026-12-22T18:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
       "id": "turtle-beach-stealth-600-kabelloses-multiplattform-gaming-head-mb48",
       "asin": "B0CZX7MB48",
       "brand": "Turtle Beach",
