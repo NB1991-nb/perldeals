@@ -1711,6 +1711,104 @@
     "hundehaftpflicht-pflicht-bundeslaender"
    ],
    "updated": "2026-12-22"
+  },
+  {
+   "slug": "norman-buchhaltung",
+   "provKey": "norman",
+   "name": "Norman Buchhaltung & Steuern",
+   "kat": "Buchhaltung für Selbstständige",
+   "vergleich": [
+    "taxsoftware"
+   ],
+   "title": "Norman: Buchhaltung und Steuern für Selbstständige und GmbHs – alle Preise",
+   "desc": "Norman Finance: kostenloser Tarif ohne Zeitlimit, Selbstständige Pro ab 9 €/Monat, Max mit UStVA, EÜR und ELSTER ab 29 €/Monat, Kleinunternehmer 99 €/Jahr, Einkommensteuererklärung für Angestellte 19 € (netto, laut Anbieter).",
+   "lead": "Norman ist eine KI-gestützte Buchhaltungs- und Steuersoftware für Selbstständige, Kleinunternehmer und Firmen. Der Einstieg ist kostenlos; Steuererklärungen gibt es in den bezahlten Tarifen. Alle Preise laut Anbieter, netto zzgl. USt.",
+   "facts": [
+    [
+     "Kostenlos",
+     "unbegrenzte E-Rechnungen und Buchhaltung, Live-Steuerschätzung – ohne Zeitlimit"
+    ],
+    [
+     "Selbstständige Pro",
+     "11 €/Monat bzw. 9 €/Monat bei Jahreszahlung: Bank-Sync, Belege, Mahnungen, DATEV-Export"
+    ],
+    [
+     "Selbstständige Max",
+     "35 €/Monat bzw. 29 €/Monat jährlich: UStVA, EÜR, Einkommen- und Gewerbesteuer (nur jährlich), ELSTER-Übermittlung"
+    ],
+    [
+     "Kleinunternehmer",
+     "99 € pro Jahr inkl. aller Steuererklärungen eines Jahres"
+    ],
+    [
+     "Unternehmen (GmbH, UG …)",
+     "Pro 23 €/Monat, Max 59 €/Monat (jährlich 19 € bzw. 49 €)"
+    ],
+    [
+     "Angestellte",
+     "Einkommensteuererklärung 19 € einmalig pro Steuerjahr"
+    ],
+    [
+     "Aktion",
+     "3 Monate −70 % auf Pro und Max; keine Kreditkarte zum Start"
+    ]
+   ],
+   "pros": [
+    "Dauerhaft kostenloser Einstiegstarif",
+    "Günstiger Kleinunternehmer-Tarif mit allen Erklärungen",
+    "Steuerberater-Zugang und DATEV-Export",
+    "Auch einfache Steuererklärung für Angestellte"
+   ],
+   "cons": [
+    "Preise netto – für Privatpersonen kommt USt. dazu",
+    "Jahreserklärungen nur bei Jahreszahlung",
+    "Bei komplexen Fällen ersetzt die Software keinen Steuerberater"
+   ],
+   "sections": [
+    [
+     "Welcher Tarif passt?",
+     [
+      "Kleinunternehmer mit wenigen Belegen fahren mit dem Klein-Tarif günstig. Selbstständige mit Umsatzsteuer brauchen für UStVA und EÜR den Max-Tarif. Wer nur Rechnungen schreiben will, kommt mit dem kostenlosen Tarif aus. Fristen zur Steuererklärung: /geld/ratgeber/steuererklaerung-frist-2025/."
+     ]
+    ],
+    [
+     "Norman oder Accountable?",
+     [
+      "Beide richten sich an Selbstständige und bieten einen kostenlosen Einstieg. Vergleiche die Leistungen im Steuersoftware-Vergleich und auf der Seite zu Accountable, bevor du dich entscheidest."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Was kostet Norman?",
+     "Es gibt einen kostenlosen Tarif. Für Selbstständige kostet Pro 11 € im Monat (9 € bei Jahreszahlung), Max 35 € (29 €), jeweils netto laut Anbieter."
+    ],
+    [
+     "Macht Norman die Steuererklärung?",
+     "Ja, im Max-Tarif (bei Jahreszahlung) EÜR, Einkommen- und Gewerbesteuer sowie UStVA mit ELSTER-Übermittlung; im Kleinunternehmer-Tarif sind alle Erklärungen eines Jahres enthalten."
+    ],
+    [
+     "Gibt es Norman auch für Angestellte?",
+     "Ja, die Einkommensteuererklärung kostet 19 € einmalig pro Steuerjahr."
+    ]
+   ],
+   "ctas": [
+    [
+     "Zu Norman",
+     "https://www.financeads.net/tc.php?t=90757C4868113862T"
+    ]
+   ],
+   "sources": [
+    [
+     "Norman: Preise (Anbieterseite, abgerufen 22.12.2026)",
+     "https://norman.finance/de/preise"
+    ]
+   ],
+   "ratgeber": [
+    "steuererklaerung-frist-2025",
+    "was-aendert-sich-2027-geld"
+   ],
+   "updated": "2026-12-22"
   }
  ]
 }
