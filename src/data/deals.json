@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "venum-contender-water-bottle-unisex-erwachsene-einheitsgroesse-q422",
+      "asin": "B078SZQ422",
+      "brand": "Venum",
+      "cat": "sport",
+      "now": 4.78,
+      "was": 5.99,
+      "title": {
+        "de": "Venum, Contender Water Bottle, Unisex Erwachsene, Einheitsgröße, Schwarz",
+        "en": "Venum, Contender Water Bottle, Unisex Erwachsene, Einheitsgröße, Schwarz"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-22T20:22:00+01:00",
+      "checked": "2026-12-22T20:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
       "id": "ironmaxx-water-gallon-grau-2200ml-bpa-dehp-frei-auslaufsichere-deo8",
       "asin": "B01EG5DEO8",
       "brand": "IronMaxx",
