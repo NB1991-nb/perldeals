@@ -222,7 +222,9 @@
    "slug": "mietkautionsbuergschaft-anbieter",
    "name": "Mietkautionsbürgschaft: Deutsche Mietkaution und kautel",
    "kat": "Mietkaution",
-   "vergleich": [],
+   "vergleich": [
+    "rentaldepositinsurances"
+   ],
    "title": "Mietkautionsbürgschaft statt Barkaution: Kosten, Haken und Anbieter",
    "desc": "Mietkaution per Bürgschaft: typischerweise 5–10 % der Kautionssumme pro Jahr, kein Geld zurück am Mietende, Vermieter muss zustimmen. Anbieter: Deutsche Mietkaution, kautel.",
    "lead": "Mit einer Mietkautionsbürgschaft musst du die Kaution nicht bar hinterlegen: Ein Versicherer stellt eine Bürgschaftsurkunde aus, die du deinem Vermieter gibst. Dafür zahlst du jedes Jahr einen Beitrag. Das schont die Liquidität beim Umzug – kann über viele Jahre aber teurer werden als eine Barkaution.",
@@ -1021,7 +1023,9 @@
    "provKey": "roland-rechtsschutz",
    "name": "ROLAND Rechtsschutz",
    "kat": "Rechtsschutz",
-   "vergleich": [],
+   "vergleich": [
+    "legalprotectioninsurances"
+   ],
    "title": "ROLAND Rechtsschutz: Tarife, Selbstbeteiligung und was Tests sagen",
    "desc": "ROLAND Rechtsschutz: einer der größten Rechtsschutzversicherer in Deutschland, Tarife Basis, Komfort und Premium für Privat, Beruf, Verkehr und Immobilien. Selbstbeteiligung mindestens 300 € (Stand Finanztip 10/2023).",
    "lead": "ROLAND gehört zu den größten Rechtsschutzversicherern in Deutschland und gehört seit 2018 zu 60 % der AXA und zu 40 % der Gothaer. Es gibt drei Tarifstufen, die sich für Privat-, Berufs- und Verkehrs-Rechtsschutz kombinieren lassen. Laut Finanztip bietet ROLAND solide Leistungen – aber mit einer eher hohen Selbstbeteiligung.",
@@ -1111,7 +1115,9 @@
    "provKey": "barmeniadirekt",
    "name": "Barmenia Zahnzusatzversicherung",
    "kat": "Zahnzusatzversicherung",
-   "vergleich": [],
+   "vergleich": [
+    "supplementarydentalinsurances"
+   ],
    "title": "Barmenia „Mehr Zahn Kompakt“: Zahnzusatzversicherung mit 4 Stufen im Check",
    "desc": "Barmenia Mehr Zahn Kompakt (seit 1.11.2026): Zahnersatz, Behandlung, Prophylaxe und Kieferorthopädie in Stufen 70/80/90/100 %, keine Wartezeit, Leistungsstaffel in den ersten 4 Jahren. Stand 05.10.2026.",
    "lead": "Seit dem 1. November 2026 bündelt die Barmenia Krankenversicherung ihre Zahnzusatzversicherung im Tarif „Mehr Zahn Kompakt“. Zahnersatz, Zahnbehandlung, Prophylaxe und Kieferorthopädie stecken in einem Tarif – du wählst nur die Leistungsstufe 70, 80, 90 oder 100 Prozent.",
@@ -1211,7 +1217,8 @@
    "name": "OSKAR Kinderdepot",
    "kat": "Junior-Depot",
    "vergleich": [
-    "juniordepots"
+    "juniordepots",
+    "roboadvisor"
    ],
    "title": "OSKAR: Robo-Advisor fürs Kinderdepot – Kosten, Strategien, Sicherheit",
    "desc": "OSKAR (Robo-Advisor, Abwicklung über Scalable Capital, Depot bei der Baader Bank): ETF-Sparplan ab 25 €/Monat, Servicegebühr 1,00 % p. a. (ab 10.000 € 0,80 %) plus ca. 0,14 % ETF-Kosten, echtes Junior-Depot. Stand 04.02.2026.",
@@ -1309,7 +1316,9 @@
    "provKey": "trezor",
    "name": "Trezor Hardware-Wallet",
    "kat": "Krypto-Wallet",
-   "vergleich": [],
+   "vergleich": [
+    "cryptos"
+   ],
    "title": "Trezor Safe 3 und Safe 5: Hardware-Wallet für Krypto – Preise, Unterschiede, Sicherheit",
    "desc": "Trezor Safe 3 (59 €) und Safe 5 (129 €) im Überblick: EAL6+-Secure-Element, Open-Source-Firmware, USB-C, Multi-Share-Backup. Unterschiede bei Display und Bedienung. Stand November 2026.",
    "lead": "Eine Hardware-Wallet bewahrt die privaten Schlüssel deiner Kryptowährungen offline auf. Trezor (Trezor Company s.r.o., Teil der SatoshiLabs-Gruppe) bietet mit dem Safe 3 ein günstiges Einstiegsmodell und mit dem Safe 5 eine Variante mit Farb-Touchscreen.",
@@ -1509,7 +1518,9 @@
    "provKey": "accountable",
    "name": "Accountable Steuer-App",
    "kat": "Buchhaltung für Selbstständige",
-   "vergleich": [],
+   "vergleich": [
+    "taxsoftware"
+   ],
    "title": "Accountable: Buchhaltungs- und Steuer-App für Selbstständige – Preise und Funktionen",
    "desc": "Accountable für Selbstständige: Rechnungen und E-Rechnungen, Belegerkennung, Umsatzsteuer-, Gewerbesteuer- und Einkommensteuererklärung direkt ans Finanzamt. Kostenloses Paket, bezahlte Tarife ab 1,50 €/Monat (laut Anbieter).",
    "lead": "Accountable richtet sich an Selbstständige und Freiberufler in Deutschland, die ihre Buchhaltung und Steuererklärungen ohne Steuerberater per App erledigen wollen. Alle Angaben stammen von der Anbieterseite – Aktionspreise ändern sich häufig.",
@@ -1601,6 +1612,103 @@
    "ratgeber": [
     "steuererklaerung-frist-2025",
     "was-aendert-sich-2027-geld"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "slug": "mvk-privathaftpflicht",
+   "provKey": "mvk",
+   "name": "MVK Privathaftpflicht",
+   "kat": "Privathaftpflicht",
+   "vergleich": [
+    "liabilityinsurances"
+   ],
+   "title": "MVK Privathaftpflicht: Tarife, Deckungssummen und Beispielbeiträge",
+   "desc": "MVK Versicherung (gegründet 1899) bietet die Privathaftpflicht in vier Stufen (Klassik, Top, Premium, Premium+) mit 10, 30 oder 50 Mio. € Deckung, ohne Selbstbeteiligung. Beispiel Premium+: ab 60,73 € im Jahr.",
+   "lead": "Die Privathaftpflicht ist eine der wichtigsten Versicherungen überhaupt. MVK Versicherung – 1899 als Feuerversicherungs-Genossenschaft Deutscher Buchdrucker gegründet, seit 1988 für Privatkunden – bietet sie in zwölf Varianten an.",
+   "facts": [
+    [
+     "Tarifstufen",
+     "Klassik, Top, Premium, Premium+"
+    ],
+    [
+     "Deckungssummen",
+     "je Stufe 10, 30 oder 50 Mio. €"
+    ],
+    [
+     "Selbstbeteiligung",
+     "entfällt"
+    ],
+    [
+     "Beispiel Premium+",
+     "50 Mio. € Deckung, Ausfalldeckung 300.000 €: 60,73 € im Jahr"
+    ],
+    [
+     "Beispiel Premium+",
+     "30 Mio. € Deckung, Ausfalldeckung 30 Mio. €: 67,48 € im Jahr"
+    ],
+    [
+     "Schlüsselverlust",
+     "je nach Tarif bis 300.000 € oder 30 Mio. € (Beispiel Mietwohnung)"
+    ],
+    [
+     "Unternehmen",
+     "MVK Versicherung, gegründet 1899, Privatkundengeschäft seit 1988"
+    ]
+   ],
+   "pros": [
+    "Hohe Deckungssummen bis 50 Mio. €",
+    "Keine Selbstbeteiligung",
+    "Ausfalldeckung (Forderungsausfall) enthalten",
+    "Günstige Beiträge im Premium+-Tarif"
+   ],
+   "cons": [
+    "Leistungsdetails je Tarifstufe vor Abschluss vergleichen",
+    "Beispielbeiträge gelten für Singles; Familien- und Paartarife kosten mehr"
+   ],
+   "sections": [
+    [
+     "Worauf du achten solltest",
+     [
+      "Wichtig sind eine hohe Deckungssumme, Ausfalldeckung, Schlüsselverlust und Mietsachschäden. Eine ausführliche Checkliste findest du in /geld/ratgeber/privathaftpflicht-worauf-achten/."
+     ]
+    ],
+    [
+     "Welche Stufe passt?",
+     [
+      "Die Beitragsunterschiede zwischen den Stufen sind gering. Oft lohnt sich der Premium+-Tarif, weil er die meisten Leistungen enthält. Vergleiche vorher im Privathaftpflicht-Vergleich."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Was kostet die MVK Privathaftpflicht?",
+     "Im Beispiel kostet Premium+ mit 50 Mio. € Deckung 60,73 € im Jahr (Single, ohne Selbstbeteiligung, inkl. Versicherungssteuer)."
+    ],
+    [
+     "Gibt es eine Selbstbeteiligung?",
+     "Nein, laut Tarifbeschreibung entfällt die Selbstbeteiligung."
+    ],
+    [
+     "Welche Deckungssummen gibt es?",
+     "Jede Tarifstufe gibt es mit 10, 30 oder 50 Mio. € Deckung."
+    ]
+   ],
+   "ctas": [
+    [
+     "Zur MVK Privathaftpflicht",
+     "https://www.financeads.net/tc.php?t=90757C299258586T"
+    ]
+   ],
+   "sources": [
+    [
+     "CHECK24: MVK Privathaftpflicht (abgerufen 22.12.2026)",
+     "https://www.check24.de/privathaftpflicht/mvk"
+    ]
+   ],
+   "ratgeber": [
+    "privathaftpflicht-worauf-achten",
+    "hundehaftpflicht-pflicht-bundeslaender"
    ],
    "updated": "2026-12-22"
   }
