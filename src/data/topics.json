@@ -2726,5 +2726,33 @@
    "Mehrere Anschlüsse teilen sich die Gesamtleistung – Angabe pro Port prüfen.",
    "Kabellose Ladepads mit Qi2 bzw. MagSafe richten das iPhone magnetisch aus."
   ]
+ },
+ {
+  "slug": "haartrockner",
+  "kw": "Haartrockner",
+  "h": "Haartrockner und Föhn im Angebot",
+  "re": "Haartrockner|Föhn|Foehn|Fön\\b|Hairdryer",
+  "not": "Wäschetrockner|Schuhtrockner",
+  "group": "haushalt",
+  "intro": "Haartrockner und Föhne von Remington, BaByliss, Philips, Beurer und Co. mit Rabatt.",
+  "tips": [
+   "Mehrere Hitze- und Gebläsestufen machen den Föhn vielseitiger.",
+   "Eine Kaltstufe fixiert die Frisur nach dem Föhnen.",
+   "Ein Diffusor-Aufsatz eignet sich für Locken."
+  ]
+ },
+ {
+  "slug": "katzenbedarf",
+  "kw": "Katzenbedarf",
+  "h": "Katzenbedarf im Angebot",
+  "re": "Katze|Katzen|Kratzbaum",
+  "not": "Katzenaugen",
+  "group": "haushalt",
+  "intro": "Katzenklos, Kratzbäume, Trinkbrunnen und Zubehör für Katzen mit Rabatt.",
+  "tips": [
+   "Auf die Maße achten, damit die Katze bequem hineinpasst und sich drehen kann.",
+   "Bei Katzenstreu auf Klumpverhalten und Staubentwicklung achten.",
+   "Beim Kratzbaum auf Standfestigkeit achten."
+  ]
  }
 ]

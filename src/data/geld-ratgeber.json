@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "items": [
   {
    "slug": "altersvorsorgedepot-2027",
@@ -2079,6 +2079,176 @@
    "vergleich": [
     "savingsaccounts",
     "fixedsavingsaccounts"
+   ]
+  },
+  {
+   "slug": "festgeld-oder-tagesgeld",
+   "kat": "Zinsen & Sparen",
+   "updated": "2026-12-22",
+   "title": "Festgeld oder Tagesgeld: Was passt zu deinem Geld?",
+   "desc": "Tagesgeld ist jederzeit verfügbar, der Zins kann sich täglich ändern. Festgeld bindet dein Geld für eine feste Laufzeit zu einem festen Zins. Worauf du laut Verbraucherzentrale achten solltest.",
+   "lead": "Beide Konten sind gesetzlich bis 100.000 Euro abgesichert und kosten in der Regel nichts. Der Unterschied liegt in Flexibilität und Zinssicherheit: Tagesgeld bleibt verfügbar, Festgeld bringt einen garantierten Zins für eine feste Zeit.",
+   "sections": [
+    [
+     "Kurz gesagt",
+     [
+      "Tagesgeld ist jederzeit ohne Kündigungsfrist verfügbar, die Bank kann den Zins aber täglich ändern. Beim Festgeld legst du das Geld für eine vereinbarte Laufzeit an – von einem halben Jahr bis zu fünf Jahren und mehr – und der Zins steht für die ganze Laufzeit fest. Vor Ablauf kommst du in der Regel nicht an das Geld heran."
+     ]
+    ],
+    [
+     "Wann Tagesgeld passt",
+     [
+      "Für den Notgroschen und alles, was du in absehbarer Zeit brauchen könntest. Achte auf Neukundenangebote: Der hohe Zins ist meist befristet, danach gilt der niedrigere Bestandskundenzins. Mehr zum Notgroschen: /geld/ratgeber/notgroschen-tagesgeld/."
+     ]
+    ],
+    [
+     "Wann Festgeld passt",
+     [
+      "Für Geld, das du sicher eine Weile nicht brauchst und für das du dir den Zins sichern willst. Längere Laufzeiten können höhere Zinsen bringen, das hängt aber von der Marktlage ab. Manche Festgeldkonten verlängern sich automatisch, wenn du nicht rechtzeitig kündigst – notiere dir den Termin."
+     ]
+    ],
+    [
+     "Sicherheit",
+     [
+      "Gesetzlich abgesichert sind 100.000 Euro pro Kontoinhaber, bei Gemeinschaftskonten das Doppelte. Die Verbraucherzentrale empfiehlt Banken mit deutscher Einlagensicherung. Mehr: /geld/ratgeber/einlagensicherung-100000-euro/."
+     ]
+    ],
+    [
+     "Ausländische Banken: Meldepflicht beachten",
+     [
+      "Festgeld bei einer ausländischen Bank mit mindestens 12 Monaten Laufzeit kann bei der Bundesbank meldepflichtig sein. Die Freigrenze liegt seit 2025 bei 50.000 Euro; Verstöße können mit bis zu 30.000 Euro geahndet werden."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Was ist der Unterschied zwischen Tagesgeld und Festgeld?",
+     "Tagesgeld ist jederzeit verfügbar, der Zins variabel. Festgeld ist für eine feste Laufzeit angelegt, dafür ist der Zins garantiert."
+    ],
+    [
+     "Kann ich Festgeld vorzeitig kündigen?",
+     "In der Regel nicht – vor Ablauf der Laufzeit kommst du meist nicht an dein Geld."
+    ],
+    [
+     "Wie sicher sind Tagesgeld und Festgeld?",
+     "Beide sind gesetzlich bis 100.000 Euro pro Kontoinhaber abgesichert, bei Gemeinschaftskonten bis 200.000 Euro."
+    ]
+   ],
+   "sources": [
+    [
+     "Verbraucherzentrale: Zinsen für Tagesgeld und Festgeld – so finden Sie sicher das beste Angebot (Stand 20.01.2026)",
+     "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/zinsen-fuer-tagesgeld-und-festgeld-so-finden-sie-sicher-das-beste-angebot-102422"
+    ]
+   ],
+   "vergleich": [
+    "savingsaccounts",
+    "fixedsavingsaccounts"
+   ]
+  },
+  {
+   "slug": "einkommensteuerreform-2027-freibetraege",
+   "kat": "Steuern",
+   "updated": "2026-12-22",
+   "title": "Einkommensteuerreform 2027: Grundfreibetrag, Kinderfreibetrag und Kindergeld",
+   "desc": "Geplant ab 2027: Grundfreibetrag 12.564 €, Kinderfreibetrag 10.056 €, Kindergeld 267 € pro Monat; 2028 weitere Stufe. Die Reform ist laut Bundesregierung (Stand 18.12.2026) noch im parlamentarischen Verfahren.",
+   "lead": "Die Bundesregierung will Steuerzahler ab 2027 entlasten. Wichtig: Laut Bundesregierung (Stand 18.12.2026) befindet sich die Reform noch im parlamentarischen Verfahren – Bundestag und Bundesrat müssen noch zustimmen. Die Zahlen sind also geplant, nicht endgültig.",
+   "sections": [
+    [
+     "Die geplanten Zahlen",
+     [
+      "Grundfreibetrag: 12.564 Euro (2027) und 12.900 Euro (2028). Kinderfreibetrag: 10.056 Euro (2027) und 10.236 Euro (2028). Kindergeld: Anstieg von 259 auf 267 Euro pro Kind und Monat (2027), dann 272 Euro (2028)."
+     ]
+    ],
+    [
+     "Was sich am Tarif ändert",
+     [
+      "Der Steuertarif soll im Bereich zwischen 17.800 und 70.600 Euro Einkommen etwas abgeflacht werden. Die Maßnahmen greifen ab 2027, die volle Wirkung soll ab 2028 eintreten. Gegenfinanziert werden soll das unter anderem über eine Veränderung des Reichensteuersatzes."
+     ]
+    ],
+    [
+     "Stand des Verfahrens",
+     [
+      "Das Kabinett hat den Entwurf am 2. September 2026 beschlossen. Bundestag und Bundesrat müssen noch zustimmen. Wir aktualisieren diese Seite, sobald es Neuigkeiten gibt. Was sich 2027 sonst ändert: /geld/ratgeber/was-aendert-sich-2027-geld/."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Wie hoch ist der Grundfreibetrag 2027?",
+     "Geplant sind 12.564 Euro, 2028 dann 12.900 Euro. Die Reform ist laut Bundesregierung (Stand 18.12.2026) noch nicht endgültig beschlossen."
+    ],
+    [
+     "Wie hoch ist das Kindergeld 2027?",
+     "Geplant sind 267 Euro pro Kind und Monat (bisher 259 Euro), 2028 dann 272 Euro."
+    ],
+    [
+     "Ist die Steuerreform 2027 schon beschlossen?",
+     "Das Kabinett hat den Entwurf am 2. September 2026 beschlossen; Bundestag und Bundesrat müssen laut Bundesregierung noch zustimmen (Stand 18.12.2026)."
+    ]
+   ],
+   "sources": [
+    [
+     "Bundesregierung: Einkommensteuerreform 2027 (Stand 18.12.2026)",
+     "https://www.bundesregierung.de/breg-de/service/fragen-und-antworten/einkommensteuerreform-2027-2451192"
+    ]
+   ],
+   "vergleich": []
+  },
+  {
+   "slug": "kreditkarte-im-ausland-gebuehren",
+   "kat": "Konto & Karte",
+   "updated": "2026-12-22",
+   "title": "Kreditkarte im Ausland: Auslandseinsatzentgelt vermeiden",
+   "desc": "Außerhalb der Eurozone verlangen viele Karten 1 bis 3 % Auslandseinsatzentgelt. So sparst du: Karte ohne Fremdwährungsgebühr, immer in Landeswährung zahlen, Automatengebühren prüfen.",
+   "lead": "Wer im Urlaub mit der Karte zahlt oder Geld abhebt, zahlt oft unbemerkt drauf: Das Auslandseinsatzentgelt liegt meist bei 1 bis 3 % des Umsatzes. Mit der richtigen Karte und zwei einfachen Regeln lässt sich das meist vermeiden.",
+   "sections": [
+    [
+     "Was ist das Auslandseinsatzentgelt?",
+     [
+      "Eine Gebühr, die bei Kartenzahlungen und Bargeldabhebungen im Ausland anfallen kann – bei Kredit- und Debitkarten. Sie fällt vor allem außerhalb der Eurozone an, kann aber auch im EU-Ausland bei Zahlungen in einer Fremdwährung wie der schwedischen Krone erhoben werden. Üblich sind 1 bis 3 % des Umsatzes, manche Anbieter verlangen zusätzlich eine Pauschale."
+     ]
+    ],
+    [
+     "Regel 1: Immer in Landeswährung zahlen",
+     [
+      "Wenn das Terminal oder der Automat fragt, ob in Euro abgerechnet werden soll: lehne ab und wähle die lokale Währung. Bei der Umrechnung in Euro vor Ort nutzt der Betreiber oft einen eigenen, ungünstigeren Kurs."
+     ]
+    ],
+    [
+     "Regel 2: Automatengebühren prüfen",
+     [
+      "Geldautomatenbetreiber im Ausland können eine eigene Gebühr erheben, die vor der Abhebung auf dem Display angezeigt wird. Debitkarten sind an Automaten außerhalb der Eurozone oft teurer als Kreditkarten."
+     ]
+    ],
+    [
+     "Die passende Karte",
+     [
+      "Am einfachsten ist eine Kreditkarte ohne Fremdwährungsgebühr. Ein Beispiel ist die GenialCard der Hanseatic Bank – unser Check: /geld/anbieter/hanseatic-bank-genialcard/. Achte bei jeder Karte auch darauf, ob Teilzahlung voreingestellt ist."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Wie hoch ist das Auslandseinsatzentgelt?",
+     "Meist 1 bis 3 % des Umsatzes, je nach Anbieter, Karte und Nutzung; manche verlangen zusätzlich eine Pauschale."
+    ],
+    [
+     "Soll ich im Ausland in Euro oder in Landeswährung zahlen?",
+     "In Landeswährung. Bei der Abrechnung in Euro vor Ort wird oft ein ungünstiger Kurs genutzt."
+    ],
+    [
+     "Fällt die Gebühr auch in Euro-Ländern an?",
+     "Vor allem außerhalb der Eurozone. Im EU-Ausland kann sie bei Zahlungen in einer anderen Währung als Euro anfallen."
+    ]
+   ],
+   "sources": [
+    [
+     "Volksbanken Raiffeisenbanken (vr.de): Auslandseinsatzentgelt – was ist das? (abgerufen 22.12.2026)",
+     "https://www.vr.de/privatkunden/themenwelten/finanzen/kredit-finanzierung/auslandseinsatzentgelt.html"
+    ]
+   ],
+   "vergleich": [
+    "creditcards"
    ]
   }
  ]

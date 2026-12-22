@@ -105,7 +105,9 @@
      "https://www.finanztip.de/kreditkarten/kostenlose-kreditkarte/hanseatic-bank-genialcard/"
     ]
    ],
-   "ratgeber": [],
+   "ratgeber": [
+    "kreditkarte-im-ausland-gebuehren"
+   ],
    "updated": "2026-12-21"
   },
   {
@@ -211,7 +213,8 @@
    ],
    "ratgeber": [
     "einlagensicherung-100000-euro",
-    "notgroschen-tagesgeld"
+    "notgroschen-tagesgeld",
+    "festgeld-oder-tagesgeld"
    ],
    "updated": "2026-12-21"
   },
@@ -416,7 +419,8 @@
    ],
    "ratgeber": [
     "einlagensicherung-100000-euro",
-    "notgroschen-tagesgeld"
+    "notgroschen-tagesgeld",
+    "festgeld-oder-tagesgeld"
    ],
    "updated": "2026-12-21"
   },
@@ -523,7 +527,8 @@
    ],
    "ratgeber": [
     "einlagensicherung-100000-euro",
-    "notgroschen-tagesgeld"
+    "notgroschen-tagesgeld",
+    "festgeld-oder-tagesgeld"
    ],
    "updated": "2026-12-21"
   },
@@ -618,7 +623,8 @@
     ]
    ],
    "ratgeber": [
-    "einlagensicherung-100000-euro"
+    "einlagensicherung-100000-euro",
+    "festgeld-oder-tagesgeld"
    ],
    "updated": "2026-12-21"
   },
@@ -815,6 +821,200 @@
    ],
    "ratgeber": [],
    "updated": "2026-12-21"
+  },
+  {
+   "slug": "hilton-honors-kreditkarte",
+   "provKey": "hilton-honors",
+   "name": "Hilton Honors Kreditkarte",
+   "kat": "Kreditkarte",
+   "vergleich": [
+    "creditcards"
+   ],
+   "title": "Hilton Honors Kreditkarte: Gold-Status, Punkte und Kosten im Check",
+   "desc": "Hilton Honors Mastercard (Advanzia Bank): 72 € pro Jahr, Gold-Status solange die Karte besteht, 1 Punkt pro Euro (2 in Hilton-Hotels), keine Fremdwährungsgebühr. Stand Oktober 2026.",
+   "lead": "Die Hilton Honors Kreditkarte ist eine Mastercard der Advanzia Bank für Hotelgäste. Der größte Vorteil ist der Hilton-Gold-Status, solange du die Karte hast – mit Frühstück und Upgrades nach Verfügbarkeit. Dafür kostet sie 72 Euro im Jahr.",
+   "facts": [
+    [
+     "Herausgeber",
+     "Advanzia Bank (Mastercard)"
+    ],
+    [
+     "Gebühr",
+     "72 € pro Jahr (6 € pro Monat)"
+    ],
+    [
+     "Hilton-Status",
+     "Gold, solange die Karte besteht – ohne Mindestaufenthalte"
+    ],
+    [
+     "Gold-Vorteile",
+     "kostenloses Frühstück für Karteninhaber und eine Begleitperson, Upgrades nach Verfügbarkeit, 80 % Bonuspunkte"
+    ],
+    [
+     "Punkte",
+     "2 Punkte pro 1 € in Hilton-Hotels, sonst 1 Punkt pro 1 €"
+    ],
+    [
+     "Willkommensbonus",
+     "regulär 6.000 Punkte; zeitweise Aktionen mit deutlich mehr Punkten"
+    ],
+    [
+     "Fremdwährung",
+     "keine Fremdwährungsgebühr"
+    ]
+   ],
+   "pros": [
+    "Hilton Gold-Status ohne Mindestaufenthalte",
+    "Frühstück für zwei in Hilton-Hotels",
+    "Keine Fremdwährungsgebühr",
+    "Punkte auf jeden Umsatz"
+   ],
+   "cons": [
+    "72 € Jahresgebühr",
+    "Lohnt sich vor allem bei Übernachtungen in Hilton-Hotels",
+    "Bonusaktionen ändern sich – vorher Bedingungen prüfen"
+   ],
+   "sections": [
+    [
+     "Für wen lohnt sich die Karte?",
+     [
+      "Für alle, die mindestens ein paar Nächte im Jahr in Hilton-Hotels verbringen: Schon das kostenlose Frühstück für zwei kann die Jahresgebühr wieder einspielen. Wer selten in Hilton-Hotels übernachtet, ist mit einer kostenlosen Kreditkarte ohne Fremdwährungsgebühr meist besser bedient."
+     ]
+    ],
+    [
+     "Tipp",
+     [
+      "Prüfe vor dem Antrag, ob gerade eine Bonusaktion läuft und welche Umsatzbedingungen dafür gelten. Zahlungs- und Zinskonditionen findest du im Preisverzeichnis der Advanzia Bank. Mehr zu Kartengebühren im Ausland in unserem Ratgeber."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Was kostet die Hilton Honors Kreditkarte?",
+     "72 Euro pro Jahr, also 6 Euro im Monat (Stand Oktober 2026)."
+    ],
+    [
+     "Welchen Status bekomme ich?",
+     "Hilton Honors Gold, solange die Karte besteht – ohne Mindestaufenthalte."
+    ],
+    [
+     "Wer gibt die Karte heraus?",
+     "Die Advanzia Bank als Mastercard."
+    ]
+   ],
+   "ctas": [
+    [
+     "Zur Hilton Honors Kreditkarte",
+     "https://www.financeads.net/tc.php?t=90757C5220121558T"
+    ]
+   ],
+   "sources": [
+    [
+     "monsterdealz Magazin: Hilton Honors Kreditkarte (Stand Oktober 2026, aktualisiert 19.12.2026)",
+     "https://www.monsterdealz.de/magazin/hilton-honors-kreditkarte-punkte"
+    ]
+   ],
+   "ratgeber": [
+    "kreditkarte-im-ausland-gebuehren",
+    "kreditkarte-oder-debitkarte"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "slug": "finanzguru-app",
+   "provKey": "finanzguru",
+   "name": "Finanzguru App",
+   "kat": "Finanz-App",
+   "vergleich": [],
+   "title": "Finanzguru: Verträge finden, Kosten senken – die App im Check",
+   "desc": "Finanzguru (dwins GmbH, Frankfurt): Konten verbinden, Verträge automatisch erkennen und in der App kündigen. Grundversion kostenlos, Plus regulär 0,99 € pro Woche. BaFin-zugelassener Kontoinformationsdienst. Stand Oktober 2026.",
+   "lead": "Finanzguru ist ein digitales Haushaltsbuch: Du verbindest deine Konten, die App sortiert die Buchungen und erkennt laufende Verträge wie Handy, Streaming oder Versicherungen. Verträge kannst du direkt in der App kündigen. Die Grundversion ist kostenlos.",
+   "facts": [
+    [
+     "Anbieter",
+     "dwins GmbH, Frankfurt am Main (gegründet 2015)"
+    ],
+    [
+     "Kosten",
+     "Grundversion kostenlos; Plus regulär 0,99 € pro Woche (ca. 51 € im Jahr)"
+    ],
+    [
+     "Gratis-Version",
+     "3 Monate Buchungshistorie, keine Budgets"
+    ],
+    [
+     "Funktionen",
+     "Konten verbinden, Vertragserkennung, Kündigung in der App, Überweisungen bei unterstützten Banken"
+    ],
+    [
+     "Zulassung",
+     "BaFin: Kontoinformationsdienst (seit 05/2019), Zahlungsauslösedienst (seit 08/2024)"
+    ],
+    [
+     "Sicherheit",
+     "Zugriff über PSD2-Schnittstellen; Überweisungen nur mit TAN-Freigabe"
+    ],
+    [
+     "Plattformen",
+     "iOS und Android, Deutschland und Österreich"
+    ]
+   ],
+   "pros": [
+    "Findet vergessene Abos und Verträge",
+    "Kündigung direkt aus der App",
+    "Kostenlose Grundversion",
+    "BaFin-zugelassen"
+   ],
+   "cons": [
+    "Viele Funktionen nur mit Plus-Abo",
+    "Gratis-Version zeigt nur 3 Monate Historie",
+    "Versicherungsservice nur mit Maklermandat"
+   ],
+   "sections": [
+    [
+     "Für wen lohnt sich Finanzguru?",
+     [
+      "Für alle, die einen Überblick über Ausgaben und laufende Verträge wollen – etwa um vergessene Abos zu finden und zu kündigen. Die kostenlose Version reicht für einen ersten Check; Budgets und die längere Historie gibt es nur mit Plus."
+     ]
+    ],
+    [
+     "Wie sicher ist das?",
+     [
+      "Die dwins GmbH ist laut BaFin-Zulassung Kontoinformations- und Zahlungsauslösedienst. Der Zugriff auf die Konten läuft über die gesetzlichen PSD2-Schnittstellen; Überweisungen musst du immer per TAN bzw. Banking-App freigeben."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Ist Finanzguru kostenlos?",
+     "Die Grundversion ist dauerhaft kostenlos. Finanzguru Plus kostet regulär 0,99 Euro pro Woche (Stand Oktober 2026)."
+    ],
+    [
+     "Kann Finanzguru Geld von meinem Konto abbuchen?",
+     "Überweisungen sind bei unterstützten Banken möglich, brauchen aber immer deine Freigabe per TAN oder Banking-App."
+    ],
+    [
+     "Wer steckt hinter Finanzguru?",
+     "Die dwins GmbH aus Frankfurt am Main, gegründet 2015."
+    ]
+   ],
+   "ctas": [
+    [
+     "Finanzguru ansehen",
+     "https://www.financeads.net/tc.php?t=90757C377272598T"
+    ]
+   ],
+   "sources": [
+    [
+     "reisetopia: Finanzguru im Test (Stand Oktober 2026)",
+     "https://reisetopia.de/guides/finanzen/finanzguru/"
+    ]
+   ],
+   "ratgeber": [
+    "girokonto-wechseln-kontowechselhilfe",
+    "notgroschen-tagesgeld"
+   ],
+   "updated": "2026-12-22"
   }
  ]
 }
