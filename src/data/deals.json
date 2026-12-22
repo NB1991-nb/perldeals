@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "smartwatch-mit-telefonfunktion-smartwatch-fuer-damen-herren-1-2hmn",
+      "asin": "B0CVX92HMN",
+      "brand": "RUIMEN",
+      "cat": "watch",
+      "now": 29.94,
+      "was": 39.99,
+      "title": {
+        "de": "Smartwatch mit Telefonfunktion,Smartwatch für Damen Herren 1.85'' HD Screen | Fitnessuhr mit SpO2-Überwachung Pulsuhr Schlafmonitor …",
+        "en": "Smartwatch mit Telefonfunktion,Smartwatch für Damen Herren 1.85'' HD Screen | Fitnessuhr mit SpO2-Überwachung Pulsuhr Schlafmonitor …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch QingXia DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by QingXia DE (marketplace)."
+      },
+      "added": "2026-12-22T12:22:00+01:00",
+      "checked": "2026-12-22T12:22:00+01:00",
+      "validUntil": "2026-12-22"
+    },
+    {
       "id": "severin-duo-filterkaffeemaschine-mit-thermokanne-bis-zu-16-tas-fvfn",
       "asin": "B0C8YVFVFN",
       "brand": "SEVERIN",
