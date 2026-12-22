@@ -3,6 +3,82 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "turtle-beach-stealth-600-kabelloses-multiplattform-gaming-head-mb48",
+      "asin": "B0CZX7MB48",
+      "brand": "Turtle Beach",
+      "cat": "computer",
+      "now": 69.99,
+      "was": 109.99,
+      "title": {
+        "de": "Turtle Beach Stealth 600 kabelloses Multiplattform-Gaming-Headset, PC/PS5 | Schwarz, PS4/PlayStation/Mobil, Bluetooth, 50-mm-Treiber …",
+        "en": "Turtle Beach Stealth 600 kabelloses Multiplattform-Gaming-Headset, PC/PS5 | Schwarz, PS4/PlayStation/Mobil, Bluetooth, 50-mm-Treiber …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-22T17:22:00+01:00",
+      "checked": "2026-12-22T17:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "velomix-6-pack-828ml-shaker-proteinshake-erdtoene-6x-edelstahl-bfvr",
+      "asin": "B0CSP5BFVR",
+      "brand": "VELOMIX",
+      "cat": "sport",
+      "now": 17.98,
+      "was": 24.98,
+      "title": {
+        "de": "VELOMIX 6 Pack 828ml Shaker Proteinshake, Erdtöne | 6x Edelstahlkugel, Auslaufsicherer Eiweiß Shaker Becher für Protein Shaker …",
+        "en": "VELOMIX 6 Pack 828ml Shaker Proteinshake, Erdtöne | 6x Edelstahlkugel, Auslaufsicherer Eiweiß Shaker Becher für Protein Shaker …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch VELOMIX (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by VELOMIX (marketplace)."
+      },
+      "added": "2026-12-22T17:22:00+01:00",
+      "checked": "2026-12-22T17:22:00+01:00",
+      "validUntil": "2026-12-30"
+    },
+    {
+      "id": "gillette-labs-rasierklingen-herren-16-original-ersatzklingen-s-twpr",
+      "asin": "B0H3GHTWPR",
+      "brand": "Gillette",
+      "cat": "beauty",
+      "now": 44.99,
+      "was": 59.99,
+      "title": {
+        "de": "Gillette Labs Rasierklingen Herren, 16 Original Ersatzklingen, Schwarz | Nassrasierer, Klingen Kompatibel mit Allen Labs Rasierern …",
+        "en": "Gillette Labs Rasierklingen Herren, 16 Original Ersatzklingen, Schwarz | Nassrasierer, Klingen Kompatibel mit Allen Labs Rasierern …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-22T17:22:00+01:00",
+      "checked": "2026-12-22T17:22:00+01:00",
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "iclever-bth12-bluetooth-kopfhoerer-kinder-led-leuchten-85h-spi-bjcq",
+      "asin": "B0895PBJCQ",
+      "brand": "iClever",
+      "cat": "computer",
+      "now": 24.98,
+      "was": 32.95,
+      "title": {
+        "de": "iClever BTH12 Bluetooth Kopfhörer Kinder LED Leuchten 85H Spielzeit Reisen | SafeSound Tech, Stereo Klang, USB C Ladeanschluss, AUX …",
+        "en": "iClever BTH12 Bluetooth Kopfhörer Kinder LED Leuchten 85H Spielzeit Reisen | SafeSound Tech, Stereo Klang, USB C Ladeanschluss, AUX …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 22.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch TSMART (Marketplace).",
+        "en": "Amazon price via Amazon API on 22.12.2026; reference = list price (RRP) per Amazon. Sold by TSMART (marketplace)."
+      },
+      "added": "2026-12-22T17:22:00+01:00",
+      "checked": "2026-12-22T17:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
       "id": "cioripa-starthilfe-powerbank-fuer-pkw-10000a-starter-powerbank-51n4",
       "asin": "B0H9LS51N4",
       "brand": "Cioripa",
