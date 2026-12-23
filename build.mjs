@@ -9,6 +9,9 @@ const DATA = JSON.parse(fs.readFileSync(`${SRC}/data/deals.json`, "utf8"));
   for (const d of DATA.deals) { const t = TI[d.id]; if (!t || !d.title) continue;
     if (t.en && (!d.title.en || d.title.en === d.title.de)) d.title.en = t.en;
     if (t.es && !d.title.es) d.title.es = t.es; } }
+/* Spanische Deal-Seiten (scripts/build-es.mjs): nur Amazon-Deals mit spanischem Titel */
+const ES_DEAL = d => !!(d && d.asin && !d.shop && d.title && d.title.es);
+const ES_PATH = id => `/es/ofertas/${id}/`;
 const SITE = JSON.parse(fs.readFileSync(`${SRC}/data/site.json`, "utf8"));
 const GUIDES = JSON.parse(fs.readFileSync(`${SRC}/data/guides.json`, "utf8"));
 const BEST = fs.existsSync(`${SRC}/data/best.json`) ? JSON.parse(fs.readFileSync(`${SRC}/data/best.json`, "utf8")) : {};
@@ -393,7 +396,7 @@ function buildShopIndex(lang){
   layout({lang, pathFor: l => l === "en" ? "/en/shop/" : "/shop/", title: de ? `Alle Shops A–Z: Angebote und Gutscheine ${MONTH_DE} · perldeals` : `All shops A–Z: deals and coupons · perldeals`, description: de ? `Alle ${ks.length} Shops bei perldeals von A bis Z: aktuelle Angebote mit Preisverlauf und Gutscheine je Shop, täglich geprüft.` : `All ${ks.length} shops on perldeals from A to Z: current deals with price history and coupons per shop, checked daily.`, body, ld: [{"@context": "https://schema.org", ...cr.ld}]});
 }
 
-function layout({lang, pathFor, title, description, body, ld = [], bodyClass = "", type = "website", noindex = false, scripts = [], image = "", single = false, lastmod = ""}){
+function layout({lang, pathFor, title, description, body, ld = [], bodyClass = "", type = "website", noindex = false, scripts = [], image = "", single = false, lastmod = "", esPath = ""}){
   // 13.11.: Seiten ohne eigenes Bild bekommen eine Text-Teilen-Karte (scripts/og-pages.mjs rendert sie nach dem Build)
   let img = image;
   if (!img && !noindex) { try { const pth = pathFor(lang) || "/"; const slug = (pth.replace(/^\/|\/$/g, "").replace(/[^a-z0-9]+/gi, "-") || "start").slice(0, 120); img = `/assets/og/page/${slug}.jpg`; OG_PAGES.set(slug, {t: title.replace(/ · perldeals$/, ""), p: pth}); } catch (e) {} }
@@ -412,7 +415,7 @@ function layout({lang, pathFor, title, description, body, ld = [], bodyClass = "
     const i = body.indexOf("<section");
     body = i > 0 ? body.slice(0, i) + box + body.slice(i) : box + body;
   }
-  if (!noindex) pages.push({path:self, lastmod, alt: single ? {[lang]:self} : {[lang]:self, [other]:alt}});
+  if (!noindex) pages.push({path:self, lastmod, alt: single ? {[lang]:self} : {[lang]:self, [other]:alt, ...(esPath ? {es: esPath} : {})}});
   const html = `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -425,7 +428,8 @@ function layout({lang, pathFor, title, description, body, ld = [], bodyClass = "
 <link rel="alternate" type="application/rss+xml" title="perldeals – neue Deals" href="${BASE}/feed.xml">
 ${single ? "" : `<link rel="alternate" hreflang="de" href="${BASE}${lang==="de"?self:alt}">
 <link rel="alternate" hreflang="en" href="${BASE}${lang==="en"?self:alt}">
-<link rel="alternate" hreflang="x-default" href="${BASE}${lang==="de"?self:alt}">`}
+<link rel="alternate" hreflang="x-default" href="${BASE}${lang==="de"?self:alt}">${esPath ? `
+<link rel="alternate" hreflang="es" href="${BASE}${esPath}">` : ""}`}
 <meta property="og:type" content="${type}">
 <meta property="og:site_name" content="perldeals">
 <meta property="og:title" content="${esc(title)}">
@@ -481,7 +485,7 @@ ${AKSHOW && !body.includes("ak-banner") ? `<div class="ak-foot">${akBanner()}</d
   <div class="wrap">
     ${footMenu(lang, u)}
     <p class="disclosure">${u.disclosure}</p>
-    <p class="disclosure">© 2026 perldeals</p>
+    <p class="disclosure"><a href="/" hreflang="de" lang="de">Deutsch</a> · <a href="/en/" hreflang="en" lang="en">English</a> · <a href="/es/" hreflang="es" lang="es">Español</a> · © 2026 perldeals</p>
   </div>
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -852,6 +856,8 @@ const DAY30 = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10);
 const thinDe = a => /^auto-/.test(a.id) && !!a.ended && a.ended < DAY30;
 const thinEnExpired = () => true;
 const thinEnLive = d => /^auto-/.test(d.id) && !GUIDES[d.id];
+/* 23.12. (Nico: Sprachen getrennt indexieren): EN-Deal-Seite indexieren, wenn ein echter englischer Titel vorliegt und es kein dünner Auto-Deal ist */
+const EN_OK = d => !!(d && d.title && d.title.en && d.title.en !== d.title.de && !thinEnLive(d));
 function buildExpired(lang, a){
   const de = lang==="de", u = UI[lang], t = a.title[lang] || a.title.de, cat = CATS[a.cat][lang][0];
   const alts = sorted.filter(x => x.cat === a.cat && !NP(x)).slice(3, 9);
@@ -1011,7 +1017,7 @@ function buildDeal(lang, d){
     ${lang==="de" ? exploreBox() : ""}
   </div>
   <div class="mobile-cta">${NP(d) ? "" : `<span class="now">${eur(d.now, lang)}</span>`}<a class="btn btn-primary" href="${dealLink(d)}" ${AFF}>${u.atShop(shopName(d))} <span class="ad-tag">${u.ad}</span></a></div>`;
-  layout({lang, single: lang==="de", noindex: lang==="en", lastmod: String(d.checked || d.added || "").slice(0, 10), pathFor:l=>R.deal[l](d.id), title:`${seoTitle} · perldeals`, description:summary, body, ld:[...(product?[product]:[]), ...(dfaq.length?[faqLd(dfaq)]:[]), {"@context":"https://schema.org", ...cr.ld}], bodyClass:"has-cta", type:"product", image: fs.existsSync(`${SRC}/assets/og/deal/${d.id}.jpg`) ? `/assets/og/deal/${d.id}.jpg` : d.img && d.img.src.startsWith("/assets/products/") ? d.img.src : d.asin && d.img && /^https:\/\/m\.media-amazon\.com\//.test(d.img.src) ? d.img.src : (fs.existsSync(`${SRC}/assets/og/${d.id}.jpg`) ? `/assets/og/${d.id}.jpg` : `/assets/og/cat-${d.cat}.jpg`)});
+  layout({lang, single: !EN_OK(d), noindex: lang==="en" && !EN_OK(d), esPath: EN_OK(d) && ES_DEAL(d) ? ES_PATH(d.id) : "", lastmod: String(d.checked || d.added || "").slice(0, 10), pathFor:l=>R.deal[l](d.id), title:`${seoTitle} · perldeals`, description:summary, body, ld:[...(product?[product]:[]), ...(dfaq.length?[faqLd(dfaq)]:[]), {"@context":"https://schema.org", ...cr.ld}], bodyClass:"has-cta", type:"product", image: fs.existsSync(`${SRC}/assets/og/deal/${d.id}.jpg`) ? `/assets/og/deal/${d.id}.jpg` : d.img && d.img.src.startsWith("/assets/products/") ? d.img.src : d.asin && d.img && /^https:\/\/m\.media-amazon\.com\//.test(d.img.src) ? d.img.src : (fs.existsSync(`${SRC}/assets/og/${d.id}.jpg`) ? `/assets/og/${d.id}.jpg` : `/assets/og/cat-${d.cat}.jpg`)});
 }
 
 function buildGuide(lang, id){
@@ -3680,13 +3686,19 @@ Sitemap: ${BASE}/sitemap.xml
 const today = DATA.updated.slice(0,10);
 const sm = pages.filter(p => p.alt.de && p.path === p.alt[Object.keys(p.alt).find(k => p.alt[k] === p.path)])
   .map(p => p.alt.en ? `<url><loc>${BASE}${p.path}</loc><lastmod>${/^\d{4}-\d{2}-\d{2}$/.test(p.lastmod || "") ? p.lastmod : today}</lastmod><xhtml:link rel="alternate" hreflang="de" href="${BASE}${p.alt.de}"/><xhtml:link rel="alternate" hreflang="en" href="${BASE}${p.alt.en}"/><xhtml:link rel="alternate" hreflang="x-default" href="${BASE}${p.alt.de}"/></url>` : `<url><loc>${BASE}${p.path}</loc><lastmod>${/^\d{4}-\d{2}-\d{2}$/.test(p.lastmod || "") ? p.lastmod : today}</lastmod></url>`);
-fs.writeFileSync(`${OUT}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${sm.join("\n")}\n</urlset>\n`);
+{ const alts = p => Object.entries(p.alt || {}).filter(([, h]) => h).map(([l, h]) => `<xhtml:link rel="alternate" hreflang="${l}" href="${BASE}${h}"/>`).join("") + (p.alt && p.alt.de && Object.keys(p.alt).length > 1 ? `<xhtml:link rel="alternate" hreflang="x-default" href="${BASE}${p.alt.de}"/>` : "");
+  const own = pages.filter(p => p.alt && Object.values(p.alt).includes(p.path));
+  const seen = new Set(), byLang = {de: [], en: []};
+  for (const p of own) { if (seen.has(p.path)) continue; seen.add(p.path); const l = p.path.startsWith("/en/") ? "en" : "de"; const lm = /^\d{4}-\d{2}-\d{2}$/.test(p.lastmod || "") ? p.lastmod : today; byLang[l].push(`<url><loc>${BASE}${p.path}</loc><lastmod>${lm}</lastmod>${Object.keys(p.alt).length > 1 ? alts(p) : ""}</url>`); }
+  for (const l of ["de", "en"]) fs.writeFileSync(`${OUT}/sitemap-${l}.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${byLang[l].join("\n")}\n</urlset>\n`);
+  /* sitemap-es.xml schreibt scripts/build-es.mjs; sitemap.xml ist der Index */
+  fs.writeFileSync(`${OUT}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${["de", "en", "es"].map(l => `<sitemap><loc>${BASE}/sitemap-${l}.xml</loc><lastmod>${today}</lastmod></sitemap>`).join("\n")}\n</sitemapindex>\n`); }
 
 fs.writeFileSync(`${OUT}/og-pages.json`, JSON.stringify([...OG_PAGES].map(([s, v]) => ({s, ...v}))));
 // llms.txt
 fs.writeFileSync(`${OUT}/llms.txt`, `# perldeals
 
-> perldeals (${BASE}) is a German deal site. It lists current bargains from Amazon.de, OTTO and other German shops that were checked against price history and other retailers, and publishes buying guides that answer "is it worth it?" for popular products. Content is available in German (default) and English (/en/). Prices carry a timestamp. Links marked "Anzeige"/"Ad" are affiliate links.
+> perldeals (${BASE}) is a German deal site. It lists current bargains from Amazon.de, OTTO and other German shops that were checked against price history and other retailers, and publishes buying guides that answer "is it worth it?" for popular products. Content is available in German (default), English (/en/) and Spanish (/es/, Amazon deals linking to Amazon.es). Sitemaps per language: /sitemap-de.xml, /sitemap-en.xml, /sitemap-es.xml. Prices carry a timestamp. Links marked "Anzeige"/"Ad" are affiliate links.
 
 ## Deals (German)
 ${sorted.map(d => `- [${d.title.de}](${BASE}${R.deal.de(d.id)}): ${NP(d) ? "Preis bei Amazon" : `${eur(d.now,"de")} statt ${eur(d.was,"de")} (−${pct(d)} %)`}, Stand ${STAMP("de")}`).join("\n")}
@@ -3807,4 +3819,5 @@ fs.writeFileSync(`${OUT}/.well-known/security.txt`, `Contact: mailto:${SITE.emai
 
 if (!SITE.phone) console.warn("WARNUNG: Im Impressum fehlt noch eine Telefonnummer (src/data/site.json -> phone).");
 console.log(`Gebaut: ${pages.length} Seiten in ./${OUT}`);
+globalThis.PD_CATS = CATS;
 await import("./scripts/build-es.mjs");
