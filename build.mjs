@@ -1397,11 +1397,13 @@ function buildSeason(lang, key){
     <section class="section prose-block">${H.sections.map(x=>`<h2>${esc(x[0])}</h2><p class="prose">${esc(x[1])}</p>`).join("")}</section>
     ${followBox(lang)}
     ${faqBlock(lang, H.faq)}
+    ${H.links ? `<section class="section"><h2>${de?"Weiterlesen":"Read more"}</h2><ul class="link-list">${H.links.map(x=>`<li><a href="${x[0]}">${esc(x[1])}</a></li>`).join("")}</ul></section>` : ""}
+    ${H.sources ? `<section class="section"><h2>${de?"Quellen":"Sources"}</h2><ul class="link-list">${H.sources.map(x=>`<li><a href="${x[1]}" rel="nofollow noopener" target="_blank">${esc(x[0])}</a></li>`).join("")}</ul></section>` : ""}
     <section class="section"><h2>${de?"Weitere Aktionstage":"More shopping events"}</h2><ul class="link-list">${others}</ul></section>
   </div>`;
   const ld = [{"@context":"https://schema.org","@type":"Article","headline":H.h1,"description":H.desc,"inLanguage":lang,"dateModified":DATA.updated.slice(0,10),"author":{"@type":"Organization","name":"perldeals","url":BASE+"/"},"publisher":{"@id":`${BASE}/#org`},"mainEntityOfPage":BASE+S.path[lang]},
     faqLd(H.faq), {"@context":"https://schema.org", ...cr.ld}];
-  layout({lang, pathFor:l=>HUBS.seasons[key].path[l], title:`${H.title} · perldeals`, description:H.desc, body, ld, type:"article", image: fs.existsSync(`${SRC}/assets/og/${key}.jpg`) ? `/assets/og/${key}.jpg` : (fs.existsSync(`${SRC}/assets/og/black-friday.jpg`) ? "/assets/og/black-friday.jpg" : "")});
+  layout({lang, pathFor:l=>HUBS.seasons[key].path[l], title:`${H.title} · perldeals`, description:H.desc, body, ld, type:"article", image: fs.existsSync(`${SRC}/assets/og/${key}.jpg`) ? `/assets/og/${key}.jpg` : (!H.sources && fs.existsSync(`${SRC}/assets/og/black-friday.jpg`) ? "/assets/og/black-friday.jpg" : "")});
 }
 
 const GIFT_FILTER = {
