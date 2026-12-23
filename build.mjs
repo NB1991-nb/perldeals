@@ -1242,7 +1242,7 @@ function buildBFSub(c){
     ld:[faqLd(faq), {"@context":"https://schema.org", ...cr.ld}, {"@context":"https://schema.org","@type":"ItemList","name":`Black Friday ${name}`,"itemListElement":list.slice(0,20).map((d,i)=>({"@type":"ListItem","position":i+1,"url":BASE+R.deal.de(d.id),"name":d.title.de}))}]});
 }
 /* ---------- Neue SEO-Seiten (05.11.): Vegan-Ratgeber-Hub, „Ist das wasserdicht?“, Black Friday je Shop ---------- */
-const srcList2 = arr => `<ul class="link-list">${arr.map(([n, u]) => `<li><a href="${esc(u)}" rel="nofollow noopener" target="_blank">${esc(n)}</a></li>`).join("")}</ul>`;
+const srcList2 = arr => `<ul class="link-list">${arr.map(([a, b]) => /^https?:/.test(a) && !/^https?:/.test(b) ? [b, a] : [a, b]).map(([n, u]) => `<li><a href="${esc(u)}" rel="nofollow noopener" target="_blank">${esc(n)}</a></li>`).join("")}</ul>`;
 function buildVeganHub(){
   if (!VEGAN_G) return;
   const H = VEGAN_G.hub, cr = crumbs("de", [["Start", R.home.de], ["Vegan", R.cat.de("vegan")], ["Ratgeber"]]);
