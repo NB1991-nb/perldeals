@@ -3,6 +3,63 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "haulvean-smartwatch-damen-1-91-hd-kurvdisplay-mit-7-armbaender-27gv",
+      "asin": "B0HSWK27GV",
+      "brand": "Haulvean",
+      "cat": "watch",
+      "now": 37.99,
+      "was": 139.99,
+      "title": {
+        "de": "Haulvean Smartwatch Damen, 1,91\" HD-Kurvdisplay mit 7 Armbänder/Geschenkbox | 100+Sportmodi Fitnessuhr mit Bluetooth Anrufen …",
+        "en": "Haulvean Smartwatch Damen, 1,91\" HD-Kurvdisplay mit 7 Armbänder/Geschenkbox | 100+Sportmodi Fitnessuhr mit Bluetooth Anrufen …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch East Flame (Marketplace).",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = was-price per Amazon. Sold by East Flame (marketplace)."
+      },
+      "added": "2026-12-23T13:22:00+01:00",
+      "checked": "2026-12-23T13:22:00+01:00",
+      "validUntil": "2027-01-05"
+    },
+    {
+      "id": "mosuny-vibrationsplatte-2025-verbesserte-vibrationsplatte-mit-1v98",
+      "asin": "B0H4TF1V98",
+      "brand": "MOSUNY",
+      "cat": "sport",
+      "now": 43.99,
+      "was": 89.99,
+      "title": {
+        "de": "MOSUNY Vibrationsplatte, 2025 Verbesserte Vibrationsplatte mit Doppelmotoren für Abnehmen, Ganzkörpertraining, Muskelaufbau …",
+        "en": "MOSUNY Vibrationsplatte, 2025 Verbesserte Vibrationsplatte mit Doppelmotoren für Abnehmen, Ganzkörpertraining, Muskelaufbau …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch DE-MOSUNY Fitness (Marketplace).",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by DE-MOSUNY Fitness (marketplace)."
+      },
+      "added": "2026-12-23T13:22:00+01:00",
+      "checked": "2026-12-23T13:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "sandisk-micro-sdhc-4gb-class-4-speicherkarte-djl4",
+      "asin": "B001C0DJL4",
+      "brand": "SANDISK",
+      "cat": "computer",
+      "now": 10,
+      "was": 13,
+      "title": {
+        "de": "SanDisk Micro SDHC 4GB Class 4 Speicherkarte",
+        "en": "SanDisk Micro SDHC 4GB Class 4 Speicherkarte"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch pianumina (Marketplace).",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = was-price per Amazon. Sold by pianumina (marketplace)."
+      },
+      "added": "2026-12-23T13:22:00+01:00",
+      "checked": "2026-12-23T13:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
       "id": "cecotec-haartrockner-dc-motor-ionicare-power-go-heaven-2000w-2-y53n",
       "asin": "B0BQ19Y53N",
       "brand": "Cecotec",
