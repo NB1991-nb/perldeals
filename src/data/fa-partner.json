@@ -2202,6 +2202,276 @@
     "hundehaftpflicht-pflicht-bundeslaender"
    ],
    "updated": "2026-12-23"
+  },
+  {
+   "slug": "finanzen-invest-depot",
+   "provKey": "finanzen-invest",
+   "name": "Finanzen invest Depot",
+   "kat": "Depot",
+   "vergleich": [
+    "brokerageaccounts",
+    "cryptos"
+   ],
+   "title": "Finanzen invest (früher finanzen.net Zero): Kosten, Sparpläne und Änderungen",
+   "desc": "finanzen.net Zero heißt seit 31.10.2026 Finanzen invest. Orders kosten ab 500 € über gettex 0 €, Sparpläne sind ab 1 € kostenlos. Zinsen auf Guthaben gibt es nicht. Stand November 2026.",
+   "lead": "Finanzen invest ist der neue Name von finanzen.net Zero, der Broker dahinter ist derselbe. Orders ab 500 € kosten über gettex 0 €, darunter 1 €. Sparpläne sind ab 1 € Rate kostenlos. Dafür gibt es keine Zinsen auf nicht angelegtes Geld und keinen Telefonservice.",
+   "facts": [
+    [
+     "Früherer Name",
+     "finanzen.net Zero (bis 31.10.2026), davor Gratisbroker"
+    ],
+    [
+     "Depotführung",
+     "0 €"
+    ],
+    [
+     "Order über gettex oder außerbörslich",
+     "0 € ab 500 € Kurswert, sonst 1 €"
+    ],
+    [
+     "Order über Tradegate",
+     "2 € ab 500 €, sonst 3 € (Preis gilt bis 31.10.2027)"
+    ],
+    [
+     "Sparpläne",
+     "0 €, ab 1 € Rate, über 10.000 Wertpapiere, davon über 2.300 ETFs"
+    ],
+    [
+     "Krypto",
+     "59 Coins, 1 % vom Kurswert je Order, Krypto-Sparpläne kostenlos"
+    ],
+    [
+     "Zinsen auf Guthaben",
+     "keine"
+    ],
+    [
+     "Depotführende Bank",
+     "Baader Bank"
+    ],
+    [
+     "Einlagensicherung",
+     "bis 100.000 € gesetzlich; Wertpapiere sind Sondervermögen"
+    ]
+   ],
+   "pros": [
+    "Orders ab 500 € ohne Ordergebühr über gettex",
+    "Kostenlose Sparpläne schon ab 1 €",
+    "Große Auswahl: über 8.700 Aktien und 2.700 ETFs",
+    "Krypto und Wertpapiere in einem Konto"
+   ],
+   "cons": [
+    "Keine Zinsen auf nicht angelegtes Geld",
+    "1 € Zuschlag bei kleinen Orders unter 500 €",
+    "Keine Anleihen",
+    "Kein telefonischer Kundenservice",
+    "Xetra ist erst für das erste Halbjahr 2027 angekündigt"
+   ],
+   "sections": [
+    [
+     "Was hat sich durch den neuen Namen geändert?",
+     [
+      "Der Broker und die depotführende Bank bleiben gleich. Neu ist der Handelsplatz Tradegate, der 2 € pro Order ab 500 € kostet. Ab März 2027 kosten Derivate einiger Partner 1 € pro Order."
+     ]
+    ],
+    [
+     "Für wen lohnt sich Finanzen invest?",
+     [
+      "Für alle, die günstig Aktien und ETFs kaufen und schon mit kleinen Beträgen sparen wollen. Wer viel Geld auf dem Verrechnungskonto parkt, ist mit einem Tagesgeldkonto besser bedient, denn hier gibt es keine Zinsen. Bei allen Orders kommen außerdem marktübliche Spreads dazu, also der Unterschied zwischen Kauf- und Verkaufskurs."
+     ]
+    ],
+    [
+     "Krypto und Steuern",
+     [
+      "Coins kannst du rund um die Uhr handeln, die Verwahrung übernimmt die Tangany GmbH. Wann Gewinne steuerfrei sind, steht in /geld/ratgeber/krypto-steuer-haltefrist/. Kryptowerte schwanken stark, ein Totalverlust ist möglich."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Ist Finanzen invest dasselbe wie finanzen.net Zero?",
+     "Ja. Der Broker wurde zum 31. Oktober 2026 umbenannt. Die Baader Bank führt weiterhin die Depots."
+    ],
+    [
+     "Was kostet eine Order bei Finanzen invest?",
+     "Über gettex 0 € ab 500 € Kurswert, darunter 1 €. Über Tradegate 2 € ab 500 €, sonst 3 € (Stand November 2026). Dazu kommen marktübliche Spreads."
+    ],
+    [
+     "Gibt es Zinsen auf das Guthaben?",
+     "Nein, nicht angelegtes Geld wird nicht verzinst."
+    ],
+    [
+     "Ab welchem Betrag sind Sparpläne möglich?",
+     "Ab 1 € pro Ausführung und ohne Gebühr."
+    ]
+   ],
+   "ctas": [
+    [
+     "Zu Finanzen invest",
+     "https://www.financeads.net/tc.php?t=90757C372273516T"
+    ],
+    [
+     "Zum Kryptohandel",
+     "https://www.financeads.net/tc.php?t=90757C372295574T"
+    ]
+   ],
+   "sources": [
+    [
+     "biallo.de: Finanzen invest im Test (10.11.2026, aktualisiert 24.11.2026)",
+     "https://www.biallo.de/depot/test/finanzen-invest/"
+    ],
+    [
+     "reisetopia: Finanzen invest Depot",
+     "https://reisetopia.de/guides/hochziehen-artikel-273/"
+    ],
+    [
+     "Finanztip: finanzen.net Zero",
+     "https://www.finanztip.de/wertpapierdepot/finanzen-net-zero"
+    ]
+   ],
+   "ratgeber": [
+    "etf-sparplan-fuer-einsteiger",
+    "krypto-steuer-haltefrist",
+    "sparerpauschbetrag-freistellungsauftrag"
+   ],
+   "updated": "2026-12-23"
+  },
+  {
+   "slug": "hiscox-berufshaftpflicht",
+   "provKey": "hiscox",
+   "name": "Hiscox Berufshaftpflicht",
+   "kat": "Berufshaftpflicht",
+   "vergleich": [
+    "businessaccounts"
+   ],
+   "title": "Hiscox Berufshaftpflicht für Selbstständige und Freelancer: Kosten und Leistungen",
+   "desc": "Hiscox Berufshaftpflicht: IT-Freelancer ab 12,13 € im Monat, Unternehmensberater ab 16,90 €, Marketing ab 22,50 €. Was versichert ist, was nicht und wann du zusätzlich eine Betriebshaftpflicht brauchst.",
+   "lead": "Die Berufshaftpflicht von Hiscox zahlt, wenn du als Selbstständiger einen Fehler machst, der deinem Kunden finanziell schadet. Für IT-Freelancer beginnt sie bei 12,13 € im Monat zuzüglich Versicherungsteuer. Verletzte Personen oder beschädigte Geräte sind damit nicht versichert, dafür brauchst du zusätzlich eine Betriebshaftpflicht.",
+   "facts": [
+    [
+     "IT-Freelancer und IT-Unternehmen",
+     "ab 12,13 € im Monat"
+    ],
+    [
+     "Content Creator",
+     "ab 11,25 € im Monat"
+    ],
+    [
+     "Dienstleister",
+     "ab 14,59 € im Monat"
+    ],
+    [
+     "Unternehmensberater",
+     "ab 16,90 € im Monat"
+    ],
+    [
+     "Marketing und Werbung",
+     "ab 22,50 € im Monat"
+    ],
+    [
+     "Beispiel Berater",
+     "150.000 € Umsatz, 500.000 € Versicherungssumme, ohne Selbstbeteiligung: 28,60 € im Monat"
+    ],
+    [
+     "Übliche Versicherungssummen",
+     "250.000 € bis 1.000.000 € je Fall bei Freiberuflern und Kleinbetrieben"
+    ],
+    [
+     "Rabatt",
+     "15 % für Gründer"
+    ],
+    [
+     "Laufzeit",
+     "1 Jahr, verlängert sich um jeweils 1 Jahr"
+    ],
+    [
+     "Versicherer",
+     "Hiscox S.A., Niederlassung München"
+    ]
+   ],
+   "pros": [
+    "Versichert ist alles, was der Vertrag nicht ausdrücklich ausschließt",
+    "Hilft auch bei der Abwehr unberechtigter Forderungen",
+    "Ansprüche rund um den Einsatz von KI sind mitversichert",
+    "Schäden aus der Laufzeit kannst du auch nach Vertragsende melden",
+    "Gründerrabatt"
+   ],
+   "cons": [
+    "Personen- und Sachschäden nur mit Betriebshaftpflicht",
+    "Nicht für alle Berufe, zum Beispiel nicht für Architekten oder Gastronomie",
+    "Genannte Preise sind Einstiegsbeiträge ohne Versicherungsteuer",
+    "Unterlagen kommen nur per E-Mail"
+   ],
+   "sections": [
+    [
+     "Wer braucht eine Berufshaftpflicht?",
+     [
+      "Vor allem Selbstständige, die beraten, planen, programmieren oder gestalten. Ein Fehler kann den Kunden viel Geld kosten, und als Freelancer haftest du dafür oft persönlich. Viele Auftraggeber verlangen den Nachweis vor dem ersten Projekt. Trotzdem haben laut der Freelancer-Studie 2026 von freelance.de und Hiscox 41 % der befragten Freelancer keine Berufshaftpflicht."
+     ]
+    ],
+    [
+     "Typische Fälle",
+     [
+      "Versichert sind zum Beispiel ein Programmierfehler, der den Shop des Kunden lahmlegt, ein Datenverlust, eine verletzte Bildlizenz oder ein geplatztes Projekt. Nicht versichert ist, wenn jemand im Büro über dein Kabel stolpert oder du das Notebook des Kunden beschädigst. Dafür gibt es die Betriebshaftpflicht."
+     ]
+    ],
+    [
+     "Darauf solltest du beim Abschluss achten",
+     [
+      "Wähle die Versicherungssumme nach deinem größten möglichen Schaden, nicht nach deinem Umsatz. Gib alle Tätigkeiten an, auch neue, denn Änderungen über das Übliche hinaus musst du melden. Prüfe auch die Ausschlüsse für deine Branche."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Was kostet die Hiscox Berufshaftpflicht?",
+     "Der Einstieg liegt je nach Beruf zum Beispiel bei 12,13 € (IT), 16,90 € (Unternehmensberatung) oder 22,50 € (Marketing) im Monat, jeweils zuzüglich Versicherungsteuer (Stand September 2026)."
+    ],
+    [
+     "Was ist der Unterschied zur Betriebshaftpflicht?",
+     "Die Berufshaftpflicht zahlt bei finanziellen Schäden durch Fehler in deiner Arbeit. Die Betriebshaftpflicht zahlt bei Personen- und Sachschäden."
+    ],
+    [
+     "Sind Fehler durch KI mitversichert?",
+     "Laut transparent-beraten.de sind Ansprüche rund um den Einsatz von KI automatisch mitversichert."
+    ],
+    [
+     "Gibt es Rabatt für Gründer?",
+     "Ja, Gründer bekommen 15 %. Auch eine Laufzeit von drei Jahren ist günstiger."
+    ]
+   ],
+   "ctas": [
+    [
+     "Hiscox Angebot ansehen",
+     "https://www.financeads.net/tc.php?t=90757C57125098T"
+    ],
+    [
+     "Für IT-Berufe",
+     "https://www.financeads.net/tc.php?t=90757C57133459T"
+    ],
+    [
+     "Für Onlineshops",
+     "https://www.financeads.net/tc.php?t=90757C57133456T"
+    ]
+   ],
+   "sources": [
+    [
+     "transparent-beraten.de: Hiscox Berufshaftpflicht (aktualisiert 26.11.2026)",
+     "https://www.transparent-beraten.de/berufshaftpflichtversicherung/anbieter/hiscox/"
+    ],
+    [
+     "Versicherungsbote: Freelancer-Studie 2026",
+     "https://www.versicherungsbote.de/id/4950469/Berufshaftpflicht-fuer-Freelancer-Studie-zeigt-grosse-Absicherungsluecken/"
+    ],
+    [
+     "freelance.de: Übersicht Hiscox-Versicherungsschutz (April 2026)",
+     "https://www.freelance.de/files/cms/public/uebersicht-hiscox-embedded-insurance-freelancede.pdf"
+    ]
+   ],
+   "ratgeber": [
+    "berufsunfaehigkeitsversicherung-checkliste",
+    "rechtsschutzversicherung-sinnvoll"
+   ],
+   "updated": "2026-12-23"
   }
  ]
 }
