@@ -2648,6 +2648,16 @@ const KPREIS = fs.existsSync(`${SRC}/data/kartenpreise.json`) ? JSON.parse(fs.re
 /* Pokémon-Preisindex: teuerste Karten der aktuellen Sets (Daten: src/data/kartenpreise.json, Datum "researched" immer mitpflegen) */
 /* 14.11.: Vollständiger Preisindex aller deutschen Pokémon-Karten (Daten: src/data/pokemon-karten.json, täglich per Workflow karten-preise.yml) */
 const PKART = fs.existsSync(`${SRC}/data/pokemon-karten.json`) ? JSON.parse(fs.readFileSync(`${SRC}/data/pokemon-karten.json`, "utf8")) : null;
+/* 23.12.: Die Datenquelle ordnet manchmal mehreren Karten eines Sets denselben Cardmarket-Artikel zu (exakt gleiche Preise).
+   Verschiedene Karten oder Karten ohne laufendes Angebot -> Preis entfernen. Gleicher Name (Holo/Normal) -> Preis behalten, kennzeichnen, in Ranglisten nur einmal. */
+const PK_VAR = new Map(); let PK_CLEARED = 0;
+if (PKART) {
+  const g = new Map(), base = n => String(n).toLowerCase().replace(/[^a-zäöüß0-9& ]+/g, " ").replace(/\s+/g, " ").trim();
+  for (const c of PKART.cards) if ((c[5] || 0) >= 20) { const k = [c[1], c[5], c[6], c[7], c[8]].join("|"); if (!g.has(k)) g.set(k, []); g.get(k).push(c); }
+  for (const L of g.values()) { if (L.length < 2) continue;
+    if (L[0][8] == null || new Set(L.map(c => base(c[3]))).size > 1) for (const c of L) { for (let i = 5; i <= 10; i++) c[i] = null; PK_CLEARED++; }
+    else L.forEach((c, i) => PK_VAR.set(c[0], i)); }
+}
 function buildKartenIndex(){
   if (!PKART) return false;
   const P = "/reseller/pokemon-preisindex/";
@@ -2662,7 +2672,7 @@ function buildKartenIndex(){
   const nrSort = (a, b) => { const na = parseInt(a[2], 10), nb = parseInt(b[2], 10); return (isNaN(na) || isNaN(nb)) ? String(a[2]).localeCompare(String(b[2]), "de") : na - nb || String(a[2]).localeCompare(String(b[2])); };
   const allSets = [...sets.values()].filter(s => s.cards.length);
   const withP = PKART.cards.filter(c => best(c) > 0);
-  const top = [...withP].sort((a, b) => best(b) - best(a));
+  const top = withP.filter(c => !PK_VAR.get(c[0])).sort((a, b) => best(b) - best(a));
   /* 18.11.: Einzelseiten für die wertvollsten Karten + Pokémon-Seiten („glurak karte wert“) */
   const slugTxt = t => String(t).toLowerCase().replace(/ä/g,"ae").replace(/ö/g,"oe").replace(/ü/g,"ue").replace(/ß/g,"ss").replace(/é/g,"e").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
   const CP = new Map();
@@ -2671,7 +2681,7 @@ function buildKartenIndex(){
   for (const ns of newest) [...ns.cards].filter(c => best(c) >= 5).sort((a, b) => best(b) - best(a)).slice(0, 6).forEach(c => pick.add(c[0]));
   for (const c of PKART.cards) if (pick.has(c[0])) CP.set(c[0], `${setUrl(sets.get(c[1]))}${slugTxt(c[2])}-${slugTxt(c[3])}/`);
   const cLink = c => CP.has(c[0]) ? `<a href="${CP.get(c[0])}">${esc(c[3])}</a>` : esc(c[3]);
-  const row = (c, withSet) => { const s = sets.get(c[1]); const rev = c[9] && c[9] > (price(c) || 0) ? ` <span class="note">(Reverse Holo ${eur(c[9])})</span>` : "";
+  const row = (c, withSet) => { const s = sets.get(c[1]); const rev = c[9] && c[9] > (price(c) || 0) ? ` <span class="note">(Reverse Holo ${eur(c[9])})</span>` : PK_VAR.has(c[0]) ? ` <span class="note">(mehrere Varianten, ein gemeinsamer Preis)</span>` : "";
     return `<tr><td data-v="${esc(c[2])}">${esc(c[2])}</td><td><strong>${cLink(c)}</strong>${rev}</td>${withSet ? `<td><a href="${setUrl(s)}">${esc(s.n)}</a></td>` : ""}<td>${esc(c[4] || "–")}</td><td data-v="${price(c) ?? -1}">${eur(price(c))}</td><td data-v="${c[6] ?? -1}">${eur(c[6])}</td><td data-v="${c[7] ?? -1}">${eur(c[7])}</td><td data-v="${c[8] ?? -1}">${eur(c[8])}</td></tr>`; };
   const head = withSet => `<thead><tr><th data-sort="t">Nr.</th><th data-sort="t">Karte</th>${withSet ? "<th>Set</th>" : ""}<th data-sort="t">Seltenheit</th><th data-sort="n">Preistrend</th><th data-sort="n">Ø 30 Tage</th><th data-sort="n">Ø 7 Tage</th><th data-sort="n">ab</th></tr></thead>`;
   const tbl = (cards, withSet) => `<div class="tbl-wrap"><table class="ev-tbl ps-tbl pi-sort">${head(withSet)}<tbody>${cards.map(c => row(c, withSet)).join("")}</tbody></table></div>`;
@@ -2701,9 +2711,15 @@ inp.addEventListener("focus",load);inp.addEventListener("input",function(){load(
     ["Was bedeutet Preistrend und Ø 30 Tage?", "Der Preistrend ist Cardmarkets gewichteter aktueller Marktpreis. Ø 30 Tage ist der Durchschnitt der tatsächlichen Verkäufe der letzten 30 Tage – er zeigt, ob eine Karte gerade teurer oder günstiger wird."],
     ["Wie oft wird der Preisindex aktualisiert?", `Täglich automatisch. Das Datum steht oben auf jeder Seite (zuletzt ${st}).`],
     ["Was bekomme ich, wenn ich meine Karten verkaufe?", "Ankäufer zahlen meist weniger als den Marktpreis, weil Gebühren, Versand und Risiko dazukommen. Der Zustand entscheidet: Kratzer oder weiße Kanten senken den Wert deutlich. Für ein Angebot kannst du uns deine Karten über den Ankauf schicken."]];
-  const kpi = `<div class="tbl-wrap"><table class="ev-tbl ps-tbl"><tbody><tr><td>Karten im Index</td><td><strong>${PKART.cards.length.toLocaleString("de-DE")}</strong></td></tr><tr><td>Sets</td><td><strong>${allSets.length}</strong> in ${series.length} Serien</td></tr><tr><td>Karten mit Cardmarket-Preis</td><td><strong>${withP.length.toLocaleString("de-DE")}</strong></td></tr><tr><td>Karten über 100 €</td><td><strong>${withP.filter(c => best(c) >= 100).length.toLocaleString("de-DE")}</strong></td></tr></tbody></table></div>`;
+  const kpi = `<div class="tbl-wrap"><table class="ev-tbl ps-tbl"><tbody><tr><td>Karten im Index</td><td><strong>${PKART.cards.length.toLocaleString("de-DE")}</strong></td></tr><tr><td>Sets</td><td><strong>${allSets.length}</strong> in ${series.length} Serien</td></tr><tr><td>Karten mit Cardmarket-Preis</td><td><strong>${withP.length.toLocaleString("de-DE")}</strong></td></tr></tbody></table></div>`;
   const curated = KPREIS ? `<h2>PSA 10 &amp; Rekordverkäufe</h2><p>Gegradete Spitzenkarten der aktuellen Sets (US-Markt, Stand ${KPREIS.researched.split("-").reverse().join(".")}) und die teuersten Pokémon-Karten aller Zeiten.</p><div class="tbl-wrap"><table class="ev-tbl ps-tbl"><thead><tr><th>Karte</th><th>Set</th><th>Raw</th><th>PSA 10</th></tr></thead><tbody>${KPREIS.sets.flatMap(s => s.cards.filter(c => c[3]).map(c => ({s, c}))).sort((a, b) => b.c[3] - a.c[3]).slice(0, 10).map(x => `<tr><td>${esc(x.c[0])} (${esc(x.c[1])})</td><td>${esc(x.s.de)}</td><td>${x.c[2].toLocaleString("de-DE",{minimumFractionDigits:2})} $</td><td>${x.c[3].toLocaleString("de-DE",{minimumFractionDigits:2})} $</td></tr>`).join("")}</tbody></table></div><div class="tbl-wrap"><table class="ev-tbl ps-tbl"><thead><tr><th>Rekord</th><th>Zustand</th><th>Preis</th><th>Wann</th></tr></thead><tbody>${KPREIS.records.map(r => `<tr><td><strong>${esc(r[0])}</strong></td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${esc(r[3])} (<a href="${esc(r[5][1])}" rel="nofollow noopener" target="_blank">${esc(r[5][0])}</a>)</td></tr>`).join("")}</tbody></table></div>` : "";
-  const body = akBanner() + `<div class="wrap legal wissen">${stand}${kpi}
+  const newSets = allSets.filter(s => s.r && s.r <= PKART.updated.slice(0, 10)).slice(0, 5).map(s => ({s, t: [...s.cards].filter(c => best(c) > 0).sort((a, b) => best(b) - best(a))[0]})).filter(x => x.t);
+  const over = n => withP.filter(c => !PK_VAR.get(c[0]) && best(c) >= n).length.toLocaleString("de-DE");
+  const facts = t1 ? `<section class="section"><h2>Das Wichtigste vom ${st}</h2><ul class="checklist"><li>Teuerste deutsche Karte im Index: <strong>${esc(t1[3])}</strong> aus ${esc(sets.get(t1[1]).n)} mit einem Preistrend von <strong>${eur(best(t1))}</strong>${t1[6] ? ` (Ø 30 Tage: ${eur(t1[6])})` : ""}.</li><li><strong>${over(100)}</strong> Karten kosten mehr als 100 €, <strong>${over(500)}</strong> davon mehr als 500 €.</li>${newSets.length ? `<li>Teuerste Karte im neuesten Set ${esc(newSets[0].s.n)}: ${esc(newSets[0].t[3])} mit ${eur(best(newSets[0].t))}.</li>` : ""}</ul>
+    ${newSets.length > 1 ? `<div class="tbl-wrap"><table class="ev-tbl ps-tbl"><thead><tr><th>Neueste Sets</th><th>Erschienen</th><th>Teuerste Karte</th><th>Preistrend</th></tr></thead><tbody>${newSets.map(x => `<tr><td><a href="${setUrl(x.s)}">${esc(x.s.n)}</a></td><td>${x.s.r.split("-").reverse().join(".")}</td><td>${esc(x.t[3])}</td><td>${eur(best(x.t))}</td></tr>`).join("")}</tbody></table></div>` : ""}
+    <p><small><strong>So rechnen wir:</strong> Alle Werte sind Cardmarket-Preise für einzelne, nicht gegradete Karten. Hat die Datenquelle verschiedenen Karten denselben Preis zugeordnet, zeigen wir keinen Preis an (derzeit ${PK_CLEARED} Karten). Einzelne Verkäufe können den Preistrend seltener Karten stark bewegen, deshalb steht der 30-Tage-Schnitt daneben.</small></p>
+    <p><small><strong>Zitieren:</strong> Die Zahlen darfst du mit Quellenangabe und Link verwenden: „perldeals Pokémon-Preisindex, Stand ${st}, ${BASE}${P}“.</small></p></section>` : "";
+  const body = akBanner() + `<div class="wrap legal wissen">${stand}${facts}${kpi}
     <h2>Karte suchen</h2><p><label for="pi-q">Name, Set oder Nummer eingeben (z. B. „Glurak“, „Mega-Gengar 284“, „Fatale Flammen“):</label></p><p><input id="pi-q" type="search" class="pi-q" placeholder="Karte suchen …" autocomplete="off"></p><div id="pi-res"></div>
     <h2>Die 50 teuersten deutschen Pokémon-Karten</h2><p>Klick auf eine Spaltenüberschrift sortiert die Tabelle.</p>${tbl(top.slice(0, 50), true)}
     ${current ? `<h2>Top 20 der aktuellen Ära: ${esc(current.n)}</h2>${tbl(curTop, true)}` : ""}
