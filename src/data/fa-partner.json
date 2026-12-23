@@ -1809,6 +1809,399 @@
     "was-aendert-sich-2027-geld"
    ],
    "updated": "2026-12-22"
+  },
+  {
+   "slug": "consorsbank-depot",
+   "provKey": "consorsbank",
+   "name": "Consorsbank Depot",
+   "kat": "Depot",
+   "vergleich": [
+    "brokerageaccounts",
+    "juniordepots"
+   ],
+   "title": "Consorsbank Depot: Kosten, kostenlose ETF-Sparpläne und Neukundenkonditionen",
+   "desc": "Consorsbank Depot: Depotführung 0 €, über 2.000 ETF-Sparpläne ohne Gebühr ab 10 €, Neukunden handeln über Tradegate rund ein Jahr für 0,95 €. Danach mindestens 9,95 € pro Order. Stand Dezember 2026.",
+   "lead": "Das Depot der Consorsbank (Marke der BNP Paribas) kostet keine Grundgebühr und bietet über 2.000 ETF-Sparpläne ohne Ausführungsgebühr ab 10 € Rate. Für Sparer ist das stark. Wer nach dem ersten Jahr oft einzelne Aktien handelt, zahlt mit mindestens 9,95 € pro Order aber deutlich mehr als bei Neobrokern.",
+   "facts": [
+    [
+     "Anbieter",
+     "Consorsbank, Marke der BNP Paribas S.A. Niederlassung Deutschland"
+    ],
+    [
+     "Depotführung",
+     "0 €"
+    ],
+    [
+     "Order für Neukunden",
+     "0,95 € über Tradegate im Eröffnungsmonat und in den 12 Folgemonaten"
+    ],
+    [
+     "Order regulär",
+     "4,95 € + 0,25 %, mindestens 9,95 €, höchstens 69 € (zzgl. Handelsplatz, z. B. Tradegate 0,95 €)"
+    ],
+    [
+     "ETF-Sparpläne",
+     "0 €, über 2.000 ETFs, ab 10 € Rate"
+    ],
+    [
+     "Aktien-Sparpläne",
+     "1,5 % der Rate; Neukunden 12 Monate ohne Sparplangebühr"
+    ],
+    [
+     "Tagesgeld für Neukunden",
+     "3,8 % für 5 Monate bis 1 Mio. €, danach 1 % variabel"
+    ],
+    [
+     "Telefonorder",
+     "14,95 € Zuschlag"
+    ],
+    [
+     "Handelsplätze",
+     "34 Börsenplätze im In- und Ausland plus außerbörslich"
+    ]
+   ],
+   "pros": [
+    "Kostenlose Depotführung ohne Pflicht zum Girokonto",
+    "Über 2.000 ETF-Sparpläne dauerhaft ohne Ausführungsgebühr",
+    "Niedrige Mindestrate von 10 €",
+    "Günstige Orders im ersten Jahr",
+    "Viele Handelsplätze im In- und Ausland"
+   ],
+   "cons": [
+    "Regulär mindestens 9,95 € pro Order",
+    "Verkauf aus ETF-Sparplänen kostet die normale Ordergebühr",
+    "Keine Zinsen auf dem Verrechnungskonto",
+    "Tagesgeldzins sinkt nach der Aktion deutlich",
+    "Kein direkter Kryptohandel"
+   ],
+   "sections": [
+    [
+     "Für wen lohnt sich das Consorsbank Depot?",
+     [
+      "Für alle, die langfristig mit ETF-Sparplänen anlegen und dabei eine etablierte Direktbank mit vielen Handelsplätzen möchten. Wer nach dem ersten Jahr häufig einzelne Aktien kauft und verkauft, fährt mit einem günstigeren Broker meist besser."
+     ]
+    ],
+    [
+     "Was ändert sich nach dem ersten Jahr?",
+     [
+      "Die 0,95 € pro Order gelten nur im Eröffnungsmonat und in den folgenden zwölf Monaten. Danach greift der normale Tarif. Rechenbeispiel ohne Handelsplatzentgelt: Eine Order über 2.500 € kostet dann 4,95 € plus 6,25 €, zusammen 11,20 €. ETF-Sparpläne bleiben auch danach ohne Ausführungsgebühr."
+     ]
+    ],
+    [
+     "Depot für Kinder",
+     [
+      "Die Consorsbank bietet auch ein Junior Depot an. Worauf Eltern achten sollten, steht in /geld/ratgeber/geldanlage-fuer-kinder/."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Was kostet das Consorsbank Depot?",
+     "Die Depotführung kostet 0 €. Eine reguläre Order kostet 4,95 € plus 0,25 %, mindestens 9,95 € und höchstens 69 €, zuzüglich Handelsplatzentgelt (Stand Dezember 2026)."
+    ],
+    [
+     "Sind ETF-Sparpläne kostenlos?",
+     "Ja, über 2.000 ETF-Sparpläne lassen sich ohne Ausführungsgebühr ab 10 € Rate besparen. Beim Verkauf fällt die normale Ordergebühr an."
+    ],
+    [
+     "Wie lange gelten die Neukundenkonditionen?",
+     "Orders über Tradegate kosten im Eröffnungsmonat und in den zwölf Folgemonaten 0,95 €. Der Tagesgeldzins von 3,8 % gilt fünf Monate."
+    ]
+   ],
+   "ctas": [
+    [
+     "Zum Consorsbank Depot",
+     "https://www.financeads.net/tc.php?t=90757C15240776T"
+    ],
+    [
+     "Zum Junior Depot",
+     "https://www.financeads.net/tc.php?t=90757C15267516T"
+    ]
+   ],
+   "sources": [
+    [
+     "reisetopia: Consorsbank Depot (Stand Dezember 2026)",
+     "https://reisetopia.de/geldanlage/depot/consorsbank-depot/"
+    ],
+    [
+     "Finanzfluss: Consorsbank Depot (Oktober 2026)",
+     "https://www.finanzfluss.de/vergleich/depot/consorsbank"
+    ],
+    [
+     "finanzwissen.de: Consorsbank Depot Kosten (November 2026)",
+     "https://finanzwissen.de/anbieter/consorsbank/erfahrungen/depot/kosten/"
+    ]
+   ],
+   "ratgeber": [
+    "etf-sparplan-fuer-einsteiger",
+    "geldanlage-fuer-kinder",
+    "sparerpauschbetrag-freistellungsauftrag"
+   ],
+   "updated": "2026-12-23"
+  },
+  {
+   "slug": "1822direkt-smart-depot-plus-depot",
+   "provKey": "1822direkt",
+   "name": "1822direkt Depot",
+   "kat": "Depot",
+   "vergleich": [
+    "brokerageaccounts",
+    "currentaccounts"
+   ],
+   "title": "1822direkt Smart Depot oder Plus Depot: Kosten im Vergleich",
+   "desc": "Neu seit 15.12.2026: 1822direkt Smart Depot mit Aktienorders für 0,95 € und Plus Depot mit mehr Börsen und bis zu 300 € Prämie. Kosten, Unterschiede und für wen sich welches Depot lohnt.",
+   "lead": "Die 1822direkt, Tochter der Frankfurter Sparkasse, bietet seit dem 15. Dezember 2026 zwei neue Depots an. Im Smart Depot kosten Aktienorders 0,95 € ohne Handelsplatzentgelt. Das Plus Depot ist teurer, bietet aber viel mehr Börsen und für Neukunden eine Prämie. Beide Depots sind in der Führung kostenlos.",
+   "facts": [
+    [
+     "Anbieter",
+     "1822direkt, Tochtergesellschaft der Frankfurter Sparkasse"
+    ],
+    [
+     "Depotführung",
+     "0 € bei beiden Depots"
+    ],
+    [
+     "Smart Depot: Aktien",
+     "0,95 € pro Order, kein Handelsplatzentgelt"
+    ],
+    [
+     "Smart Depot: ETFs, Fonds, Anleihen",
+     "0,95 € + 0,20 % vom Kurswert"
+    ],
+    [
+     "Smart Depot: Sparpläne",
+     "0,95 € je Ausführung, ausgewählte ETFs kostenlos"
+    ],
+    [
+     "Smart Depot: Börse",
+     "Tradegate BSX"
+    ],
+    [
+     "Plus Depot: Order in Deutschland",
+     "8,90 € bis 3.000 € Kurswert, darüber 14,90 €, jeweils + 1,90 € Handelsplatz"
+    ],
+    [
+     "Plus Depot: Sparpläne",
+     "1,25 % der Rate, mindestens 1,25 €, höchstens 14,90 €; Aktions-ETFs ausgenommen"
+    ],
+    [
+     "Plus Depot: Börsen",
+     "10 deutsche und 39 ausländische Börsen, 15 Direkthandelspartner"
+    ],
+    [
+     "Tagesgeld für Neukunden",
+     "3,50 % für 6 Monate bis 250.000 €"
+    ]
+   ],
+   "pros": [
+    "Aktienorders für 0,95 € im Smart Depot, egal wie hoch der Betrag ist",
+    "Kostenlose Depotführung",
+    "Ausgewählte ETF-Sparpläne ohne Gebühr",
+    "Plus Depot mit sehr vielen Börsen",
+    "Tagesgeld-Zinsangebot für Neukunden"
+   ],
+   "cons": [
+    "Smart Depot handelt an der Börse nur über Tradegate BSX",
+    "ETF-Orders im Smart Depot werden bei hohen Beträgen teurer als im Plus Depot",
+    "Prämie nur beim Plus Depot und an Bedingungen geknüpft",
+    "Kunden der Frankfurter Sparkasse sind von der Prämie ausgeschlossen"
+   ],
+   "sections": [
+    [
+     "Smart oder Plus: Was passt zu wem?",
+     [
+      "Das Smart Depot passt für Einsteiger und alle, die vor allem Aktien günstig kaufen. Das Plus Depot passt, wenn du an Xetra oder Auslandsbörsen handeln oder Optionsscheine kaufen willst. Bei einer ETF-Order über 10.000 € kostet das Smart Depot 20,95 €, das Plus Depot 16,80 €."
+     ]
+    ],
+    [
+     "Prämie beim Plus Depot (Antrag bis 20.01.2027)",
+     [
+      "Neukunden bekommen einen Amazon-Gutschein über 100 €, wenn sie bis 31. Januar einen Sparplan über mindestens 100 € im Monat einrichten und ihn zwölf Monate besparen. Für drei bis zehn Trades ab je 1.000 € innerhalb von vier Monaten gibt es 100 €, ab elf Trades 200 €. Die Eröffnung muss bis 27.01.2027 erfolgen, die Gutscheine kommen Ende August 2027. Wer in den letzten zwölf Monaten schon ein Depot dort hatte, ist ausgeschlossen."
+     ]
+    ],
+    [
+     "Girokonto dazu",
+     [
+      "Das Girokonto GiroDirekt ist kostenlos, wenn mindestens 700 € im Monat eingehen oder du unter 30 bist. Sonst kostet es 4,90 € im Monat. So klappt der Wechsel: /geld/ratgeber/girokonto-wechseln-kontowechselhilfe/."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Was kostet eine Aktienorder im 1822direkt Smart Depot?",
+     "0,95 € pro Order, unabhängig vom Betrag und ohne Handelsplatzentgelt (Stand Dezember 2026)."
+    ],
+    [
+     "Was ist der Unterschied zwischen Smart Depot und Plus Depot?",
+     "Das Smart Depot ist günstiger und handelt an der Börse über Tradegate BSX. Das Plus Depot kostet ab 8,90 € plus 1,90 € pro Order, bietet dafür 10 deutsche und 39 ausländische Börsen."
+    ],
+    [
+     "Gibt es das Aktiv-Depot der 1822direkt noch?",
+     "Für Neukunden nicht mehr. Seit dem 15. Dezember 2026 gibt es stattdessen das Smart Depot und das Plus Depot."
+    ],
+    [
+     "Ist das 1822direkt Girokonto kostenlos?",
+     "Ja, ab 700 € Geldeingang im Monat oder unter 30 Jahren. Sonst kostet es 4,90 € im Monat."
+    ]
+   ],
+   "ctas": [
+    [
+     "Zum 1822direkt Depot",
+     "https://www.financeads.net/tc.php?t=90757C10713824T"
+    ],
+    [
+     "Zum Girokonto",
+     "https://www.financeads.net/tc.php?t=90757C10710165T"
+    ],
+    [
+     "Zum Tagesgeld",
+     "https://www.financeads.net/tc.php?t=90757C10710166T"
+    ]
+   ],
+   "sources": [
+    [
+     "mobiFlip: 1822direkt startet neue Depots (Dezember 2026)",
+     "https://mobiflip.de/1822direkt-startet-neue-depots-aktienhandel-fuer-95-cent"
+    ],
+    [
+     "IT Finanzmagazin: Smart Depot und Plus Depot (16.12.2026)",
+     "https://www.it-finanzmagazin.de/1822direkt-fuehrt-smart-depot-und-plus-depot-ein-255934/"
+    ],
+    [
+     "Finanzfluss: 1822direkt Girokonto",
+     "https://www.finanzfluss.de/deals/1822direkt-praemie/"
+    ]
+   ],
+   "ratgeber": [
+    "etf-sparplan-fuer-einsteiger",
+    "girokonto-wechseln-kontowechselhilfe",
+    "tagesgeld-neukundenzinsen-januar-2027"
+   ],
+   "updated": "2026-12-23"
+  },
+  {
+   "slug": "panda-tierkrankenversicherung",
+   "provKey": "panda",
+   "name": "PANDA Tierversicherung",
+   "kat": "Tierkrankenversicherung",
+   "vergleich": [
+    "pethealthinsurances"
+   ],
+   "title": "PANDA Hundekrankenversicherung: Tarife, Leistungen und Beiträge",
+   "desc": "PANDA versichert Hunde und Katzen mit OP-Schutz oder Krankenvollschutz. Exklusiv ohne Leistungsgrenze, Basis nur bis 2.000 € für OPs. Tarife, Beispielbeiträge und Wartezeit im Überblick.",
+   "lead": "PANDA bietet für Hunde und Katzen einen OP-Schutz und einen Krankenvollschutz, jeweils in den Stufen Basis, Komfort und Exklusiv. Der Unterschied ist groß: Im Exklusiv-Tarif gibt es keine Leistungsgrenze, im Basis-Tarif endet der Schutz bei 2.000 € für Operationen und 1.000 € für Behandlungen.",
+   "facts": [
+    [
+     "Versicherer",
+     "InterRisk Versicherungs-AG"
+    ],
+    [
+     "Versicherbare Tiere",
+     "Hunde und Katzen"
+    ],
+    [
+     "Krankenvollschutz Exklusiv (Hund)",
+     "OPs und Behandlungen unbegrenzt, Beispiel 75,29 € im Monat"
+    ],
+    [
+     "Krankenvollschutz Komfort (Hund)",
+     "OPs bis 10.000 € und Behandlungen unbegrenzt, jeweils ab dem 2. Jahr, Beispiel 60,42 €"
+    ],
+    [
+     "Krankenvollschutz Basis (Hund)",
+     "OPs bis 2.000 €, Behandlungen bis 1.000 €, Beispiel 52,18 €"
+    ],
+    [
+     "OP-Schutz Exklusiv (Hund)",
+     "nur Operationen, unbegrenzt, Beispiel 20,08 €"
+    ],
+    [
+     "Selbstbeteiligung",
+     "in diesen Beispielen keine"
+    ],
+    [
+     "Laufzeit",
+     "1 Jahr"
+    ],
+    [
+     "Wartezeit (Exklusiv)",
+     "20 Tage, bei Verkehrsunfällen Schutz ab dem ersten Tag"
+    ]
+   ],
+   "pros": [
+    "Exklusiv-Tarife ohne Leistungsgrenze",
+    "Kurze Wartezeit",
+    "Reiner OP-Schutz als günstige Alternative",
+    "Online-Tierarzt laut Anbieter inklusive",
+    "Freie Tierarztwahl laut Anbieter"
+   ],
+   "cons": [
+    "Basis-Tarif mit niedrigen Grenzen, CHECK24 vergibt nur 3,2",
+    "Komfort bietet die vollen Grenzen erst ab dem zweiten Jahr",
+    "Vollschutz kostet im Beispiel über 600 € im Jahr",
+    "Beitrag hängt von Tier, Alter und Rasse ab"
+   ],
+   "sections": [
+    [
+     "Welcher Tarif lohnt sich?",
+     [
+      "Teuer wird es beim Tierarzt vor allem bei Operationen. Wer Behandlungen selbst zahlen kann, ist mit dem OP-Schutz Exklusiv günstig abgesichert. Wer planbare Kosten möchte, nimmt den Vollschutz. Vom Basis-Tarif raten wir bei Hunden eher ab, denn 2.000 € können schon bei einer einzigen größeren Operation zu wenig sein."
+     ]
+    ],
+    [
+     "Vorher prüfen",
+     [
+      "Die Beiträge sind Beispiele aus dem CHECK24-Vergleich, für welches Tier genau, steht dort nicht. Rechne deshalb mit den Daten deines eigenen Tieres. Achte auch auf Vorerkrankungen und Ausschlüsse. Mehr dazu in /geld/ratgeber/tierkrankenversicherung-lohnt-sich/."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Was kostet die PANDA Hundekrankenversicherung?",
+     "In den Beispielen bei CHECK24 kostet der Krankenvollschutz 52,18 € (Basis) bis 75,29 € (Exklusiv) im Monat, der OP-Schutz Exklusiv 20,08 €. Dein Beitrag hängt vom Tier ab."
+    ],
+    [
+     "Wie lang ist die Wartezeit bei PANDA?",
+     "In den Exklusiv-Tarifen 20 Tage. Bei Verkehrsunfällen gilt der Schutz ab dem ersten Tag."
+    ],
+    [
+     "Welcher Versicherer steht hinter PANDA?",
+     "Risikoträger ist die InterRisk Versicherungs-AG."
+    ],
+    [
+     "Versichert PANDA auch Katzen?",
+     "Ja, es gibt OP-Schutz und Krankenvollschutz auch für Katzen."
+    ]
+   ],
+   "ctas": [
+    [
+     "Hund versichern",
+     "https://www.financeads.net/tc.php?t=90757C5443127755T"
+    ],
+    [
+     "Nur OP-Schutz für Hunde",
+     "https://www.financeads.net/tc.php?t=90757C5443127791T"
+    ],
+    [
+     "Katze versichern",
+     "https://www.financeads.net/tc.php?t=90757C5443127795T"
+    ]
+   ],
+   "sources": [
+    [
+     "CHECK24: PANDA Hundekrankenversicherung (abgerufen 23.12.2026)",
+     "https://www.check24.de/hundekrankenversicherung/panda/"
+    ],
+    [
+     "Stiftung Warentest: Hundekrankenversicherungen (17.12.2026)",
+     "https://www.test.de/Hundekrankenversicherung-Vergleich-5777769-detail/350000042890!H-PANDA-K-05/"
+    ]
+   ],
+   "ratgeber": [
+    "tierkrankenversicherung-lohnt-sich",
+    "hundehaftpflicht-pflicht-bundeslaender"
+   ],
+   "updated": "2026-12-23"
   }
  ]
 }
