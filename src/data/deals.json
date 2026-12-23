@@ -3,6 +3,101 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "cecotec-haartrockner-dc-motor-ionicare-power-go-heaven-2000w-2-y53n",
+      "asin": "B0BQ19Y53N",
+      "brand": "Cecotec",
+      "cat": "beauty",
+      "now": 10.99,
+      "was": 21.9,
+      "title": {
+        "de": "Cecotec Haartrockner DC-Motor IoniCare Power&Go Heaven, 2000W | 2 Geschwindigkeitsstufen, 2 Temperaturstufen, Präzisionsdüse mit …",
+        "en": "Cecotec Haartrockner DC-Motor IoniCare Power&Go Heaven, 2000W | 2 Geschwindigkeitsstufen, 2 Temperaturstufen, Präzisionsdüse mit …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-23T12:22:00+01:00",
+      "checked": "2026-12-23T12:22:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "roborock-saros-10r-set-saugroboter-mit-wischfunktion-angebbare-sx1r",
+      "asin": "B0FC2VSX1R",
+      "brand": "roborock",
+      "cat": "home",
+      "now": 549,
+      "was": 1049,
+      "title": {
+        "de": "roborock Saros 10R Set Saugroboter mit Wischfunktion&angebbarem Wischmopp | 22.000 Pa HyperForce Saugkraft, 7,98cm Ultra-Slim Design …",
+        "en": "roborock Saros 10R Set Saugroboter mit Wischfunktion&angebbarem Wischmopp | 22.000 Pa HyperForce Saugkraft, 7,98cm Ultra-Slim Design …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Roborock Official EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by Roborock Official EU (marketplace)."
+      },
+      "added": "2026-12-23T12:22:00+01:00",
+      "checked": "2026-12-23T12:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "duracell-optimum-aa-alkaline-batterien-8-stueck-1-5v-lr06-200-crbl",
+      "asin": "B093LSCRBL",
+      "brand": "Duracell",
+      "cat": "home",
+      "now": 8.49,
+      "was": 13.99,
+      "title": {
+        "de": "DURACELL Optimum AA Alkaline-Batterien (8 Stück) 1.5V, LR06 | 200% mehr Power Boost Actives – für Geräte mit hohem Strombedarf …",
+        "en": "DURACELL Optimum AA Alkaline-Batterien (8 Stück) 1.5V, LR06 | 200% mehr Power Boost Actives – für Geräte mit hohem Strombedarf …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-23T12:22:00+01:00",
+      "checked": "2026-12-23T12:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "truefree-f3-bluetooth-kopfhoerer-mit-nackenbuegel-kabellose-in-z5hw",
+      "asin": "B0H9Q7Z5HW",
+      "brand": "truefree",
+      "cat": "headphones",
+      "now": 37.99,
+      "was": 59.99,
+      "title": {
+        "de": "truefree F3 Bluetooth Kopfhörer mit Nackenbügel, Kabellose In-Ear Kopfhörer | Sport Ohrhörer ANC Geräuschunterdrückung, 13mm Treiber …",
+        "en": "truefree F3 Bluetooth Kopfhörer mit Nackenbügel, Kabellose In-Ear Kopfhörer | Sport Ohrhörer ANC Geräuschunterdrückung, 13mm Treiber …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch YHG Direct (Marketplace).",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by YHG Direct (marketplace)."
+      },
+      "added": "2026-12-23T12:22:00+01:00",
+      "checked": "2026-12-23T12:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
+      "id": "turtle-beach-stealth-600",
+      "asin": "B0CYWD9PSM",
+      "brand": "Turtle Beach",
+      "cat": "headphones",
+      "now": 79.99,
+      "was": 109.99,
+      "title": {
+        "de": "Turtle Beach Stealth 600 kabelloses Multiplattform-Gaming-Headset, PS5 & PC | Weiß, PlayStation/PS4, Bluetooth, 50-mm-Treiber …",
+        "en": "Turtle Beach Stealth 600 kabelloses Multiplattform-Gaming-Headset, PS5 & PC | Weiß, PlayStation/PS4, Bluetooth, 50-mm-Treiber …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-23T12:22:00+01:00",
+      "checked": "2026-12-23T12:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
       "id": "silk-n-sonicyou-schallzahnbuerste-3-modi-bis-300-tage-akku-mat-bzsn",
       "asin": "B0B3RKBZSN",
       "brand": "Silk'n",
