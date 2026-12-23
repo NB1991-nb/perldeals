@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "it-takes-two-inkl-kostenloser-update-auf-ps5-version-playstati-f7td",
+      "asin": "B08QF6F7TD",
+      "brand": "Electronic Arts",
+      "cat": "computer",
+      "now": 19.99,
+      "was": 29.07,
+      "title": {
+        "de": "IT TAKES TWO - (inkl. kostenloser Update auf PS5 Version) - [Playstation 4]",
+        "en": "IT TAKES TWO - (inkl. kostenloser Update auf PS5 Version) - [Playstation 4]"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-23T16:22:00+01:00",
+      "checked": "2026-12-23T16:22:00+01:00",
+      "validUntil": "2027-01-10"
+    },
+    {
       "id": "acclafit-smartwatch-damen-herren-1-85-hd-touch-fitnessuhr-mit-yplh",
       "asin": "B0HMCVYPLH",
       "brand": "AcclaFit",
