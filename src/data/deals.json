@@ -5680,24 +5680,6 @@
       "validUntil": "2026-12-20"
     },
     {
-      "id": "viss-max-power-scheuermilch-pure-white-x-500-r9bg",
-      "asin": "B09XBPR9BG",
-      "brand": "Viss",
-      "cat": "home",
-      "now": 1.59,
-      "was": 1.99,
-      "title": {
-        "de": "Viss Max Power Scheuermilch Pure White x 500 ml",
-        "en": "Viss Max Power Scheuermilch Pure White x 500 ml"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 17.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 17.12.2026; reference = was-price per Amazon. Sold by Amazon."
-      },
-      "added": "2026-12-17T08:22:00+01:00",
-      "checked": "2026-12-17T08:22:00+01:00"
-    },
-    {
       "id": "45w-power-bank-20000mah-powerbank-fuer-iphone-mit-m9m9",
       "asin": "B0HMGWM9M9",
       "brand": "IGGPBB",
@@ -11060,24 +11042,6 @@
       "added": "2026-12-15T11:45:00Z",
       "checked": "2026-12-15T11:45:00Z",
       "validUntil": "2026-12-21"
-    },
-    {
-      "id": "viss-scheuermilch-citrus-500-ml-lbb7",
-      "asin": "B09XBQLBB7",
-      "brand": "Viss Professional",
-      "cat": "home",
-      "now": 1.59,
-      "was": 2.49,
-      "title": {
-        "de": "Viss Scheuermilch Citrus 500 ml",
-        "en": "Viss Scheuermilch Citrus 500 ml"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 15.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
-        "en": "Amazon price via Amazon API on 15.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
-      },
-      "added": "2026-12-15T11:45:00Z",
-      "checked": "2026-12-15T11:45:00Z"
     },
     {
       "id": "playmobil-yg7m",
