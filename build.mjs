@@ -6,6 +6,7 @@ const SRC = "src", OUT = "dist";
 const DATA = JSON.parse(fs.readFileSync(`${SRC}/data/deals.json`, "utf8"));
 /* 23.12. (Nico: EN/ES wie DE): übersetzte Titel aus titles-i18n.json für Deals ohne eigenen EN-Titel */
 { const TI = fs.existsSync(`${SRC}/data/titles-i18n.json`) ? JSON.parse(fs.readFileSync(`${SRC}/data/titles-i18n.json`, "utf8")) : {};
+  globalThis.PD_TI = new Set(Object.keys(TI)); // geprüfte Titel: auch gleichlautende Produktnamen gelten als übersetzt
   for (const d of DATA.deals) { const t = TI[d.id]; if (!t || !d.title) continue;
     if (t.en && (!d.title.en || d.title.en === d.title.de)) d.title.en = t.en;
     if (t.es && !d.title.es) d.title.es = t.es; } }
@@ -857,7 +858,7 @@ const thinDe = a => /^auto-/.test(a.id) && !!a.ended && a.ended < DAY30;
 const thinEnExpired = () => true;
 const thinEnLive = d => /^auto-/.test(d.id) && !GUIDES[d.id];
 /* 23.12. (Nico: Sprachen getrennt indexieren): EN-Deal-Seite indexieren, wenn ein echter englischer Titel vorliegt und es kein dünner Auto-Deal ist */
-const EN_OK = d => !!(d && d.title && d.title.en && d.title.en !== d.title.de && !thinEnLive(d));
+const EN_OK = d => !!(d && d.title && d.title.en && (d.title.en !== d.title.de || globalThis.PD_TI.has(d.id)) && !thinEnLive(d));
 function buildExpired(lang, a){
   const de = lang==="de", u = UI[lang], t = a.title[lang] || a.title.de, cat = CATS[a.cat][lang][0];
   const alts = sorted.filter(x => x.cat === a.cat && !NP(x)).slice(3, 9);
