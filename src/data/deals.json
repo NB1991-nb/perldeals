@@ -3,6 +3,44 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "joseph-joseph-palm-scrub-nachfuellbare-seifenspender-reinigung-wl4i",
+      "asin": "B00LMCWL4I",
+      "brand": "Joseph Joseph",
+      "cat": "home",
+      "now": 11.8,
+      "was": 17.94,
+      "title": {
+        "de": "Joseph Joseph Palm Scrub Nachfüllbare Seifenspender Reinigungs- und Spülbürste für die Küche mit Aufbewahrungsständer, grau",
+        "en": "Joseph Joseph Palm Scrub Nachfüllbare Seifenspender Reinigungs- und Spülbürste für die Küche mit Aufbewahrungsständer, grau"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-23T09:22:00+01:00",
+      "checked": "2026-12-23T09:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "powerbank-fuer-magsafe-10000mah-ultra-schnellladen-power-bank-4xss",
+      "asin": "B0G2SL4XSS",
+      "brand": "Aobbow",
+      "cat": "phone",
+      "now": 24.99,
+      "was": 33.99,
+      "title": {
+        "de": "Powerbank für MagSafe,10000mAh Ultra Schnellladen Power Bank für iPhone 17 | Magnetische 20W USB-C Externe Handyakkus, LED-Display und …",
+        "en": "Powerbank für MagSafe,10000mAh Ultra Schnellladen Power Bank für iPhone 17 | Magnetische 20W USB-C Externe Handyakkus, LED-Display und …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch THEYUUKI (Marketplace).",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by THEYUUKI (marketplace)."
+      },
+      "added": "2026-12-23T09:22:00+01:00",
+      "checked": "2026-12-23T09:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
       "id": "smartwatch-damen-1-83-ultra-hd-smartwatches-mit-7-armbaender-g-gtrt",
       "asin": "B0HMKVGTRT",
       "brand": "Haulvean",
