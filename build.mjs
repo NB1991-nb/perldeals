@@ -4,6 +4,11 @@ import path from "node:path";
 
 const SRC = "src", OUT = "dist";
 const DATA = JSON.parse(fs.readFileSync(`${SRC}/data/deals.json`, "utf8"));
+/* 23.12. (Nico: EN/ES wie DE): übersetzte Titel aus titles-i18n.json für Deals ohne eigenen EN-Titel */
+{ const TI = fs.existsSync(`${SRC}/data/titles-i18n.json`) ? JSON.parse(fs.readFileSync(`${SRC}/data/titles-i18n.json`, "utf8")) : {};
+  for (const d of DATA.deals) { const t = TI[d.id]; if (!t || !d.title) continue;
+    if (t.en && (!d.title.en || d.title.en === d.title.de)) d.title.en = t.en;
+    if (t.es && !d.title.es) d.title.es = t.es; } }
 const SITE = JSON.parse(fs.readFileSync(`${SRC}/data/site.json`, "utf8"));
 const GUIDES = JSON.parse(fs.readFileSync(`${SRC}/data/guides.json`, "utf8"));
 const BEST = fs.existsSync(`${SRC}/data/best.json`) ? JSON.parse(fs.readFileSync(`${SRC}/data/best.json`, "utf8")) : {};

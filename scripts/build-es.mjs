@@ -6,6 +6,7 @@ import fs from "node:fs";
 
 const OUT = "dist", BASE = "https://perldeals.com", TAG = "boeketv-21";
 const DATA = JSON.parse(fs.readFileSync("src/data/deals.json", "utf8"));
+try { const TI = JSON.parse(fs.readFileSync("src/data/titles-i18n.json", "utf8")); for (const d of DATA.deals) if (TI[d.id]?.es && d.title) d.title.es = TI[d.id].es; } catch (e) {}
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 let cssHref = "/assets/style.css";
 try { const h = fs.readFileSync(`${OUT}/index.html`, "utf8"); const m = h.match(/href="(\/assets\/style\.css[^"]*)"/); if (m) cssHref = m[1]; } catch (e) {}
@@ -49,7 +50,7 @@ ${ld ? `<script type="application/ld+json">${JSON.stringify(ld)}</script>` : ""}
 </body></html>
 `;
 
-const card = d => `<li class="es-deal"><strong>${esc(d.title.en || d.title.de)}</strong><span class="muted">Comprobado en Amazon.de el ${fmt(d.checked || d.added)} – el precio en Amazon.es puede ser distinto.</span><a class="btn btn-primary" href="https://www.amazon.es/dp/${d.asin}?tag=${TAG}" target="_blank" rel="sponsored nofollow noopener">Ver precio en Amazon.es <span class="ad-tag">Anuncio</span></a></li>`;
+const card = d => `<li class="es-deal"><strong>${esc(d.title.es || d.title.en || d.title.de)}</strong><span class="muted">Comprobado en Amazon.de el ${fmt(d.checked || d.added)} – el precio en Amazon.es puede ser distinto.</span><a class="btn btn-primary" href="https://www.amazon.es/dp/${d.asin}?tag=${TAG}" target="_blank" rel="sponsored nofollow noopener">Ver precio en Amazon.es <span class="ad-tag">Anuncio</span></a></li>`;
 
 const built = [];
 for (const c of CASES) {
