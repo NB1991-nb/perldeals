@@ -95,6 +95,186 @@
    "updated": "2026-12-23"
   },
   {
+   "slug": "altersvorsorgedepot-familien-kinderzulage",
+   "kat": "Altersvorsorge",
+   "updated": "2026-12-23",
+   "published": "2026-12-23",
+   "title": "Altersvorsorgedepot für Familien: Kinderzulage, wer sie bekommt und Beispiele",
+   "desc": "Bis zu 300 € Kinderzulage je Kind und Jahr, voll schon ab 25 € im Monat. Wer sie bekommt, was für Ehepartner gilt und wie viel eine Familie erhält.",
+   "lead": "Kurze Antwort: Pro Kind mit Kindergeld gibt es ab 2027 bis zu 300 € Kinderzulage im Jahr, zusätzlich zur Grundzulage. Dafür reichen 25 € Eigenbeitrag im Monat, egal wie viele Kinder du hast. Die Zulage gibt es je Kind nur einmal, also bei einem Elternteil. Bei verheirateten Eltern ist das 2027 zunächst die Mutter, auf gemeinsamen Antrag der Vater.",
+   "sections": [
+    [
+     "So viel bekommt eine Familie",
+     [
+      "Ein Kind: Bei 25 € im Monat zahlst du 300 € im Jahr ein und bekommst 150 € Grundzulage plus 300 € Kinderzulage, zusammen 450 €.",
+      "Zwei Kinder: Mit demselben Beitrag sind es 750 € Zulagen. Drei Kinder: 1.050 €.",
+      "Deine eigenen Werte rechnest du hier durch: /geld/altersvorsorgedepot-rechner/"
+     ]
+    ],
+    [
+     "Wer bekommt die Kinderzulage?",
+     [
+      "Verheiratete Eltern, die zusammenleben: 2027 bekommt sie die Mutter. Der Vater bekommt sie, wenn beide das gemeinsam beantragen. Ab 2028 geht sie an den Elternteil, der das Kindergeld bekommt; beide können sich gemeinsam anders entscheiden.",
+      "Nicht verheiratet oder getrennt lebend: Die Zulage geht an den Elternteil, der das Kindergeld bekommt.",
+      "Wichtig: Wer die Kinderzulage bekommen soll, braucht einen eigenen Vertrag und muss selbst einzahlen."
+     ]
+    ],
+    [
+     "Ein Partner ohne eigenes Einkommen",
+     [
+      "Ist nur ein Ehepartner selbst förderberechtigt, kann der andere trotzdem einen eigenen Vertrag abschließen. Dafür muss er mindestens 120 € im Jahr einzahlen, also 10 € im Monat. Seine Grundzulage ist auf 175 € begrenzt.",
+      "Beispiel mit zwei Kindern: Ein Partner ist angestellt und zahlt 1.800 € ein, der andere ist zu Hause und zahlt 120 €. Zusammen gibt es dann bis zu 1.315 € im Jahr: 540 € plus 175 € Grundzulage und zweimal 300 € Kinderzulage.",
+      "In den ersten drei Jahren der Kindererziehung ist der erziehende Elternteil in der Regel selbst förderberechtigt, weil Rentenbeiträge für ihn gezahlt werden."
+     ]
+    ],
+    [
+     "Wie lange läuft die Kinderzulage?",
+     [
+      "So lange, wie für das Kind Kindergeld gezahlt wird. Das ist in der Regel bis 18, bei Ausbildung oder Studium längstens bis 25."
+     ]
+    ],
+    [
+     "Kinderzulage und Frühstartrente sind zwei Dinge",
+     [
+      "Die Kinderzulage fließt in den Vertrag eines Elternteils. Die Frühstartrente ist dagegen ein eigenes Altersvorsorgekonto für das Kind: 10 € im Monat vom Staat ab dem 6. Geburtstag, zuerst für die Jahrgänge 2020 und 2021. Beides ist nebeneinander möglich. Mehr dazu: /geld/ratgeber/fruehstartrente-2027/"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Wie viel muss ich für die volle Kinderzulage einzahlen?",
+     "300 € im Jahr, also 25 € im Monat. Der Beitrag muss nicht mit jedem Kind steigen."
+    ],
+    [
+     "Können beide Eltern die Kinderzulage bekommen?",
+     "Nicht für dasselbe Kind. Je Kind gibt es sie nur einmal."
+    ],
+    [
+     "Bekommen beide Eltern die Grundzulage?",
+     "Ja, wenn beide einen eigenen Vertrag haben und mindestens 120 € im Jahr einzahlen. Wer nur über den Ehepartner berechtigt ist, bekommt höchstens 175 €."
+    ],
+    [
+     "Mein Kind ist 3 Jahre alt. Bekomme ich schon Kinderzulage?",
+     "Ja, ab dem ersten Jahr mit Kindergeld. Eine Altersgrenze nach unten gibt es bei der Kinderzulage nicht."
+    ]
+   ],
+   "sources": [
+    [
+     "Bundesfinanzministerium: Die neue private Altersvorsorge",
+     "https://www.bundesfinanzministerium.de/neue-altersvorsorge/private-altersvorsorge/start.html"
+    ],
+    [
+     "finanzen.net: Altersvorsorgedepot für Familien",
+     "https://www.finanzen.net/ratgeber/altersvorsorgedepot/altersvorsorgedepot-fuer-familien/"
+    ],
+    [
+     "finanzfacts.de: Kinderzulage",
+     "https://finanzfacts.de/wiki/altersvorsorgedepot/kinderzulage/"
+    ],
+    [
+     "finanzmehrwert.de: Förderung für Ehepaare",
+     "https://finanzmehrwert.de/ratgeber/altersvorsorge/altersvorsorgedepot-ehepaar/"
+    ],
+    [
+     "avdepot-wissen.de: Ehepartner ohne eigenes Einkommen",
+     "https://avdepot-wissen.de/ratgeber/ehepartner/"
+    ]
+   ],
+   "vergleich": [
+    "retirementbrokerageaccounts",
+    "juniordepots"
+   ]
+  },
+  {
+   "slug": "altersvorsorgedepot-unter-25-azubis-studenten",
+   "kat": "Altersvorsorge",
+   "updated": "2026-12-23",
+   "published": "2026-12-23",
+   "title": "Altersvorsorgedepot unter 25: 200 € Bonus für Azubis, Studenten und Minijobber",
+   "desc": "Wer zu Jahresbeginn unter 25 ist, bekommt einmalig 200 € Berufseinsteigerbonus. Wann Azubis, Studenten und Minijobber förderberechtigt sind.",
+   "lead": "Kurze Antwort: Wer zu Beginn des Jahres noch keine 25 ist, bekommt im Altersvorsorgedepot einmalig 200 € zusätzlich zur Grundzulage. Mit 10 € im Monat sind das im ersten Jahr 260 € vom Staat. Du musst aber förderberechtigt sein: Azubis sind es immer, Studenten nur mit einem Job, bei dem sie in die Rentenversicherung einzahlen.",
+   "sections": [
+    [
+     "Was du im ersten Jahr bekommst",
+     [
+      "10 € im Monat (120 € im Jahr): 60 € Grundzulage plus 200 € Bonus, zusammen 260 €.",
+      "30 € im Monat (360 € im Jahr): 180 € Grundzulage plus 200 € Bonus, zusammen 380 €.",
+      "50 € im Monat (600 € im Jahr): 240 € Grundzulage plus 200 € Bonus, zusammen 440 €.",
+      "Ab dem zweiten Jahr gibt es nur noch die Grundzulage. Eigene Werte: /geld/altersvorsorgedepot-rechner/"
+     ]
+    ],
+    [
+     "Bin ich förderberechtigt?",
+     [
+      "Ausbildung, duales Studium und Bundesfreiwilligendienst: ja, du bist rentenversicherungspflichtig.",
+      "Werkstudent: ja, solange du in die Rentenversicherung einzahlst.",
+      "Minijob: ja, aber nur, wenn du dich nicht von der Rentenversicherung hast befreien lassen.",
+      "Selbstständig neben dem Studium: ja, wenn du eine Steuererklärung abgibst.",
+      "Studium ohne Job: nein, die Einschreibung allein reicht nicht."
+     ]
+    ],
+    [
+     "Minijob: Die Befreiung kann dich die Zulage kosten",
+     [
+      "Bei 603 € Verdienst zahlst du im Minijob 21,71 € im Monat in die Rentenversicherung. Viele lassen sich davon befreien. Dann entfallen aber auch die Zulagen und der Bonus.",
+      "Wer schon befreit ist, kann das laut mehreren Ratgebern seit Juli 2026 einmalig rückgängig machen. Frag dazu deinen Arbeitgeber oder die Minijob-Zentrale."
+     ]
+    ],
+    [
+     "Lohnt sich das so früh?",
+     [
+      "Bis 360 € im Jahr legt der Staat 50 % drauf, mehr Förderung pro Euro gibt es ohne Kinder nicht. Dazu kommen viele Jahre, in denen das Geld arbeiten kann.",
+      "Der Haken: Das Geld ist grundsätzlich bis mindestens 65 gebunden, und Kurse können fallen. Bau deshalb zuerst einen Notgroschen auf und starte lieber mit einem kleinen Betrag, den du nicht vermisst."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Bis wann muss ich starten, um die 200 € zu bekommen?",
+     "Du darfst zu Beginn des Beitragsjahres noch nicht 25 sein. Für 2027 heißt das: Am 1. Januar 2027 bist du höchstens 24."
+    ],
+    [
+     "Muss ich den Bonus extra beantragen?",
+     "Er ist Teil der Zulage. Den Zulagenantrag stellst du über deinen Anbieter, am einfachsten als Dauerantrag."
+    ],
+    [
+     "Bekomme ich den Bonus jedes Jahr?",
+     "Nein, nur einmal."
+    ],
+    [
+     "Wie viel muss ich mindestens einzahlen?",
+     "120 € im Jahr, also 10 € im Monat."
+    ]
+   ],
+   "sources": [
+    [
+     "Bundesfinanzministerium: Die neue private Altersvorsorge",
+     "https://www.bundesfinanzministerium.de/neue-altersvorsorge/private-altersvorsorge/start.html"
+    ],
+    [
+     "depotkonto.de: Altersvorsorgedepot für Studenten und Azubis",
+     "https://www.depotkonto.de/altersvorsorgedepot/studenten-azubis/"
+    ],
+    [
+     "finanzappell.de: Azubis, Minijobber und alle unter 25",
+     "https://finanzappell.de/blog/altersvorsorgedepot-azubis-minijob-unter-25"
+    ],
+    [
+     "alters-vorsorge-depot-vergleich.de: Junge Leute",
+     "https://alters-vorsorge-depot-vergleich.de/fuer-wen/junge-leute/"
+    ],
+    [
+     "jobruf.de: Altersvorsorge für Studenten",
+     "https://www.jobruf.de/studium_ratgeber/arbeiten_als_student/altersvorsorge_studenten.html"
+    ]
+   ],
+   "vergleich": [
+    "retirementbrokerageaccounts",
+    "studentaccounts",
+    "brokerageaccounts"
+   ]
+  },
+  {
    "slug": "altersvorsorgedepot-selbststaendige-2027",
    "kat": "Altersvorsorge",
    "updated": "2026-12-23",

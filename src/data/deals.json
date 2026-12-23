@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "360-grad-ansicht-4-kanal-dashcam-mit-5g-wlan-und-app-steuerung-cr7h",
+      "asin": "B0H2GCCR7H",
+      "brand": "GEMEK",
+      "cat": "tools",
+      "now": 62.03,
+      "was": 89.98,
+      "title": {
+        "de": "360 Grad Ansicht, 4 Kanal Dashcam mit 5G WLAN und App Steuerung, GEMEK 2K Front und Rückkamera, Innen und Außenkamera links und rechts …",
+        "en": "360 Grad Ansicht, 4 Kanal Dashcam mit 5G WLAN und App Steuerung, GEMEK 2K Front und Rückkamera, Innen und Außenkamera links und rechts …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch GEMEK (Marketplace).",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by GEMEK (marketplace)."
+      },
+      "added": "2026-12-23T20:22:00+01:00",
+      "checked": "2026-12-23T20:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
       "id": "game-factory-646031-dito-das-wortwitzige-partyspiel-fuer-3-bis-s8m9",
       "asin": "B0GG9WS8M9",
       "brand": "Game Factory",
