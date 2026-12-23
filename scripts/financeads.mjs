@@ -23,6 +23,7 @@ const url = (cat, v, extra = "") => `https://api.financeads.net/api/${v}/affilia
 const STUD = "target_groups[]=student&target_groups[]=apprentice&target_groups[]=pupil&incoming_monthly=1000&average_balance=500";
 const FA_VARIANTS = {
   carloans: ["loans", "v1", "type=CAR&usage=CAR&loan=20000&duration_months=72"],
+  miniloans: ["loans", "v1", "type=MINI_LOAN&loan=300&duration_months=1"],
   forwardloans: ["mortgages", "v1.02", "forward=1"],
   jointaccounts: ["currentaccounts", "v1.02", "target_groups[]=couples"],
   juniordepots: ["brokerageaccounts", "v1.02", "target_groups[]=children&order_volume=500&order_count_pa=3"],
@@ -64,7 +65,7 @@ else for (const [cat, v, extra, api] of [...Object.entries(FA_CATS).filter(([c])
     const j = JSON.parse(text), d = j.data || {};
     const list = [...(d.products || [])].map(slim).filter(p => p.name && p.link);
     if (!status.sample && (d.products || [])[0]) { const p0 = d.products[0]; status.sample = Object.fromEntries(Object.entries(p0).map(([k, v]) => [k, JSON.stringify(v).slice(0, 400)])); }
-    result.cats[cat] = { products: list, footer: d.notices && d.notices.footer ? String(d.notices.footer).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().slice(0, 600) : "" };
+    result.cats[cat] = { products: list, footer: d.notices && d.notices.footer ? txt(d.notices.footer).slice(0, 600) : "" };
     status.cats[cat] = list.length;
   } catch (e) { status.cats[cat] = "Fehler " + String(e.message).slice(0, 120); }
 }

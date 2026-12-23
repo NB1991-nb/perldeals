@@ -362,7 +362,7 @@ function navMenu(lang){
   const guide = de ? [[R.advisor.de, "✨ KI-Berater"], [R.bestIndex.de, "Bestenlisten"], [R.guides.de, "Kaufberatung"], ["/wissen/", "Wissen & Fragen"], [R.gifts.de, "🎁 Geschenke"], ["/vegan-ratgeber/", "Vegan-Ratgeber"]]
     : [[R.advisor.en, "✨ AI advisor"], [R.bestIndex.en, "Best lists"], [R.guides.en, "Buying guides"], ["/en/knowledge/", "Knowledge"], [R.gifts.en, "🎁 Gifts"]];
   const rs = [["/reseller/", "Übersicht"], ["/reseller/pokemon-haendler/", "⚡ Pokémon"], ["/reseller/lego-eol/", "🧱 LEGO-EOL"], ["/reseller/lego-weglegen/", "📦 LEGO zum Weglegen"], ["/reseller/release-kalender/", "📅 Termine"], ["/reseller/rechner/", "🧮 Rechner"], ["/reseller/karten-ankauf/", "💰 Ankauf"], ["/reseller/ebay-shop/", "🛒 eBay-Shop"]];
-  return `${dd(de ? "Deals" : "Deals", deals)}${bfOn ? `<a href="${R.bf[lang]}" class="hot">Black Friday</a>` : ""}<a href="${R.codes[lang]}">🏷️ ${de ? "Gutscheine" : "Coupons"}</a>${dd(de ? "Ratgeber" : "Guides", guide)}${de ? dd("💶 Geld", [["/geld/", "Übersicht"], ["/geld/ratgeber/", "Alle Ratgeber"], ["/geld/ratgeber/altersvorsorgedepot-2027/", "Altersvorsorgedepot 2027"], ["/geld/ratgeber/ezb-zinserhoehung-dezember-2026/", "EZB-Zinsen & Tagesgeld"], ["/geld/ratgeber/neues-kreditrecht-2026/", "Neues Kreditrecht"], ["/geld/ratgeber/privathaftpflicht-worauf-achten/", "Privathaftpflicht"]]) : dd("💶 Money", [["/geld/", "Overview (German)"], ["/geld/ratgeber/", "All money guides (German)"], ["/geld/tagesgeld-vergleich/", "Savings accounts (German)"], ["/geld/girokonto-vergleich/", "Current accounts (German)"], ["/geld/kreditkarten-vergleich/", "Credit cards (German)"]])}${dd("🃏 Reseller", de ? rs : rs.map(([h, t]) => [h, t.replace("Übersicht", "Overview").replace("LEGO zum Weglegen", "LEGO to keep").replace("Termine", "Release dates").replace("Rechner", "Calculator").replace("Ankauf", "We buy") + " (German)"]), "nav-dd-rs")}<a href="${SOCIAL.wa}" target="_blank" rel="noopener" class="wa-nav" aria-label="WhatsApp-Kanal">📲<span class="wa-t"> WhatsApp</span></a>`;
+  return `${dd(de ? "Deals" : "Deals", deals)}${bfOn ? `<a href="${R.bf[lang]}" class="hot">Black Friday</a>` : ""}<a href="${R.codes[lang]}">🏷️ ${de ? "Gutscheine" : "Coupons"}</a>${dd(de ? "Ratgeber" : "Guides", guide)}${de ? dd("💶 Geld", [["/geld/", "Übersicht"], ["/geld/ratgeber/", "Alle Ratgeber"], ["/geld/altersvorsorgedepot-rechner/", "🧮 Altersvorsorgedepot-Rechner"], ["/geld/ratgeber/altersvorsorgedepot-2027/", "Altersvorsorgedepot 2027"], ["/geld/ratgeber/ezb-zinserhoehung-dezember-2026/", "EZB-Zinsen & Tagesgeld"], ["/geld/ratgeber/neues-kreditrecht-2026/", "Neues Kreditrecht"], ["/geld/ratgeber/privathaftpflicht-worauf-achten/", "Privathaftpflicht"]]) : dd("💶 Money", [["/geld/", "Overview (German)"], ["/geld/ratgeber/", "All money guides (German)"], ["/geld/tagesgeld-vergleich/", "Savings accounts (German)"], ["/geld/girokonto-vergleich/", "Current accounts (German)"], ["/geld/kreditkarten-vergleich/", "Credit cards (German)"]])}${dd("🃏 Reseller", de ? rs : rs.map(([h, t]) => [h, t.replace("Übersicht", "Overview").replace("LEGO zum Weglegen", "LEGO to keep").replace("Termine", "Release dates").replace("Rechner", "Calculator").replace("Ankauf", "We buy") + " (German)"]), "nav-dd-rs")}<a href="${SOCIAL.wa}" target="_blank" rel="noopener" class="wa-nav" aria-label="WhatsApp-Kanal">📲<span class="wa-t"> WhatsApp</span></a>`;
 }
 function footMenu(lang, u){
   const de = lang === "de";
@@ -1539,6 +1539,7 @@ const GELD = {
 const FA_ADSPACE = "90757";
 Object.assign(GELD, {
   carloans: ["autokredit-vergleich", "Autokredit-Vergleich", "Autokredit", "Wo bekomme ich einen günstigen Autokredit?"],
+  miniloans: ["minikredit-vergleich", "Minikredit-Vergleich", "Minikredit", "Wo bekomme ich einen Minikredit?"],
   forwardloans: ["forward-darlehen-vergleich", "Forward-Darlehen-Vergleich", "Forward-Darlehen", "Wann lohnt sich ein Forward-Darlehen?"],
   jointaccounts: ["gemeinschaftskonto-vergleich", "Gemeinschaftskonto-Vergleich", "Gemeinschaftskonto", "Welches Gemeinschaftskonto ist kostenlos?"],
   juniordepots: ["junior-depot-vergleich", "Junior-Depot-Vergleich", "Junior-Depot", "Welches Kinderdepot ist günstig?"],
@@ -1555,7 +1556,7 @@ const FA_CALC = {
   funeralexpenseinsurances:["funeralexpenseinsurances"], deviceinsurances:["deviceinsurances"], rentaldepositinsurances:["rentaldepositinsurances"],
   buildingsavings:["buildingsavings"], crowdinvesting:["crowdinvestings"], cryptos:["cryptos"], roboadvisor:["roboadvisors"],
   retirementbrokerageaccounts:["retirementbrokerageaccounts"], taxsoftware:["taxsoftwares"],
-  carloans:["loans","type=CAR&usage=CAR&loan=20000&duration_months=72"], forwardloans:["mortgages","forward=1"], jointaccounts:["currentaccounts","target_groups[]=couples"],
+  carloans:["loans","type=CAR&usage=CAR&loan=20000&duration_months=72"], miniloans:["loans","type=MINI_LOAN&loan=300&duration_months=1"], forwardloans:["mortgages","forward=1"], jointaccounts:["currentaccounts","target_groups[]=couples"],
   juniordepots:["brokerageaccounts","target_groups[]=children&order_volume=500&order_count_pa=3"], studentaccounts:["currentaccounts",STUD], studentcards:["creditcards",STUD]
 };
 const faCalcSrc = c => FA_CALC[c] ? `https://comparison.financeads.net/${FA_CALC[c][0]}.php?adspace=${FA_ADSPACE}&country_iso2=DE${FA_CALC[c][1] ? "&" + FA_CALC[c][1] : ""}` : "";
@@ -1586,9 +1587,10 @@ function buildGeldPage(c){
   const body = `<div class="wrap">${cr.html}<div class="article-head"><div class="eyebrow">Geld &amp; Versicherung · Vergleich</div><h1>${esc(h1)}</h1>
     <div class="updated">${P.length ? `<span>${P.length} Angebote</span>` : ""}<span>Stand ${fmtDay(FA.at || DATA.updated, "de")}</span><span>Daten: financeAds</span></div>
     <div class="answer"><h2>Kurze Antwort</h2><p>${esc(P.length ? `${q} Im aktuellen Vergleich (${P.length} Angebote) liegen ${top} vorn.${withBonus.length ? ` ${withBonus.length} ${withBonus.length===1?"Anbieter zahlt":"Anbieter zahlen"} gerade einen Bonus.` : ""} Unten siehst du die Top-Angebote mit Bewertung, Vor- und Nachteilen.` : `${q} Gib im Live-Rechner deine Werte ein – er zeigt dir die aktuellen Angebote mit Konditionen, sortiert nach deinen Angaben.`)}</p></div></div>
+    ${c === "retirementbrokerageaccounts" ? `<p class="lp-cta"><a class="btn btn-ghost" href="${AVD_PATH}">🧮 Zulage berechnen: Altersvorsorgedepot-Rechner</a></p>` : ""}${c === "miniloans" ? `<p class="prose">Bei kleinen Summen und kurzer Laufzeit zählt der Gesamtbetrag, nicht nur der Zinssatz. Achte auf Zusatzoptionen wie Express-Auszahlung oder Ratenzahlung, denn sie können extra kosten. Leih dir nur Geld, das du zum Termin sicher zurückzahlen kannst.</p>` : ""}
     ${P.length ? "" : faCalc(c)}
     ${P.length ? `<section class="section"><h2>Top-Angebote im Überblick</h2>${(() => { const loan = P.some(p => p._loan), ben = P.some(p => p.total && p.total.type === "benefit"); return `<div class="geld-finder" data-for="#gl-${c}"><strong>Schnell-Check: Was ist dir bei ${esc(short)} am wichtigsten?</strong><div class="chips"><button class="chip" type="button" data-mode="all" aria-pressed="true">Alle</button>${P.some(p => p.total && p.total.sum !== null && p.total.sum !== undefined) ? `<button class="chip" type="button" data-mode="best" aria-pressed="false">${loan ? "Niedrigste Rate" : ben ? "Höchster Ertrag" : "Niedrigste Kosten"}</button>` : ""}${P.some(p => p.incentive && p.incentive.value) ? `<button class="chip" type="button" data-mode="bonus" aria-pressed="false">Mit Bonus</button>` : ""}${P.some(p => p.rating && p.rating.score) ? `<button class="chip" type="button" data-mode="rating" aria-pressed="false">Beste Bewertung</button>` : ""}</div><p class="gf-out muted" role="status" aria-live="polite"></p></div>`; })()}<ol class="geld-list" id="gl-${c}">${P.map(row).join("")}</ol></section>` : ""}
-    ${FA.cats[c] && FA.cats[c].footer && P.length ? `<p class="muted"><small>${esc(FA.cats[c].footer)}</small></p>` : ""}
+    ${FA.cats[c] && FA.cats[c].footer && !/\[object/.test(FA.cats[c].footer) && P.length ? `<p class="muted"><small>${esc(FA.cats[c].footer)}</small></p>` : ""}
     ${fapChips(fapForCat(c), "Anbieter im ausführlichen Check")}
     ${(() => { const pv = [...new Set(P.map(p => (p.provider || "").trim()).filter(Boolean))].map(n => geldProv().find(Q => Q.name === n)).filter(Boolean).slice(0, 12); return pv.length ? `<section class="section"><h2>Anbieter im Detail</h2><div class="chips">${pv.map(Q => `<a class="chip" href="${provPath(Q.key)}">${esc(Q.name)}</a>`).join("")}</div></section>` : ""; })()}
     ${(() => { const gr = GR.items.filter(a => (a.vergleich || []).includes(c)); return gr.length ? `<section class="section"><h2>Ratgeber zum Thema</h2><ul class="link-list">${gr.map(a => `<li><a href="${grPath(a)}">${esc(a.title)}</a></li>`).join("")}</ul></section>` : ""; })()}
@@ -1636,6 +1638,7 @@ function buildGeldArtikel(a){
   const body = `<div class="wrap legal wissen">${cr.html}<div class="eyebrow">Geld-Ratgeber · ${esc(a.kat)} · aktualisiert ${fmtDay((a.updated || GR.updated) + "T12:00:00", "de")}</div><h1>${esc(a.title)}</h1>
     <div class="answer"><p>${esc(a.lead)}</p></div>
     ${a.sections.map(([h, ps], i) => `<h2>${esc(h)}</h2>${ps.map(p => `<p>${linkify(p)}</p>`).join("")}${i === Math.floor(a.sections.length / 2) - 1 && a.sections.length >= 3 ? alsoBox([...(vg.length ? [[geldPath(vg[0]), `Vergleich: ${GELD[vg[0]][1]}`]] : []), ...rel.slice(0, 1).map(x => [grPath(x), x.title]), ["/gratis/", "Gratis: Geld-Checkliste 2027 als PDF"]]) : ""}`).join("")}
+    ${a.kat === "Altersvorsorge" ? `<p class="lp-cta"><a class="btn btn-primary" href="${AVD_PATH}">🧮 Zulage jetzt berechnen</a></p>` : ""}
     ${vg.length ? faTop(vg[0]) : ""}
     ${vg.length ? `<section class="section"><h2>Passende Vergleiche</h2><div class="chips">${vg.map(c => `<a class="chip" href="${geldPath(c)}">${esc(GELD[c][1])}</a>`).join("")}</div></section>` : ""}
     <section class="section faq"><h2>Häufige Fragen</h2>${a.faq.map(f => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</section>
@@ -1672,7 +1675,7 @@ const GKAT = [
   ["Zinsen & Sparen", "🏦", "Tagesgeld, Festgeld, Einlagensicherung", ["savingsaccounts", "fixedsavingsaccounts", "buildingsavings"]],
   ["Geldanlage", "📈", "ETF, Depot, Robo-Advisor, Krypto", ["brokerageaccounts", "roboadvisor", "juniordepots", "crowdinvesting", "cryptos"]],
   ["Altersvorsorge", "🧓", "Altersvorsorgedepot und Vorsorge", ["retirementbrokerageaccounts"]],
-  ["Kredit", "🧾", "Ratenkredit, Baufinanzierung, Schufa", ["loans", "carloans", "mortgages", "forwardloans"]],
+  ["Kredit", "🧾", "Ratenkredit, Baufinanzierung, Schufa", ["loans", "carloans", "miniloans", "mortgages", "forwardloans"]],
   ["Versicherung", "🛡️", "Haftpflicht, Hausrat, BU, Zahn, Tier", ["liabilityinsurances", "homeinsurances", "legalprotectioninsurances", "supplementarydentalinsurances", "travelhealthinsurances", "termlifeinsurances", "funeralexpenseinsurances", "deviceinsurances", "rentaldepositinsurances", "pethealthinsurances", "dogliabilityinsurances", "petliabilityinsurances", "horseliabilityinsurances"]],
   ["Steuern", "🧮", "Sparerpauschbetrag, Krypto-Steuer", ["taxsoftware"]]
 ];
@@ -1710,12 +1713,54 @@ function buildPartner(x){
   const ld = [faqLd(x.faq), {"@context":"https://schema.org", ...cr.ld}, {"@context":"https://schema.org","@type":"Article","headline":x.title,"description":x.desc,"inLanguage":"de","dateModified":x.updated,"author":{"@type":"Organization","name":"perldeals-Redaktion","url":BASE+"/geld/redaktion/"},"publisher":{"@id":`${BASE}/#org`},"mainEntityOfPage":BASE+fapPath(x),"citation":x.sources.map(q => q[1])}];
   layout({lang:"de", single:true, lastmod:x.updated, pathFor:() => fapPath(x), title:`${x.title} · perldeals`, description:x.desc, body, ld, type:"article"});
 }
+/* Altersvorsorgedepot-Rechner (Nico 23.12.: „sehr viel Suchvolumen, da sollten wir uns sehr gut positionieren“) – eigener Zulagenrechner, Logik in assets/avd-rechner.js */
+const AVD_PATH = "/geld/altersvorsorgedepot-rechner/";
+function buildAvdRechner(){
+  const cr = crumbs("de", [["Start", "/"], ["Geld & Versicherung", "/geld/"], ["Altersvorsorgedepot-Rechner"]]);
+  const fld = (id, label, val, hint = "", extra = "") => `<label class="rr-f"${extra}><span>${label}</span><input id="${id}" inputmode="decimal" value="${val}">${hint ? `<small>${hint}</small>` : ""}</label>`;
+  const gz = e => e < 120 ? 0 : 0.5 * Math.min(e, 360) + 0.25 * Math.max(0, Math.min(e, 1800) - 360), kz = (e, k) => e < 120 ? 0 : k * Math.min(e, 300), n0 = v => v.toLocaleString("de-DE") + " €";
+  const rows = [10, 25, 30, 50, 75, 100, 125, 150, 200].map(m => { const e = m * 12; return `<tr><td>${m} €</td><td>${n0(e)}</td><td>${n0(gz(e))}</td><td>${n0(gz(e) + kz(e, 1))}</td><td>${n0(gz(e) + kz(e, 2))}</td></tr>`; }).join("");
+  const faq = [
+    ["Wie viel Zulage bekomme ich beim Altersvorsorgedepot?", "Auf die ersten 360 € Jahresbeitrag gibt es 50 %, auf den Teil bis 1.800 € noch 25 %. Das ergibt höchstens 540 € Grundzulage im Jahr. Je Kind kommen bis zu 300 € dazu."],
+    ["Wie viel muss ich einzahlen, um die volle Förderung zu bekommen?", "Für die volle Grundzulage von 540 € zahlst du 150 € im Monat ein. Die volle Kinderzulage erreichst du schon mit 25 € im Monat."],
+    ["Wie hoch ist der Mindestbeitrag?", "Mindestens 120 € im Jahr, also 10 € im Monat. Darunter gibt es keine Zulage."],
+    ["Bekommen auch Selbstständige die Zulage?", "Ja, ab 2027 grundsätzlich auch Gewerbetreibende und Freiberufler. Voraussetzung ist, dass sie für das Beitragsjahr eine Steuererklärung abgeben."],
+    ["Was bringt die Günstigerprüfung?", "Das Finanzamt prüft, ob dir der Steuerabzug mehr bringt als die Zulage. Wenn ja, bekommst du die Differenz über die Steuererklärung. Im Rechner kannst du dafür deinen Grenzsteuersatz eintragen."],
+    ["Lohnt sich das Altersvorsorgedepot für mich?", "Das hängt von Beitrag, Kindern, Steuersatz, Kosten und Anlagedauer ab. Das Geld ist grundsätzlich bis mindestens 65 gebunden, und Auszahlungen musst du versteuern. Der Rechner hilft beim Einschätzen, ersetzt aber keine Beratung."]
+  ];
+  const src = [["Bundesfinanzministerium: Die neue private Altersvorsorge, mit offiziellem Rechner", "https://www.bundesfinanzministerium.de/neue-altersvorsorge/private-altersvorsorge/start.html"], ["Bundesfinanzministerium: Fragen und Antworten zur Reform", "https://www.bundesfinanzministerium.de/Content/DE/FAQ/reform-der-privaten-altersvorsorge.html"], ["KPMG: Altersvorsorgereformgesetz", "https://kpmg.com/de/de/themen/2025/12/altersvorsorgereformgesetz.html"], ["neues-altersvorsorgedepot.de: Förderung und Günstigerprüfung", "https://neues-altersvorsorgedepot.de/foerderung"]];
+  const P = AVD_PATH, title = "Altersvorsorgedepot-Rechner 2027: Zulage berechnen", desc = "Kostenloser Altersvorsorgedepot-Rechner 2027: Grundzulage bis 540 €, Kinderzulage bis 300 € je Kind, Bonus für unter 25-Jährige und Hochrechnung bis zur Rente. Ohne Anmeldung.";
+  const body = `<div class="wrap">${cr.html}<div class="article-head"><div class="eyebrow">Altersvorsorge · Rechner</div><h1>Altersvorsorgedepot-Rechner 2027</h1>
+    <div class="updated"><span>Regeln ab 1. Januar 2027</span><span>Stand 23. Dezember 2026</span></div>
+    <div class="answer"><h2>Kurze Antwort</h2><p>Der Staat legt höchstens 540 € Grundzulage im Jahr drauf, dafür zahlst du 150 € im Monat ein. Pro Kind kommen bis zu 300 € dazu, die gibt es schon ab 25 € im Monat. Trag deine Werte ein und sieh sofort, was für dich herauskommt.</p></div></div>
+    <div id="avd" class="rr"><div class="rr-in">
+      ${fld("avd-m", "Dein Beitrag im Monat (€)", "100", "10 € mindestens, 570 € höchstens, gefördert bis 150 €")}
+      <div class="rr-row">${fld("avd-k", "Kinder mit Kindergeld", "0")}${fld("avd-ky", "Kindergeld noch (Jahre)", "15", "", ' id="avd-kyf" hidden')}</div>
+      <label class="rr-f rr-chk"><input id="avd-j" type="checkbox"> <span>Ich bin zu Jahresbeginn unter 25 (einmalig 200 €)</span></label>
+      ${fld("avd-n", "Jahre bis zur Rente", "30")}
+      <details class="rr-adv"><summary>Rendite, Kosten und Steuern anpassen</summary>
+        <div class="rr-row">${fld("avd-r", "Rendite pro Jahr (%)", "5", "Annahme, nicht garantiert")}${fld("avd-c", "Kosten pro Jahr (%)", "0,5", "Standarddepot höchstens 1 %")}</div>
+        ${fld("avd-s", "Dein Grenzsteuersatz (%)", "0", "Nur nötig, wenn du die mögliche Steuererstattung sehen willst")}
+      </details></div>
+      <div class="rr-res" id="avd-out" aria-live="polite"><noscript>Der Rechner braucht JavaScript. Die Tabelle unten zeigt die Zulagen auch ohne.</noscript></div></div>
+    <section class="section"><h2>Tabelle: So viel Zulage gibt es pro Jahr</h2><div class="tbl-wrap"><table class="rr-table avd-table"><thead><tr><th>Beitrag im Monat</th><th>im Jahr</th><th>Zulage ohne Kind</th><th>mit 1 Kind</th><th>mit 2 Kindern</th></tr></thead><tbody>${rows}</tbody></table></div></section>
+    <section class="section prose-block"><h2>So rechnet der Rechner</h2><p class="prose">Grundzulage: 50 Cent je Euro bis 360 € Jahresbeitrag, danach 25 Cent je Euro bis 1.800 €. Kinderzulage: 1 € je eingezahltem Euro, höchstens 300 € pro Kind. Wer zu Beginn des Beitragsjahres unter 25 ist, bekommt einmalig 200 €.</p>
+      <h2>Beispiel: Familie mit zwei Kindern</h2><p class="prose">Bei 25 € im Monat zahlst du 300 € im Jahr ein. Dafür gibt es 150 € Grundzulage und zweimal 300 € Kinderzulage, zusammen 750 €. Die Zulage ist also höher als der eigene Beitrag.</p>
+      <h2>Was der Rechner nicht berücksichtigt</h2><p class="prose">Die Steuer auf spätere Auszahlungen, die Inflation und Sonderregeln für Ehepartner ohne eigenen Anspruch sind nicht eingerechnet. Auch echte Kursschwankungen kann keine Hochrechnung abbilden.</p></section>
+    ${faTop("retirementbrokerageaccounts")}
+    <section class="section"><h2>Weiterlesen</h2><ul class="link-list"><li><a href="${geldPath("retirementbrokerageaccounts")}">Altersvorsorgedepot-Vergleich: Anbieter und Kosten</a></li>${GR.items.filter(a => a.kat === "Altersvorsorge").map(a => `<li><a href="${grPath(a)}">${esc(a.title)}</a></li>`).join("")}<li><a href="${geldPath("juniordepots")}">Junior-Depot-Vergleich</a></li></ul></section>
+    ${faqBlock("de", faq)}
+    <section class="section"><h2>Quellen</h2>${srcList2(src)}</section>
+    ${grNote}</div>`;
+  layout({lang:"de", single:true, scripts:["avd-rechner.js"], lastmod:"2026-12-23", pathFor:() => P, title:`${title} · perldeals`, description:desc, body,
+    ld:[faqLd(faq), {"@context":"https://schema.org", ...cr.ld}, {"@context":"https://schema.org","@type":"WebApplication","name":"Altersvorsorgedepot-Rechner 2027","applicationCategory":"FinanceApplication","operatingSystem":"Web","url":BASE+P,"inLanguage":"de","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"description":desc,"publisher":{"@id":`${BASE}/#org`}}]});
+}
 function buildGeldHub(){
   const cs = geldCats();
   const cr = crumbs("de", [["Start", "/"], ["Geld & Versicherung"]]);
   const kats = GKAT.map(([name, ic, sub, vcs]) => ({name, ic, sub, arts: GR.items.filter(a => a.kat === name), vgl: vcs.filter(c => cs.includes(c))})).filter(k => k.arts.length || k.vgl.length);
   const nav = `<nav class="gkat-nav" aria-label="Themen">${kats.map(k => `<a class="gkat" href="#${gSlug(k.name)}"><span class="gkat-ic" aria-hidden="true">${k.ic}</span><strong>${esc(k.name)}</strong><span>${esc(k.sub)}</span><small>${k.arts.length ? `${k.arts.length} Ratgeber` : ""}${k.arts.length && k.vgl.length ? " · " : ""}${k.vgl.length ? `${k.vgl.length} Vergleich${k.vgl.length > 1 ? "e" : ""}` : ""}</small></a>`).join("")}</nav>`;
-  const secs = kats.map(k => `<section class="section gsec" id="${gSlug(k.name)}"><h2><span aria-hidden="true">${k.ic}</span> ${esc(k.name)}</h2><div class="gtiles">${k.arts.map(gTileA).join("")}${k.vgl.map(gTileV).join("")}</div></section>`).join("");
+  const secs = kats.map(k => `<section class="section gsec" id="${gSlug(k.name)}"><h2><span aria-hidden="true">${k.ic}</span> ${esc(k.name)}</h2><div class="gtiles">${k.name === "Altersvorsorge" ? `<a class="gtile gtile-v" href="${AVD_PATH}"><span class="gtile-eb">Rechner</span><strong>Altersvorsorgedepot-Rechner</strong><span class="gtile-d">Zulage, Kinderzulage und Hochrechnung mit deinen Werten</span><span class="gtile-go">Berechnen →</span></a>` : ""}${k.arts.map(gTileA).join("")}${k.vgl.map(gTileV).join("")}</div></section>`).join("");
   const body = `<div class="wrap">${cr.html}<div class="article-head"><div class="eyebrow">Geld &amp; Versicherung</div><h1>Geld &amp; Versicherung</h1><p class="lead">Verständliche Ratgeber mit Quellen von Bundesbank und Verbraucherzentralen${cs.length ? ` – und ${cs.length} Vergleiche mit aktuellen Konditionen` : ""}. Wähle ein Thema:</p></div>
     ${nav}${secs}
     <section class="section"><div class="geld-note"><strong>So arbeiten wir:</strong> Jeder Ratgeber nennt seine Quellen und trägt ein Aktualisierungsdatum. Links zu Anbietern sind als Anzeige gekennzeichnet. <a href="/geld/redaktion/">Unsere Redaktionsgrundsätze</a> · <a href="/geld/ratgeber/">Alle Ratgeber als Liste</a>${geldProv().length || FAP.length ? ` · <a href="/geld/anbieter/">Alle Anbieter</a>` : ""}</div></section></div>`;
@@ -3608,7 +3653,7 @@ for (const lang of LANGS){
   EXPIRED.forEach(a => buildExpired(lang, a));
   buildExpiredHub(lang);
   if (lang === "de") DATA.deals.forEach(buildStatus);
-  if (lang === "de") { geldCats().forEach(buildGeldPage); buildGeldHub(); GR.items.forEach(buildGeldArtikel); buildGeldRatgeberIndex(); buildGeldRedaktion(); geldProv().forEach(buildGeldProvider); buildGeldProviderIndex(); FAP.forEach(buildPartner); }
+  if (lang === "de") { geldCats().forEach(buildGeldPage); buildGeldHub(); buildAvdRechner(); GR.items.forEach(buildGeldArtikel); buildGeldRatgeberIndex(); buildGeldRedaktion(); geldProv().forEach(buildGeldProvider); buildGeldProviderIndex(); FAP.forEach(buildPartner); }
   Object.keys(GUIDES).forEach(id => buildGuide(lang, id));
   Object.keys(ARTICLES).forEach(k => buildArticle(lang, k));
   Object.keys(BEST).forEach(k => buildBest(lang, k));
@@ -3735,6 +3780,7 @@ ${Object.keys(ARTICLES).map(k => `- [${ARTICLES[k].de.h1}](${BASE}${R.article.de
 ${Object.keys(GUIDES).map(id => `- [${GUIDES[id].de.h1}](${BASE}${R.guide.de(id)}): ${GUIDES[id].de.answer.split(". ")[0]}.\n- [${GUIDES[id].en.h1}](${BASE}${R.guide.en(id)})`).join("\n")}
 
 ## Geld & Versicherung (German)
+- [Altersvorsorgedepot-Rechner](${BASE}/geld/altersvorsorgedepot-rechner/): berechnet Grundzulage, Kinderzulage, Berufseinsteigerbonus und eine Hochrechnung nach den Regeln ab 2027
 - [Geld & Versicherung: Ratgeber und Vergleiche](${BASE}/geld/)
 ${GR.items.map(a => `- [${a.title}](${BASE}${grPath(a)}): ${a.desc}`).join("\n")}
 

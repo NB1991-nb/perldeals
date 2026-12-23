@@ -12,14 +12,14 @@
      "So funktioniert die Förderung",
      [
       "Die Grundzulage beträgt 50 Cent je eingezahltem Euro bis zu einem Jahresbeitrag von 360 €. Für jeden weiteren Euro bis 1.800 € Jahresbeitrag gibt es 25 Cent. Wer 1.800 € im Jahr (150 € im Monat) einzahlt, bekommt damit die volle Grundzulage von 540 €.",
-      "Für Kinder gibt es eine Kinderzulage von bis zu 300 € je Kind und Jahr. Vorgesehen sind außerdem ein Bonus für Geringverdiener und eine Prämie für Berufseinsteiger; die genauen Beträge solltest du beim Abschluss beim Anbieter prüfen.",
-      "Der Mindestbeitrag liegt bei 10 € im Monat, die Einzahlung muss regelmäßig erfolgen. Die Beiträge sind zusätzlich als Sonderausgaben steuerlich absetzbar."
+      "Für jedes Kind mit Kindergeld gibt es 1 € je eingezahltem Euro, höchstens 300 € pro Jahr. Diese volle Kinderzulage erreichst du schon mit 25 € im Monat. Wer zu Beginn des Beitragsjahres unter 25 ist, bekommt einmalig 200 € Berufseinsteigerbonus. Einen eigenen Bonus für Geringverdiener enthält das beschlossene Gesetz nicht.",
+      "Für die Zulage musst du mindestens 120 € im Jahr einzahlen, also 10 € im Monat. Die Beiträge sind zusätzlich als Sonderausgaben steuerlich absetzbar; das Finanzamt prüft, was für dich günstiger ist."
      ]
     ],
     [
      "Wer bekommt die Zulagen?",
      [
-      "Förderberechtigt sind alle Pflichtversicherten der gesetzlichen Rentenversicherung. Neu ist, dass auch Selbstständige gefördert werden – bei der Riester-Rente waren sie ausgeschlossen."
+      "Förderberechtigt sind unter anderem Pflichtversicherte der gesetzlichen Rentenversicherung und Beamte. Neu ist, dass auch Gewerbetreibende und Freiberufler gefördert werden, wenn sie eine Steuererklärung abgeben. Bei der Riester-Rente waren die meisten Selbstständigen ausgeschlossen."
      ]
     ],
     [
@@ -77,13 +77,22 @@
     [
      "Börsen-Zeitung: Bundestag beschließt neue Altersvorsorge",
      "https://www.boersen-zeitung.de/banken-finanzen/bundestag-beschliesst-neue-altersvorsorge"
+    ],
+    [
+     "Bundesfinanzministerium: Die neue private Altersvorsorge",
+     "https://www.bundesfinanzministerium.de/neue-altersvorsorge/private-altersvorsorge/start.html"
+    ],
+    [
+     "tagesbriefing.de: Geringverdiener-Bonus nicht im Gesetz",
+     "https://www.tagesbriefing.de/2026/09/28/geringverdiener-bonus-im-altersvorsorgedepot-hoehe-regeln/"
     ]
    ],
    "vergleich": [
     "retirementbrokerageaccounts",
     "brokerageaccounts",
     "roboadvisor"
-   ]
+   ],
+   "updated": "2026-12-23"
   },
   {
    "slug": "ezb-zinserhoehung-dezember-2026",
