@@ -3,6 +3,63 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "anno-117-pax-romana-playstation-5-1597",
+      "asin": "B0FC311597",
+      "brand": "Ubisoft",
+      "cat": "computer",
+      "now": 24.95,
+      "was": 59.99,
+      "title": {
+        "de": "Anno 117: Pax Romana - [PlayStation 5]",
+        "en": "Anno 117: Pax Romana - [PlayStation 5]"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-23T10:22:00+01:00",
+      "checked": "2026-12-23T10:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "sony-bravia-theatre-bar-6-mit-subwoofer-3-1-2-kanal-surround-s-r154",
+      "asin": "B0F1V1R154",
+      "brand": "Sony",
+      "cat": "speaker",
+      "now": 269.11,
+      "was": 499,
+      "title": {
+        "de": "Sony BRAVIA Theatre Bar 6 mit Subwoofer (3.1.2-Kanal-Surround Sound, Up-Firing-Lautsprecher, Dolby Atmos, DTS:X, AI Voice Zoom 3 über …",
+        "en": "Sony BRAVIA Theatre Bar 6 mit Subwoofer (3.1.2-Kanal-Surround Sound, Up-Firing-Lautsprecher, Dolby Atmos, DTS:X, AI Voice Zoom 3 über …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-23T10:22:00+01:00",
+      "checked": "2026-12-23T10:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "botanique-whitening-simply-peppermint-prevents-germs-and-impro-o9za",
+      "asin": "B00755O9ZA",
+      "brand": "Himalaya",
+      "cat": "beauty",
+      "now": 5.47,
+      "was": 9.99,
+      "title": {
+        "de": "Botanique Whitening simply Peppermint |Prevents germs and improves Oral & Dental health |Strenghtens teeth| All Natural, Fluoride & SLS …",
+        "en": "Botanique Whitening simply Peppermint |Prevents germs and improves Oral & Dental health |Strenghtens teeth| All Natural, Fluoride & SLS …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-23T10:22:00+01:00",
+      "checked": "2026-12-23T10:22:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
       "id": "joseph-joseph-palm-scrub-nachfuellbare-seifenspender-reinigung-wl4i",
       "asin": "B00LMCWL4I",
       "brand": "Joseph Joseph",
