@@ -2754,5 +2754,34 @@
    "Bei Katzenstreu auf Klumpverhalten und Staubentwicklung achten.",
    "Beim Kratzbaum auf Standfestigkeit achten."
   ]
+ },
+ {
+  "slug": "barttrimmer",
+  "kw": "Barttrimmer",
+  "h": "Barttrimmer & Multigroom im Angebot",
+  "re": "Barttrimmer|Bartschneider|Multigroom|OneBlade",
+  "cat": "beauty",
+  "group": "pflege",
+  "intro": "Barttrimmer und Multigroom-Sets mit geprüftem Rabatt – für Bart, Haare und Körper.",
+  "tips": [
+   "Achte auf die Zahl und Art der Aufsätze: Für Bart allein reichen wenige, Multigroom-Sets decken auch Haare und Körper ab.",
+   "Akkulaufzeit und Ladezeit stehen im Datenblatt – vergleiche sie vor dem Kauf.",
+   "Abwaschbare Scherköpfe machen die Reinigung einfacher.",
+   "Vergleiche den Preis der Ersatzklingen oder -köpfe gleich mit."
+  ]
+ },
+ {
+  "slug": "waschmittel-blaetter",
+  "kw": "Waschmittelblätter",
+  "h": "Waschmittelblätter & Waschstreifen im Angebot",
+  "re": "Waschmittel ?Bl(ä|ae)tter|Waschstreifen|Waschbl(ä|ae)tter|Waschmittelbl(ä|ae)tter",
+  "cat": "home",
+  "group": "haushalt",
+  "intro": "Waschmittelblätter und Waschstreifen mit geprüftem Rabatt – leicht, platzsparend und ohne große Flaschen.",
+  "tips": [
+   "Rechne den Preis pro Waschgang aus – die Zahl der Wäschen steht auf der Packung.",
+   "Für Wolle und Seide gibt es eigene Streifen; normale Blätter sind dafür oft nicht geeignet.",
+   "Bei sehr verschmutzter Wäsche kann ein zweites Blatt nötig sein – das erhöht die Kosten pro Wäsche."
+  ]
  }
 ]
