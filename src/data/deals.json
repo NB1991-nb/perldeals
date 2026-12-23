@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "silk-n-sonicyou-schallzahnbuerste-3-modi-bis-300-tage-akku-mat-bzsn",
+      "asin": "B0B3RKBZSN",
+      "brand": "Silk'n",
+      "cat": "beauty",
+      "now": 45,
+      "was": 89,
+      "title": {
+        "de": "Silk'n SonicYou Schallzahnbürste, 3 Modi, bis 300 Tage Akku, Mattweiß | Akku bis 300 Tage, 2-Minuten-Timer",
+        "en": "Silk'n SonicYou Schallzahnbürste, 3 Modi, bis 300 Tage Akku, Mattweiß | Akku bis 300 Tage, 2-Minuten-Timer"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Silk'n EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by Silk'n EU (marketplace)."
+      },
+      "added": "2026-12-23T11:22:00+01:00",
+      "checked": "2026-12-23T11:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
       "id": "anno-117-pax-romana-playstation-5-1597",
       "asin": "B0FC311597",
       "brand": "Ubisoft",
