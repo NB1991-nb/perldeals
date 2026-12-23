@@ -3,6 +3,348 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "rasiermesser-herren-mit-100-premium-gtex-rasierklingen-lederta-gg9t",
+      "asin": "B0D31TGG9T",
+      "brand": "GTEX",
+      "cat": "beauty",
+      "now": 9.99,
+      "was": 19.99,
+      "title": {
+        "de": "Rasiermesser Herren mit 100 Premium GTEX Rasierklingen & Ledertasche - 2 Rasiermesser & 100 Rasierklinge - Straight Razor Bartmesser Ustura",
+        "en": "Rasiermesser Herren mit 100 Premium GTEX Rasierklingen & Ledertasche - 2 Rasiermesser & 100 Rasierklinge - Straight Razor Bartmesser Ustura"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch GTEX Health Care (Marketplace).",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by GTEX Health Care (marketplace)."
+      },
+      "added": "2026-12-23T07:22:00+01:00",
+      "checked": "2026-12-23T07:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "severin-wasserkocher-1-l-xxl-oeffnung-kalkfilter-2400-w-wasser-b1rl",
+      "asin": "B0FTFYB1RL",
+      "brand": "SEVERIN",
+      "cat": "kitchen",
+      "now": 25.5,
+      "was": 49.99,
+      "title": {
+        "de": "Severin Wasserkocher, 1 L, XXL-Öffnung, Kalkfilter, 2400 W | Wasserstandsanzeige, Einhandbedienung, Teekocher mit 360° drehbaren …",
+        "en": "Severin Wasserkocher, 1 L, XXL-Öffnung, Kalkfilter, 2400 W | Wasserstandsanzeige, Einhandbedienung, Teekocher mit 360° drehbaren …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-23T07:22:00+01:00",
+      "checked": "2026-12-23T07:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "braun-multigroom-all-in-one-series-7-18-in-1-trimmer-aio7585-g-q51g",
+      "asin": "B0DQWFQ51G",
+      "brand": "Braun",
+      "cat": "beauty",
+      "now": 79.99,
+      "was": 149.99,
+      "title": {
+        "de": "Braun Multigroom All-in-One Series 7, 18-in-1 Trimmer, AIO7585, Grau | Barttrimmer, Nasenhaartrimmer, Haarschneidemaschine für Gesicht …",
+        "en": "Braun Multigroom All-in-One Series 7, 18-in-1 Trimmer, AIO7585, Grau | Barttrimmer, Nasenhaartrimmer, Haarschneidemaschine für Gesicht …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-23T07:22:00+01:00",
+      "checked": "2026-12-23T07:22:00+01:00",
+      "validUntil": "2027-01-05"
+    },
+    {
+      "id": "bambino-mio-wiederverwendbares-schwimmhoeschen-912-kg-alter-12-ckdj",
+      "asin": "B0GR1FCKDJ",
+      "brand": "Bambino Mio",
+      "cat": "toys",
+      "now": 7,
+      "was": 13,
+      "title": {
+        "de": "Bambino Mio Wiederverwendbares Schwimmhöschen (9–12 kg), Alter: 1–2 Jahre | OEKO-TEX® Standard 100. Enganliegende Passform. Leicht & …",
+        "en": "Bambino Mio Wiederverwendbares Schwimmhöschen (9–12 kg), Alter: 1–2 Jahre | OEKO-TEX® Standard 100. Enganliegende Passform. Leicht & …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-23T07:22:00+01:00",
+      "checked": "2026-12-23T07:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "braun-multigroom-all-in-one-series-5-13-in-1-trimmer-aio5565-s-j1my",
+      "asin": "B0DQWQJ1MY",
+      "brand": "Braun",
+      "cat": "beauty",
+      "now": 49.99,
+      "was": 84.99,
+      "title": {
+        "de": "Braun Multigroom All-in-One Series 5, 13-in-1 Trimmer, AIO5565, Schwarz | Barttrimmer, Nasenhaartrimmer, Haarschneidemaschine für …",
+        "en": "Braun Multigroom All-in-One Series 5, 13-in-1 Trimmer, AIO5565, Schwarz | Barttrimmer, Nasenhaartrimmer, Haarschneidemaschine für …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-23T07:22:00+01:00",
+      "checked": "2026-12-23T07:22:00+01:00",
+      "validUntil": "2027-01-05"
+    },
+    {
+      "id": "wilkinson-sword-hydro-3-rasierer-fuer-maenner-8-ersatzklingen-ns2d",
+      "asin": "B091CXNS2D",
+      "brand": "Wilkinson Sword",
+      "cat": "beauty",
+      "now": 8.99,
+      "was": 14.99,
+      "title": {
+        "de": "Wilkinson Sword - Hydro 3 Rasierer für Männer, 8 Ersatzklingen, Feuchtigkeitsspendende Gel-Pools",
+        "en": "Wilkinson Sword - Hydro 3 Rasierer für Männer, 8 Ersatzklingen, Feuchtigkeitsspendende Gel-Pools"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Natur und Gesund (Marketplace).",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by Natur und Gesund (marketplace)."
+      },
+      "added": "2026-12-23T07:22:00+01:00",
+      "checked": "2026-12-23T07:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "shark-powerdetect-clean-empty-akku-staubsauger-mit-absaugstati-ychz",
+      "asin": "B0FJG3YCHZ",
+      "brand": "Shark",
+      "cat": "home",
+      "now": 379.99,
+      "was": 599.99,
+      "title": {
+        "de": "Shark PowerDetect Clean & Empty Akku-Staubsauger mit Absaugstation, Gold | Bis 70 Min., kabellos, selbstentleerend, für Tierhaare …",
+        "en": "Shark PowerDetect Clean & Empty Akku-Staubsauger mit Absaugstation, Gold | Bis 70 Min., kabellos, selbstentleerend, für Tierhaare …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-23T07:22:00+01:00",
+      "checked": "2026-12-23T07:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "oral-b-io-ultimative-reinigung-aufsteckbuersten-fuer-elektrisc-pt85",
+      "asin": "B0H8QBPT85",
+      "brand": "Oral-B",
+      "cat": "beauty",
+      "now": 31.99,
+      "was": 49.99,
+      "title": {
+        "de": "Oral-B iO Ultimative Reinigung Aufsteckbürsten für elektrische Zahnbürste, 6 Stück, ultimative Zahnreinigung, Original …",
+        "en": "Oral-B iO Ultimative Reinigung Aufsteckbürsten für elektrische Zahnbürste, 6 Stück, ultimative Zahnreinigung, Original …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-23T07:22:00+01:00",
+      "checked": "2026-12-23T07:22:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "wool-silk-wash-waschstreifen-fuer-wolle-und-seide-cotton-fresh-3s27",
+      "asin": "B0H3V23S27",
+      "brand": "Flying Gooseberry",
+      "cat": "home",
+      "now": 9.99,
+      "was": 14.99,
+      "title": {
+        "de": "WOOL & SILK WASH Waschstreifen für Wolle und Seide | Cotton Fresh | 32 Waschmittelblätter für bis zu 64 Wäschen | wasserlöslich …",
+        "en": "WOOL & SILK WASH Waschstreifen für Wolle und Seide | Cotton Fresh | 32 Waschmittelblätter für bis zu 64 Wäschen | wasserlöslich …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Flying Gooseberry (Marketplace).",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by Flying Gooseberry (marketplace)."
+      },
+      "added": "2026-12-23T07:22:00+01:00",
+      "checked": "2026-12-23T07:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "russell-hobbs-wasserkocher-glas-mit-brita-maxtra-filter-2200-w-kdnr",
+      "asin": "B0742SKDNR",
+      "brand": "Russell Hobbs",
+      "cat": "kitchen",
+      "now": 49.99,
+      "was": 73.89,
+      "title": {
+        "de": "Russell Hobbs Wasserkocher Glas, Mit BRITA MAXTRA+ Filter, 2200 Watt | LED-Beleuchtung, Elektronische Kartuschenwechselanzeige …",
+        "en": "Russell Hobbs Wasserkocher Glas, Mit BRITA MAXTRA+ Filter, 2200 Watt | LED-Beleuchtung, Elektronische Kartuschenwechselanzeige …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-23T07:22:00+01:00",
+      "checked": "2026-12-23T07:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "dotn-soundbar-fuer-tv-geraete-2-in-1-abnehmbare-bluetooth-5-3-pn2v",
+      "asin": "B0HFR8PN2V",
+      "brand": "dotn",
+      "cat": "speaker",
+      "now": 69.99,
+      "was": 99.99,
+      "title": {
+        "de": "dotn Soundbar für TV Geräte, 2-in-1 Abnehmbare Bluetooth 5.3 Soundbar | Lautsprecher für Fernseher mit 3D Surround Bass, 3 EQ Modi …",
+        "en": "dotn Soundbar für TV Geräte, 2-in-1 Abnehmbare Bluetooth 5.3 Soundbar | Lautsprecher für Fernseher mit 3D Surround Bass, 3 EQ Modi …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch aoansm (Marketplace).",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by aoansm (marketplace)."
+      },
+      "added": "2026-12-23T07:22:00+01:00",
+      "checked": "2026-12-23T07:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "lehmann-wasserkocher-1-5l-mit-temperatureinstellung-40-100c-22-2pfc",
+      "asin": "B0F9KW2PFC",
+      "brand": "LEHMANN",
+      "cat": "kitchen",
+      "now": 34.99,
+      "was": 49.99,
+      "title": {
+        "de": "LEHMANN Wasserkocher 1,5L mit Temperatureinstellung 40-100°C, 2200W, Warmhaltefunktion, LED-Display, Edelstahl, Strix-Technologie …",
+        "en": "LEHMANN Wasserkocher 1,5L mit Temperatureinstellung 40-100°C, 2200W, Warmhaltefunktion, LED-Display, Edelstahl, Strix-Technologie …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Lehmann HG (Marketplace).",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by Lehmann HG (marketplace)."
+      },
+      "added": "2026-12-23T07:22:00+01:00",
+      "checked": "2026-12-23T07:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "easymaxx-orangenreiniger-konzentrat-badreiniger-kuechenreinige-8zdm",
+      "asin": "B0GWMW8ZDM",
+      "brand": "EASYmaxx",
+      "cat": "home",
+      "now": 32.99,
+      "was": 44.99,
+      "title": {
+        "de": "EASYmaxx Orangenreiniger Konzentrat - Badreiniger, Küchenreiniger & Allzweckreiniger in einem | 4x500ml Putzmittel inkl. 2 …",
+        "en": "EASYmaxx Orangenreiniger Konzentrat - Badreiniger, Küchenreiniger & Allzweckreiniger in einem | 4x500ml Putzmittel inkl. 2 …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch DS e-Sales GmbH (Marketplace).",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by DS e-Sales GmbH (marketplace)."
+      },
+      "added": "2026-12-23T07:22:00+01:00",
+      "checked": "2026-12-23T07:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "aolso-toepfchen-trainingshosen-10-stueck-baby-kleinkind-traini-gnqf",
+      "asin": "B0DC3KGNQF",
+      "brand": "Aolso",
+      "cat": "toys",
+      "now": 19.99,
+      "was": 26.99,
+      "title": {
+        "de": "Aolso Töpfchen-Trainingshosen, 10 Stück Baby-Kleinkind-Trainingshosen, Kinder Töpfchen Trainingshose für Mädchen Jungen, 100% …",
+        "en": "Aolso Töpfchen-Trainingshosen, 10 Stück Baby-Kleinkind-Trainingshosen, Kinder Töpfchen Trainingshose für Mädchen Jungen, 100% …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch YIJIABAI (Marketplace).",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by YIJIABAI (marketplace)."
+      },
+      "added": "2026-12-23T07:22:00+01:00",
+      "checked": "2026-12-23T07:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "oooflower-waschmittel-blaetter-40-blatt-waschblaetter-fuer-80-69rf",
+      "asin": "B0G6D669RF",
+      "brand": "OOOFLOWER",
+      "cat": "home",
+      "now": 5.69,
+      "was": 7.49,
+      "title": {
+        "de": "OOOFLOWER Waschmittel Blätter 40 Blatt Waschblätter für 80 Waschgänge, plastikfrei, biologisch abbaubar, platzsparend, reisefreundlich …",
+        "en": "OOOFLOWER Waschmittel Blätter 40 Blatt Waschblätter für 80 Waschgänge, plastikfrei, biologisch abbaubar, platzsparend, reisefreundlich …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch OOOFLOWER (Marketplace).",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = was-price per Amazon. Sold by OOOFLOWER (marketplace)."
+      },
+      "added": "2026-12-23T07:22:00+01:00",
+      "checked": "2026-12-23T07:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "zlca-trading-card-storage-box-commander-card-deck-case-holds-2-yzl4",
+      "asin": "B0DN1CYZL4",
+      "brand": "ZLCA",
+      "cat": "toys",
+      "now": 29.99,
+      "was": 38.99,
+      "title": {
+        "de": "ZLCA Trading Card Storage Box, Commander Card Deck Case Holds 2400+ Cards, MTG Deck Box mit 4 Stopfen, Magic Card Organizer für TCG …",
+        "en": "ZLCA Trading Card Storage Box, Commander Card Deck Case Holds 2400+ Cards, MTG Deck Box mit 4 Stopfen, Magic Card Organizer für TCG …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch US-Tian (Marketplace).",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by US-Tian (marketplace)."
+      },
+      "added": "2026-12-23T07:22:00+01:00",
+      "checked": "2026-12-23T07:22:00+01:00",
+      "validUntil": "2027-01-05"
+    },
+    {
+      "id": "universal-wash-waschstreifen-32-waschmittelblaetter-fuer-bis-z-8slr",
+      "asin": "B0H3VC8SLR",
+      "brand": "Flying Gooseberry",
+      "cat": "home",
+      "now": 9.99,
+      "was": 12.99,
+      "title": {
+        "de": "UNIVERSAL WASH Waschstreifen | 32 Waschmittelblätter für bis zu 64 Wäschen | wasserlöslich, mikroplastikfrei & biologisch abbaubar …",
+        "en": "UNIVERSAL WASH Waschstreifen | 32 Waschmittelblätter für bis zu 64 Wäschen | wasserlöslich, mikroplastikfrei & biologisch abbaubar …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Flying Gooseberry (Marketplace).",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by Flying Gooseberry (marketplace)."
+      },
+      "added": "2026-12-23T07:22:00+01:00",
+      "checked": "2026-12-23T07:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "dunsoo-fitness-handtuch-i-120x50cm-i-mikrofaser-sporthandtuch-c7tg",
+      "asin": "B0BVZ4C7TG",
+      "brand": "DUNSOO",
+      "cat": "sport",
+      "now": 12.59,
+      "was": 15.99,
+      "title": {
+        "de": "DUNSOO Fitness Handtuch I 120x50cm I Mikrofaser Sporthandtuch mit Reißverschlusstasche für Fitnessstudio und Training I Gym Handtuch …",
+        "en": "DUNSOO Fitness Handtuch I 120x50cm I Mikrofaser Sporthandtuch mit Reißverschlusstasche für Fitnessstudio und Training I Gym Handtuch …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch zaiy_store (Marketplace).",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = was-price per Amazon. Sold by zaiy_store (marketplace)."
+      },
+      "added": "2026-12-23T07:22:00+01:00",
+      "checked": "2026-12-23T07:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
       "id": "venum-contender-water-bottle-unisex-erwachsene-einheitsgroesse-q422",
       "asin": "B078SZQ422",
       "brand": "Venum",
