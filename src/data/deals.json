@@ -3,6 +3,63 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "ylfdapinxg-adventskalender-kinder-2026-24-tage-weihnachtskalen-xlst",
+      "asin": "B0HCTWXLST",
+      "brand": "YLFDAPINXG",
+      "cat": "toys",
+      "now": 6.29,
+      "was": 14.44,
+      "title": {
+        "de": "YLFDAPINXG Adventskalender Kinder 2026, 24 Tage Weihnachtskalender | 24 Exquisites Adventskalender Bausteine, Überraschungs Countdown …",
+        "en": "YLFDAPINXG Adventskalender Kinder 2026, 24 Tage Weihnachtskalender | 24 Exquisites Adventskalender Bausteine, Überraschungs Countdown …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch dapinxin (Marketplace).",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = was-price per Amazon. Sold by dapinxin (marketplace)."
+      },
+      "added": "2026-12-23T14:22:00+01:00",
+      "checked": "2026-12-23T14:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "jumper-2026-15-6-laptop-12gb-ram-256gb-rom-fuer-unternehmen-un-1vl5",
+      "asin": "B0HFS61VL5",
+      "brand": "jumper",
+      "cat": "computer",
+      "now": 319.98,
+      "was": 529.99,
+      "title": {
+        "de": "jumper 2026 15,6'' Laptop 12GB RAM 256GB ROM für Unternehmen und Studenten | FHD Display, TF Erweitern 512GB, Gold 5405U CPU …",
+        "en": "jumper 2026 15,6'' Laptop 12GB RAM 256GB ROM für Unternehmen und Studenten | FHD Display, TF Erweitern 512GB, Gold 5405U CPU …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Chaijun  Limited (Marketplace).",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by Chaijun  Limited (marketplace)."
+      },
+      "added": "2026-12-23T14:22:00+01:00",
+      "checked": "2026-12-23T14:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "speedlink-zavos-gamer-mouse-rgb-gaming-maus-kabelgebunden-dpi-8dn1",
+      "asin": "B09GY38DN1",
+      "brand": "Speedlink",
+      "cat": "computer",
+      "now": 12.28,
+      "was": 19.99,
+      "title": {
+        "de": "SPEEDLINK ZAVOS Gamer Mouse – RGB Gaming Maus kabelgebunden, DPI-Schalter bis 8000dpi, programmierbar, gummierte Oberfläche, mit Kabel …",
+        "en": "SPEEDLINK ZAVOS Gamer Mouse – RGB Gaming Maus kabelgebunden, DPI-Schalter bis 8000dpi, programmierbar, gummierte Oberfläche, mit Kabel …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-23T14:22:00+01:00",
+      "checked": "2026-12-23T14:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
       "id": "haulvean-smartwatch-damen-1-91-hd-kurvdisplay-mit-7-armbaender-27gv",
       "asin": "B0HSWK27GV",
       "brand": "Haulvean",
