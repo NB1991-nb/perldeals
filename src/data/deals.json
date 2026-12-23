@@ -3,6 +3,120 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "smartwatch-damen-1-83-ultra-hd-smartwatches-mit-7-armbaender-g-gtrt",
+      "asin": "B0HMKVGTRT",
+      "brand": "Haulvean",
+      "cat": "watch",
+      "now": 39.99,
+      "was": 139.99,
+      "title": {
+        "de": "Smartwatch Damen,1.83\" Ultra HD smartwatches mit 7 Armbänder & Geschenkbox | Fitness …",
+        "en": "Smartwatch Damen,1.83\" Ultra HD smartwatches mit 7 Armbänder & Geschenkbox | Fitness …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch HKcaqila (Marketplace).",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = was-price per Amazon. Sold by HKcaqila (marketplace)."
+      },
+      "added": "2026-12-23T08:22:00+01:00",
+      "checked": "2026-12-23T08:22:00+01:00",
+      "validUntil": "2026-12-23"
+    },
+    {
+      "id": "jumper-17-6-zoll-laptop-16gb-ram-256gb-ssd-fuer-unternehmen-un-9gn4",
+      "asin": "B0HTF89GN4",
+      "brand": "jumper",
+      "cat": "computer",
+      "now": 469.99,
+      "was": 879.99,
+      "title": {
+        "de": "jumper 17,6 Zoll Laptop 16GB RAM 256GB SSD für Unternehmen und Studenten | 100% sRGB FHD Display, 10100Y CPU(bis zu 3,9GHz) …",
+        "en": "jumper 17,6 Zoll Laptop 16GB RAM 256GB SSD für Unternehmen und Studenten | 100% sRGB FHD Display, 10100Y CPU(bis zu 3,9GHz) …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Chaijun  Limited (Marketplace).",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = was-price per Amazon. Sold by Chaijun  Limited (marketplace)."
+      },
+      "added": "2026-12-23T08:22:00+01:00",
+      "checked": "2026-12-23T08:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "oral-b-io-aufsteckbuersten-kids-6-disney-stitch-blau-8-stueck-w8sr",
+      "asin": "B0FQ7VW8SR",
+      "brand": "Oral-B",
+      "cat": "beauty",
+      "now": 34.99,
+      "was": 59.99,
+      "title": {
+        "de": "Oral-B iO Aufsteckbürsten Kids 6+ Disney Stitch, Blau, 8 Stück | Original Zahnbürstenaufsatz für Elektrische Zahnbürste Kinder ab 6 …",
+        "en": "Oral-B iO Aufsteckbürsten Kids 6+ Disney Stitch, Blau, 8 Stück | Original Zahnbürstenaufsatz für Elektrische Zahnbürste Kinder ab 6 …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-23T08:22:00+01:00",
+      "checked": "2026-12-23T08:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "werara-vibrationsplatte-mit-app-ruettelplatte-lymphdrainage-bi-8mgb",
+      "asin": "B0HDXJ8MGB",
+      "brand": "Werara",
+      "cat": "sport",
+      "now": 75.99,
+      "was": 119.99,
+      "title": {
+        "de": "Werara Vibrationsplatte mit App, Rüttelplatte Lymphdrainage bis 220KG | Starker 200W Motor, 199 Stufen Rüttelplatte Fitnessgerät zum …",
+        "en": "Werara Vibrationsplatte mit App, Rüttelplatte Lymphdrainage bis 220KG | Starker 200W Motor, 199 Stufen Rüttelplatte Fitnessgerät zum …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Werara Store (Marketplace).",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by Werara Store (marketplace)."
+      },
+      "added": "2026-12-23T08:22:00+01:00",
+      "checked": "2026-12-23T08:22:00+01:00",
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "mammotion-yuka-mini-2-500-vision-ai-tri-cam-maehroboter-ohne-p-ykkb",
+      "asin": "B0GWHKYKKB",
+      "brand": "Mammotion",
+      "cat": "garden",
+      "now": 649,
+      "was": 999,
+      "title": {
+        "de": "MAMMOTION YUKA Mini 2 500 Vision AI Tri-CAM Mähroboter | Ohne Perimeterkabel, kein Signalverlust, ohne RTK, DropMow, Auto LiveMap",
+        "en": "MAMMOTION YUKA Mini 2 500 Vision AI Tri-CAM Mähroboter | Ohne Perimeterkabel, kein Signalverlust, ohne RTK, DropMow, Auto LiveMap"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Mammotion Technik (Marketplace).",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by Mammotion Technik (marketplace)."
+      },
+      "added": "2026-12-23T08:22:00+01:00",
+      "checked": "2026-12-23T08:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "jummico-elektrisches-katzenklo-selbstreinigend-6-sicherheits-s-42v1",
+      "asin": "B0GT1342V1",
+      "brand": "JUMMICO",
+      "cat": "home",
+      "now": 139.99,
+      "was": 189.99,
+      "title": {
+        "de": "JUMMICO Elektrisches Katzenklo Selbstreinigend, 6 Sicherheits Sensoren, XXL Halboffen, APP Steuerung, Selbstreinigende Katzentoilette …",
+        "en": "JUMMICO Elektrisches Katzenklo Selbstreinigend, 6 Sicherheits Sensoren, XXL Halboffen, APP Steuerung, Selbstreinigende Katzentoilette …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Triumphkey Store (Marketplace).",
+        "en": "Amazon price via Amazon API on 23.12.2026; reference = was-price per Amazon. Sold by Triumphkey Store (marketplace)."
+      },
+      "added": "2026-12-23T08:22:00+01:00",
+      "checked": "2026-12-23T08:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
       "id": "rasiermesser-herren-mit-100-premium-gtex-rasierklingen-lederta-gg9t",
       "asin": "B0D31TGG9T",
       "brand": "GTEX",
