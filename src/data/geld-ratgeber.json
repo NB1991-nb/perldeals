@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "items": [
   {
    "slug": "altersvorsorgedepot-2027",
@@ -93,6 +93,185 @@
     "roboadvisor"
    ],
    "updated": "2026-12-23"
+  },
+  {
+   "slug": "altersvorsorgedepot-selbststaendige-2027",
+   "kat": "Altersvorsorge",
+   "updated": "2026-12-23",
+   "published": "2026-12-23",
+   "title": "Altersvorsorgedepot für Selbstständige 2027: Zulage, Voraussetzungen, Steuervorteil",
+   "desc": "Ab 2027 bekommen auch Selbstständige und Freiberufler unter 67 bis zu 540 € Zulage im Jahr. Bedingungen, Beispiele und der Vergleich mit der Rürup-Rente.",
+   "lead": "Kurze Antwort: Ja, ab 2027 werden auch Selbstständige gefördert. Du brauchst Einkünfte aus Gewerbebetrieb oder selbstständiger Arbeit, musst jünger als 67 sein und für das Beitragsjahr eine Steuererklärung abgeben. Dann gibt es bis zu 540 € Grundzulage im Jahr, dazu bis zu 300 € je Kind. Eine Pflichtversicherung in der gesetzlichen Rente ist nicht nötig.",
+   "sections": [
+    [
+     "Wer genau gefördert wird",
+     [
+      "Gefördert werden Einzelunternehmer, Gewerbetreibende und Freiberufler. Entscheidend sind Einkünfte nach § 15 oder § 18 Absatz 1 Nummer 1 bis 3 des Einkommensteuergesetzes. Bei der Riester-Rente gingen die meisten Selbstständigen leer aus.",
+      "Wer als Selbstständiger ohnehin in der gesetzlichen Rentenversicherung pflichtversichert ist, etwa viele Handwerker, war schon bisher förderberechtigt und bleibt es."
+     ]
+    ],
+    [
+     "So viel gibt es vom Staat",
+     [
+      "100 € im Monat ergeben 390 € Grundzulage im Jahr, 150 € im Monat die vollen 540 €. Mit deinen eigenen Zahlen rechnest du im Altersvorsorgedepot-Rechner: /geld/altersvorsorgedepot-rechner/",
+      "Zahlst du weniger als 120 € im Jahr ein, gibt es keine Zulage. Mehr als 1.800 € im Jahr werden nicht gefördert, einzahlen darfst du bis 6.840 €."
+     ]
+    ],
+    [
+     "Steuervorteil bei gutem Gewinn",
+     [
+      "Eigenbeitrag bis 1.800 € plus Zulagen zählen als Sonderausgaben. Das Finanzamt vergleicht automatisch, ob dir der Steuerabzug mehr bringt als die Zulage.",
+      "Beispiel ohne Kinder: 1.800 € Beitrag plus 540 € Zulage sind 2.340 €. Bei 42 % Grenzsteuersatz entspricht das rund 983 € Steuerersparnis. 540 € davon hast du schon als Zulage im Depot, rund 443 € kommen über die Steuererklärung dazu. In einem Verlustjahr oder mit niedrigem Gewinn bleibt es bei der Zulage."
+     ]
+    ],
+    [
+     "Warum die Steuererklärung so wichtig ist",
+     [
+      "Ohne Steuererklärung für das Beitragsjahr gibt es für nicht pflichtversicherte Selbstständige keine Zulage. Sie kommt deshalb erst, wenn die Erklärung eingereicht ist. Den Antrag stellst du über den Anbieter deines Depots, am einfachsten als Dauerantrag."
+     ]
+    ],
+    [
+     "Altersvorsorgedepot oder Rürup-Rente?",
+     [
+      "Beides lässt sich kombinieren. Das Altersvorsorgedepot bringt Zulagen und erlaubt zum Start der Auszahlung bis zu 30 % auf einmal. Die Rürup-Rente (Basisrente) hat keine Zulage, dafür lassen sich deutlich höhere Beiträge absetzen, und ausgezahlt wird nur als lebenslange Rente.",
+      "Prüfe vorher, ob du genug Rücklagen für Steuern und schwache Monate hast. Das Geld im Altersvorsorgedepot ist grundsätzlich bis mindestens 65 gebunden."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Bekommen Kleinunternehmer die Zulage?",
+     "Ja, wenn sie Einkünfte aus Gewerbebetrieb oder selbstständiger Arbeit haben, jünger als 67 sind und eine Steuererklärung abgeben. Die Umsatzsteuer-Regelung spielt dafür keine Rolle."
+    ],
+    [
+     "Muss ich in die gesetzliche Rentenversicherung einzahlen?",
+     "Nein. Ab 2027 reicht die selbstständige Tätigkeit zusammen mit der Steuererklärung."
+    ],
+    [
+     "Wie viel sollte ich einzahlen?",
+     "Für die volle Grundzulage sind es 150 € im Monat. Bis 30 € im Monat ist die Förderquote mit 50 % am höchsten."
+    ],
+    [
+     "Gilt das auch für eine GmbH-Geschäftsführung?",
+     "Wer ein Gehalt aus der eigenen GmbH bezieht, hat dadurch keine Einkünfte aus Gewerbebetrieb. Dann kommt es darauf an, ob du rentenversicherungspflichtig bist oder daneben selbstständige Einkünfte hast. Das klärt am besten eine Steuerberatung."
+    ]
+   ],
+   "sources": [
+    [
+     "Bundesfinanzministerium: Die neue private Altersvorsorge",
+     "https://www.bundesfinanzministerium.de/neue-altersvorsorge/private-altersvorsorge/start.html"
+    ],
+    [
+     "Taxfix: Altersvorsorgedepot für Selbstständige",
+     "https://taxfix.de/ratgeber/altersvorsorgedepot/altersvorsorgedepot-selbststaendige/"
+    ],
+    [
+     "finanzen.net: Altersvorsorgedepot für Selbstständige",
+     "https://www.finanzen.net/ratgeber/altersvorsorgedepot/altersvorsorgedepot-fuer-selbststaendige/"
+    ],
+    [
+     "valor-makler.de: Förderung ab 2027",
+     "https://www.valor-makler.de/altersvorsorgedepot-selbststaendige.html"
+    ],
+    [
+     "neues-altersvorsorgedepot.de: Förderung und Günstigerprüfung",
+     "https://neues-altersvorsorgedepot.de/foerderung"
+    ]
+   ],
+   "vergleich": [
+    "retirementbrokerageaccounts",
+    "businessaccounts",
+    "brokerageaccounts"
+   ]
+  },
+  {
+   "slug": "riester-ins-altersvorsorgedepot-uebertragen",
+   "kat": "Altersvorsorge",
+   "updated": "2026-12-23",
+   "published": "2026-12-23",
+   "title": "Riester ins Altersvorsorgedepot übertragen: Kosten, Ablauf und wann du besser bleibst",
+   "desc": "Ab Januar 2027 kannst du Riester-Guthaben ins Altersvorsorgedepot übertragen, ohne Zulagen zurückzuzahlen. Kosten bis 150 € je Anbieter, Garantien entfallen.",
+   "lead": "Kurze Antwort: Ab dem 1. Januar 2027 kannst du dein Riester-Guthaben in ein Altersvorsorgedepot übertragen und behältst alle Zulagen und Steuervorteile. Alter und neuer Anbieter dürfen jeweils höchstens 150 € verlangen. Du verlierst aber die Beitragsgarantie, und danach gilt für alle deine Verträge das neue Förderrecht. Ein Muss ist der Wechsel nicht: Bestehende Verträge laufen weiter.",
+   "sections": [
+    [
+     "So läuft der Wechsel ab",
+     [
+      "1. Neues Altersvorsorgedepot aussuchen und eröffnen. Vorher klären, ob der Anbieter Riester-Guthaben annimmt und was er dafür verlangt.",
+      "2. Den alten Vertrag nicht einfach kündigen, sondern ausdrücklich die Übertragung auf den neuen Vertrag beauftragen. Üblich ist eine Frist von drei Monaten zum Quartalsende.",
+      "3. Der alte Anbieter überweist das Guthaben direkt. Lass dir das Geld nicht selbst auszahlen, sonst verlangt der Staat die Förderung zurück."
+     ]
+    ],
+    [
+     "Was der Wechsel kostet",
+     [
+      "Der bisherige Anbieter darf höchstens 150 € berechnen. Nach den ab 2027 geltenden Regeln soll die Übertragung ab fünf Jahren nach Vertragsabschluss kostenlos sein; frag vorher schriftlich nach, was für deinen Vertrag gilt. Der neue Anbieter darf eine einmalige Pauschale von bis zu 150 € nehmen, manche verzichten darauf."
+     ]
+    ],
+    [
+     "Achtung: Der Wechsel gilt für alle Verträge",
+     [
+      "Schließt du ab 2027 einen neuen geförderten Vertrag ab, gilt laut mehreren Fachportalen das neue Förderrecht für alle deine Verträge, auch für einen Riester-Vertrag, den du behalten willst. Zurück geht es nicht. Rechne deshalb vor dem Abschluss, nicht danach."
+     ]
+    ],
+    [
+     "Alte und neue Zulage im Vergleich",
+     [
+      "Riester zahlt 175 € Grundzulage im Jahr, wenn du den vollen Mindestbeitrag leistest. Im neuen System erreichst du 175 € mit 350 € Jahresbeitrag, also gut 29 € im Monat. Ab 150 € im Monat sind es 540 €.",
+      "Deine neue Zulage berechnest du hier: /geld/altersvorsorgedepot-rechner/"
+     ]
+    ],
+    [
+     "Wann du besser bleibst",
+     [
+      "Bleiben kann sinnvoll sein, wenn du kurz vor der Rente stehst, einen alten Vertrag mit hohem Garantiezins hast oder mit sehr kleinem Eigenbeitrag viel Zulage bekommst. Auch ein laufender Wohn-Riester-Vertrag gehört vorher in eine Beratung.",
+      "Ein Wechsel lohnt eher bei hohen laufenden Kosten, schwacher Rendite und noch vielen Jahren bis zur Rente. Hol dir vom Anbieter den aktuellen Übertragungswert und die jährlichen Kosten schriftlich. Unabhängig beraten zum Beispiel die Verbraucherzentralen."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Muss ich Riester-Zulagen beim Wechsel zurückzahlen?",
+     "Nein, solange das Guthaben direkt in einen neuen geförderten Vertrag übertragen wird."
+    ],
+    [
+     "Bleibt meine Beitragsgarantie erhalten?",
+     "Nein. Im Altersvorsorgedepot ohne Garantie können die Kurse auch fallen. Dafür sind höhere Erträge möglich."
+    ],
+    [
+     "Kann ich noch einen neuen Riester-Vertrag abschließen?",
+     "Ab 2027 lösen die neuen Altersvorsorgeverträge Riester bei Neuabschlüssen ab. Bestehende Verträge laufen weiter."
+    ],
+    [
+     "Kann ich meinen Riester-Vertrag einfach ruhen lassen?",
+     "Ja, beitragsfrei stellen ist meist möglich. Die laufenden Kosten gehen aber weiter vom Guthaben ab."
+    ]
+   ],
+   "sources": [
+    [
+     "extraETF: Riester ins Altersvorsorgedepot übertragen",
+     "https://extraetf.com/de/wissen/riester-uebertragen"
+    ],
+    [
+     "Deutsche Förderrente: Wechsel ab 2027",
+     "https://deutsche-foerderrente.de/wissen-riester-uebertragen/"
+    ],
+    [
+     "valor-makler.de: Übertragen oder behalten?",
+     "https://www.valor-makler.de/riester-in-altersvorsorgedepot-uebertragen.html"
+    ],
+    [
+     "Raisin: Riester übertragen",
+     "https://www.raisin.com/de-de/altersvorsorge/altersvorsorgedepot-riester-uebertragen/"
+    ],
+    [
+     "Bundesfinanzministerium: Die neue private Altersvorsorge",
+     "https://www.bundesfinanzministerium.de/neue-altersvorsorge/private-altersvorsorge/start.html"
+    ]
+   ],
+   "vergleich": [
+    "retirementbrokerageaccounts",
+    "brokerageaccounts"
+   ]
   },
   {
    "slug": "ezb-zinserhoehung-dezember-2026",
