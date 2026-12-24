@@ -3,6 +3,177 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "haulvean-smartwatch-herren-damen-1-91-hd-kurvdisplay-smart-wat-2dbf",
+      "asin": "B0HHDP2DBF",
+      "brand": "Haulvean",
+      "cat": "watch",
+      "now": 35.99,
+      "was": 139.99,
+      "title": {
+        "de": "Haulvean Smartwatch Herren Damen, 1,91\" HD-Kurvdisplay Smart Watch | 100+Sportmodi Fitnessuhr mit Bluetooth Anrufen …",
+        "en": "Haulvean Smartwatch Herren Damen, 1,91\" HD-Kurvdisplay Smart Watch | 100+Sportmodi Fitnessuhr mit Bluetooth Anrufen …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 24.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch East Flame (Marketplace).",
+        "en": "Amazon price via Amazon API on 24.12.2026; reference = was-price per Amazon. Sold by East Flame (marketplace)."
+      },
+      "added": "2026-12-24T14:22:00+01:00",
+      "checked": "2026-12-24T14:22:00+01:00",
+      "validUntil": "2026-12-30"
+    },
+    {
+      "id": "smoture-akku-staubsauger-55-000-pa-2-akkus-bis-zu-140-min-falt-s5ck",
+      "asin": "B0GSZPS5CK",
+      "brand": "SMOTURE",
+      "cat": "home",
+      "now": 151.99,
+      "was": 299,
+      "title": {
+        "de": "SMOTURE Akku Staubsauger 55.000 Pa, 2 Akkus bis zu 140 Min., faltbarer kabelloser Staubsauger mit 1,5 m flexiblem Schlauch …",
+        "en": "SMOTURE Akku Staubsauger 55.000 Pa, 2 Akkus bis zu 140 Min., faltbarer kabelloser Staubsauger mit 1,5 m flexiblem Schlauch …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 24.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch PEFIVE (Marketplace).",
+        "en": "Amazon price via Amazon API on 24.12.2026; reference = list price (RRP) per Amazon. Sold by PEFIVE (marketplace)."
+      },
+      "added": "2026-12-24T14:22:00+01:00",
+      "checked": "2026-12-24T14:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "turtle-beach-stealth-700-kabelloses-multiplattform-gaming-head-8qk1",
+      "asin": "B0DBB38QK1",
+      "brand": "Turtle Beach",
+      "cat": "computer",
+      "now": 119.99,
+      "was": 199.99,
+      "title": {
+        "de": "Turtle Beach Stealth 700 kabelloses Multiplattform-Gaming-Headset, PS5 & PC | Schwarz, PlayStation/PS4, Bluetooth, 60-mm-Dual-Treiber …",
+        "en": "Turtle Beach Stealth 700 kabelloses Multiplattform-Gaming-Headset, PS5 & PC | Schwarz, PlayStation/PS4, Bluetooth, 60-mm-Dual-Treiber …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 24.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 24.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-24T14:22:00+01:00",
+      "checked": "2026-12-24T14:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "flanell-bettwaesche-135x200-herzen-rot-weiss-herz-winter-warm-dvp1",
+      "asin": "B0DHVNDVP1",
+      "brand": "Covebett",
+      "cat": "home",
+      "now": 22.98,
+      "was": 35.99,
+      "title": {
+        "de": "Flanell Bettwäsche 135x200 Herzen Rot Weiß Herz Winter Warm Biber Plüsch | Winterbettwäsche Set, Cashmere Touch, Soft Kuschel Fleece …",
+        "en": "Flanell Bettwäsche 135x200 Herzen Rot Weiß Herz Winter Warm Biber Plüsch | Winterbettwäsche Set, Cashmere Touch, Soft Kuschel Fleece …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 24.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch TanVita (Marketplace).",
+        "en": "Amazon price via Amazon API on 24.12.2026; reference = list price (RRP) per Amazon. Sold by TanVita (marketplace)."
+      },
+      "added": "2026-12-24T14:22:00+01:00",
+      "checked": "2026-12-24T14:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
+      "id": "trust-liro-soundbar-pc-lautsprecher-12w-stereo-computer-boxen-ly35",
+      "asin": "B0DDY4LY35",
+      "brand": "Trust",
+      "cat": "speaker",
+      "now": 19.99,
+      "was": 27.99,
+      "title": {
+        "de": "Trust Liro Soundbar PC Lautsprecher 12W, Stereo Computer Boxen, Schwarz | RGB LED Beleuchtung, Klinke 3,5 mm AUX, USB Betrieb Sound Bar …",
+        "en": "Trust Liro Soundbar PC Lautsprecher 12W, Stereo Computer Boxen, Schwarz | RGB LED Beleuchtung, Klinke 3,5 mm AUX, USB Betrieb Sound Bar …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 24.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 24.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-24T14:22:00+01:00",
+      "checked": "2026-12-24T14:22:00+01:00",
+      "validUntil": "2026-12-29"
+    },
+    {
+      "id": "warme-pluesch-bettwaesche-set-135-x-200-winter-flauschig-fleec-2dt5",
+      "asin": "B09LV82DT5",
+      "brand": "Luofanfei",
+      "cat": "home",
+      "now": 23.99,
+      "was": 33.99,
+      "title": {
+        "de": "Warme Plüsch Bettwäsche Set 135 x 200 Winter Flauschig Fleece Bettbezug Set Petrol Blau Grau Winterbettwäsche Microfaser Kuschelige …",
+        "en": "Warme Plüsch Bettwäsche Set 135 x 200 Winter Flauschig Fleece Bettbezug Set Petrol Blau Grau Winterbettwäsche Microfaser Kuschelige …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 24.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch BeiQiNuo (Marketplace).",
+        "en": "Amazon price via Amazon API on 24.12.2026; reference = was-price per Amazon. Sold by BeiQiNuo (marketplace)."
+      },
+      "added": "2026-12-24T14:22:00+01:00",
+      "checked": "2026-12-24T14:22:00+01:00",
+      "validUntil": "2026-12-25"
+    },
+    {
+      "id": "veger-power-bank-30000mah-20w-pd-externe-handyakkus-schnelles-45bc",
+      "asin": "B097P345BC",
+      "brand": "VEGER",
+      "cat": "phone",
+      "now": 23.74,
+      "was": 32.99,
+      "title": {
+        "de": "VEGER Power Bank 30000mAh, 20W PD Externe Handyakkus Schnelles Aufladen | Powerbank USB C, Akkupack Externer Akku mit LED Display, 4 …",
+        "en": "VEGER Power Bank 30000mAh, 20W PD Externe Handyakkus Schnelles Aufladen | Powerbank USB C, Akkupack Externer Akku mit LED Display, 4 …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 24.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch VEGER-DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 24.12.2026; reference = was-price per Amazon. Sold by VEGER-DE (marketplace)."
+      },
+      "added": "2026-12-24T14:22:00+01:00",
+      "checked": "2026-12-24T14:22:00+01:00",
+      "validUntil": "2026-12-29"
+    },
+    {
+      "id": "amipow-selbstreinigende-katzentoilette-app-steuerung-sicherhei-mwww",
+      "asin": "B0HN2KMWWW",
+      "brand": "AMIPOW",
+      "cat": "home",
+      "now": 149.33,
+      "was": 199.99,
+      "title": {
+        "de": "AMIPOW Selbstreinigende Katzentoilette, App-Steuerung, Sicherheitssensoren | Automatisches Katzenklo 11L Abfallbehälter(Bis zu 10 Tage) …",
+        "en": "AMIPOW Selbstreinigende Katzentoilette, App-Steuerung, Sicherheitssensoren | Automatisches Katzenklo 11L Abfallbehälter(Bis zu 10 Tage) …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 24.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch ZhiXunDianZiShangWu (Marketplace).",
+        "en": "Amazon price via Amazon API on 24.12.2026; reference = list price (RRP) per Amazon. Sold by ZhiXunDianZiShangWu (marketplace)."
+      },
+      "added": "2026-12-24T14:22:00+01:00",
+      "checked": "2026-12-24T14:22:00+01:00",
+      "validUntil": "2026-12-30"
+    },
+    {
+      "id": "kitchen-academy-topfset-10tlg-topf-pfannenset-mit-abnehmbarem-yjlj",
+      "asin": "B0BPBCYJLJ",
+      "brand": "KITCHEN ACADEMY BETTER LIVING THROUGH COOKING PERFECTION",
+      "cat": "kitchen",
+      "now": 45.54,
+      "was": 59.99,
+      "title": {
+        "de": "Kitchen Academy Topfset 10tlg, Topf Pfannenset mit Abnehmbarem Griff | Kochgeschirr-Set mit Glasdeckeln, Marmorbeschichtung …",
+        "en": "Kitchen Academy Topfset 10tlg, Topf Pfannenset mit Abnehmbarem Griff | Kochgeschirr-Set mit Glasdeckeln, Marmorbeschichtung …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 24.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Natural Hike (Marketplace).",
+        "en": "Amazon price via Amazon API on 24.12.2026; reference = list price (RRP) per Amazon. Sold by Natural Hike (marketplace)."
+      },
+      "added": "2026-12-24T14:22:00+01:00",
+      "checked": "2026-12-24T14:22:00+01:00",
+      "validUntil": "2026-12-29"
+    },
+    {
       "id": "ionen-haartrockner-110000-u-min-leise-50db-4-heiz-2-stufen-500-ymd6",
       "asin": "B0H4TXYMD6",
       "brand": "INSYSTEM",
