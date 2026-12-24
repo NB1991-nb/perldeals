@@ -3636,6 +3636,514 @@
     "schliessfach-mieten-kosten-versicherung"
    ],
    "updated": "2026-12-24"
+  },
+  {
+   "slug": "tomorrow-konto",
+   "provKey": "tomorrow",
+   "name": "Tomorrow Girokonto und Tagesgeld",
+   "kat": "Girokonto",
+   "vergleich": [
+    "currentaccounts",
+    "savingsaccounts"
+   ],
+   "title": "Tomorrow Konto: Kosten, 3,1 % Startzins und Bedingungen",
+   "desc": "Nachhaltiges Girokonto ab 0 € mit Tagesgeld: 3,1 % Zinsen für 90 Tage bis 50.000 €. Alle drei Tarife, Gebühren und für wen es sich lohnt.",
+   "lead": "Das Girokonto Now von Tomorrow kostet 0 €, wenn du unter 21 bist oder monatlich 500 € eingehen. Neue Kunden bekommen in jedem Tarif 90 Tage lang 3,1 % Zinsen im Jahr auf Tagesgeld bis 50.000 €. Danach sind es je nach Tarif 1 bis 2 %. Ein Teil der Einlagen fließt laut Anbieter in nachhaltige Projekte.",
+   "facts": [
+    [
+     "Now",
+     "ab 0 € im Monat (unter 21 oder ab 500 € Geldeingang)"
+    ],
+    [
+     "Change",
+     "8,90 € im Monat"
+    ],
+    [
+     "Plus",
+     "17,90 € im Monat"
+    ],
+    [
+     "Startzins",
+     "3,1 % im Jahr für die ersten 90 Tage"
+    ],
+    [
+     "Zins danach",
+     "Now 1 %, Change 1,5 %, Plus 2 %"
+    ],
+    [
+     "Verzinst bis",
+     "50.000 €"
+    ],
+    [
+     "Bargeld im Inland",
+     "Now 1, Change 5, Plus unbegrenzt kostenlose Abhebungen im Monat, danach 3 €"
+    ],
+    [
+     "Zahlen in Fremdwährung",
+     "Now 2 % Gebühr, Change und Plus kostenlos"
+    ],
+    [
+     "Karte",
+     "Visa-Debitkarte kostenlos"
+    ],
+    [
+     "Dispo",
+     "9,75 % im Jahr"
+    ],
+    [
+     "Einlagensicherung",
+     "bis 100.000 €"
+    ]
+   ],
+   "pros": [
+    "Kostenlos bei 500 € Geldeingang im Monat",
+    "Startzins gilt auch im Gratis-Tarif",
+    "Echtzeitüberweisungen kostenlos",
+    "Unterkonten zum Sparen",
+    "Klarer Schwerpunkt auf nachhaltige Projekte"
+   ],
+   "cons": [
+    "Hoher Zins nur 90 Tage",
+    "Im Gratis-Tarif nur eine kostenlose Abhebung im Monat",
+    "Keine Girocard, nur Visa-Debitkarte",
+    "Gemeinschaftskonto erst ab dem Tarif Change",
+    "Bargeld einzahlen kostet 1,5 %"
+   ],
+   "sections": [
+    [
+     "Was der Startzins bringt",
+     [
+      "Bei 10.000 € sind 3,1 % für 90 Tage rund 76 € vor Steuern. Danach bekommst du im Tarif Now 1 %, also etwa 8 € im Monat. Trag dir das Ende der 90 Tage ein und vergleiche dann die Tagesgeldzinsen neu."
+     ]
+    ],
+    [
+     "Lohnt sich Change oder Plus?",
+     [
+      "Change kostet 106,80 € im Jahr. Das rechnet sich vor allem, wenn du die Auslandsreise-Krankenversicherung, gebührenfreie Zahlungen im Ausland oder ein Gemeinschaftskonto brauchst. Nur wegen der Zinsen lohnt sich der Aufpreis nicht: 0,5 Prozentpunkte mehr gleichen die Gebühr erst ab gut 21.000 € Guthaben aus.",
+      "Plus kostet 214,80 € im Jahr und bringt zusätzlich Reiserücktritt, Gepäck- und Handydiebstahl-Schutz. Prüfe vorher, ob du solche Versicherungen schon hast."
+     ]
+    ],
+    [
+     "Für wen passt Tomorrow?",
+     [
+      "Für alle, die ihr Konto per App führen, selten Bargeld brauchen und Wert auf nachhaltige Geldanlage legen. Wer oft Bargeld abhebt oder eine Filiale sucht, ist woanders besser aufgehoben."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Ist das Tomorrow Konto kostenlos?",
+     "Im Tarif Now ja, wenn du unter 21 bist oder jeden Monat 500 € auf dem Konto eingehen. Sonst fällt eine Monatsgebühr an."
+    ],
+    [
+     "Wie lange gilt der Zins von 3,1 %?",
+     "90 Tage ab Eröffnung des Tagesgeldkontos, für Guthaben bis 50.000 €."
+    ],
+    [
+     "Ist mein Geld bei Tomorrow sicher?",
+     "Einlagen sind über die gesetzliche Einlagensicherung bis 100.000 € geschützt."
+    ],
+    [
+     "Bekomme ich eine Girocard?",
+     "Nein, dazu gehört eine Visa-Debitkarte. Manche kleinen Läden akzeptieren nur die Girocard."
+    ],
+    [
+     "Kann ich ein Gemeinschaftskonto führen?",
+     "Ja, in den Tarifen Change und Plus."
+    ]
+   ],
+   "ctas": [
+    [
+     "Tarife bei Tomorrow vergleichen",
+     "https://www.financeads.net/tc.php?t=90757C313858158T"
+    ],
+    [
+     "Tagesgeld mit 3,1 % ansehen",
+     "https://www.financeads.net/tc.php?t=90757C3138128193T"
+    ]
+   ],
+   "sources": [
+    [
+     "Tomorrow: Konten im Vergleich (Abruf 24.12.2026)",
+     "https://www.tomorrow.one/de-DE/konten/"
+    ],
+    [
+     "Utopia: Nachhaltiges Tagesgeld (Dezember 2026)",
+     "https://utopia.de/ratgeber/nachhaltiges-tagesgeld-hier-gibt-es-die-besten-zinsen-dezember-2026_448477/"
+    ]
+   ],
+   "ratgeber": [
+    "festgeld-oder-tagesgeld",
+    "girokonto-wechseln-kontowechselhilfe"
+   ],
+   "updated": "2026-12-24"
+  },
+  {
+   "slug": "heysafe-mietkaution",
+   "provKey": "heysafe",
+   "name": "heysafe Mietkautionsbürgschaft",
+   "kat": "Mietkaution",
+   "vergleich": [
+    "rentaldepositinsurances"
+   ],
+   "title": "heysafe Mietkaution: Kosten, Kündigung und der Haken",
+   "desc": "Bürgschaft statt Barkaution für 4,3 % im Jahr, ab 3,25 € im Monat. Wann sich heysafe lohnt, wer am Ende zahlt und wie du kündigst.",
+   "lead": "Mit heysafe hinterlegst du statt der Barkaution eine Bürgschaft der AXA. Das kostet 4,3 % der Kautionssumme im Jahr, bei 1.500 € Kaution also 64,50 €. Du behältst dein Geld, aber die Beiträge bekommst du nie zurück. Verlangt der Vermieter Geld aus der Bürgschaft, musst du es erstatten.",
+   "facts": [
+    [
+     "Beitrag",
+     "4,3 % der Kaution im Jahr"
+    ],
+    [
+     "Mindestbeitrag",
+     "ab 3,25 € im Monat"
+    ],
+    [
+     "Beispiel 1.000 €",
+     "43 € im Jahr"
+    ],
+    [
+     "Beispiel 1.500 €",
+     "64,50 € im Jahr"
+    ],
+    [
+     "Beispiel 2.000 €",
+     "86 € im Jahr"
+    ],
+    [
+     "Bürge",
+     "AXA Versicherung"
+    ],
+    [
+     "Voraussetzung",
+     "volljährig, private Mietwohnung in Deutschland, positive Bonitätsprüfung"
+    ],
+    [
+     "Urkunde",
+     "sofort als PDF, auf Wunsch per Post"
+    ],
+    [
+     "Kündigung",
+     "jederzeit mit 7 Tagen Frist, der Vermieter muss die Bürgschaft freigeben"
+    ],
+    [
+     "Vermieter lehnt ab",
+     "Widerruf innerhalb von 14 Tagen"
+    ]
+   ],
+   "pros": [
+    "Die Kaution bleibt auf deinem Konto",
+    "Urkunde sofort nach dem Abschluss",
+    "Keine Mindestlaufzeit",
+    "Zu viel gezahlter Beitrag wird anteilig erstattet"
+   ],
+   "cons": [
+    "Beiträge sind weg, eine Barkaution bekommst du zurück",
+    "Du haftest trotzdem für Schäden und offene Miete",
+    "Beitrag läuft weiter, bis der Vermieter die Bürgschaft freigibt",
+    "Ohne positive Bonität kein Vertrag",
+    "Vermieter muss zustimmen"
+   ],
+   "sections": [
+    [
+     "Wann sich die Bürgschaft lohnt",
+     [
+      "Bei 1.500 € Kaution zahlst du in drei Jahren 193,50 €, in zehn Jahren 645 €. Hast du das Geld übrig, ist die Barkaution günstiger: Der Vermieter muss sie verzinst anlegen und nach dem Auszug zurückgeben.",
+      "Sinnvoll ist die Bürgschaft, wenn beim Umzug viele Kosten zusammenkommen, wenn die alte Kaution noch nicht zurück ist oder wenn du sonst teuren Dispo nutzen müsstest."
+     ]
+    ],
+    [
+     "Der Haken: Du zahlst am Ende doch",
+     [
+      "Die Bürgschaft schützt den Vermieter, nicht dich. Fordert er berechtigt Geld wegen Schäden oder offener Miete, zahlt der Versicherer und holt sich den Betrag von dir zurück. Halte deshalb beim Ein- und Auszug alles im Übergabeprotokoll und auf Fotos fest."
+     ]
+    ],
+    [
+     "So gehst du vor",
+     [
+      "1. Den Vermieter fragen, ob er eine Bürgschaft annimmt und ob ein PDF reicht.",
+      "2. Beitrag ausrechnen und mit anderen Anbietern vergleichen.",
+      "3. Nach dem Auszug kündigen und den Vermieter schriftlich um die Freigabe bitten, damit der Beitrag endet."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Was kostet heysafe?",
+     "4,3 % der Kautionssumme im Jahr. Bei 1.000 € sind das 43 €, also 3,58 € im Monat."
+    ],
+    [
+     "Muss mein Vermieter die Bürgschaft annehmen?",
+     "Nein. Steht im Mietvertrag eine Barkaution, braucht es seine Zustimmung."
+    ],
+    [
+     "Wie kündige ich?",
+     "Online mit einer Frist von 7 Tagen. Der Beitrag endet erst, wenn der Vermieter die Bürgschaft freigegeben hat."
+    ],
+    [
+     "Wird die Bonität geprüft?",
+     "Ja, vor dem Angebot. Ohne positives Ergebnis gibt es keine Bürgschaft."
+    ]
+   ],
+   "ctas": [
+    [
+     "Beitrag bei heysafe berechnen",
+     "https://www.financeads.net/tc.php?t=90757C406283922T"
+    ]
+   ],
+   "sources": [
+    [
+     "heysafe: Häufige Fragen und Kosten (Abruf 24.12.2026)",
+     "https://heysafe.de/faq"
+    ],
+    [
+     "heysafe: Beitragsrechner",
+     "https://heysafe.de/"
+    ]
+   ],
+   "ratgeber": [],
+   "updated": "2026-12-24"
+  },
+  {
+   "slug": "savme-gehaltsschutz",
+   "provKey": "savme",
+   "name": "savme Gehaltsschutz",
+   "kat": "Einkommensschutz",
+   "vergleich": [],
+   "title": "savme Gehaltsschutz: Kosten, Wartezeit und Ausschlüsse",
+   "desc": "Bis 2.000 € im Monat bei Jobverlust oder langer Krankheit: Was der savme Gehaltsschutz kostet, wann er zahlt und wer ihn nicht bekommt.",
+   "lead": "Der savme Gehaltsschutz gleicht die Lücke zwischen Nettogehalt und Arbeitslosen- oder Krankengeld aus, höchstens mit 2.000 € im Monat. Ein Beispiel des Anbieters: 200 € Zusatzleistung für beide Fälle kosten 12,52 € im Monat. Geld gibt es erst nach 90 Tagen Wartezeit, und nur angestellte Beschäftigte können ihn abschließen.",
+   "facts": [
+    [
+     "Leistung",
+     "bis 2.000 € im Monat, höchstens die echte Einkommenslücke"
+    ],
+    [
+     "Preisbeispiel",
+     "12,52 € im Monat für 200 € Zusatzleistung (Kombischutz)"
+    ],
+    [
+     "Varianten",
+     "Arbeitslosigkeit, Arbeitsunfähigkeit oder beides"
+    ],
+    [
+     "Wartezeit",
+     "90 Tage nach Vertragsbeginn, bei Unfällen sofort"
+    ],
+    [
+     "Zahlung bei Arbeitslosigkeit",
+     "ab dem 61. Tag rückwirkend, bis zu 24 Monate"
+    ],
+    [
+     "Zahlung bei Krankheit",
+     "ab dem 43. Tag"
+    ],
+    [
+     "Laufzeit",
+     "1 Jahr, 3 Monate Kündigungsfrist"
+    ],
+    [
+     "Alter",
+     "18 bis kurz vor 65 Jahre"
+    ],
+    [
+     "Nicht versicherbar",
+     "Selbstständige, Beamte, Richter, Soldaten, Azubis, Beschäftigte in Probezeit oder Saisonarbeit"
+    ]
+   ],
+   "pros": [
+    "Zahlt bei Jobverlust und längerer Krankheit",
+    "Auch nachträglich zu einem laufenden Kredit möglich",
+    "Beide Bereiche einzeln wählbar",
+    "Bei Arbeitslosigkeit rückwirkend ab dem ersten Tag"
+   ],
+   "cons": [
+    "90 Tage Wartezeit",
+    "Zahlt bei Arbeitslosigkeit nur, wenn die Kündigung betriebsbedingt war",
+    "Mindestens 6 Monate beim selben Arbeitgeber nötig",
+    "Ersetzt keine Berufsunfähigkeitsversicherung"
+   ],
+   "sections": [
+    [
+     "Brauchst du das überhaupt?",
+     [
+      "Rechne zuerst deine Lücke aus: Arbeitslosengeld beträgt etwa 60 % vom letzten Netto, mit Kind 67 %. Kannst du die fehlenden 33 bis 40 % ein Jahr lang aus Rücklagen decken, brauchst du keine Versicherung. Ein Notgroschen von drei bis sechs Monatsausgaben ist meist die bessere erste Absicherung.",
+      "Sinnvoller wird der Schutz, wenn hohe feste Raten laufen, etwa für ein Haus, und nur ein Einkommen da ist."
+     ]
+    ],
+    [
+     "Wann zahlt savme nicht?",
+     [
+      "Nicht versichert sind Kündigungen, von denen du beim Antrag schon weißt, und Jobverlust ohne betrieblichen Grund, also zum Beispiel eine eigene Kündigung. Außerdem musst du Arbeitslosengeld I beziehen und seit mindestens sechs Monaten mit wenigstens 15 Stunden pro Woche beim selben Arbeitgeber beschäftigt sein.",
+      "Lies vor dem Abschluss die Bedingungen zu Vorerkrankungen und beantworte alle Fragen ehrlich. Falsche Angaben können den Schutz kosten."
+     ]
+    ],
+    [
+     "Der Unterschied zur Berufsunfähigkeitsversicherung",
+     [
+      "Der Gehaltsschutz überbrückt eine vorübergehende Krankheit oder Jobsuche. Kannst du deinen Beruf dauerhaft nicht mehr ausüben, hilft nur eine Berufsunfähigkeitsversicherung. Sie ist wichtiger und sollte zuerst geklärt sein."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Was kostet der savme Gehaltsschutz?",
+     "Das hängt von der Höhe der Leistung ab. Im Beispiel des Anbieters kosten 200 € Zusatzleistung im Kombischutz 12,52 € im Monat."
+    ],
+    [
+     "Können Selbstständige den Schutz abschließen?",
+     "Nein, er gilt nur für sozialversicherungspflichtig Beschäftigte."
+    ],
+    [
+     "Ab wann bekomme ich Geld?",
+     "Nach 90 Tagen Wartezeit seit Vertragsbeginn. Bei Arbeitslosigkeit wird ab dem 61. Tag rückwirkend gezahlt, bei Krankheit ab dem 43. Tag."
+    ],
+    [
+     "Zahlt savme bei eigener Kündigung?",
+     "Nein, versichert ist nur der Verlust des Jobs aus betrieblichen Gründen."
+    ]
+   ],
+   "ctas": [
+    [
+     "Eigene Einkommenslücke bei savme berechnen",
+     "https://www.financeads.net/tc.php?t=90757C291854078T"
+    ]
+   ],
+   "sources": [
+    [
+     "savme: Leistungen und Bedingungen (Abruf 24.12.2026)",
+     "https://www.savme.de/"
+    ]
+   ],
+   "ratgeber": [
+    "notgroschen-tagesgeld"
+   ],
+   "updated": "2026-12-24"
+  },
+  {
+   "slug": "psd-bank-nuernberg-girokonto",
+   "provKey": "psdnuernberg",
+   "name": "PSD Bank Nürnberg GiroDirekt",
+   "kat": "Girokonto",
+   "vergleich": [
+    "currentaccounts"
+   ],
+   "title": "PSD Bank Nürnberg Girokonto: 2,90 € im Monat, was ist drin?",
+   "desc": "PSD GiroDirekt kostet 2,90 € im Monat bei Gehaltseingang. Karten, Bargeld, Dispo und Filialen in Franken und Sachsen im Überblick.",
+   "lead": "Das PSD GiroDirekt der PSD Bank Nürnberg kostet 2,90 € im Monat, Voraussetzung ist ein regelmäßiger Gehalts- oder Renteneingang. Dafür gibt es eine Genossenschaftsbank mit Filialen in Franken, Regensburg und Sachsen und einen vergleichsweise niedrigen Dispozins von 7,64 %. Klassische Plastikkarten kosten extra.",
+   "facts": [
+    [
+     "Kontoführung",
+     "2,90 € im Monat (34,80 € im Jahr)"
+    ],
+    [
+     "Voraussetzung",
+     "regelmäßiger Gehalts- oder Renteneingang"
+    ],
+    [
+     "Digitale Girocard",
+     "kostenlos"
+    ],
+    [
+     "Girocard als Plastikkarte",
+     "15 € im Jahr"
+    ],
+    [
+     "Mastercard Classic (Kreditkarte)",
+     "29 € im Jahr"
+    ],
+    [
+     "Dispozins",
+     "7,64 % im Jahr"
+    ],
+    [
+     "Bargeld",
+     "13 kostenlose Abhebungen im Quartal an rund 13.600 Automaten im BankCard-ServiceNetz"
+    ],
+    [
+     "Echtzeitüberweisung",
+     "kostenlos"
+    ],
+    [
+     "Überweisung auf Papier",
+     "1 €"
+    ],
+    [
+     "Filialen",
+     "Nürnberg, Bamberg, Würzburg, Regensburg, Chemnitz, Dresden, Leipzig"
+    ]
+   ],
+   "pros": [
+    "Niedriger Dispozins",
+    "Filialen und Online-Banking aus einer Hand",
+    "Kostenlose Echtzeitüberweisungen",
+    "Unterstützung beim Kontoumzug",
+    "Apple Pay möglich"
+   ],
+   "cons": [
+    "Kostet auch mit Gehaltseingang 34,80 € im Jahr",
+    "Plastik-Girocard und Kreditkarte kosten extra",
+    "Filialen nur in wenigen Städten",
+    "Ohne Gehalts- oder Renteneingang nicht vorgesehen"
+   ],
+   "sections": [
+    [
+     "Was kostet das Konto wirklich?",
+     [
+      "Mit digitaler Girocard zahlst du 34,80 € im Jahr. Nimmst du eine Girocard aus Plastik und die Mastercard Classic dazu, sind es 78,80 €. Wer nur mit dem Handy zahlt, kommt also deutlich günstiger weg."
+     ]
+    ],
+    [
+     "Bargeld ohne Gebühr",
+     [
+      "13 Abhebungen im Quartal sind im BankCard-ServiceNetz der Volks- und Raiffeisenbanken frei, also gut eine pro Woche. Danach kostet jede weitere 1,02 €. An der Supermarktkasse kannst du ab 20 € Einkauf bis zu 200 € kostenlos mitnehmen, zum Beispiel bei Rewe oder Netto."
+     ]
+    ],
+    [
+     "Für wen lohnt es sich?",
+     [
+      "Für Kunden in Franken und Sachsen, die eine Filiale schätzen, und für alle, die ihren Dispo ab und zu nutzen. Wer alles per App macht und nie im Minus ist, findet Konten ohne Monatsgebühr."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Ist das PSD GiroDirekt kostenlos?",
+     "Nein, es kostet 2,90 € im Monat, auch mit Gehaltseingang."
+    ],
+    [
+     "Wie hoch ist der Dispozins?",
+     "7,64 % im Jahr."
+    ],
+    [
+     "Welche Karte ist dabei?",
+     "Eine digitale Girocard fürs Handy. Die Plastikkarte kostet 15 € im Jahr."
+    ],
+    [
+     "Wo hat die PSD Bank Nürnberg Filialen?",
+     "In Nürnberg, Bamberg, Würzburg, Regensburg, Chemnitz, Dresden und Leipzig."
+    ]
+   ],
+   "ctas": [
+    [
+     "Konto bei der PSD Bank Nürnberg ansehen",
+     "https://www.financeads.net/tc.php?t=90757C249573732T"
+    ]
+   ],
+   "sources": [
+    [
+     "PSD Bank Nürnberg: Entgeltinformation PSD GiroDirekt",
+     "https://www.psd-nuernberg.de/content/dam/f0711-0/cloud-transfer/PDF/Formulare/Entgeltinformation_PSDGiroDirekt.pdf"
+    ],
+    [
+     "PSD Bank Nürnberg: Angaben der Bank, Stand 01.10.2026",
+     "https://www.psd-nuernberg.de/"
+    ]
+   ],
+   "ratgeber": [
+    "girokonto-wechseln-kontowechselhilfe"
+   ],
+   "updated": "2026-12-24"
   }
  ]
 }
