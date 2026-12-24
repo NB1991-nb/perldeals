@@ -921,3 +921,4 @@ html.dd-lock,html.dd-lock body{overflow:hidden}
 .fap-facts{width:100%;border-collapse:collapse}.fap-facts th,.fap-facts td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.fap-facts th{width:38%;color:var(--muted);font-weight:600;overflow-wrap:normal;-webkit-hyphens:auto;hyphens:auto}
 .fap-pc{display:grid;grid-template-columns:1fr 1fr;gap:18px}.fap-pc h2{margin-top:0}
 @media(max-width:600px){.fap-pc{grid-template-columns:1fr}.fap-facts th{width:42%}}
+@media (max-width:640px){.article-head h1,.p-hero h1,.legal h1{-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:14 5 5;overflow-wrap:break-word}}
