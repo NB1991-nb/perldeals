@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "lillydoo-baby-einweg-schwimmwindeln-groesse-m-9-kg-2-packungen-n2rs",
+      "asin": "B0GYYZN2RS",
+      "brand": "LILLYDOO",
+      "cat": "toys",
+      "now": 14.6,
+      "was": 18.99,
+      "title": {
+        "de": "LILLYDOO Baby Einweg-Schwimmwindeln,Größe M (9+ kg), 2 Packungen (36 Stück) | mit zwei Unterwasser-Designs \"Shell Yeah\" & \"Tiny …",
+        "en": "LILLYDOO Baby Einweg-Schwimmwindeln,Größe M (9+ kg), 2 Packungen (36 Stück) | mit zwei Unterwasser-Designs \"Shell Yeah\" & \"Tiny …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 24.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 24.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-24T17:22:00+01:00",
+      "checked": "2026-12-24T17:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
       "id": "epson-ecotank-et-16605-din-a3-multifunktions-wi-fi-tintentankd-pmfd",
       "asin": "B0DSJNPMFD",
       "brand": "Epson",
