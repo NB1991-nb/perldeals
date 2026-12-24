@@ -348,7 +348,10 @@ function topBar(lang){
   const slides = [];
   ds.forEach((d,k) => { slides.push(dSlide(d)); if (k % 3 === 1 && amz.length) slides.push(aSlide(amz.shift())); });
   amz.forEach(a => slides.push(aSlide(a)));
-  return _TB[lang] = `<div class="top-bar" data-slider aria-label="${de?"Top-Deals":"Top deals"}"><div class="wrap tb-wrap"><span class="tb-lab">🔥 ${de?"Top-Deals":"Top deals"}</span><div class="hs-track">${slides.join("")}</div><span class="hs-dots" hidden>${slides.map((_,k)=>`<button type="button" class="hs-dot${k?"":" on"}" tabindex="-1" aria-hidden="true"></button>`).join("")}</span></div></div>`;
+  /* 24.12.: Inhalt liegt in /data/topbar-<lang>.json und wird per app.js geladen – sonst ändert ein neuer Top-Deal alle ~4.600 Seiten (Upload 30 Min.) */
+  fs.mkdirSync(`${OUT}/data`, { recursive: true });
+  fs.writeFileSync(`${OUT}/data/topbar-${lang}.json`, JSON.stringify({ t: slides.join(""), n: slides.length }));
+  return _TB[lang] = `<div class="top-bar" data-slider data-tb="${lang}" aria-label="${de?"Top-Deals":"Top deals"}"><div class="wrap tb-wrap"><span class="tb-lab">🔥 ${de?"Top-Deals":"Top deals"}</span><div class="hs-track"><a class="hs-slide tb-slide" href="${de?"/":"/en/"}"><span class="tb-img tb-ic">🔥</span><span class="tb-t"><b>${de?"Die besten Deals von heute":"Today's best deals"}</b></span><span class="tb-go">${de?"Ansehen":"View"} →</span></a></div><span class="hs-dots" hidden></span></div></div>`;
 }
 function akStrip(){ return `<a class="ak-strip" href="/reseller/karten-ankauf/" aria-label="Ankauf: Wir kaufen deine Karten, Konsolen und LEGO"><span class="wrap"><span class="ak-mini" aria-hidden="true"><i></i><i></i><i></i></span><span class="ak-st"><span class="ak-x">💰 </span>Wir kaufen <span class="ak-x">deine </span><span class="ak-rot" aria-hidden="true">${AK_WORDS.map(w => `<b>${w}</b>`).join("")}</span><span class="sr">Sammlerstücke!</span></span><span class="ak-sbtn">Jetzt anfragen →</span></span></a>`; }
 const OG_PAGES = new Map();
