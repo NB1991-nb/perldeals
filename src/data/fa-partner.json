@@ -3506,6 +3506,134 @@
     "festgeld-oder-tagesgeld"
    ],
    "updated": "2026-12-24"
+  },
+  {
+   "slug": "trisor-schliessfach",
+   "provKey": "trisor",
+   "name": "Trisor Schließfach",
+   "kat": "Schließfach",
+   "vergleich": [],
+   "title": "Trisor Schließfach: Kosten, Standorte und Versicherung im Check",
+   "desc": "Schließfach ohne eigenes Bankkonto ab 14,95 € im Monat: Größen, Tarife, Mindestlaufzeit und was der Schutz von 5.000 € wirklich abdeckt.",
+   "lead": "Ein Schließfach bei Trisor kostet ab 14,95 € im Monat, dazu kommen einmalig 29,95 € für die Einrichtung. Im ersten Jahr sind das mindestens 209,35 €. Du brauchst dafür kein Konto bei einer bestimmten Bank. Versichert sind immer 5.000 €, für Gold oder Schmuck mit höherem Wert musst du aufstocken.",
+   "facts": [
+    [
+     "Fach klein",
+     "ab 14,95 € im Monat, 36,5 × 23,5 × 4,9 cm, bis 3 kg"
+    ],
+    [
+     "Fach mittel",
+     "ab 29,95 € im Monat, 8,4 cm hoch, bis 10 kg"
+    ],
+    [
+     "Fach groß",
+     "ab 54,95 € im Monat, 18,6 cm hoch, bis 20 kg"
+    ],
+    [
+     "Einrichtung",
+     "einmalig 29,95 €, auch für jede weitere berechtigte Person"
+    ],
+    [
+     "Zugang Basic",
+     "Montag bis Freitag 9 bis 17 Uhr, 1 Besuch im Monat"
+    ],
+    [
+     "Zugang Standard",
+     "Montag bis Samstag 7 bis 20 Uhr, 10 Besuche im Monat"
+    ],
+    [
+     "Zugang Premium",
+     "rund um die Uhr, beliebig oft"
+    ],
+    [
+     "Mindestlaufzeit",
+     "Basic 24 Monate, Standard 12 Monate, Premium kürzer"
+    ],
+    [
+     "Versicherung",
+     "5.000 € enthalten, gegen Aufpreis bis 30.000 € (Basic) oder 500.000 €"
+    ],
+    [
+     "Standorte",
+     "unter anderem Berlin, Hamburg, München, Nürnberg, Köln, Düsseldorf, Stuttgart und Dresden"
+    ]
+   ],
+   "pros": [
+    "Kein Konto bei einer bestimmten Bank nötig",
+    "Grundversicherung ist immer dabei",
+    "Im Premium-Tarif Tag und Nacht erreichbar",
+    "Zugang nur mit Karte, PIN und Fingerabdruck",
+    "Versicherungssumme lässt sich jederzeit ändern"
+   ],
+   "cons": [
+    "Teurer als die günstigsten Schließfächer",
+    "Im günstigsten Tarif 24 Monate Mindestlaufzeit und nur ein Besuch im Monat",
+    "Nur in größeren Städten",
+    "5.000 € Schutz reichen für Gold oder Schmuck oft nicht"
+   ],
+   "sections": [
+    [
+     "Was kostet das Schließfach wirklich?",
+     [
+      "Der kleinste Preis von 14,95 € im Monat ergibt 179,40 € im Jahr. Mit der Einrichtung zahlst du im ersten Jahr 209,35 €. Zum Vergleich: Stiftung Warentest hat 2026 bei 43 Anbietern Schließfächer verglichen. Ein günstiges Fach bei einem Spezialanbieter kostete dort 100 € im Jahr.",
+      "Der Preis hängt von der Größe und vom Tarif ab. Lass dir vor der Unterschrift den Gesamtpreis für dein Fach mit deinem Tarif schriftlich geben."
+     ]
+    ],
+    [
+     "So viel Versicherung brauchst du",
+     [
+      "Rechne den heutigen Wert von allem zusammen, was hineinkommt. Liegt er über 5.000 €, stockst du auf. Trisor nennt dafür 0,15 % der zusätzlichen Summe im Jahr plus Versicherungssteuer. Für 50.000 € Schutz sind das rund 6,70 € im Monat.",
+      "Nach einem Einbruch musst du nachweisen, was im Fach lag. Fotografiere den Inhalt, bewahre Kaufbelege zu Hause auf und halte die Liste aktuell."
+     ]
+    ],
+    [
+     "Schließfach, Tresor oder Hausratversicherung?",
+     [
+      "Wertsachen zu Hause sind über die Hausratversicherung oft nur bis zu einer Obergrenze geschützt. Für einzelne Dokumente und wenig Schmuck reicht das häufig. Bei Gold oder Sammlungen lohnt der Vergleich mit einem geprüften Tresor und der eigenen Hausratpolice.",
+      "Frag auch bei deiner Bank nach. Dort sind Fächer oft günstiger, aber nicht immer frei und nicht immer versichert."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Brauche ich ein Konto bei einer bestimmten Bank?",
+     "Nein. Trisor vermietet die Fächer unabhängig von deiner Bank."
+    ],
+    [
+     "Wie komme ich an mein Schließfach?",
+     "Mit Kundenkarte, PIN und Fingerabdruck. Ein Roboter bringt das Fach in eine geschlossene Kabine."
+    ],
+    [
+     "Ist der Inhalt versichert?",
+     "Ja, bis 5.000 €. Höhere Summen kosten extra."
+    ],
+    [
+     "Wie lange läuft der Vertrag?",
+     "Im Tarif Basic mindestens 24 Monate, im Tarif Standard 12 Monate. Premium ist kürzer möglich."
+    ]
+   ],
+   "ctas": [
+    [
+     "Standorte und Preise bei Trisor ansehen",
+     "https://www.financeads.net/tc.php?t=90757C5132119914T"
+    ]
+   ],
+   "sources": [
+    [
+     "Trisor: Preise, Größen und Versicherung (Abruf 24.12.2026)",
+     "https://trisor.de/en/schliessfach-preise-groessen-versicherung/"
+    ],
+    [
+     "Trisor: Schließfach mieten",
+     "https://trisor.de/en/schliessfach-mieten/"
+    ],
+    [
+     "Stiftung Warentest: Schließfächer im Vergleich (August 2026)",
+     "https://www.test.de/news/Bankschliessfach-Vergleich-der-Stiftung-Warentest-Enorme-Unterschiede-bei-Kosten-und-Versicherungsschutz-6329625-0/"
+    ]
+   ],
+   "ratgeber": [],
+   "updated": "2026-12-24"
   }
  ]
 }
