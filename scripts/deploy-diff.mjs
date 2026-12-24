@@ -15,7 +15,8 @@ if (!old.size) { console.log("#FULL"); process.exit(0); }
 const q = s => '"' + s.replace(/(["\\$`])/g, "\\$1") + '"';
 const changed = [...cur].filter(([f, h]) => old.get(f) !== h).map(([f]) => f);
 const removed = [...old.keys()].filter(f => !cur.has(f));
-if (changed.length > 4000) { console.log("#FULL"); process.exit(0); }
+// 24.12.: Grenze 4000 -> 12000. Der Voll-Abgleich (mirror) überträgt alle ~14.000 Dateien neu und ist immer langsamer als nur die geänderten.
+if (changed.length > 12000) { console.log("#FULL"); process.exit(0); }
 // parallel hochladen: mput -d legt Unterordner an, -P 8 = 8 gleichzeitige Uploads
 const out = [`lcd ${ROOT}`];
 for (let i = 0; i < changed.length; i += 150) out.push(`mput -d -P 8 -O ${q(DIR)} ` + changed.slice(i, i + 150).map(q).join(" "));
