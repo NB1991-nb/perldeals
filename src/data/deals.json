@@ -3,6 +3,82 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "ginour-90nm-buerstenlos-akku-schlagbohrschrauber-21v-set-2x2ah-p565",
+      "asin": "B0GG8RP565",
+      "brand": "Ginour",
+      "cat": "tools",
+      "now": 71.99,
+      "was": 119.99,
+      "title": {
+        "de": "Ginour 90Nm Bürstenlos Akku Schlagbohrschrauber 21V Set, 2x2Ah 10C Akku | kompatibel mit Makita 18V Akku &Ladegerät …",
+        "en": "Ginour 90Nm Bürstenlos Akku Schlagbohrschrauber 21V Set, 2x2Ah 10C Akku | kompatibel mit Makita 18V Akku &Ladegerät …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 24.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch GinourDirect (Marketplace).",
+        "en": "Amazon price via Amazon API on 24.12.2026; reference = list price (RRP) per Amazon. Sold by GinourDirect (marketplace)."
+      },
+      "added": "2026-12-24T08:22:00+01:00",
+      "checked": "2026-12-24T08:22:00+01:00",
+      "validUntil": "2026-12-29"
+    },
+    {
+      "id": "ginour-21v-buerstenlos-akku-schlagbohrschrauber-set-50-nm-2x2a-7w3m",
+      "asin": "B0DHK57W3M",
+      "brand": "Ginour",
+      "cat": "tools",
+      "now": 59.99,
+      "was": 89.99,
+      "title": {
+        "de": "Ginour 21V Bürstenlos Akku Schlagbohrschrauber Set 50 Nm, 2x2Ah Akku | kompatibel mit Makita 18V Akku&Ladegerät, 2-Gang, 23+3 Stufen …",
+        "en": "Ginour 21V Bürstenlos Akku Schlagbohrschrauber Set 50 Nm, 2x2Ah Akku | kompatibel mit Makita 18V Akku&Ladegerät, 2-Gang, 23+3 Stufen …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 24.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch GinourDirect (Marketplace).",
+        "en": "Amazon price via Amazon API on 24.12.2026; reference = list price (RRP) per Amazon. Sold by GinourDirect (marketplace)."
+      },
+      "added": "2026-12-24T08:22:00+01:00",
+      "checked": "2026-12-24T08:22:00+01:00",
+      "validUntil": "2026-12-29"
+    },
+    {
+      "id": "roborock-q7-l5-saugroboter-mit-wischfunktion-8-000-pa-saugkraf-gjzx",
+      "asin": "B0DWK8GJZX",
+      "brand": "roborock",
+      "cat": "home",
+      "now": 169.99,
+      "was": 249.99,
+      "title": {
+        "de": "roborock Q7 L5+ Saugroboter mit Wischfunktion, 8.000 Pa Saugkraft | Dual Anti-Tangle System, LiDAR-Navigation, Elektronischer …",
+        "en": "roborock Q7 L5+ Saugroboter mit Wischfunktion, 8.000 Pa Saugkraft | Dual Anti-Tangle System, LiDAR-Navigation, Elektronischer …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 24.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Roborock Official EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 24.12.2026; reference = list price (RRP) per Amazon. Sold by Roborock Official EU (marketplace)."
+      },
+      "added": "2026-12-24T08:22:00+01:00",
+      "checked": "2026-12-24T08:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "1x-edelstahl-katzentoilette-offen-xl-hochrand-hellgrau-antihaf-f992",
+      "asin": "B0GS56F992",
+      "brand": "Poncotsen",
+      "cat": "home",
+      "now": 34.31,
+      "was": 42.89,
+      "title": {
+        "de": "1x Edelstahl Katzentoilette Offen XL Hochrand,Hellgrau | Antihaftbeschichtete Wanne, Hoher Rand, Geruchsfrei, Kratzfest, Leicht Zu …",
+        "en": "1x Edelstahl Katzentoilette Offen XL Hochrand,Hellgrau | Antihaftbeschichtete Wanne, Hoher Rand, Geruchsfrei, Kratzfest, Leicht Zu …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 24.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Poncotsen (Marketplace).",
+        "en": "Amazon price via Amazon API on 24.12.2026; reference = list price (RRP) per Amazon. Sold by Poncotsen (marketplace)."
+      },
+      "added": "2026-12-24T08:22:00+01:00",
+      "checked": "2026-12-24T08:22:00+01:00",
+      "validUntil": "2026-12-29"
+    },
+    {
       "id": "tosy-flying-ring-36-rgb-leds-superhell-weihnachts-geburtstagsg-fc2j",
       "asin": "B0DDL1FC2J",
       "brand": "TOSY",
