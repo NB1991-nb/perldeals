@@ -2718,6 +2718,279 @@
     "schufa-auskunft-kostenlos"
    ],
    "updated": "2026-12-23"
+  },
+  {
+   "slug": "bunq-konto",
+   "provKey": "bunq",
+   "name": "bunq",
+   "kat": "Girokonto",
+   "vergleich": [
+    "currentaccounts",
+    "savingsaccounts",
+    "studentaccounts"
+   ],
+   "title": "bunq Konto: Die neuen Tarife seit 15. Dezember 2026 im Überblick",
+   "desc": "bunq hat die Tarife geändert: Core ist ab 100 € Guthaben kostenlos, Savings gratis, Pro 9,99 €, Elite 19,99 €. Bargeld, Zinsen und deutsche IBAN erklärt.",
+   "lead": "bunq hat am 15. Dezember 2026 neue Tarife eingeführt. Das Alltagskonto bunq Core kostet jetzt nichts, sobald insgesamt 100 € auf deinen bunq-Konten liegen, sonst 3,99 € im Monat. Dazu gibt es zwei echte Karten und zwei kostenlose Abhebungen im Monat. Viele Vergleiche im Netz zeigen noch die alten Preise.",
+   "facts": [
+    [
+     "bunq Savings",
+     "0 €, nur Sparkonto, ohne Karte"
+    ],
+    [
+     "bunq Core",
+     "0 € ab 100 € Gesamtguthaben, sonst 3,99 € im Monat"
+    ],
+    [
+     "bunq Pro",
+     "9,99 € im Monat, für Studenten unter 26 kostenlos"
+    ],
+    [
+     "bunq Elite",
+     "19,99 € im Monat, mit Reiseversicherung"
+    ],
+    [
+     "Bargeld",
+     "Core 2, Pro 4, Elite 8 Abhebungen im Monat frei; danach 1,99 € (Elite 0,99 €)"
+    ],
+    [
+     "Karten bei Core",
+     "1 Debitkarte und 1 Kreditkarte"
+    ],
+    [
+     "IBAN",
+     "deutsche IBAN möglich"
+    ],
+    [
+     "Zinsen auf dem Sparkonto",
+     "bis 3,11 % pro Jahr, variabel, nur über einer persönlichen Schwelle; darunter 1,61 % bzw. 1,51 %"
+    ],
+    [
+     "Einlagensicherung",
+     "bis 100.000 €, niederländisches System"
+    ]
+   ],
+   "pros": [
+    "Alltagskonto ab 100 € Guthaben ohne Monatsgebühr",
+    "Zwei Karten schon im Core-Tarif",
+    "Zahlen in Fremdwährung ohne Aufschlag",
+    "Gemeinschaftskonto schon bei Core dabei",
+    "Zinsen werden jede Woche gutgeschrieben"
+   ],
+   "cons": [
+    "Unter 100 € Guthaben kostet Core 3,99 € im Monat",
+    "Nur zwei Gratis-Abhebungen im Monat bei Core",
+    "Der hohe Sparzins gilt nur für neues Geld über deiner Schwelle",
+    "Keine girocard und keine Filialen",
+    "Vom Sparkonto sind nur zwei gebührenfreie Auszahlungen im Monat möglich"
+   ],
+   "sections": [
+    [
+     "Was sich am 15. Dezember 2026 geändert hat",
+     [
+      "Den Tarif bunq Free gibt es für Neukunden nicht mehr. An seine Stelle treten das reine Sparkonto bunq Savings und das Alltagskonto bunq Core, das ab 100 € Guthaben nichts kostet. Elite ist für Neukunden von 18,99 € auf 19,99 € gestiegen. Wer schon Kunde war, darf seinen alten Tarif zum alten Preis behalten."
+     ]
+    ],
+    [
+     "Welcher Tarif passt zu dir?",
+     [
+      "Core reicht für die meisten: Konto, Gemeinschaftskonto, zwei Karten und kostenloses Zahlen im Ausland. Lass einfach dauerhaft etwas mehr als 100 € liegen.",
+      "Pro lohnt sich, wenn du dein Geld auf viele Unterkonten aufteilst, denn bis zu 25 Konten haben eine eigene IBAN. Studenten unter 26 zahlen dafür nichts.",
+      "Elite rechnet sich nur, wenn du die Reiseversicherung wirklich nutzt und dafür eine andere kündigen kannst."
+     ]
+    ],
+    [
+     "So funktionieren die Zinsen",
+     [
+      "bunq merkt sich dein höchstes Sparguthaben der letzten sechs Monate. Das ist deine Schwelle. Nur der Betrag darüber bekommt 3,11 %. Darunter gibt es 1,61 % auf die ersten 10.000 € und 1,51 % auf den Rest. Bis zur ersten Berechnung bekommen Neukunden den hohen Zins auf das ganze Sparguthaben. Neu berechnet wird am 1. Januar und 1. Juli.",
+      "Wer dauerhaft den gleichen Betrag parkt, bekommt also später weniger. Vergleiche dann mit anderen Tagesgeldkonten."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Ist bunq kostenlos?",
+     "bunq Core ist kostenlos, sobald insgesamt 100 € auf deinen bunq-Konten liegen. Darunter kostet es 3,99 € im Monat. Das Sparkonto bunq Savings ist immer kostenlos."
+    ],
+    [
+     "Hat bunq eine deutsche IBAN?",
+     "Ja, bunq bietet Konten mit deutscher IBAN an."
+    ],
+    [
+     "Kann ich mit bunq kostenlos Geld abheben?",
+     "Bei Core zweimal im Monat, bei Pro viermal, bei Elite achtmal. Danach kostet jede Abhebung 1,99 €, bei Elite 0,99 €. Automatenbetreiber können eigene Gebühren verlangen."
+    ],
+    [
+     "Ist mein Geld bei bunq sicher?",
+     "bunq ist eine niederländische Bank mit Banklizenz. Guthaben sind bis 100.000 € pro Person über die niederländische Einlagensicherung geschützt."
+    ],
+    [
+     "Bekomme ich eine girocard?",
+     "Nein. bunq gibt Mastercard-Karten aus. In kleinen Läden, die nur girocard nehmen, brauchst du Bargeld oder ein zweites Konto."
+    ]
+   ],
+   "ctas": [
+    [
+     "bunq Konto ansehen",
+     "https://www.financeads.net/tc.php?t=90757C315659038T"
+    ]
+   ],
+   "sources": [
+    [
+     "bunq Hilfe: Die aktuellen Tarife (Abruf 24.12.2026)",
+     "https://help.bunq.com/en/articles/what-are-the-different-bunq-plans-and-which-one-is-right-for-me"
+    ],
+    [
+     "bunq: Abos im Vergleich und Zinsen",
+     "https://www.bunq.com/de-de/personal/plans"
+    ],
+    [
+     "bunq: Elite",
+     "https://www.bunq.com/de-de/personal/plans/bunq-elite"
+    ],
+    [
+     "neobanksemea.com: Tarifänderung vom 15.12.2026",
+     "https://www.neobanksemea.com/de/guides/konto-per-app-mit-zinsen-und-unterkonten-bunq-im-check"
+    ]
+   ],
+   "ratgeber": [
+    "festgeld-oder-tagesgeld",
+    "tagesgeld-neukundenzinsen-januar-2027",
+    "girokonto-wechseln-kontowechselhilfe"
+   ],
+   "updated": "2026-12-24"
+  },
+  {
+   "slug": "skatbank-trumpfkonto",
+   "provKey": "skatbank",
+   "name": "Deutsche Skatbank TrumpfKonto",
+   "kat": "Girokonto",
+   "vergleich": [
+    "currentaccounts",
+    "jointaccounts"
+   ],
+   "title": "Skatbank TrumpfKonto: Kostenloses Girokonto ohne Mindesteingang",
+   "desc": "Das erste TrumpfKonto der Deutschen Skatbank kostet 0 € im Monat, auch ohne Gehalt. Kosten für girocard und Kreditkarte, Bargeld und Grenzen im Check.",
+   "lead": "Das TrumpfKonto der Deutschen Skatbank ist ein Girokonto ohne Monatsgebühr und ohne Pflicht zum Gehaltseingang. Bargeld bekommst du mit der girocard kostenlos an vielen Automaten der Volks- und Raiffeisenbanken. Kosten entstehen vor allem für die girocard aus Plastik (5 € im Jahr) und für die Kreditkarte (20 € im Jahr, bei Gehaltseingang kostenlos).",
+   "facts": [
+    [
+     "Kontoführung",
+     "erstes TrumpfKonto 0 €, jedes weitere 5 € im Monat"
+    ],
+    [
+     "Mindesteingang",
+     "keiner"
+    ],
+    [
+     "Online-Buchungen",
+     "50 im Monat frei, danach 0,10 € je Buchung"
+    ],
+    [
+     "girocard",
+     "5 € im Jahr, digitale girocard kostenlos"
+    ],
+    [
+     "Mastercard Kreditkarte",
+     "20 € im Jahr; kostenlos ab 1.000 € Gehalt oder Rente im Monat oder ab 5.000 € Guthaben"
+    ],
+    [
+     "Dispozins",
+     "7,29 % pro Jahr"
+    ],
+    [
+     "Bargeld",
+     "kostenlos an Automaten im BankCard-ServiceNetz"
+    ],
+    [
+     "Zahlen in Fremdwährung",
+     "1 % Aufschlag"
+    ],
+    [
+     "Gemeinschaftskonto",
+     "möglich"
+    ],
+    [
+     "Bank",
+     "Zweigniederlassung der VR-Bank Altenburger Land eG"
+    ]
+   ],
+   "pros": [
+    "Keine Monatsgebühr, auch ohne Gehaltseingang",
+    "Großes Automatennetz der Volks- und Raiffeisenbanken",
+    "Niedriger Dispozins im Vergleich zu vielen Filialbanken",
+    "Schutz über die Institutssicherung der Genossenschaftsbanken"
+   ],
+   "cons": [
+    "Nach 50 Buchungen im Monat kostet jede weitere 0,10 €",
+    "girocard aus Plastik kostet extra",
+    "Keine eigenen Filialen",
+    "Überweisung auf Papier kostet 2 €",
+    "Keine Zinsen auf das Guthaben"
+   ],
+   "sections": [
+    [
+     "Für wen passt das TrumpfKonto?",
+     [
+      "Für alle, die ein günstiges Konto mit Bargeld in der Nähe wollen und nicht jeden Monat ein festes Gehalt bekommen: Selbstständige als Privatkonto, Rentner, Studenten oder als Zweitkonto.",
+      "Prüfe vorher, wie viele Buchungen du im Monat hast. Wer jede Kleinigkeit mit Karte zahlt, kommt schnell über 50. Bei 80 Buchungen wären es 3 € im Monat."
+     ]
+    ],
+    [
+     "Bargeld abheben und einzahlen",
+     [
+      "Mit der girocard hebst du an Automaten der teilnehmenden Volks- und Raiffeisenbanken kostenlos ab. Einzahlen ist umständlicher: Die Skatbank hat keine eigenen Filialen, und andere Banken nehmen für Einzahlungen meist Gebühren."
+     ]
+    ],
+    [
+     "So wechselst du ohne Ärger",
+     [
+      "Eröffne erst das neue Konto und lass das alte noch zwei bis drei Monate offen. Die neue Bank hilft dir gesetzlich beim Kontowechsel und informiert Zahlungspartner. Kündige das alte Konto erst, wenn keine Abbuchung mehr kommt."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Ist das Skatbank Girokonto wirklich kostenlos?",
+     "Die Kontoführung ja, für das erste Konto und bis 50 Online-Buchungen im Monat. Die girocard aus Plastik kostet 5 € im Jahr."
+    ],
+    [
+     "Brauche ich einen Gehaltseingang?",
+     "Nein. Nur für die kostenlose Kreditkarte brauchst du 1.000 € Gehalt oder Rente im Monat oder 5.000 € Guthaben."
+    ],
+    [
+     "Wo kann ich kostenlos Geld abheben?",
+     "An Automaten der Volks- und Raiffeisenbanken, die am BankCard-ServiceNetz teilnehmen."
+    ],
+    [
+     "Was hat die Skatbank mit Skat zu tun?",
+     "Der Name kommt aus der Region: Die Bank gehört zur VR-Bank Altenburger Land, und Altenburg gilt als Skatstadt."
+    ]
+   ],
+   "ctas": [
+    [
+     "TrumpfKonto ansehen",
+     "https://www.financeads.net/tc.php?t=90757C265131219T"
+    ]
+   ],
+   "sources": [
+    [
+     "sparkonto.org: Girokonto-Vergleich (24.12.2026)",
+     "https://www.sparkonto.org/kostenloses-girokonto/"
+    ],
+    [
+     "modern-banking.de: Girokonten ohne Gehaltseingang",
+     "https://www.modern-banking.de/girokonten_ohne_gehaltseingang.php"
+    ],
+    [
+     "kontofinder.de: Skatbank TrumpfKonto (November 2026)",
+     "https://www.kontofinder.de/banken/skatbank/girokonto/"
+    ]
+   ],
+   "ratgeber": [
+    "girokonto-wechseln-kontowechselhilfe",
+    "gemeinschaftskonto-und-oder-konto"
+   ],
+   "updated": "2026-12-24"
   }
  ]
 }
