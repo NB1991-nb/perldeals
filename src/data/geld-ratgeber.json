@@ -2683,6 +2683,91 @@
     "savingsaccounts",
     "fixedsavingsaccounts"
    ]
+  },
+  {
+   "slug": "schliessfach-mieten-kosten-versicherung",
+   "kat": "Versicherung",
+   "updated": "2026-12-24",
+   "title": "Schließfach mieten 2026: Kosten, Haftung und Versicherung",
+   "desc": "Ein Schließfach gibt es ab 36 € im Jahr. Wer bei einem Einbruch zahlt, wie viel wirklich versichert ist und wie du den Inhalt richtig nachweist.",
+   "lead": "Kurze Antwort: Ein kleines Schließfach kostet bei der günstigsten Bank 36 € im Jahr, bei spezialisierten Anbietern ab etwa 100 €. Der Inhalt ist nicht automatisch voll geschützt: Viele Banken haften nur bis etwa 10.000 oder 15.000 €. Wer Gold, Schmuck oder Sammlungen einlagert, braucht oft eine zusätzliche Versicherung und eine Liste mit Fotos.",
+   "sections": [
+    [
+     "Was kostet ein Schließfach?",
+     [
+      "Stiftung Warentest hat 2026 die Preise von 27 Banken und 16 spezialisierten Vermietern verglichen. Die günstigste Bank verlangt 36 € im Jahr und versichert dabei 10.000 €. Bei den Spezialanbietern kostet ein günstiges Fach rund 100 € im Jahr.",
+      "Nicht jede Bank vermietet noch Fächer, und viele geben sie nur an eigene Kunden. Frag deshalb auch in Nachbarfilialen nach. Ohne Bankkonto geht es bei Vermietern wie Trisor, mehr dazu unter /geld/anbieter/trisor-schliessfach/."
+     ]
+    ],
+    [
+     "Wer zahlt nach einem Einbruch?",
+     [
+      "Kurz nach Weihnachten 2025 brachen Täter in der Sparkasse Gelsenkirchen-Buer fast alle der 3.250 Schließfächer auf. Versichert waren dort nach Angaben der Sparkasse 10.300 € je Fach.",
+      "Mehr muss eine Bank nur ersetzen, wenn sie den Tresorraum nicht ausreichend gesichert hat. Ob das so war, klären im Zweifel Gutachter und Gerichte, und das dauert. Die gesetzliche Einlagensicherung hilft nicht: Sie schützt Guthaben auf Konten, nicht den Inhalt von Schließfächern."
+     ]
+    ],
+    [
+     "Reicht die Hausratversicherung?",
+     [
+      "Manchmal. Viele Tarife schützen Hausrat auch, wenn er vorübergehend woanders lagert. Für Schmuck und Bargeld gelten dabei aber oft niedrige Höchstgrenzen. Frag deinen Versicherer schriftlich: Ist ein Bankschließfach eingeschlossen, bis zu welcher Summe, und gilt das auch bei dauerhafter Lagerung?",
+      "Reicht das nicht, bleiben zwei Wege: die Summe bei der Bank erhöhen oder eine eigene Schließfachversicherung abschließen."
+     ]
+    ],
+    [
+     "Checkliste: So weist du den Inhalt nach",
+     [
+      "1. Alles fotografieren, am besten zusammen mit dem Fach.",
+      "2. Eine Liste mit Datum, Beschreibung, Seriennummern und geschätztem Wert führen und nach jedem Besuch anpassen.",
+      "3. Kaufbelege und Gutachten zu Hause oder digital aufbewahren, nicht im Schließfach selbst.",
+      "4. Eine Vertrauensperson mitnehmen, die den Inhalt später bestätigen kann.",
+      "5. Einmal im Jahr prüfen, ob die Versicherungssumme noch passt. Der Goldpreis kann den Wert schnell verändern."
+     ]
+    ],
+    [
+     "Was hineingehört und was nicht",
+     [
+      "Gut geeignet sind Schmuck, Edelmetalle, Sammlerstücke, wichtige Dokumente und Datenträger mit Sicherungskopien. Dinge, die du kurzfristig brauchst, etwa den Reisepass, bleiben besser zu Hause.",
+      "Bargeld ist nicht bei jedem Anbieter mitversichert. Auf einem Konto ist es bis 100.000 € je Bank gesetzlich geschützt und bringt oft noch Zinsen. Waffen, Drogen und andere verbotene Gegenstände sind tabu."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Ist der Inhalt eines Bankschließfachs automatisch versichert?",
+     "Nicht immer. Im Vergleich von Stiftung Warentest war die Versicherung bei 31 von 43 Anbietern im Mietpreis enthalten, bei zwölf fehlte sie."
+    ],
+    [
+     "Kann ich ein Schließfach ohne Konto mieten?",
+     "Bei spezialisierten Vermietern ja. Bei Banken bekommen fremde Kunden nur selten ein Fach."
+    ],
+    [
+     "Greift die Einlagensicherung für das Schließfach?",
+     "Nein. Sie schützt nur Guthaben auf Konten bis 100.000 € je Kunde und Bank."
+    ],
+    [
+     "Was ist nach einem Einbruch als Erstes zu tun?",
+     "Inventarliste und Belege zusammentragen, Anzeige erstatten und den Schaden allen infrage kommenden Versicherungen melden. Bei größeren Summen hilft eine Rechtsberatung."
+    ],
+    [
+     "Ist ein Tresor zu Hause eine Alternative?",
+     "Ja, wenn er geprüft und fest verankert ist. Kläre vorher mit der Hausratversicherung, welche Summe darin geschützt ist."
+    ]
+   ],
+   "sources": [
+    [
+     "Verbraucherzentrale: Wer haftet für mein Schließfach? (2026)",
+     "https://www.verbraucherzentrale.de/aktuelle-meldungen/geld-versicherungen/einbruch-in-der-sparkasse-gelsenkirchen-wer-haftet-fuer-mein-schliessfach-116043"
+    ],
+    [
+     "Stiftung Warentest: Bankschließfach, Miete und Versicherung (August 2026)",
+     "https://www.test.de/Bankschliessfach-Was-Miete-und-Versicherung-fuer-den-privaten-Safe-kosten-4812425-0/"
+    ],
+    [
+     "Sparkasse.de: Bankschließfächer richtig nutzen (Januar 2026)",
+     "https://www.sparkasse.de/aktuelles/bankschliessfaecher-richtig-nutzen.html"
+    ]
+   ],
+   "vergleich": []
   }
  ]
 }

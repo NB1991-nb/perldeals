@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "vleox-fitnessbaender-widerstandsbaender-mit-4-stufen-resistanc-wzqq",
+      "asin": "B0GHZQWZQQ",
+      "brand": "vleoX",
+      "cat": "sport",
+      "now": 9.99,
+      "was": 12.99,
+      "title": {
+        "de": "Vleox Fitnessbänder Widerstandsbänder mit 4 Stufen, Resistance Bands | Resistance Bands für Männer und Frauen, Fitnessband Set …",
+        "en": "Vleox Fitnessbänder Widerstandsbänder mit 4 Stufen, Resistance Bands | Resistance Bands für Männer und Frauen, Fitnessband Set …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 24.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch qingyaojingpeng (Marketplace).",
+        "en": "Amazon price via Amazon API on 24.12.2026; reference = was-price per Amazon. Sold by qingyaojingpeng (marketplace)."
+      },
+      "added": "2026-12-24T11:22:00+01:00",
+      "checked": "2026-12-24T11:22:00+01:00",
+      "validUntil": "2027-01-06"
+    },
+    {
       "id": "4x-10ah-ersatzakku-fuer-makita-18v-akku-ladegeraet-dc18rd-fuer-l24k",
       "asin": "B0HR9TL24K",
       "brand": "Amoresbat",
