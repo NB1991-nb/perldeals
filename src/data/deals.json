@@ -3,6 +3,63 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "epson-ecotank-et-16605-din-a3-multifunktions-wi-fi-tintentankd-pmfd",
+      "asin": "B0DSJNPMFD",
+      "brand": "Epson",
+      "cat": "computer",
+      "now": 945.21,
+      "was": 1429.99,
+      "title": {
+        "de": "Epson EcoTank ET-16605 DIN-A3+-Multifunktions-Wi-Fi-Tintentankdrucker mit Fax",
+        "en": "Epson EcoTank ET-16605 DIN-A3+-Multifunktions-Wi-Fi-Tintentankdrucker mit Fax"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 24.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 24.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-24T15:22:00+01:00",
+      "checked": "2026-12-24T15:22:00+01:00",
+      "validUntil": "2026-12-29"
+    },
+    {
+      "id": "coicur-pfannenset-mit-abnehmbarem-griff-induktionsgeeignete-ke-kn7p",
+      "asin": "B0GWJ5KN7P",
+      "brand": "Coicur",
+      "cat": "kitchen",
+      "now": 55.99,
+      "was": 79.99,
+      "title": {
+        "de": "Coicur Pfannenset mit Abnehmbarem Griff, Induktionsgeeignete Keramikpfanne, Ohne PTFE und PFOA, 7-Teiliges Pfannenset 20/24/28 cm, Beige",
+        "en": "Coicur Pfannenset mit Abnehmbarem Griff, Induktionsgeeignete Keramikpfanne, Ohne PTFE und PFOA, 7-Teiliges Pfannenset 20/24/28 cm, Beige"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 24.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch COICUR (Marketplace).",
+        "en": "Amazon price via Amazon API on 24.12.2026; reference = list price (RRP) per Amazon. Sold by COICUR (marketplace)."
+      },
+      "added": "2026-12-24T15:22:00+01:00",
+      "checked": "2026-12-24T15:22:00+01:00",
+      "validUntil": "2026-12-29"
+    },
+    {
+      "id": "305xl-druckerpatrone-fuer-hp-305-druckerpatronen-ersatz-fuer-d-k1lj",
+      "asin": "B0CRDLK1LJ",
+      "brand": "Neiber",
+      "cat": "computer",
+      "now": 32.27,
+      "was": 42.98,
+      "title": {
+        "de": "305XL Druckerpatrone für HP 305 Druckerpatronen Ersatz für Druckerpatronen HP 305 XL, 305XL für DeskJet 2820e 4220e 4210e 2720e 2710e …",
+        "en": "305XL Druckerpatrone für HP 305 Druckerpatronen Ersatz für Druckerpatronen HP 305 XL, 305XL für DeskJet 2820e 4220e 4210e 2720e 2710e …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 24.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch SUNPRINTZ-INK (Marketplace).",
+        "en": "Amazon price via Amazon API on 24.12.2026; reference = list price (RRP) per Amazon. Sold by SUNPRINTZ-INK (marketplace)."
+      },
+      "added": "2026-12-24T15:22:00+01:00",
+      "checked": "2026-12-24T15:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
       "id": "haulvean-smartwatch-herren-damen-1-91-hd-kurvdisplay-smart-wat-2dbf",
       "asin": "B0HHDP2DBF",
       "brand": "Haulvean",
