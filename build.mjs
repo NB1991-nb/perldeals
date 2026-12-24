@@ -584,10 +584,33 @@ const VERSION = (await import("node:crypto")).createHash("md5").update(fs.readdi
 const pages = [];
 
 /* ---------------- pages ---------------- */
+function heroGeld(){
+  const p = `${SRC}/data/hero-geld.json`; if (!fs.existsSync(p)) return [];
+  const partner = JSON.parse(fs.readFileSync(`${SRC}/data/fa-partner.json`, "utf8")).items;
+  return JSON.parse(fs.readFileSync(p, "utf8")).items.filter(g => partner.some(x => x.slug === g.slug) && NOW_MS <= new Date(`${g.until || g.pruefen}T23:59:59+01:00`).getTime());
+}
+const heroGeldSlide = (g, k, n) => { const h = `/geld/anbieter/${g.slug}/`; return `<article class="feature hs-slide" aria-roledescription="slide" aria-label="${k+1} / ${n}">
+      <a class="visual hs-geld" href="${h}" tabindex="-1" aria-hidden="true"><span class="tag-dark">Geld-Aktion</span><span class="hs-big"><b>${esc(g.big.replace(' ', '\u00a0'))}</b><small>${esc(g.sub)}</small></span></a>
+      <div class="feature-body">
+        <h2><a href="${h}">${esc(g.title.replace(/(\d) ([€%])/g, "$1\u00a0$2"))}</a></h2>
+        <p class="note">${esc(g.note)}</p>
+        <a class="btn btn-primary" href="${h}">Alle Bedingungen ansehen <span class="ad-tag">Anzeige</span></a>
+      </div>
+    </article>`; };
 function buildHome(lang){
   // "Perle des Tages": the highest-ranked deal (discount + best price + freshness, see topScore), preferably with a photo
   const u = UI[lang], top = sorted.slice(0, 12).find(d => d.img) || sorted[0];
-  const slides = [top, ...sorted.slice(0, 60).filter(d => (d.img || d.asin) && d !== top && d.was > d.now && (d.was - d.now) / d.was >= 0.25).slice(0, 7)];
+  // Abwechslung: pro Produktart nur ein Slide, pro Kategorie höchstens zwei
+  const KINDS = ["smartwatch","kopfhörer|headset|earbuds|ohrhörer","staubsauger|saugroboter","powerbank|ladegerät|netzteil","lautsprecher|soundbar","kamera|dashcam","lampe|leuchte|lichterkette","rasierer|trimmer|epilierer","spielzeug|lego|puzzle","monitor|fernseher|beamer","laptop|notebook|tablet"];
+  const kindOf = d => KINDS.find(k => new RegExp(k, "i").test(d.title.de)) || d.id;
+  const slides = [top], seenKind = new Set([kindOf(top)]), catN = {[top.cat]: 1};
+  for (const d of sorted.slice(0, 120)) {
+    if (slides.length >= 8) break;
+    if (d === top || !(d.img || d.asin) || !(d.was > d.now) || (d.was - d.now) / d.was < 0.25 || seenKind.has(kindOf(d)) || (catN[d.cat] || 0) >= 2) continue;
+    seenKind.add(kindOf(d)); catN[d.cat] = (catN[d.cat] || 0) + 1; slides.push(d);
+  }
+  // Geld-Aktionen (24.12., Nico: „besonders gute Deals auch oben in den Hero-Banner“): nur DE, Platz 2 und 5, verschwinden nach Ablauf
+  if (lang === "de") heroGeld().slice(0, 2).forEach((g, k) => slides.splice(k ? 4 : 1, 0, {geld:g}));
   const C = {
     de:{eyebrow:`${fmtDay(DATA.updated, "de")} · ${DATA.deals.length} Deals geprüft`, h1:"Nur die <em>Perlen</em> unter den Deals.",
         lead:"Wir prüfen jeden Rabatt gegen den Preisverlauf und andere Händler, bevor er hier landet. Zu beliebten Produkten schreiben wir Kaufberatungen, die die wichtigste Frage zuerst beantworten: Lohnt sich das?",
@@ -621,7 +644,7 @@ function buildHome(lang){
       </form>
     </div>
     <div class="hero-slider" data-slider>
-      <div class="hs-track">${slides.map((d,k)=>`<article class="feature hs-slide" aria-roledescription="slide" aria-label="${k+1} / ${slides.length}">
+      <div class="hs-track">${slides.map((d,k)=> d.geld ? heroGeldSlide(d.geld, k, slides.length) : `<article class="feature hs-slide" aria-roledescription="slide" aria-label="${k+1} / ${slides.length}">
       <a class="visual" href="${R.deal[lang](d.id)}" tabindex="-1" aria-hidden="true">${pic(d,96)}<span class="tag-dark">${k===0?C.tag:(lang==="de"?"Top-Deal":"Top deal")}</span>${discBadge(d)}</a>
       <div class="feature-body">
         <h2><a href="${R.deal[lang](d.id)}">${esc(d.title[lang])}</a>${veganTag(d, lang)}</h2>

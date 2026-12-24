@@ -922,3 +922,7 @@ html.dd-lock,html.dd-lock body{overflow:hidden}
 .fap-pc{display:grid;grid-template-columns:1fr 1fr;gap:18px}.fap-pc h2{margin-top:0}
 @media(max-width:600px){.fap-pc{grid-template-columns:1fr}.fap-facts th{width:42%}}
 @media (max-width:640px){.article-head h1,.p-hero h1,.legal h1{-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:14 5 5;overflow-wrap:break-word}}
+.hs-geld .hs-big{display:grid;justify-items:center;gap:.35rem;text-align:center;padding:2.6rem 1rem 1rem;color:var(--ink)}
+.hs-geld .hs-big b{font:800 clamp(3.2rem,9vw,5rem)/1 var(--f-display);letter-spacing:-.02em}
+.hs-geld .hs-big small{font-size:1.05rem;font-weight:600}
+a.hs-geld,a.hs-geld:hover{text-decoration:none}

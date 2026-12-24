@@ -1,0 +1,7 @@
+{
+ "_info": "Geld-Aktionen im Hero-Banner der deutschen Startseite. Nur befristete oder besonders starke Aktionen, Bedingungen immer in note. until = letzter Tag; pruefen = danach erscheint der Slide nicht mehr, bis die Angabe neu geprüft wurde.",
+ "items": [
+  {"slug": "berliner-volksbank-girokonto", "big": "200 €", "sub": "Bonus fürs Girokonto", "title": "Berliner Volksbank: 200 € Bonus für Neukunden", "note": "Nur bei Online-Eröffnung bis 28.01.2027, mit regelmäßigem Geldeingang und Werbeeinwilligung. Das Konto kostet 3,95 € im Monat, unter 30 Jahren 0 €.", "until": "2027-01-28"},
+  {"slug": "tomorrow-konto", "big": "3,1 %", "sub": "Zinsen im Jahr, 90 Tage lang", "title": "Tomorrow: 3,1 % Zinsen auf Tagesgeld für Neukunden", "note": "Für die ersten 90 Tage und bis 50.000 €, danach je nach Tarif 1 bis 2 %. Das Konto Now kostet 0 € ab 500 € Geldeingang im Monat oder unter 21.", "pruefen": "2027-01-15"}
+ ]
+}
