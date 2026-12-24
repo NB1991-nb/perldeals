@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "4x-10ah-ersatzakku-fuer-makita-18v-akku-ladegeraet-dc18rd-fuer-l24k",
+      "asin": "B0HR9TL24K",
+      "brand": "Amoresbat",
+      "cat": "tools",
+      "now": 103.97,
+      "was": 144.92,
+      "title": {
+        "de": "4X 10Ah Ersatzakku für Makita 18V Akku +Ladegerät DC18RD | für BL1860B BL1850B BL1890 BL1840B BL1830B",
+        "en": "4X 10Ah Ersatzakku für Makita 18V Akku +Ladegerät DC18RD | für BL1860B BL1850B BL1890 BL1840B BL1830B"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 24.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Zeroktek (Marketplace).",
+        "en": "Amazon price via Amazon API on 24.12.2026; reference = list price (RRP) per Amazon. Sold by Zeroktek (marketplace)."
+      },
+      "added": "2026-12-24T09:22:00+01:00",
+      "checked": "2026-12-24T09:22:00+01:00",
+      "validUntil": "2026-12-30"
+    },
+    {
       "id": "ginour-90nm-buerstenlos-akku-schlagbohrschrauber-21v-set-2x2ah-p565",
       "asin": "B0GG8RP565",
       "brand": "Ginour",

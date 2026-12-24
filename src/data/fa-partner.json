@@ -3375,6 +3375,137 @@
     "schufa-auskunft-kostenlos"
    ],
    "updated": "2026-12-24"
+  },
+  {
+   "slug": "vivid-business-geschaeftskonto",
+   "provKey": "vividbusiness",
+   "name": "Vivid Business Geschäftskonto",
+   "kat": "Geschäftskonto",
+   "vergleich": [
+    "businessaccounts"
+   ],
+   "title": "Vivid Geschäftskonto 2026: Kosten, Zinsen und der Haken",
+   "desc": "Vivid Business ab 0 € im Monat, 5,5 % Zinsen für fünf Monate und Cashback. Alle Tarife für Selbstständige und Firmen, dazu Limits und Sicherheit.",
+   "lead": "Das Geschäftskonto von Vivid gibt es für Selbstständige und Firmen ab 0 € im Monat. Neue Zinskonten bekommen fünf Monate lang 5,5 % im Jahr, im kostenlosen Tarif aber nur bis 10.000 €. Danach sinkt der Zins im Gratis-Tarif auf 0,5 % für Selbstständige und 0,1 % für Firmen. Vivid ist keine klassische Bank, deshalb solltest du auch den Abschnitt zur Sicherheit lesen.",
+   "facts": [
+    [
+     "Selbstständige",
+     "Standard 0 €, Prime 6,90 €, Pro 18,90 €, Pro+ 41 € im Monat"
+    ],
+    [
+     "Firmen",
+     "Free Start 0 €, Basic 6,90 €, Pro 18,90 €, Enterprise 79 €, Enterprise+ 249 € im Monat"
+    ],
+    [
+     "Preise gelten",
+     "bei jährlicher Zahlung, monatlich ist es teurer"
+    ],
+    [
+     "Zinsen zum Start",
+     "5,5 % im Jahr für fünf Monate"
+    ],
+    [
+     "Limit im Gratis-Tarif",
+     "10.000 €"
+    ],
+    [
+     "Zinsen danach (0-€-Tarif)",
+     "Selbstständige 0,5 %, Firmen 0,1 %"
+    ],
+    [
+     "Cashback",
+     "0,1 % garantiert im Gratis-Tarif, in teuren Tarifen bis 1 %"
+    ],
+    [
+     "Echtzeitüberweisung",
+     "kostenlos"
+    ],
+    [
+     "Karten",
+     "virtuell und als Plastikkarte kostenlos"
+    ],
+    [
+     "Buchhaltung",
+     "Anbindung an Lexware Office und DATEV"
+    ],
+    [
+     "Bargeld einzahlen",
+     "auf der Tarifseite nicht aufgeführt"
+    ]
+   ],
+   "pros": [
+    "Kostenloser Einstieg für Selbstständige und Firmen",
+    "Echtzeitüberweisungen ohne Aufpreis",
+    "Beliebig viele Unterkonten mit eigener IBAN, praktisch für Steuerrücklagen",
+    "Anbindung an Lexware Office und DATEV",
+    "Online eröffnet, Support rund um die Uhr"
+   ],
+   "cons": [
+    "Hoher Zins nur fünf Monate und nur bis zum Limit",
+    "Keine klassische Bank, Schutz ist anders geregelt",
+    "Zahlungen ins Nicht-SEPA-Ausland im Gratis-Tarif nicht möglich",
+    "Für Firmen mit viel Bargeld ungeeignet"
+   ],
+   "sections": [
+    [
+     "Was der Startzins wirklich bringt",
+     [
+      "Liegen 10.000 € fünf Monate lang zu 5,5 % im Jahr auf dem Zinskonto, sind das rund 229 € vor Steuern. Danach bekommst du als Selbstständiger im Tarif Standard noch 0,5 %, also rund 4 € im Monat. Trag dir das Ende der fünf Monate in den Kalender ein und vergleiche dann neu."
+     ]
+    ],
+    [
+     "Wie sicher ist das Geld bei Vivid?",
+     [
+      "Die Zahlungskonten führt die Vivid Money S.A. in Luxemburg, ein E-Geld-Institut unter Aufsicht der CSSF. Kundengelder werden getrennt vom Firmenvermögen bei Partnerbanken und in einem Geldmarktfonds verwahrt.",
+      "Laut Vivid sind Gelder bei der Partnerbank Natixis über die französische Einlagensicherung bis 100.000 € geschützt. Für Anteile an Geldmarktfonds gilt dieser Schutz nicht. Die Zinskonten bietet die Vivid Money B.V. an, eine niederländische Wertpapierfirma. Zinsen sind also nicht dasselbe wie ein Tagesgeldkonto bei einer Bank."
+     ]
+    ],
+    [
+     "Für wen passt welcher Tarif?",
+     [
+      "Selbstständige starten mit Standard für 0 €. Prime für 6,90 € im Monat kostet 82,80 € im Jahr und zahlt nach der Aktion 2,5 % statt 0,5 %. Der Zinsvorteil von 2 Prozentpunkten gleicht die Gebühr rechnerisch erst ab rund 4.140 € dauerhaftem Guthaben aus.",
+      "Firmen, die regelmäßig Geld außerhalb des SEPA-Raums überweisen, brauchen mindestens Basic. Dort sind fünf Auslandsüberweisungen im Monat frei, jede weitere kostet 5 €."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Ist das Vivid Geschäftskonto wirklich kostenlos?",
+     "Ja, die Tarife Standard (Selbstständige) und Free Start (Firmen) kosten 0 € im Monat."
+    ],
+    [
+     "Wie lange gibt es 5,5 % Zinsen?",
+     "Fünf Monate ab Eröffnung des Zinskontos, im Gratis-Tarif bis 10.000 €. In teureren Tarifen ist das Limit höher."
+    ],
+    [
+     "Ist Vivid eine Bank?",
+     "Nein. Die Zahlungskonten führt ein luxemburgisches E-Geld-Institut, die Zinskonten eine niederländische Wertpapierfirma."
+    ],
+    [
+     "Funktioniert Vivid mit Lexware Office und DATEV?",
+     "Ja, laut Vivid ist die Verknüpfung mit beiden kostenlos."
+    ],
+    [
+     "Kann ich Bargeld einzahlen?",
+     "Auf der Tarifseite steht dazu nichts. Wer viel Bargeld einnimmt, klärt das vorher mit dem Support oder nimmt eine Filialbank."
+    ]
+   ],
+   "ctas": [
+    [
+     "Geschäftskonto bei Vivid ansehen",
+     "https://www.financeads.net/tc.php?t=90757C3448101828T"
+    ]
+   ],
+   "sources": [
+    [
+     "Vivid: Tarife und Bedingungen (Abruf 23.12.2026)",
+     "https://vivid.money/de-de/"
+    ]
+   ],
+   "ratgeber": [
+    "festgeld-oder-tagesgeld"
+   ],
+   "updated": "2026-12-24"
   }
  ]
 }
