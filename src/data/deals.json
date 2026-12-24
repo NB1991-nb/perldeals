@@ -3,6 +3,63 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "varta-batterien-aa-24-stueck-cube-longlife-alkaline-mignon-bat-zfkp",
+      "asin": "B0F1Y7ZFKP",
+      "brand": "VARTA",
+      "cat": "home",
+      "now": 8.49,
+      "was": 12.99,
+      "title": {
+        "de": "VARTA Batterien AA, 24 Stück Cube, Longlife, Alkaline Mignon-Batterie | LR6 mit 1,5 V, Made in Germany, bis 10 Jahre lagerfähig, für …",
+        "en": "VARTA Batterien AA, 24 Stück Cube, Longlife, Alkaline Mignon-Batterie | LR6 mit 1,5 V, Made in Germany, bis 10 Jahre lagerfähig, für …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 24.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 24.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-24T12:22:00+01:00",
+      "checked": "2026-12-24T12:22:00+01:00",
+      "validUntil": "2026-12-29"
+    },
+    {
+      "id": "fachixy-kabelgebundenes-gaming-headset-mit-mic-fuer-ps5-ps4-pc-l2d4",
+      "asin": "B0HGX9L2D4",
+      "brand": "Fachixy",
+      "cat": "computer",
+      "now": 19.99,
+      "was": 29.99,
+      "title": {
+        "de": "Fachixy Kabelgebundenes Gaming-Headset mit Mic für PS5 PS4 PC Xbox | Stereo-Surround-Sound, geräuschreduzierendes Mikrofon, dynamische …",
+        "en": "Fachixy Kabelgebundenes Gaming-Headset mit Mic für PS5 PS4 PC Xbox | Stereo-Surround-Sound, geräuschreduzierendes Mikrofon, dynamische …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 24.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Fachixy Tech Store (Marketplace).",
+        "en": "Amazon price via Amazon API on 24.12.2026; reference = list price (RRP) per Amazon. Sold by Fachixy Tech Store (marketplace)."
+      },
+      "added": "2026-12-24T12:22:00+01:00",
+      "checked": "2026-12-24T12:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "jummico-selbstreinigendes-katzenklo-offen-ohne-wlan-app-bis-10-pcw3",
+      "asin": "B0HSV7PCW3",
+      "brand": "JUMMICO",
+      "cat": "home",
+      "now": 129.99,
+      "was": 179.99,
+      "title": {
+        "de": "JUMMICO Selbstreinigendes Katzenklo, Offen, ohne WLAN & App, bis 10 kg | Mehrfach-Sensorik, Einklemmschutz, Geruchskontrolle …",
+        "en": "JUMMICO Selbstreinigendes Katzenklo, Offen, ohne WLAN & App, bis 10 kg | Mehrfach-Sensorik, Einklemmschutz, Geruchskontrolle …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 24.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 24.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-24T12:22:00+01:00",
+      "checked": "2026-12-24T12:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
       "id": "vleox-fitnessbaender-widerstandsbaender-mit-4-stufen-resistanc-wzqq",
       "asin": "B0GHZQWZQQ",
       "brand": "vleoX",
