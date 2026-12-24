@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "ionen-haartrockner-110000-u-min-leise-50db-4-heiz-2-stufen-500-ymd6",
+      "asin": "B0H4TXYMD6",
+      "brand": "INSYSTEM",
+      "cat": "beauty",
+      "now": 32.99,
+      "was": 49.99,
+      "title": {
+        "de": "Ionen-Haartrockner 110000 U/min, leise 50dB, 4 Heiz- & 2 Stufen | 500 Mio. Anionen gegen Frizz, Schnelltrocknung in 2 Min, leiser 50dB …",
+        "en": "Ionen-Haartrockner 110000 U/min, leise 50dB, 4 Heiz- & 2 Stufen | 500 Mio. Anionen gegen Frizz, Schnelltrocknung in 2 Min, leiser 50dB …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 24.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch XLSALL-US (Marketplace).",
+        "en": "Amazon price via Amazon API on 24.12.2026; reference = list price (RRP) per Amazon. Sold by XLSALL-US (marketplace)."
+      },
+      "added": "2026-12-24T13:22:00+01:00",
+      "checked": "2026-12-24T13:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
       "id": "varta-batterien-aa-24-stueck-cube-longlife-alkaline-mignon-bat-zfkp",
       "asin": "B0F1Y7ZFKP",
       "brand": "VARTA",
