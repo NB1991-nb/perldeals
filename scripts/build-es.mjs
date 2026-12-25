@@ -48,7 +48,9 @@ const SVG_SEARCH = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" 
 const SVG_MOON = `<svg class="i-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>`;
 const SVG_SUN = `<svg class="i-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>`;
 
-const page = ({ path, title, desc, body, ld = [], alts = {}, image = "/assets/og/default.jpg", bodyClass = "" }) => {
+const GUIDE_IDS = new Set(Object.keys(JSON.parse(fs.readFileSync("src/data/guides.json", "utf8"))));
+const isAuto = d => !GUIDE_IDS.has(d.id) && (/^auto-/.test(d.id) || /Amazon-API/.test((d.note && d.note.de) || ""));
+const page = ({ path, title, desc, body, ld = [], alts = {}, image = "/assets/og/default.jpg", bodyClass = "", gno = false }) => {
   const altLinks = Object.keys(alts).length ? Object.entries({ ...alts, es: path }).map(([l, h]) => `<link rel="alternate" hreflang="${l}" href="${BASE}${h}">`).join("\n") + (alts.de ? `\n<link rel="alternate" hreflang="x-default" href="${BASE}${alts.de}">` : "") : "";
   const sw = alts.de || "/";
   return `<!doctype html>
@@ -58,7 +60,7 @@ const page = ({ path, title, desc, body, ld = [], alts = {}, image = "/assets/og
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+${gno ? '<meta name="googlebot" content="noindex, follow">\n' : ""}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="${BASE}${path}">
 ${altLinks}
 <meta property="og:type" content="website"><meta property="og:site_name" content="perldeals"><meta property="og:locale" content="es_ES">
@@ -138,9 +140,10 @@ for (const d of ES) {
     </div>
     ${rel.length ? `<section class="section"><h2>Ofertas parecidas</h2>${grid(rel)}</section>` : ""}
   </div>`;
+  const gno = isAuto(d); // wie DEAL_IDX in build.mjs
   const ld = [{ "@context": "https://schema.org", "@type": "Product", name: t, brand: d.brand ? { "@type": "Brand", name: d.brand } : undefined, sku: d.asin, ...(d.img && d.img.src ? { image: d.img.src } : {}) }];
-  write(path, page({ path, title: `${t.length > 52 ? t.slice(0, 50).replace(/\s+\S*$/, "") + " …" : t} −${p} % · perldeals`, desc: `${t}: último descuento registrado −${p} % (${fmtShort(d.checked || d.added)}). Comprueba el precio actual en Amazon.es.`, body, ld, alts, image: d.img && d.img.src ? d.img.src : undefined }));
-  built.push({ path, alts });
+  write(path, page({ path, title: `${t.length > 52 ? t.slice(0, 50).replace(/\s+\S*$/, "") + " …" : t} −${p} % · perldeals`, desc: `${t}: último descuento registrado −${p} % (${fmtShort(d.checked || d.added)}). Comprueba el precio actual en Amazon.es.`, body, ld, alts, image: d.img && d.img.src ? d.img.src : undefined, gno }));
+  built.push({ path, alts, gno });
 }
 
 // Kategorie-Seiten
@@ -169,6 +172,6 @@ for (const c of CASES) { const list = ES.filter(d => c.re.test(d.title.de || "")
 // sitemap-es.xml
 {
   const x = b => `<url><loc>${BASE}${b.path}</loc><lastmod>${today}</lastmod>${b.alts ? Object.entries({ ...b.alts, es: b.path }).map(([l, h]) => `<xhtml:link rel="alternate" hreflang="${l}" href="${BASE}${h}"/>`).join("") + `<xhtml:link rel="alternate" hreflang="x-default" href="${BASE}${b.alts.de}"/>` : ""}</url>`;
-  fs.writeFileSync(`${OUT}/sitemap-es.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${built.map(x).join("\n")}\n</urlset>\n`);
+  fs.writeFileSync(`${OUT}/sitemap-es.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${built.filter(b => !b.gno).map(x).join("\n")}\n</urlset>\n`);
 }
 console.log(`ES: ${built.length} Seiten (${ES.length} Deals)`);

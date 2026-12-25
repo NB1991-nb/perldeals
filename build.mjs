@@ -400,7 +400,7 @@ function buildShopIndex(lang){
   layout({lang, pathFor: l => l === "en" ? "/en/shop/" : "/shop/", title: de ? `Alle Shops A–Z: Angebote und Gutscheine ${MONTH_DE} · perldeals` : `All shops A–Z: deals and coupons · perldeals`, description: de ? `Alle ${ks.length} Shops bei perldeals von A bis Z: aktuelle Angebote mit Preisverlauf und Gutscheine je Shop, täglich geprüft.` : `All ${ks.length} shops on perldeals from A to Z: current deals with price history and coupons per shop, checked daily.`, body, ld: [{"@context": "https://schema.org", ...cr.ld}]});
 }
 
-function layout({lang, pathFor, title, description, body, ld = [], bodyClass = "", type = "website", noindex = false, scripts = [], image = "", single = false, lastmod = "", esPath = ""}){
+function layout({lang, pathFor, title, description, body, ld = [], bodyClass = "", type = "website", noindex = false, idx = "", scripts = [], image = "", single = false, lastmod = "", esPath = ""}){
   // 13.11.: Seiten ohne eigenes Bild bekommen eine Text-Teilen-Karte (scripts/og-pages.mjs rendert sie nach dem Build)
   let img = image;
   if (!img && !noindex) { try { const pth = pathFor(lang) || "/"; const slug = (pth.replace(/^\/|\/$/g, "").replace(/[^a-z0-9]+/gi, "-") || "start").slice(0, 120); img = `/assets/og/page/${slug}.jpg`; OG_PAGES.set(slug, {t: title.replace(/ · perldeals$/, ""), p: pth}); } catch (e) {} }
@@ -419,7 +419,7 @@ function layout({lang, pathFor, title, description, body, ld = [], bodyClass = "
     const i = body.indexOf("<section");
     body = i > 0 ? body.slice(0, i) + box + body.slice(i) : box + body;
   }
-  if (!noindex) pages.push({path:self, lastmod, alt: single ? {[lang]:self} : {[lang]:self, [other]:alt, ...(esPath ? {es: esPath} : {})}});
+  if (!noindex && !idx) pages.push({path:self, lastmod, alt: single ? {[lang]:self} : {[lang]:self, [other]:alt, ...(esPath ? {es: esPath} : {})}});
   const html = `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -427,7 +427,7 @@ function layout({lang, pathFor, title, description, body, ld = [], bodyClass = "
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="p:domain_verify" content="2d1a9a5cf918dd5b2e18eed646ac164e">
 <title>${esc(title)}</title>
-<meta name="description" content="${esc(description)}">${noindex?'\n<meta name="robots" content="noindex">':'\n<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">'}
+<meta name="description" content="${esc(description)}">${noindex||idx==="none"?'\n<meta name="robots" content="noindex, follow">':(idx==="google"?'\n<meta name="googlebot" content="noindex, follow">':"")+'\n<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">'}
 <link rel="canonical" href="${BASE}${self}">
 <link rel="alternate" type="application/rss+xml" title="perldeals – neue Deals" href="${BASE}/feed.xml">
 ${single ? "" : `<link rel="alternate" hreflang="de" href="${BASE}${lang==="de"?self:alt}">
@@ -885,6 +885,10 @@ const thinEnExpired = () => true;
 const thinEnLive = d => /^auto-/.test(d.id) && !GUIDES[d.id];
 /* 23.12. (Nico: Sprachen getrennt indexieren): EN-Deal-Seite indexieren, wenn ein echter englischer Titel vorliegt und es kein dünner Auto-Deal ist */
 const EN_OK = d => !!(d && d.title && d.title.en && (d.title.en !== d.title.de || globalThis.PD_TI.has(d.id)) && !thinEnLive(d));
+/* 25.12. (Nico: „wenn besser fürs Ranking, dann raus“): Automatisch importierte Deals brachten 3 von 41 Google-Klicks in 3 Monaten bei ~4.500 von 6.900 Seiten.
+   Live-Deals aus Amazon-API/Partner-Feed ohne eigene Kaufberatung: nur für Google noindex (Bing/ChatGPT dürfen weiter); abgelaufene: überall noindex. Beides nicht in der Sitemap.
+   Rückgängig: DEAL_IDX immer "" liefern. */
+const DEAL_IDX = d => GUIDES[d.id] ? "" : /^auto-/.test(d.id) || /Amazon-API/.test((d.note && d.note.de) || "") ? "google" : "";
 function buildExpired(lang, a){
   const de = lang==="de", u = UI[lang], t = a.title[lang] || a.title.de, cat = CATS[a.cat][lang][0];
   const alts = sorted.filter(x => x.cat === a.cat && !NP(x)).slice(3, 9);
@@ -907,7 +911,7 @@ function buildExpired(lang, a){
     ${followBox(lang)}
     ${alts.length?`<section class="section"><h2>${de?`Aktuelle ${esc(cat)}-Deals`:`Current ${esc(cat)} deals`}</h2><ul class="grid">${alts.map(x=>card(x, lang)).join("")}</ul><p class="prose"><a class="more" href="${R.cat[lang](a.cat)}">${de?"Alle Deals dieser Kategorie":"All deals in this category"}</a></p></section>`:""}
   </div>`;
-  layout({lang, single: de, noindex: de ? thinDe(a) : thinEnExpired(a), pathFor:l=>R.deal[l](a.id), title:`${de?"Abgelaufen":"Expired"}: ${t.split(",")[0]} · perldeals`, description:de?`Der Deal für ${t} ist abgelaufen. Aktuelle ${cat}-Deals und Preisalarm, damit du den nächsten nicht verpasst.`:`The deal on ${t} has ended. Current ${cat} deals and a price alert so you don't miss the next one.`, body});
+  layout({lang, single: de, idx: "none", noindex: de ? thinDe(a) : thinEnExpired(a), pathFor:l=>R.deal[l](a.id), title:`${de?"Abgelaufen":"Expired"}: ${t.split(",")[0]} · perldeals`, description:de?`Der Deal für ${t} ist abgelaufen. Aktuelle ${cat}-Deals und Preisalarm, damit du den nächsten nicht verpasst.`:`The deal on ${t} has ended. Current ${cat} deals and a price alert so you don't miss the next one.`, body});
 }
 
 /* Übersicht abgelaufener Deals (Nico 04.11.): zeigt, welche Perlen wir schon gefunden haben */
@@ -1044,7 +1048,7 @@ function buildDeal(lang, d){
     ${lang==="de" ? exploreBox() : ""}
   </div>
   <div class="mobile-cta">${NP(d) ? "" : `<span class="now">${eur(d.now, lang)}</span>`}<a class="btn btn-primary" href="${dealLink(d)}" ${AFF}>${u.atShop(shopName(d))} <span class="ad-tag">${u.ad}</span></a></div>`;
-  layout({lang, single: !EN_OK(d), noindex: lang==="en" && !EN_OK(d), esPath: EN_OK(d) && ES_DEAL(d) ? ES_PATH(d.id) : "", lastmod: String(d.checked || d.added || "").slice(0, 10), pathFor:l=>R.deal[l](d.id), title:`${seoTitle} · perldeals`, description:summary, body, ld:[...(product?[product]:[]), ...(dfaq.length?[faqLd(dfaq)]:[]), {"@context":"https://schema.org", ...cr.ld}], bodyClass:"has-cta", type:"product", image: fs.existsSync(`${SRC}/assets/og/deal/${d.id}.jpg`) ? `/assets/og/deal/${d.id}.jpg` : d.img && d.img.src.startsWith("/assets/products/") ? d.img.src : d.asin && d.img && /^https:\/\/m\.media-amazon\.com\//.test(d.img.src) ? d.img.src : (fs.existsSync(`${SRC}/assets/og/${d.id}.jpg`) ? `/assets/og/${d.id}.jpg` : `/assets/og/cat-${d.cat}.jpg`)});
+  layout({lang, single: !EN_OK(d), idx: DEAL_IDX(d), noindex: lang==="en" && !EN_OK(d), esPath: EN_OK(d) && ES_DEAL(d) ? ES_PATH(d.id) : "", lastmod: String(d.checked || d.added || "").slice(0, 10), pathFor:l=>R.deal[l](d.id), title:`${seoTitle} · perldeals`, description:summary, body, ld:[...(product?[product]:[]), ...(dfaq.length?[faqLd(dfaq)]:[]), {"@context":"https://schema.org", ...cr.ld}], bodyClass:"has-cta", type:"product", image: fs.existsSync(`${SRC}/assets/og/deal/${d.id}.jpg`) ? `/assets/og/deal/${d.id}.jpg` : d.img && d.img.src.startsWith("/assets/products/") ? d.img.src : d.asin && d.img && /^https:\/\/m\.media-amazon\.com\//.test(d.img.src) ? d.img.src : (fs.existsSync(`${SRC}/assets/og/${d.id}.jpg`) ? `/assets/og/${d.id}.jpg` : `/assets/og/cat-${d.cat}.jpg`)});
 }
 
 function buildGuide(lang, id){
