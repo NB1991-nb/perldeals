@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "fanttik-e1-max-mini-elektro-schraubendreher-set-50-in-1-magnet-wrx2",
+      "asin": "B0BGWRWRX2",
+      "brand": "Fanttik",
+      "cat": "tools",
+      "now": 39.99,
+      "was": 49.99,
+      "title": {
+        "de": "Fanttik E1 Max Mini Elektro Schraubendreher Set, 50 in 1 Magnetische Präzisions-Schraubendreher Kit, 2 Gänge Drehmoment, 5/32 Zoll …",
+        "en": "Fanttik E1 Max Mini Elektro Schraubendreher Set, 50 in 1 Magnetische Präzisions-Schraubendreher Kit, 2 Gänge Drehmoment, 5/32 Zoll …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 25.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Fanttik Innovation Germany (Marketplace).",
+        "en": "Amazon price via Amazon API on 25.12.2026; reference = list price (RRP) per Amazon. Sold by Fanttik Innovation Germany (marketplace)."
+      },
+      "added": "2026-12-25T16:22:00+01:00",
+      "checked": "2026-12-25T16:22:00+01:00",
+      "validUntil": "2026-12-30"
+    },
+    {
       "id": "queen-games-kingdom-builder-basisspiel-brettspiele-spass-ab-8-z2qo",
       "asin": "B006L6Z2QO",
       "brand": "Queen Games",
