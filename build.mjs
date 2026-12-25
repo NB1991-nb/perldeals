@@ -4,6 +4,7 @@ import path from "node:path";
 
 const SRC = "src", OUT = "dist";
 const DATA = JSON.parse(fs.readFileSync(`${SRC}/data/deals.json`, "utf8"));
+const RAW_DEALS = DATA.deals.slice(); // 25.12.: für die „abgelaufen“-Seiten, siehe ARCHIVE
 /* 23.12. (Nico: EN/ES wie DE): übersetzte Titel aus titles-i18n.json für Deals ohne eigenen EN-Titel */
 { const TI = fs.existsSync(`${SRC}/data/titles-i18n.json`) ? JSON.parse(fs.readFileSync(`${SRC}/data/titles-i18n.json`, "utf8")) : {};
   globalThis.PD_TI = new Set(Object.keys(TI)); // geprüfte Titel: auch gleichlautende Produktnamen gelten als übersetzt
@@ -874,6 +875,9 @@ const AUTO_ARCH = fs.existsSync(`${SRC}/data/auto-archive.json`) ? JSON.parse(fs
 { const today = new Date().toISOString().slice(0,10), liveIds = new Set(DATA.deals.map(d => d.id));
   for (const d of DATA.deals.filter(d => d.auto)) AUTO_ARCH[d.id] = Object.fromEntries(["id","shop","shopName","brand","cat","now","was","title","added","vegan"].filter(k => d[k] !== undefined).map(k => [k, d[k]]));
   for (const a of Object.values(AUTO_ARCH)) { if (liveIds.has(a.id)) delete a.ended; else if (!a.ended) a.ended = today; if (!ARCHIVE[a.id]) ARCHIVE[a.id] = a; }}
+/* 25.12.: Deals aus deals.json, die durch Enddatum oder Live-Preis rausfallen, fehlten in archive.json -> alte WhatsApp-/Facebook-Links liefen auf 404/403. Jetzt immer direkt aus deals.json ergänzen. */
+{ const liveIds = new Set(DATA.deals.map(d => d.id));
+  for (const d of RAW_DEALS) if (!liveIds.has(d.id) && !ARCHIVE[d.id]) ARCHIVE[d.id] = {...Object.fromEntries(["id","asin","shop","shopName","brand","cat","now","was","title","added","vegan"].filter(k => d[k] !== undefined).map(k => [k, d[k]])), ended: String(d.validUntil || new Date().toISOString()).slice(0, 10)}; }
 const LIVE = new Set(DATA.deals.map(d => d.id));
 const EXPIRED = Object.values(ARCHIVE).filter(a => !LIVE.has(a.id) && CATS[a.cat] && a.title);
 /* 06.12. (Nico: „mach alles so wie vorgeschlagen“): dünne Seiten nicht mehr indexieren, bleiben aber online.
@@ -3865,6 +3869,7 @@ ${Object.keys(SHOPS).map(k => `- [${SHOPS[k].name} Angebote](${BASE}${R.shop.de(
 fs.writeFileSync(`${OUT}/.htaccess`, `# perldeals — Apache configuration
 Options -Indexes
 ErrorDocument 404 /404.html
+ErrorDocument 403 /404.html
 AddType "text/vcard; charset=utf-8" .vcf
 
 <IfModule mod_rewrite.c>
@@ -3875,6 +3880,9 @@ RewriteCond %{HTTP_HOST} ^www\\. [NC]
 RewriteRule ^ https://perldeals.com%{REQUEST_URI} [L,R=301]
 # 09.12.2026: Feuerwerk-Kaufseite entfernt (perldeals ist gegen Feuerwerk)
 RewriteRule ^wissen/silvester-feuerwerk-kaufen-2026-ab-wann/?$ /wissen/silvester-ohne-feuerwerk-tiere-2026/ [L,R=301]
+# 25.12.2026: abgelaufene spanische Deal-Seiten auf die Übersicht leiten statt Fehlerseite
+RewriteCond %{DOCUMENT_ROOT}/es/ofertas/$1/index.html !-f
+RewriteRule ^es/ofertas/([^/]+)/?$ /es/ [L,R=302]
 # API internals are never reachable over the web
 RewriteRule ^(api/lib/|private(/|$)) - [F]
 # Never serve dotfiles
