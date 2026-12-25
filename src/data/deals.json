@@ -3,6 +3,44 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "tatay-gartenschlauch-5-m-superflex-3-4-1-2-innengewinde-und-au-6vqk",
+      "asin": "B086XC6VQK",
+      "brand": "TATAY",
+      "cat": "garden",
+      "now": 18.46,
+      "was": 27.59,
+      "title": {
+        "de": "TATAY Gartenschlauch 5 m Superflex 3/4\"-1/2\" Innengewinde und Aufhänger | Gartenschlauch Garten | Länge 7,5 m | 8 Strahlpositionen | 5 …",
+        "en": "TATAY Gartenschlauch 5 m Superflex 3/4\"-1/2\" Innengewinde und Aufhänger | Gartenschlauch Garten | Länge 7,5 m | 8 Strahlpositionen | 5 …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 25.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 25.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-25T08:22:00+01:00",
+      "checked": "2026-12-25T08:22:00+01:00",
+      "validUntil": "2026-12-30"
+    },
+    {
+      "id": "leafigure-2er-pack-high-waist-leggings-damen-mit-taschen-blick-pgnh",
+      "asin": "B0D6B1PGNH",
+      "brand": "Leafigure",
+      "cat": "sport",
+      "now": 10.78,
+      "was": 14.99,
+      "title": {
+        "de": "Leafigure 2er Pack High Waist Leggings Damen mit Taschen | Blickdichter Stoff, Elastischer 4-Wege-Stretch, Ideal für Gym, Yoga, Laufen …",
+        "en": "Leafigure 2er Pack High Waist Leggings Damen mit Taschen | Blickdichter Stoff, Elastischer 4-Wege-Stretch, Ideal für Gym, Yoga, Laufen …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 25.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Leafigure (Marketplace).",
+        "en": "Amazon price via Amazon API on 25.12.2026; reference = list price (RRP) per Amazon. Sold by Leafigure (marketplace)."
+      },
+      "added": "2026-12-25T08:22:00+01:00",
+      "checked": "2026-12-25T08:22:00+01:00",
+      "validUntil": "2027-01-06"
+    },
+    {
       "id": "arendo-wasserkocher-edelstahl-mit-temperatureinstellung-45c-10-y93x",
       "asin": "B0FJFKY93X",
       "brand": "Arendo",
