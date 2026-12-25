@@ -3,6 +3,63 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "queen-games-kingdom-builder-basisspiel-brettspiele-spass-ab-8-z2qo",
+      "asin": "B006L6Z2QO",
+      "brand": "Queen Games",
+      "cat": "toys",
+      "now": 26.99,
+      "was": 49.99,
+      "title": {
+        "de": "Queen Games Kingdom Builder - Basisspiel, Brettspiele Spaß ab 8 Jahren für 2-4 Spieler, Spiel des Jahres 2012, Gesellschaftsspiele für …",
+        "en": "Queen Games Kingdom Builder - Basisspiel, Brettspiele Spaß ab 8 Jahren für 2-4 Spieler, Spiel des Jahres 2012, Gesellschaftsspiele für …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 25.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Mogli-distribution (Marketplace).",
+        "en": "Amazon price via Amazon API on 25.12.2026; reference = list price (RRP) per Amazon. Sold by Mogli-distribution (marketplace)."
+      },
+      "added": "2026-12-25T15:22:00+01:00",
+      "checked": "2026-12-25T15:22:00+01:00",
+      "validUntil": "2026-12-30"
+    },
+    {
+      "id": "lacie-mobile-ssd-secure-1tb-10gbps-usb-3-1-type-c-pc-mac-ipad-b3ns",
+      "asin": "B0B8K9B3NS",
+      "brand": "LaCie",
+      "cat": "computer",
+      "now": 239,
+      "was": 401.99,
+      "title": {
+        "de": "LaCie Mobile SSD Secure 1TB, 10Gbps USB 3.1 Type C, PC Mac iPad & iPhone, Space Grey, Data Rescue Service (STKH1000800)",
+        "en": "LaCie Mobile SSD Secure 1TB, 10Gbps USB 3.1 Type C, PC Mac iPad & iPhone, Space Grey, Data Rescue Service (STKH1000800)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 25.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch MercadoActual (Marketplace).",
+        "en": "Amazon price via Amazon API on 25.12.2026; reference = list price (RRP) per Amazon. Sold by MercadoActual (marketplace)."
+      },
+      "added": "2026-12-25T15:22:00+01:00",
+      "checked": "2026-12-25T15:22:00+01:00",
+      "validUntil": "2026-12-30"
+    },
+    {
+      "id": "amzfast-gaming-monitor-curved-27-zoll-280hz-qhd-2560x1440-hdmi-383n",
+      "asin": "B0F32V383N",
+      "brand": "Amzfast",
+      "cat": "computer",
+      "now": 199.98,
+      "was": 259.99,
+      "title": {
+        "de": "Amzfast Gaming Monitor Curved 27 Zoll, 280Hz, QHD 2560x1440, HDMI 2.1x2 | DP 1.4, 1ms MPRT Adaptive Sync KI Gaming, 1500R, HDR400, 96% …",
+        "en": "Amzfast Gaming Monitor Curved 27 Zoll, 280Hz, QHD 2560x1440, HDMI 2.1x2 | DP 1.4, 1ms MPRT Adaptive Sync KI Gaming, 1500R, HDR400, 96% …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 25.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amzfast  Official (Marketplace).",
+        "en": "Amazon price via Amazon API on 25.12.2026; reference = list price (RRP) per Amazon. Sold by Amzfast  Official (marketplace)."
+      },
+      "added": "2026-12-25T15:22:00+01:00",
+      "checked": "2026-12-25T15:22:00+01:00",
+      "validUntil": "2026-12-30"
+    },
+    {
       "id": "biohy-geschirrspuelmittel-spuelmaschine-gewerblich-gastronomie-zp63",
       "asin": "B07M9YZP63",
       "brand": "BIOHY",
