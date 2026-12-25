@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "biohy-geschirrspuelmittel-spuelmaschine-gewerblich-gastronomie-zp63",
+      "asin": "B07M9YZP63",
+      "brand": "BIOHY",
+      "cat": "home",
+      "now": 13.29,
+      "was": 17.99,
+      "title": {
+        "de": "BiOHY Geschirrspülmittel Spülmaschine gewerblich Gastronomie (1 Liter) | Spülmittel zum Spülen von Hand – Fettlöser für Geschirr …",
+        "en": "BiOHY Geschirrspülmittel Spülmaschine gewerblich Gastronomie (1 Liter) | Spülmittel zum Spülen von Hand – Fettlöser für Geschirr …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 25.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch bioreiniger24com (Marketplace).",
+        "en": "Amazon price via Amazon API on 25.12.2026; reference = list price (RRP) per Amazon. Sold by bioreiniger24com (marketplace)."
+      },
+      "added": "2026-12-25T14:22:00+01:00",
+      "checked": "2026-12-25T14:22:00+01:00",
+      "validUntil": "2026-12-30"
+    },
+    {
       "id": "acclafit-smartwatch-damen-herren-1-85-hd-touch-fitnessuhr-mit-r6t7",
       "asin": "B0HMD1R6T7",
       "brand": "AcclaFit",
