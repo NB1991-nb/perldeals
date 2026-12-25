@@ -3,6 +3,177 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "acclafit-smartwatch-damen-herren-1-85-hd-touch-fitnessuhr-mit-r6t7",
+      "asin": "B0HMD1R6T7",
+      "brand": "AcclaFit",
+      "cat": "watch",
+      "now": 29.99,
+      "was": 139.99,
+      "title": {
+        "de": "AcclaFit Smartwatch Damen Herren, 1,85\" HD Touch Fitnessuhr mit Telefonfunktion, 140+Sportmodi Smart Watch Fitness Tracker mit …",
+        "en": "AcclaFit Smartwatch Damen Herren, 1,85\" HD Touch Fitnessuhr mit Telefonfunktion, 140+Sportmodi Smart Watch Fitness Tracker mit …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 25.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch FURUID (Marketplace).",
+        "en": "Amazon price via Amazon API on 25.12.2026; reference = was-price per Amazon. Sold by FURUID (marketplace)."
+      },
+      "added": "2026-12-25T13:22:00+01:00",
+      "checked": "2026-12-25T13:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "lefant-m280-roller-complete-saugroboter-mit-wischfunktion-20-0-sgzv",
+      "asin": "B0HC6DSGZV",
+      "brand": "Lefant",
+      "cat": "home",
+      "now": 299.99,
+      "was": 699.99,
+      "title": {
+        "de": "Lefant M280 Roller Complete Saugroboter mit Wischfunktion, 20.000Pa | 100% Verhedderungsfrei, Rollenmopp 5cm Ausfahrbarer & 10mm …",
+        "en": "Lefant M280 Roller Complete Saugroboter mit Wischfunktion, 20.000Pa | 100% Verhedderungsfrei, Rollenmopp 5cm Ausfahrbarer & 10mm …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 25.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Lefant Robotics (Marketplace).",
+        "en": "Amazon price via Amazon API on 25.12.2026; reference = list price (RRP) per Amazon. Sold by Lefant Robotics (marketplace)."
+      },
+      "added": "2026-12-25T13:22:00+01:00",
+      "checked": "2026-12-25T13:22:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "reanimal-playstation-5-dpp6",
+      "asin": "B0FJRXDPP6",
+      "brand": "THQ Nordic",
+      "cat": "computer",
+      "now": 20.9,
+      "was": 39.99,
+      "title": {
+        "de": "REANIMAL - PlayStation 5",
+        "en": "REANIMAL - PlayStation 5"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 25.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 25.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-25T13:22:00+01:00",
+      "checked": "2026-12-25T13:22:00+01:00",
+      "validUntil": "2026-12-30"
+    },
+    {
+      "id": "schmidt-spiele-49468-morty-sorty-magic-shop-famileinspiel-stra-58ht",
+      "asin": "B0G7ZX58HT",
+      "brand": "Schmidt",
+      "cat": "toys",
+      "now": 19.99,
+      "was": 32.99,
+      "title": {
+        "de": "Schmidt Spiele 49468 Morty Sorty, Magic Shop, Famileinspiel, Strategiespiel, Blau, Grün, Gelb",
+        "en": "Schmidt Spiele 49468 Morty Sorty, Magic Shop, Famileinspiel, Strategiespiel, Blau, Grün, Gelb"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 25.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 25.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-25T13:22:00+01:00",
+      "checked": "2026-12-25T13:22:00+01:00",
+      "validUntil": "2026-12-30"
+    },
+    {
+      "id": "schmidt-spiele-49341-die-quacksalber-von-quedlinburg-kennerspi-98tw",
+      "asin": "B079MN98TW",
+      "brand": "Schmidt",
+      "cat": "toys",
+      "now": 19.99,
+      "was": 32.49,
+      "title": {
+        "de": "Schmidt Spiele 49341 Die Quacksalber von Quedlinburg, Kennerspiel des Jahres 2018, blau",
+        "en": "Schmidt Spiele 49341 Die Quacksalber von Quedlinburg, Kennerspiel des Jahres 2018, blau"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 25.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 25.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-25T13:22:00+01:00",
+      "checked": "2026-12-25T13:22:00+01:00",
+      "validUntil": "2026-12-30"
+    },
+    {
+      "id": "kosmos-cascadia-im-herzen-der-natur-spiel-des-jahres-2022-bret-6jxs",
+      "asin": "B09QQR6JXS",
+      "brand": "Kosmos",
+      "cat": "toys",
+      "now": 22.99,
+      "was": 36.99,
+      "title": {
+        "de": "Kosmos Cascadia - Im Herzen der Natur, Spiel des Jahres 2022 | Brettspiel mit Holz-Elementen, Familienspiel für 1-4 Personen ab 10 …",
+        "en": "Kosmos Cascadia - Im Herzen der Natur, Spiel des Jahres 2022 | Brettspiel mit Holz-Elementen, Familienspiel für 1-4 Personen ab 10 …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 25.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 25.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-25T13:22:00+01:00",
+      "checked": "2026-12-25T13:22:00+01:00",
+      "validUntil": "2026-12-30"
+    },
+    {
+      "id": "brpom-starthilfe-powerbank-9000a-12v-auto-batteriestarter-1580-ysd2",
+      "asin": "B0HPJBYSD2",
+      "brand": "BRPOM",
+      "cat": "tools",
+      "now": 38.99,
+      "was": 59.99,
+      "title": {
+        "de": "BRPOM Starthilfe Powerbank 9000A 12V, Auto Batteriestarter 15800mAh mit LED | 9000A Starthilfe Powerbank für 12V-Autos, Benziner bis …",
+        "en": "BRPOM Starthilfe Powerbank 9000A 12V, Auto Batteriestarter 15800mAh mit LED | 9000A Starthilfe Powerbank für 12V-Autos, Benziner bis …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 25.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch BRPOM  XX (Marketplace).",
+        "en": "Amazon price via Amazon API on 25.12.2026; reference = list price (RRP) per Amazon. Sold by BRPOM  XX (marketplace)."
+      },
+      "added": "2026-12-25T13:22:00+01:00",
+      "checked": "2026-12-25T13:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
+      "id": "druckerpatronen-575-576-xl-ersatz-fuer-canon-pixma-tr4755i-ts3-wb26",
+      "asin": "B0FH59WB26",
+      "brand": "CanPick",
+      "cat": "computer",
+      "now": 28.87,
+      "was": 38.99,
+      "title": {
+        "de": "Druckerpatronen 575 576 XL Ersatz für Canon PIXMA TR4755i TS3750i TR4700 | PG 575 XL 576 XL Ersatz für Canon 575 576 für PIXMA TR4750i …",
+        "en": "Druckerpatronen 575 576 XL Ersatz für Canon PIXMA TR4755i TS3750i TR4700 | PG 575 XL 576 XL Ersatz für Canon 575 576 für PIXMA TR4750i …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 25.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Heyi_Labor (Marketplace).",
+        "en": "Amazon price via Amazon API on 25.12.2026; reference = list price (RRP) per Amazon. Sold by Heyi_Labor (marketplace)."
+      },
+      "added": "2026-12-25T13:22:00+01:00",
+      "checked": "2026-12-25T13:22:00+01:00",
+      "validUntil": "2026-12-30"
+    },
+    {
+      "id": "biohy-wischroboter-reinigungsmittel-station-saugwischer-frisch-7mtf",
+      "asin": "B0CGRQ7MTF",
+      "brand": "BIOHY",
+      "cat": "home",
+      "now": 13.29,
+      "was": 17.36,
+      "title": {
+        "de": "BiOHY Wischroboter Reinigungsmittel Station & Saugwischer, Frischeduft 1l | Passend für Roborock, Dreame, Tineco, Ecovacs & Mova: …",
+        "en": "BiOHY Wischroboter Reinigungsmittel Station & Saugwischer, Frischeduft 1l | Passend für Roborock, Dreame, Tineco, Ecovacs & Mova: …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 25.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch bioreiniger24com (Marketplace).",
+        "en": "Amazon price via Amazon API on 25.12.2026; reference = list price (RRP) per Amazon. Sold by bioreiniger24com (marketplace)."
+      },
+      "added": "2026-12-25T13:22:00+01:00",
+      "checked": "2026-12-25T13:22:00+01:00",
+      "validUntil": "2026-12-30"
+    },
+    {
       "id": "tatay-gartenschlauch-5-m-superflex-3-4-1-2-innengewinde-und-au-6vqk",
       "asin": "B086XC6VQK",
       "brand": "TATAY",
@@ -1482,25 +1653,6 @@
       },
       "added": "2026-12-23T08:22:00+01:00",
       "checked": "2026-12-23T08:22:00+01:00",
-      "validUntil": "2026-12-28"
-    },
-    {
-      "id": "rasiermesser-herren-mit-100-premium-gtex-rasierklingen-lederta-gg9t",
-      "asin": "B0D31TGG9T",
-      "brand": "GTEX",
-      "cat": "beauty",
-      "now": 9.99,
-      "was": 19.99,
-      "title": {
-        "de": "Rasiermesser Herren mit 100 Premium GTEX Rasierklingen & Ledertasche - 2 Rasiermesser & 100 Rasierklinge - Straight Razor Bartmesser Ustura",
-        "en": "Rasiermesser Herren mit 100 Premium GTEX Rasierklingen & Ledertasche - 2 Rasiermesser & 100 Rasierklinge - Straight Razor Bartmesser Ustura"
-      },
-      "note": {
-        "de": "Amazon-Preis laut Amazon-API am 23.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch GTEX Health Care (Marketplace).",
-        "en": "Amazon price via Amazon API on 23.12.2026; reference = list price (RRP) per Amazon. Sold by GTEX Health Care (marketplace)."
-      },
-      "added": "2026-12-23T07:22:00+01:00",
-      "checked": "2026-12-23T07:22:00+01:00",
       "validUntil": "2026-12-28"
     },
     {
