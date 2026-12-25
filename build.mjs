@@ -3395,7 +3395,8 @@ function buildResellerMore(){
 const TOPICS_EN = fs.existsSync(`${SRC}/data/topics-en.json`) ? JSON.parse(fs.readFileSync(`${SRC}/data/topics-en.json`, "utf8")) : {};
 const MONTHS_EN = ["January","February","March","April","May","June","July","August","September","October","November","December"];
 const MONTH_EN = `${MONTHS_EN[NOW_D.getMonth()]} ${NOW_D.getFullYear()}`;
-const TOPIC_EN_PATH = T => `/en/offers/${slugify(TOPICS_EN[T.slug].kw)}/`;
+for (const v of Object.values(TOPICS_EN)) { v.path = slugify(v.kw); v.kw = v.kw.replace(/ deals$/i, ""); v.title ||= `${v.h} in Germany: Checked Prices`; } // URL bleibt, Anzeige ohne doppeltes „deals“
+const TOPIC_EN_PATH = T => `/en/offers/${TOPICS_EN[T.slug].path}/`;
 const BRAND_EN_PATH = k => `/en/brand/${k}/`;
 const WISSEN_EN = fs.existsSync(`${SRC}/data/wissen-en.json`) ? JSON.parse(fs.readFileSync(`${SRC}/data/wissen-en.json`, "utf8")) : {};
 const WISSEN_EN_PATH = slug => `/en/knowledge/${WISSEN_EN[slug].enSlug}/`;

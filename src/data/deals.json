@@ -3,6 +3,82 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "arendo-wasserkocher-edelstahl-mit-temperatureinstellung-45c-10-y93x",
+      "asin": "B0FJFKY93X",
+      "brand": "Arendo",
+      "cat": "kitchen",
+      "now": 39.72,
+      "was": 54.85,
+      "title": {
+        "de": "Arendo - Wasserkocher Edelstahl mit Temperatureinstellung - 45°C-100°C - 1.5 Liter - Doppelwand - BPA frei - Warmhaltefunktion …",
+        "en": "Arendo - Wasserkocher Edelstahl mit Temperatureinstellung - 45°C-100°C - 1.5 Liter - Doppelwand - BPA frei - Warmhaltefunktion …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 25.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch CSL-Computer (Marketplace).",
+        "en": "Amazon price via Amazon API on 25.12.2026; reference = was-price per Amazon. Sold by CSL-Computer (marketplace)."
+      },
+      "added": "2026-12-25T07:22:00+01:00",
+      "checked": "2026-12-25T07:22:00+01:00",
+      "validUntil": "2027-01-07"
+    },
+    {
+      "id": "sparrow-trinkflasche-mit-strohhalm-tritan-wasserflasche-sport-pzp2",
+      "asin": "B0DTP6PZP2",
+      "brand": "Super Sparrow",
+      "cat": "sport",
+      "now": 12.39,
+      "was": 16.59,
+      "title": {
+        "de": "Sparrow Trinkflasche mit Strohhalm - Tritan Wasserflasche Sport - 1L | Flasche, Auslaufsicher, Spülmaschinenfest, Fahrrad, Fitness …",
+        "en": "Sparrow Trinkflasche mit Strohhalm - Tritan Wasserflasche Sport - 1L | Flasche, Auslaufsicher, Spülmaschinenfest, Fahrrad, Fitness …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 25.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 25.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-25T07:22:00+01:00",
+      "checked": "2026-12-25T07:22:00+01:00",
+      "validUntil": "2027-01-02"
+    },
+    {
+      "id": "hychika-akkuschrauber-cordless-screwdriver-6nm-drehmoment-und-k2rk",
+      "asin": "B086SQK2RK",
+      "brand": "HYCHIKA BETTER TOOLS FOR BETTER LIFE",
+      "cat": "tools",
+      "now": 17.42,
+      "was": 21.99,
+      "title": {
+        "de": "HYCHIKA Akkuschrauber, Cordless Screwdriver 6N·m Drehmoment und 2000mAh Akku 3,6V mit 20 Zubehörteilen, LED Licht, Magnetfutter für …",
+        "en": "HYCHIKA Akkuschrauber, Cordless Screwdriver 6N·m Drehmoment und 2000mAh Akku 3,6V mit 20 Zubehörteilen, LED Licht, Magnetfutter für …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 25.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 25.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-25T07:22:00+01:00",
+      "checked": "2026-12-25T07:22:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "gemful-trinkflasche-sport-750ml-breite-oeffnung-drueckbare-gym-41lj",
+      "asin": "B0877241LJ",
+      "brand": "GEMFUL",
+      "cat": "sport",
+      "now": 11.19,
+      "was": 13.99,
+      "title": {
+        "de": "GEMFUL Trinkflasche Sport 750ml Breite Öffnung Drückbare Gym Sport Freizeit Mtb Rennrad Flaschen",
+        "en": "GEMFUL Trinkflasche Sport 750ml Breite Öffnung Drückbare Gym Sport Freizeit Mtb Rennrad Flaschen"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 25.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch DRHOUSE-UK (Marketplace).",
+        "en": "Amazon price via Amazon API on 25.12.2026; reference = list price (RRP) per Amazon. Sold by DRHOUSE-UK (marketplace)."
+      },
+      "added": "2026-12-25T07:22:00+01:00",
+      "checked": "2026-12-25T07:22:00+01:00",
+      "validUntil": "2026-12-30"
+    },
+    {
       "id": "sycelu-k2-rf-fernbedienung-zum-seitenwenden-zum-lesen-auf-kind-4spj",
       "asin": "B0CQLF4SPJ",
       "brand": "Sycelu",

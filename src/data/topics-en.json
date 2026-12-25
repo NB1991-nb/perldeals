@@ -1021,5 +1021,37 @@
    "For gaming look for HDMI 2.1 or 120 Hz – few 43-inch models have it.",
    "Small TVs often sound thin – a soundbar helps."
   ]
+ },
+ "dashcam": {
+  "kw": "dashcam deals",
+  "h": "Dashcam Deals",
+  "intro": "Dashcams for cars and campers with checked discounts – from simple front cameras to front and rear sets.",
+  "tips": [
+   "Use short loop recording so old footage is overwritten. Permanent recording without cause is not allowed in Germany for data protection reasons.",
+   "An impact sensor saves the clip automatically after a crash.",
+   "Parking mode usually needs a hardwire kit.",
+   "Check whether a memory card is included and which size is supported."
+  ]
+ },
+ "starthilfe-powerbank": {
+  "kw": "jump starter deals",
+  "h": "Portable Jump Starter Deals",
+  "intro": "Portable jump starters for a flat car battery in winter – with checked discounts and no second car needed.",
+  "tips": [
+   "Compare the engine size stated for petrol and diesel. Diesel engines need more current.",
+   "The clamps should be protected against reverse polarity and short circuits.",
+   "Recharge the unit every few months so it works when you need it.",
+   "Read the manuals of your car and the device first, especially for hybrid and electric cars."
+  ]
+ },
+ "druckerpatronen": {
+  "kw": "printer ink deals",
+  "h": "Printer Ink Deals",
+  "intro": "Printer cartridges with checked discounts – mainly low-cost alternatives for HP and Canon.",
+  "tips": [
+   "Compare the price per page, not per cartridge. XL cartridges are often cheaper to run.",
+   "Check the exact cartridge number and your printer model before buying.",
+   "Third-party cartridges can trigger a printer warning. Read reviews for your model first."
+  ]
  }
 }

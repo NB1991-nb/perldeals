@@ -2783,5 +2783,46 @@
    "Für Wolle und Seide gibt es eigene Streifen; normale Blätter sind dafür oft nicht geeignet.",
    "Bei sehr verschmutzter Wäsche kann ein zweites Blatt nötig sein – das erhöht die Kosten pro Wäsche."
   ]
+ },
+ {
+  "slug": "dashcam",
+  "kw": "Dashcam",
+  "h": "Dashcams im Angebot",
+  "re": "Dashcam",
+  "group": "foto",
+  "intro": "Dashcams für Auto und Wohnmobil mit geprüftem Rabatt – von der einfachen Frontkamera bis zum Set mit Heckkamera.",
+  "tips": [
+   "Stelle eine kurze Schleifenaufnahme ein, bei der alte Videos automatisch überschrieben werden. Dauerhaftes Filmen ohne Anlass ist in Deutschland aus Datenschutzgründen nicht erlaubt.",
+   "Ein Aufprallsensor sichert die Aufnahme bei einem Unfall automatisch.",
+   "Für den Parkmodus brauchst du meist ein Kabel für den Festanschluss.",
+   "Prüfe, ob eine Speicherkarte dabei ist und welche Größe die Kamera höchstens annimmt."
+  ]
+ },
+ {
+  "slug": "starthilfe-powerbank",
+  "kw": "Starthilfe-Powerbank",
+  "h": "Starthilfe-Powerbanks im Angebot",
+  "re": "Starthilfe",
+  "group": "werkzeug",
+  "intro": "Mobile Starthilfe für die leere Autobatterie im Winter – mit geprüftem Rabatt und ohne zweites Auto.",
+  "tips": [
+   "Vergleiche, für welchen Hubraum das Gerät bei Benzin und Diesel angegeben ist. Diesel brauchen mehr Strom.",
+   "Die Klemmen sollten vor Verpolung und Kurzschluss geschützt sein.",
+   "Lade das Gerät alle paar Monate nach, sonst ist es im Ernstfall selbst leer.",
+   "Lies vor dem ersten Einsatz die Anleitung von Auto und Gerät, besonders bei Hybrid- und Elektroautos."
+  ]
+ },
+ {
+  "slug": "druckerpatronen",
+  "kw": "Druckerpatronen",
+  "h": "Druckerpatronen im Angebot",
+  "re": "Druckerpatrone|Tintenpatrone|\\bToner\\b",
+  "group": "computer",
+  "intro": "Druckerpatronen mit geprüftem Rabatt – vor allem günstige Alternativen für HP und Canon.",
+  "tips": [
+   "Vergleiche den Preis pro Seite, nicht pro Patrone. XL-Patronen sind oft günstiger im Verbrauch.",
+   "Prüfe vor dem Kauf die genaue Nummer der Patrone und das Modell deines Druckers.",
+   "Bei Patronen anderer Hersteller kann der Drucker eine Warnung zeigen. Lies vorher Erfahrungen zu deinem Modell."
+  ]
  }
 ]

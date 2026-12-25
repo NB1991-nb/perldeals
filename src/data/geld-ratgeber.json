@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-25",
  "items": [
   {
    "slug": "altersvorsorgedepot-2027",
@@ -2765,6 +2765,194 @@
     [
      "Sparkasse.de: Bankschließfächer richtig nutzen (Januar 2026)",
      "https://www.sparkasse.de/aktuelles/bankschliessfaecher-richtig-nutzen.html"
+    ]
+   ],
+   "vergleich": []
+  },
+  {
+   "slug": "minijob-2027-verdienstgrenze",
+   "kat": "Steuern",
+   "updated": "2026-12-25",
+   "title": "Minijob 2027: 633 € Grenze, Stunden und was noch geplant ist",
+   "desc": "Ab Januar 2027 darfst du im Minijob 633 € im Monat verdienen. Wie viele Stunden das sind, was bei Mehrarbeit gilt und welche Änderungen erst geplant sind.",
+   "lead": "Kurze Antwort: Ab dem 1. Januar 2027 liegt die Grenze im Minijob bei 633 € im Monat, bisher waren es 603 €. Der Mindestlohn steigt gleichzeitig von 13,90 auf 14,60 € pro Stunde. Wer zum Mindestlohn arbeitet, bekommt also mehr Geld, darf aber weiterhin nur rund 43 Stunden im Monat arbeiten.",
+   "sections": [
+    [
+     "Wie viele Stunden sind 2027 erlaubt?",
+     [
+      "Das hängt von deinem Stundenlohn ab. Teile 633 € durch deinen Lohn, dann hast du die Stunden pro Monat:",
+      "14,60 € pro Stunde: rund 43 Stunden im Monat.",
+      "15 € pro Stunde: rund 42 Stunden im Monat.",
+      "18 € pro Stunde: rund 35 Stunden im Monat.",
+      "Verdienst du bisher weniger als 14,60 €, muss dein Arbeitgeber den Lohn zum Jahreswechsel grundsätzlich anheben."
+     ]
+    ],
+    [
+     "Es zählt der Durchschnitt, nicht der einzelne Monat",
+     [
+      "Aufs Jahr gerechnet sind 7.596 € möglich. Dein Verdienst darf also schwanken. Ein Beispiel der Minijob-Zentrale: drei Monate mit 750 € und neun Monate mit 500 € ergeben 6.750 € im Jahr. Das bleibt ein Minijob.",
+      "Vorsicht bei fest zugesagtem Weihnachtsgeld: Es zählt mit. Wer schon jeden Monat 633 € bekommt, hat dafür keinen Platz mehr."
+     ]
+    ],
+    [
+     "Was gilt, wenn du einspringen musst?",
+     [
+      "Fällt zum Beispiel eine Kollegin krank aus, darfst du die Grenze ausnahmsweise überschreiten. Das geht in höchstens zwei Monaten innerhalb eines Jahres und bis zum Doppelten, 2027 also bis 1.266 € im Monat.",
+      "Das muss unvorhersehbar sein. Geplante Mehrarbeit, etwa im Weihnachtsgeschäft, fällt nicht darunter."
+     ]
+    ],
+    [
+     "Ab 633,01 € beginnt der Midijob",
+     [
+      "Verdienst du regelmäßig mehr als 633 € und höchstens 2.000 € im Monat, bist du im sogenannten Übergangsbereich. Dann zahlst du Sozialbeiträge, aber weniger als bei einem normalen Job. Dafür bist du auch über den Job kranken- und arbeitslosenversichert."
+     ]
+    ],
+    [
+     "Rentenversicherung: Befreiung lässt sich zurücknehmen",
+     [
+      "Im Minijob zahlst du normalerweise 3,6 % selbst in die Rentenversicherung ein, bei 633 € sind das knapp 23 € im Monat. Davon kannst du dich befreien lassen.",
+      "Seit dem 1. Juli 2026 kannst du eine solche Befreiung einmalig wieder aufheben. Der Antrag läuft über deinen Arbeitgeber und gilt nur für die Zukunft."
+     ]
+    ],
+    [
+     "Beschlossen oder nur geplant?",
+     [
+      "Beschlossen: 633 € Grenze, 14,60 € Mindestlohn und für gewerbliche Arbeitgeber ein höherer Pauschalbeitrag zur Krankenversicherung von 17,5 statt 13 %. In Privathaushalten bleibt es bei 5 %.",
+      "Geplant, aber laut Presseberichten vom Dezember 2026 noch nicht endgültig beschlossen: eine höhere Pauschsteuer von 5 statt 2 %. Ein Entwurf sieht außerdem vor, dass die Befreiung von der Rentenversicherung ab 2028 wegfällt und die Grenze bei 633 € stehen bleibt.",
+      "Was sich sonst noch ändert, steht unter /geld/ratgeber/was-aendert-sich-2027-geld/."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Wie viel darf ich 2027 im Minijob verdienen?",
+     "633 € im Monat im Durchschnitt, also 7.596 € im Jahr."
+    ],
+    [
+     "Wie hoch ist der Mindestlohn 2027?",
+     "14,60 € brutto pro Stunde ab dem 1. Januar 2027. Er gilt grundsätzlich auch im Minijob."
+    ],
+    [
+     "Wie viele Stunden darf ich 2027 im Minijob arbeiten?",
+     "Beim Mindestlohn rund 43 Stunden im Monat. Bei höherem Stundenlohn sind es entsprechend weniger."
+    ],
+    [
+     "Darf ich im Minijob einmal mehr verdienen?",
+     "Ja, wenn es unvorhersehbar ist: in höchstens zwei Monaten innerhalb eines Jahres und 2027 bis 1.266 € im Monat."
+    ],
+    [
+     "Ab wann ist es ein Midijob?",
+     "Ab einem regelmäßigen Verdienst von 633,01 € bis 2.000 € im Monat."
+    ]
+   ],
+   "sources": [
+    [
+     "Deutsche Rentenversicherung: Minijob-Verdienstgrenze steigt 2027 (9. Dezember 2026)",
+     "https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2026/261209_minijob_grenze_erhoeht"
+    ],
+    [
+     "Stuttgarter Zeitung: Was sich für Minijobber ab Januar 2027 ändert (Dezember 2026)",
+     "https://www.stuttgarter-zeitung.de/wirtschaft/mindestlohn-und-verdienstgrenze-steigen-was-sich-fuer-minijobber-ab-januar-2027-aendert-79869255.html"
+    ],
+    [
+     "Volksstimme/dpa: Minijob, das ändert sich 2027 (Oktober 2026)",
+     "https://www.volksstimme.de/leben/job-und-bildung/minijob-das-andert-sich-2027-4342053"
+    ],
+    [
+     "Deutsche Rentenversicherung: Befreiung einmalig widerrufbar (5. Juni 2026)",
+     "https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2026/260605-minijob-befreiung-rv-pflicht"
+    ]
+   ],
+   "vergleich": [
+    "girokonto"
+   ]
+  },
+  {
+   "slug": "privatverkauf-steuer-ebay-kleinanzeigen-vinted",
+   "kat": "Steuern",
+   "updated": "2026-12-25",
+   "title": "Geschenke weiterverkaufen: Wann das Finanzamt mitliest",
+   "desc": "eBay, Kleinanzeigen und Vinted melden ab 30 Verkäufen oder 2.000 € im Jahr. Wann du wirklich Steuern zahlst und was bei Uhren, Schmuck und Sammlungen gilt.",
+   "lead": "Kurze Antwort: Wer unpassende Geschenke und gebrauchte Alltagssachen verkauft, zahlt darauf in der Regel keine Steuern. Plattformen melden Verkäufe aber ans Bundeszentralamt für Steuern, sobald du 30 Verkäufe oder mehr als 2.000 € im Jahr erreichst. Die Meldung ist nur eine Information und noch keine Steuer.",
+   "sections": [
+    [
+     "Ab wann melden eBay, Kleinanzeigen und Vinted?",
+     [
+      "Gemeldet wird, wenn du auf einer Plattform im Kalenderjahr mindestens 30 Verkäufe hast oder mehr als 2.000 € einnimmst. Eine der beiden Grenzen reicht. Jede Plattform zählt für sich.",
+      "Übermittelt werden unter anderem Name, Geburtsdatum, Adresse, Steuer-ID, Bankverbindung, Zahl der Verkäufe und Erlöse. Die Meldung für 2026 muss bis zum 31. Januar 2027 raus. Bei eBay bekommst du eine Kopie."
+     ]
+    ],
+    [
+     "Geschenke und Alltagssachen: meist steuerfrei",
+     [
+      "Kleidung, Spielzeug, Bücher, Möbel oder ein Fernseher verlieren durch Nutzung an Wert. Solche Gegenstände des täglichen Gebrauchs kannst du gelegentlich verkaufen, ohne Steuern zu zahlen. Das gilt auch, wenn du dabei über die Meldegrenze kommst.",
+      "Vor dem Verkauf lohnt sich ein Blick auf den Umtausch, denn dort bekommst du oft mehr zurück: /wissen/umtausch-weihnachtsgeschenke/."
+     ]
+    ],
+    [
+     "Uhren, Schmuck, Gold und Sammlerstücke: ein Jahr warten",
+     [
+      "Bei Wertgegenständen, die nicht dem täglichen Gebrauch dienen, kann ein Gewinn steuerpflichtig sein, wenn zwischen Kauf und Verkauf höchstens ein Jahr liegt. Danach ist er in der Regel steuerfrei.",
+      "Die Freigrenze liegt bei 1.000 € Gewinn im Jahr. Wer sie erreicht, versteuert den ganzen Gewinn und nicht nur den Teil darüber.",
+      "Es zählt der Gewinn, nicht der Verkaufspreis: Hast du eine Uhr für 800 € gekauft und für 1.100 € verkauft, sind das 300 € abzüglich Gebühren."
+     ]
+    ],
+    [
+     "Wann gilt der Verkauf als gewerblich?",
+     [
+      "Eine feste Zahl gibt es nicht, das Finanzamt schaut auf das Gesamtbild. Typische Anzeichen sind viele Verkäufe über längere Zeit, häufig neue Ware, Verkäufe für andere und vor allem der Einkauf mit dem Ziel, teurer weiterzuverkaufen.",
+      "Wer so handelt, muss ein Gewerbe anmelden. Dann kommen auch Umsatzsteuer, Widerrufsrecht und Gewährleistung ins Spiel."
+     ]
+    ],
+    [
+     "Checkliste für deine Verkäufe",
+     [
+      "1. Kaufbelege und Fotos aufheben, vor allem bei teuren Sachen.",
+      "2. Verkäufe und Gebühren am Jahresende von der Plattform herunterladen.",
+      "3. Steuer-ID bei der Plattform hinterlegen, wenn sie danach fragt.",
+      "4. Kommt ein Brief vom Finanzamt: fristgerecht antworten und erklären, was du verkauft hast.",
+      "5. Beim Verkauf auf Betrugsmaschen achten: /wissen/kleinanzeigen-betrug-erkennen/."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Muss ich verkaufte Weihnachtsgeschenke versteuern?",
+     "Bei normalen Alltagssachen in der Regel nicht. Aufpassen musst du bei Wertgegenständen wie Schmuck, Uhren oder Gold, wenn sie erst vor höchstens einem Jahr gekauft wurden."
+    ],
+    [
+     "Werden 30 Verkäufe automatisch besteuert?",
+     "Nein. Ab 30 Verkäufen wird nur gemeldet. Steuern fallen erst an, wenn du steuerpflichtigen Gewinn machst."
+    ],
+    [
+     "Zählen die 30 Verkäufe für alle Plattformen zusammen?",
+     "Nein, die Grenze gilt je Plattform und Kalenderjahr."
+    ],
+    [
+     "Wie hoch ist die Freigrenze für private Verkäufe?",
+     "1.000 € Gewinn im Jahr. Sobald der Gewinn diese Grenze erreicht, ist er komplett steuerpflichtig."
+    ],
+    [
+     "Sind Verkäufe aus einer privaten Sammlung steuerpflichtig?",
+     "Meist nicht, wenn du die Stücke länger als ein Jahr hattest. Kaufst du gezielt zum Weiterverkauf, kann es gewerblich sein. Im Zweifel hilft eine Steuerberatung."
+    ]
+   ],
+   "sources": [
+    [
+     "VLH: Verkaufsportale müssen Daten offenlegen (11. Mai 2026)",
+     "https://www.vlh.de/wissen-service/steuer-nachrichten/ebay-co-verkaufsportale-muessen-daten-offen-legen.html"
+    ],
+    [
+     "eBay: Informationen zu DAC7 für private Verkäufer",
+     "https://pages.ebay.de/dac7"
+    ],
+    [
+     "web.de/dpa: Privatverkäufe, wann sich das Finanzamt interessiert",
+     "https://web.de/magazine/ratgeber/finanzen-verbraucher/privatverkaeufe-finanzamt-interessiert-42536146"
+    ],
+    [
+     "ING: Plattformen-Steuertransparenzgesetz",
+     "https://www.ing.de/wissen/plattformen-steuertransparenzgesetz/"
     ]
    ],
    "vergleich": []
