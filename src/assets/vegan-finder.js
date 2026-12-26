@@ -6,6 +6,9 @@
   var inp = document.getElementById("vf-q"), out = document.getElementById("vf-out"), tag = form.getAttribute("data-tag"), DB = null, run = 0, typing = false, key = "", last = "", timer = 0, net = 0;
   var STOP = /^(vegan\w*|pflanzlich\w*|alternative\w*|ersatz|ersetzen|statt|ohne|mit|zu|zum|zur|f(ü|ue)r|der|die|das|den|dem|ein|eine|einen|einem|ist|sind|gibt|es|was|welche\w*|kann|ich|man|suche|finde|bitte|und|oder|von|in|im|als|wie|wo|kaufen|nehmen|marke|produkt\w*)$/;
   var PLANT = /^(mandel|erdnuss|kokos|hafer|soja|reis|cashew|nuss|haselnuss|kakao|shea|hanf|erbsen|dinkel|kürbiskern|sesam|tofu)/;
+  // kleiner Assistent: idle → listen (beim Tippen) → search → happy bzw. sorry
+  var bot = document.getElementById("vf-bot"), botT = 0;
+  function mood(m, back) { if (!bot) return; clearTimeout(botT); bot.setAttribute("data-s", m); if (back) botT = setTimeout(function () { bot.setAttribute("data-s", "idle"); }, back); }
   function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
   function norm(s) { return String(s).toLowerCase().replace(/[^a-zäöüß0-9 -]+/g, " ").replace(/\s+/g, " ").trim(); }
   function link(href, text, ad, cls) { var a = el("a", cls || "", text); a.href = href; if (ad) { a.target = "_blank"; a.rel = "sponsored nofollow noopener"; a.appendChild(document.createTextNode(" ")); a.appendChild(el("span", "ad-tag", "Anzeige")); } return a; }
@@ -32,7 +35,12 @@
     i.onerror = function () { w.remove(); }; w.appendChild(i); return w;
   }
   function put(li, src) { var w = img(src); if (w) li.appendChild(w); }
-  function badge(ok, text) { return el("span", "vf-b " + (ok ? "vf-ok" : "vf-un"), text); }
+  function badge(ok, text) {
+    var b = el("span", "vf-b " + (ok ? "vf-ok" : "vf-un"));
+    if (ok) { var N = "http://www.w3.org/2000/svg", s = document.createElementNS(N, "svg"); s.setAttribute("viewBox", "0 0 24 24"); s.setAttribute("aria-hidden", "true");
+      ["M20.5 3.5C11 3 4.5 7.5 4.5 14.2c0 3.6 2.6 6.300 6.200 6.300 7 0 10.300-7 9.800-17z", "M8.200 13.200l2.700 2.900 5-6"].forEach(function (d, i) { var p = document.createElementNS(N, "path"); p.setAttribute("d", d); p.setAttribute("class", i ? "vl-b" : "vl-a"); s.appendChild(p); }); b.appendChild(s); }
+    b.appendChild(document.createTextNode(text)); return b;
+  }
   function own(p) {
     var li = el("li", "vf-card"), ok = p.s === "ok"; put(li, p.im);
     li.appendChild(badge(ok, ok ? "Vegan laut Shop" : "Bitte prüfen"));
@@ -81,8 +89,8 @@
   function answer(raw) {
     clearTimeout(net);
     var id = ++run, q = norm(raw), words = q.split(" ").filter(function (w) { return w.length > 1 && !STOP.test(w); }), t = topic(q);
-    out.textContent = ""; out.hidden = false;
-    if (!words.length && !t) { out.appendChild(el("p", "vf-say", "Sag mir ein Produkt, zum Beispiel Milch, Gummibärchen oder Lederschuhe.")); return; }
+    out.textContent = ""; out.hidden = false; mood("search");
+    if (!words.length && !t) { out.appendChild(el("p", "vf-say", "Sag mir ein Produkt, zum Beispiel Milch, Gummibärchen oder Lederschuhe.")); mood("idle"); return; }
     var say = el("div", "vf-say");
     if (t) {
       say.appendChild(el("h2", "", t.t + ": " + (/^(Obst|Pflanzendrinks|Kaffee|Nudeln|Brot|Kreatin)/.test(t.t) ? "darauf kommt es an" : "das kannst du stattdessen nehmen")));
@@ -114,14 +122,15 @@
     var care = !!(t && t.c === "care"), own1 = words.join(" ").slice(0, 60);
     var term = t ? (key.length >= 4 ? key : String(t.q || own1).replace(/\bvegan\w*\b/gi, "").trim() || own1) : own1;
     function end(empty) {
+      mood(empty ? "sorry" : "happy", empty ? 0 : 2600);
       if (empty) {
         var e = el("div", "vf-say"); e.appendChild(el("h2", "", "Noch nichts sicher Veganes gefunden"));
         e.appendChild(el("p", "", "Die ausführliche Suche schaut breiter nach und dauert ein paar Sekunden."));
         var p = el("p", "vf-go"), b = el("button", "btn btn-primary", "Ausführliche Suche starten"); b.type = "button"; p.appendChild(b); e.appendChild(p); tail.appendChild(e);
         b.addEventListener("click", function () {
-          b.disabled = true; b.textContent = "Ich suche …";
+          b.disabled = true; b.textContent = "Ich suche …"; mood("search");
           api("/api/vegan-amazon.php", { q: own1 || term, tief: 1 }).then(function (j) {
-            if (id !== run) return; p.remove(); e.textContent = "";
+            if (id !== run) return; p.remove(); e.textContent = ""; mood(j.ok && j.items.length ? "happy" : "sorry", j.ok && j.items.length ? 2600 : 0);
             if (j.ok && j.items.length) { e.remove(); tail.insertBefore(amzSec(j, care), tail.firstChild); return; }
             e.appendChild(el("h2", "", j.ok ? "Auch ausführlich nichts sicher Veganes gefunden" : "Die Suche ist gerade überlastet"));
             e.appendChild(el("p", "", j.ok ? "Wir haben den Suchbegriff notiert und suchen selbst weiter. Schau später noch einmal vorbei." : "Versuch es in einer Minute noch einmal."));
@@ -155,10 +164,10 @@
     .catch(function () { out.hidden = false; out.textContent = "Das hat gerade nicht geklappt. Lade die Seite bitte neu."; }); }
   inp.addEventListener("focus", load, { once: true });
   inp.addEventListener("input", function () {
-    clearTimeout(timer);
+    clearTimeout(timer); mood("listen", 1500);
     timer = setTimeout(function () {
       var v = inp.value, q = norm(v); if (q === last) return; last = q;
-      if (q.length < 2) { run++; clearTimeout(net); out.hidden = true; out.textContent = ""; return; }
+      if (q.length < 2) { mood("idle"); run++; clearTimeout(net); out.hidden = true; out.textContent = ""; return; }
       load().then(function () { typing = true; answer(v); document.body.classList.add("vf-has"); }).catch(function () {});
     }, 160);
   });
