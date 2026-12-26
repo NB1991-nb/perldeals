@@ -10,6 +10,8 @@
   var bot = document.getElementById("vf-bot"), botT = 0;
   function mood(m, back) { if (!bot) return; clearTimeout(botT); bot.setAttribute("data-s", m); if (back) botT = setTimeout(function () { bot.setAttribute("data-s", "idle"); }, back); }
   function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
+  // Wo das Original keine sinnvollen Treffer bringt, suchen wir bei Amazon gleich nach dem Ersatz
+  var SYN = { butter: "margarine", milch: "haferdrink", kuhmilch: "haferdrink", vollmilch: "haferdrink", fleisch: "sojaschnetzel", "hähnchen": "sojaschnetzel", huhn: "sojaschnetzel", geschnetzeltes: "sojaschnetzel", fisch: "thunfisch ersatz", "fischstäbchen": "thunfisch ersatz", lachs: "thunfisch ersatz", leder: "kunstleder tasche", eier: "ei-ersatz", ei: "ei-ersatz", "rührei": "ei-ersatz", "fischöl": "omega 3 algenöl", whey: "proteinpulver" };
   function norm(s) { return String(s).toLowerCase().replace(/[^a-zäöüß0-9 -]+/g, " ").replace(/\s+/g, " ").trim(); }
   function link(href, text, ad, cls) { var a = el("a", cls || "", text); a.href = href; if (ad) { a.target = "_blank"; a.rel = "sponsored nofollow noopener"; a.appendChild(document.createTextNode(" ")); a.appendChild(el("span", "ad-tag", "Anzeige")); } return a; }
   function amz(q) { return "https://www.amazon.de/s?k=" + encodeURIComponent(q) + "&tag=" + tag; }
@@ -65,9 +67,10 @@
   }
   function amzCard(p, care) {
     var li = el("li", "vf-card"); put(li, p.im);
-    li.appendChild(badge(true, p.v === 2 ? "Vegan laut Anbieter" : "Vegan laut Beschreibung"));
+    li.appendChild(badge(p.v === 2, p.v === 2 ? "Vegan laut Anbieter" : "Bitte prüfen"));
     var t = el("strong", "", p.t.length > 95 ? p.t.slice(0, 95).replace(/\s+\S*$/, "") + " …" : p.t); t.title = p.t; li.appendChild(t);
     li.appendChild(el("span", "vf-m", [p.b, p.p ? euro(p.p) : ""].filter(Boolean).join(" · ")));
+    if (p.v !== 2) li.appendChild(el("p", "vf-note", "„Vegan“ steht nur in der Beschreibung, nicht im Titel."));
     if (care) li.appendChild(el("p", "vf-note", "Ob die Marke auf Tierversuche verzichtet, haben wir nicht geprüft."));
     var b = el("p", "vf-go"); b.appendChild(link("https://www.amazon.de/dp/" + encodeURIComponent(p.a) + "?tag=" + tag, "Bei Amazon ansehen", true, "btn btn-primary")); li.appendChild(b); return li;
   }
@@ -120,7 +123,7 @@
     }
     var tail = el("div"); out.appendChild(tail);
     var care = !!(t && t.c === "care"), own1 = words.join(" ").slice(0, 60);
-    var term = t ? (key.length >= 4 ? key : String(t.q || own1).replace(/\bvegan\w*\b/gi, "").trim() || own1) : own1;
+    var term = t && SYN[key] ? SYN[key] : t ? (key.length >= 4 ? key : String(t.q || own1).replace(/\bvegan\w*\b/gi, "").trim() || own1) : own1;
     function end(empty) {
       mood(empty ? "sorry" : "happy", empty ? 0 : 2600);
       if (empty) {

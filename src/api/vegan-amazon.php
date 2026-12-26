@@ -76,10 +76,12 @@ function va_pick(array $items, array $words, array $bad, array &$seen): array {
         if ((!$inT && !$inF) || preg_match($NV, $title . ' ' . $feat)) continue;
         // Tierisches im Titel: nur zeigen, wenn der Titel selbst „vegan“, „ohne“ oder „Ersatz“ sagt
         if (preg_match($TIER, $title) && !preg_match('/vegan|ohne|statt|ersatz|alternativ|frei\b/iu', $title)) continue;
+        // Steht „vegan“ nur in der Beschreibung, darf der Titel nichts Tierisches nennen (sonst rutscht z. B. echtes Hähnchen durch)
+        if (!$inT && preg_match('/hähnchen|huhn|hühn|pute|rind|schwein|fleisch|wurst|schinken|speck|salami|lachs|fisch|garnele|käse|milch|butter|sahne|joghurt|quark|honig|\bei(er)?\b|leder|pelz|woll|daune|feder|seide|vegetari|veggie/iu', $title) && !preg_match('/kunstleder|lederimitat|leather imitation|ersatz|alternative|pflanz|hafer|soja|mandel|kokos|erdnuss|kakaobutter|sheabutter/iu', $title)) continue;
         foreach ($bad as $b) if (preg_match('/(?<![\w-])' . preg_quote($b, '/') . '(?![\w-])/iu', $brand . ' | ' . mb_substr($title, 0, 40))) continue 2;
         $ls = $it['offersV2']['listings'] ?? []; $l = $ls[0] ?? []; foreach ($ls as $x) if (!empty($x['isBuyBoxWinner'])) { $l = $x; break; }
         if (preg_match('/OUT_OF_STOCK|UNAVAILABLE/i', (string)($l['availability']['type'] ?? ''))) continue;
-        $img = $it['images']['primary']['medium']['url'] ?? $it['images']['primary']['large']['url'] ?? '';
+        $img = $it['images']['primary']['large']['url'] ?? $it['images']['primary']['medium']['url'] ?? '';
         if (!is_string($img) || !str_starts_with($img, 'https://m.media-amazon.com/')) $img = '';
         $p = $l['price']['money']['amount'] ?? $l['price']['amount'] ?? null;
         $hay = mb_strtolower($title . ' ' . $brand); $hit = 0; foreach ($words as $w) if (mb_strpos($hay, mb_substr($w, 0, max(4, mb_strlen($w) - 2))) !== false) $hit++;
@@ -101,7 +103,7 @@ try {
     $term = implode(' ', $words); if (mb_strlen($term) < 3 || mb_strlen($term) > 60) pd_fail(400, 'invalid');
     $deep = !empty($b['tief']);
     if (!pd_rate('vegan-a|' . pd_ip_key(), 20, 60) || !pd_rate('vegan-a-h|' . pd_ip_key(), 150, 3600) || ($deep && !pd_rate('vegan-a-t|' . pd_ip_key(), 10, 3600))) pd_fail(429, 'rate');
-    $f = va_dir() . '/a-' . pd_hmac('va|1|' . ($deep ? 't|' : '') . $term) . '.json';
+    $f = va_dir() . '/a-' . pd_hmac('va|2|' . ($deep ? 't|' : '') . $term) . '.json';
     if (is_file($f) && filemtime($f) > time() - 3300 && is_array($c = json_decode((string)file_get_contents($f), true))) pd_json($c);
     $bad = json_decode((string)@file_get_contents(pd_webroot() . '/data/vegan-marken-nein.json'), true) ?: [];
     $seen = []; $L = []; $ok = false;
