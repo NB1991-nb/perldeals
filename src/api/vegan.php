@@ -49,6 +49,8 @@ function vf_pick(array $products, array $words, array $bad, int $max, bool $labe
         $lab = in_array('en:vegan', $L, true); $ing = in_array('en:vegan', $A, true);
         if ($label ? !($lab && $ing) : !($lab || $ing)) continue;               // sicher nur, wenn Kennzeichnung UND Zutatenprüfung für vegan sprechen
         if (vf_animal($name, $p)) continue;
+        // Normalerweise tierische Namen (Feta, Käse, Wurst …) brauchen einen pflanzlichen Hinweis in Name oder Marke
+        if (preg_match('/g\.\s?u\b/iu', $name) || (preg_match('/feta|mozzarella|gouda|cheddar|parmesan|käse|cheese|salami|wurst|würst|schinken|aufschnitt|hack(?!e)|schnitzel|nuggets|filet|lachs|thunfisch|fischst|garnele|joghurt|jogurt|yogurt|quark|skyr|mayonnaise|remoulade|rührei|sahne|butter(?!keks)|lasagne|pudding|milch|\beis\b/iu', $name) && !preg_match('/vegan|veggie|veggy|vegetar|pflanz|plant|soja|soya|hafer|mandel|kokos|cashew|erdnuss|nuss|lupine|erbse|jackfruit|seitan|tofu|style|geschmack|flavour|alternativ|ersatz|like|statt|ohne|reis|kakaobutter|shea|alpro|simply v|violife|bedda|provamel|sojade|luve|oatly|rügenwalder|greenforce|garden gourmet|planted|endori|beyond|vemondo|butcher|berief|hofgut|dairy.?free|milchfrei|sorbet|frucht/iu', $name . ' ' . $brand))) continue;
         $hay = mb_strtolower($name . ' ' . $brand . ' ' . implode(' ', (array)($p['categories_tags'] ?? [])));
         $hit = 0; foreach ($words as $w) if (mb_strpos($hay, $w) !== false) $hit++;
         if ($words && !$hit) continue;
@@ -71,7 +73,7 @@ try {
     if ($term === '' || mb_strlen($term) > 60) pd_fail(400, 'invalid');
     if (!pd_rate('vegan|' . pd_ip_key(), 12, 60) || !pd_rate('vegan-h|' . pd_ip_key(), 90, 3600)) pd_fail(429, 'rate');
     $dir = pd_webroot() . '/private/vegan'; if (!is_dir($dir)) @mkdir($dir, 0700, true);
-    $file = $dir . '/' . pd_hmac('vegan|2|' . $term) . '.json';
+    $file = $dir . '/' . pd_hmac('vegan|3|' . $term) . '.json';
     if (is_file($file) && filemtime($file) > time() - 7 * 86400 && is_array($c = json_decode((string)file_get_contents($file), true))) pd_json($c + ['cache' => true]);
     if (!pd_rate('vegan-off', 8, 60)) pd_fail(429, 'busy'); // Open Food Facts erlaubt höchstens 10 Suchen je Minute
     $bad = json_decode((string)@file_get_contents(pd_webroot() . '/data/vegan-marken-nein.json'), true) ?: [];

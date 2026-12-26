@@ -1799,7 +1799,9 @@ function buildVeganFinder(){
     const hay = d.title.de.toLowerCase().replace(/myprotein/g, "");
     return {t:d.title.de.replace(/\s*\(vegan\)$/i, "").slice(0, 90), sh:shopName(d), p:NP(d) ? null : d.now, u:R.deal.de(d.id), s:g.s, n:g.n, k:KB.filter(t => t.own && new RegExp(t.own, "i").test(hay)).map(t => t.t)};
   });
-  const food = Object.fromEntries(Object.entries(OFF.items).filter(([, v]) => v.length));
+  // Namen, die normalerweise tierisch sind (Feta, Käse, Wurst …), brauchen einen pflanzlichen Hinweis in Name oder Marke. Die Datenbank führt sogar „Feta g.U.“ als vegan.
+  const TN = /feta|mozzarella|gouda|cheddar|parmesan|käse|cheese|salami|wurst|würst|schinken|aufschnitt|hack(?!e)|schnitzel|nuggets|filet|lachs|thunfisch|fischst|garnele|joghurt|jogurt|yogurt|quark|skyr|mayonnaise|remoulade|rührei|sahne|butter(?!keks)|lasagne|pudding|milch|\beis\b/i, TC = /vegan|veggie|veggy|vegetar|pflanz|plant|soja|soya|hafer|mandel|kokos|cashew|erdnuss|nuss|lupine|erbse|jackfruit|seitan|tofu|style|geschmack|flavour|alternativ|ersatz|like|statt|ohne|reis|kakaobutter|shea|alpro|simply v|violife|bedda|provamel|sojade|luve|oatly|rügenwalder|greenforce|garden gourmet|planted|endori|beyond|vemondo|butcher|berief|hofgut|dairy.?free|milchfrei|sorbet|frucht/i, okName = p => !/g\.\s?u\b/i.test(p.n) && (!TN.test(p.n) || TC.test(p.n + " " + p.b));
+  const food = Object.fromEntries(Object.entries(OFF.items).map(([k, v]) => [k, v.filter(okName)]).filter(([, v]) => v.length));
   fs.mkdirSync(`${OUT}/data`, {recursive:true});
   fs.writeFileSync(`${OUT}/data/vegan-finder.json`, JSON.stringify({stand:(OFF.stand || "").split("-").reverse().join("."), own, food,
     items:KB.map(t => ({t:t.t, k:t.k.split(","), w:t.why, a:t.alt, q:t.q || undefined, g:t.guide || undefined, i:t.tip || undefined, m:t.m, c:t.kind, o:(t.o || (OFF.konzept || {})[t.k.split(",").find(k => (OFF.konzept || {})[k])] || []).filter(k => food[k])}))}));

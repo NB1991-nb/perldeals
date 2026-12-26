@@ -727,6 +727,248 @@
     "q": "250ml",
     "c": "4005009134097"
    }
+  ],
+  "schokocreme": [
+   {
+    "n": "Schokocreme Haselnuss",
+    "b": "dmBio",
+    "q": "400 g",
+    "c": "4066447576221"
+   },
+   {
+    "n": "Schokocreme Nuss-Nougat",
+    "b": "dmBio",
+    "q": "400 g",
+    "c": "4067796079753"
+   },
+   {
+    "n": "Bio Zartbitter Schokocreme",
+    "b": "REWE Bio",
+    "q": "400g",
+    "c": "4337256422345"
+   },
+   {
+    "n": "Schokocreme Zartbitter",
+    "b": "dmBio",
+    "q": "400 g",
+    "c": "4058172812002"
+   },
+   {
+    "n": "Schokocreme Zartbitter",
+    "b": "dm",
+    "q": "400 g",
+    "c": "4058172451294"
+   },
+   {
+    "n": "lizza Schokocreme",
+    "b": "lizza",
+    "q": "1pcs",
+    "c": "4260634421237"
+   },
+   {
+    "n": "Bio Schokocreme",
+    "b": "Penny",
+    "q": "400g",
+    "c": "21677014"
+   },
+   {
+    "n": "Vegane schokocreme",
+    "b": "",
+    "q": "",
+    "c": "4033963338138"
+   },
+   {
+    "n": "Haselnuss Schokocreme",
+    "b": "",
+    "q": "",
+    "c": "4260000814137"
+   }
+  ],
+  "nougat": [
+   {
+    "n": "Nougat Bits",
+    "b": "CROWNFIELDS",
+    "q": "750g",
+    "c": "20101268"
+   },
+   {
+    "n": "dm Bio Nuss Nougat Creme",
+    "b": "dmBio",
+    "q": "400g",
+    "c": "4067796213058"
+   },
+   {
+    "n": "Nuss Nougat Creme",
+    "b": "ener Bio",
+    "q": "400g",
+    "c": "4305615990569"
+   },
+   {
+    "n": "Nougat Bits",
+    "b": "Edeka",
+    "q": "750g",
+    "c": "4311501720073"
+   },
+   {
+    "n": "Nougat Bits",
+    "b": "ja!",
+    "q": "750g",
+    "c": "4337256436649"
+   },
+   {
+    "n": "Gefüllte Nougat Pockets",
+    "b": "K-Classic",
+    "q": "750 g",
+    "c": "4063367446207"
+   },
+   {
+    "n": "Creamy Balls Nuss Nougat",
+    "b": "enerBIO",
+    "q": "60g",
+    "c": "4305615754338"
+   },
+   {
+    "n": "Nuss nougat creme vegan",
+    "b": "K-Bio Organic",
+    "q": "400g",
+    "c": "4063367324758"
+   },
+   {
+    "n": "Nougat Edelbitter",
+    "b": "Share",
+    "q": "100g",
+    "c": "4260556672540"
+   },
+   {
+    "n": "Hafer Doppelkeks Nougat",
+    "b": "Alnatura",
+    "q": "330 g",
+    "c": "4104420242494"
+   }
+  ],
+  "schokolade": [
+   {
+    "n": "Eat Natural Vegan - Erdnüsse, Kokos & dunkle Schokolade",
+    "b": "Eat Natural",
+    "q": "3 x 40 g",
+    "c": "8000500435618"
+   },
+   {
+    "n": "Edel-Bitter Schokolade Kakao 85 %",
+    "b": "REWE Bio",
+    "q": "100g",
+    "c": "4388844216297"
+   },
+   {
+    "n": "Schokolade, Edelbitter 90%",
+    "b": "dmBio",
+    "q": "100g",
+    "c": "4067796195422"
+   },
+   {
+    "n": "Schweizer Edel-Zartbitter Schokolade",
+    "b": "Schokoliebe",
+    "q": "100g",
+    "c": "4316268666763"
+   },
+   {
+    "n": "Edelbitter- Schokolade",
+    "b": "Aldi",
+    "q": "50g",
+    "c": "4061459208078"
+   },
+   {
+    "n": "Schokolade, Feine Bitter, 70 % Kakao",
+    "b": "dm",
+    "q": "100g",
+    "c": "4067796194548"
+   },
+   {
+    "n": "Feine Bitter Schokolade",
+    "b": "Alnatura",
+    "q": "100 g",
+    "c": "4104420222472"
+   },
+   {
+    "n": "Feine Bitter Schokolade Bio",
+    "b": "dmBio",
+    "q": "100g",
+    "c": "4066447704105"
+   },
+   {
+    "n": "Danone ALPRO® Trink Soja Schokolade 1L",
+    "b": "alpro",
+    "q": "1 l",
+    "c": "5411188138464"
+   },
+   {
+    "n": "Danone ALPRO® Dessert Soja Schokolade High Protein 200g",
+    "b": "alpro",
+    "q": "1 pièce (200 g)",
+    "c": "5411188137863"
+   }
+  ],
+  "zartbitter": [
+   {
+    "n": "Lebkuchen Hearts, Pretzels & Stars Zartbitter",
+    "b": "Favorina",
+    "q": "500g",
+    "c": "20154653"
+   },
+   {
+    "n": "Lebkuchen Zartbitter",
+    "b": "Weiss",
+    "q": "500g",
+    "c": "4003160110301"
+   },
+   {
+    "n": "Schokocrème Zartbitter",
+    "b": "dmBio",
+    "q": "400g",
+    "c": "4066447576245"
+   },
+   {
+    "n": "Reiswaffeln, Schoko Zartbitter, glutenfrei",
+    "b": "dmBio",
+    "q": "100g",
+    "c": "4067796140309"
+   },
+   {
+    "n": "Doppelkekse Dinkel Zartbitter",
+    "b": "dmBio",
+    "q": "330g",
+    "c": "4066447704181"
+   },
+   {
+    "n": "Zartbitter Creme",
+    "b": "Alnatura",
+    "q": "350 g",
+    "c": "4104420145580"
+   },
+   {
+    "n": "Zartbitter Schoko Reiswaffeln Bio",
+    "b": "Alnatura",
+    "q": "100 g",
+    "c": "4104420222878"
+   },
+   {
+    "n": "Reiswaffeln zartbitter",
+    "b": "REWE Bio",
+    "q": "100g",
+    "c": "4337256465755"
+   },
+   {
+    "n": "Schokolierte Himbeeren in Zartbitter",
+    "b": "dmBio",
+    "q": "50g",
+    "c": "4066447256628"
+   },
+   {
+    "n": "Zartbitter Hafer Crunchy",
+    "b": "Alnatura",
+    "q": "375 g",
+    "c": "4104420257306"
+   }
   ]
  },
  "_info": "Open Food Facts (openfoodfacts.org), Open Database License. Nur Produkte mit Vegan-Kennzeichnung UND veganer Zutatenprüfung.",
