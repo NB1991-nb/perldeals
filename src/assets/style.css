@@ -1009,3 +1009,10 @@ a.hs-geld,a.hs-geld:hover{text-decoration:none}
 .sc-links a:hover{border-color:var(--accent)}.sc-links strong{display:block;color:var(--accent);text-decoration:underline}.sc-links span{font-size:14.5px;color:var(--muted)}
 .sc-lic{margin-top:12px;font-size:14px;color:var(--muted)}.sc-lic summary{cursor:pointer}
 @media(max-width:560px){.sc{padding:16px}.sc-row{flex-direction:column}.sc-row .btn{width:100%}.sc-next .btn{flex:1 1 100%}}
+/* Laufendes Licht am Rand des Suchfelds */
+@property --vfa{syntax:"<angle>";inherits:false;initial-value:0deg}
+.vf-form{border:3px solid transparent;background:linear-gradient(var(--surface),var(--surface)) padding-box,conic-gradient(from var(--vfa),var(--accent) 0deg,#57B947 60deg,#E9B632 95deg,#57B947 130deg,var(--accent) 190deg,color-mix(in srgb,var(--accent) 35%,var(--surface)) 280deg,var(--accent) 360deg) border-box;box-shadow:0 0 22px color-mix(in srgb,var(--accent) 28%,transparent);animation:vfRand 5s linear infinite}
+.vf-form:focus-within{border-color:transparent;box-shadow:0 0 30px color-mix(in srgb,var(--accent) 45%,transparent)}
+[data-s=search]~.vf-form{animation-duration:1.4s}
+@keyframes vfRand{to{--vfa:360deg}}
+@media(prefers-reduced-motion:reduce){.vf-form{animation:none}}

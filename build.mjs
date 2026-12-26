@@ -484,7 +484,7 @@ ${ld.map(ldjson).join("\n")}
 ${noindex ? "" : topBar(lang)}
 <main id="main">
 ${body}
-${AKSHOW && !body.includes("ak-banner") ? `<div class="ak-foot">${akBanner()}</div>` : ""}
+${AKSHOW && !body.includes("ak-banner") && !/vf-page|sc-page/.test(bodyClass || "") ? `<div class="ak-foot">${akBanner()}</div>` : ""}
 </main>
 <footer>
   <div class="wrap">
