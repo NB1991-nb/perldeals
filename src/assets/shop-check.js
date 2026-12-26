@@ -81,3 +81,24 @@
       .then(function () { clearTimeout(t); busy = false; go.disabled = false; go.textContent = "Prüfen"; });
   });
 })();
+
+/* Meldeformular (26.12.): Fehlermeldung nach dem Absenden und Prüfung der Dateien schon im Browser */
+(function () {
+  "use strict";
+  var f = document.getElementById("sm-form"), e = document.getElementById("sm-err"), file = document.getElementById("sm-file"), go = document.getElementById("sm-go");
+  if (!f) return;
+  var T = { shop: "Die Adresse des Shops haben wir nicht erkannt. Gib sie so ein: mein-shop.de", felder: "Bitte wähle aus, was passiert ist.", text: "Bitte beschreibe den Vorfall etwas genauer, mindestens 30 Zeichen.", email: "Bitte gib eine gültige E-Mail-Adresse ein.",
+    gewissen: "Bitte bestätige, dass deine Angaben nach bestem Wissen und Gewissen richtig sind.", consent: "Bitte stimme der Übermittlung deiner Angaben zu.", nachweis: "Bitte lade mindestens einen Nachweis hoch. Ohne Nachweis nehmen wir keine Meldung an.",
+    "datei-gross": "Die Dateien sind zusammen zu groß. Erlaubt sind 10 MB.", "datei-typ": "Diese Datei können wir nicht annehmen. Erlaubt sind PDF, JPG, PNG und HEIC.", "datei-anzahl": "Bitte lade höchstens drei Dateien hoch.", datei: "Das Hochladen hat nicht geklappt. Bitte versuch es noch einmal.",
+    limit: "Das waren viele Meldungen auf einmal. Versuch es später noch einmal.", mail: "Das Absenden klappt gerade nicht. Versuch es später noch einmal oder schreib an kontakt@perldeals.com." };
+  function show(k) { e.textContent = T[k] || "Das hat nicht geklappt. Bitte prüfe deine Angaben."; e.hidden = false; }
+  var m = /[?&]fehler=([a-z-]+)/.exec(location.search);
+  if (m) { show(m[1]); try { history.replaceState(null, "", location.pathname + location.hash); } catch (x) {} }
+  function files() {
+    var L = file.files || [], sum = 0, i; for (i = 0; i < L.length; i++) sum += L[i].size;
+    return !L.length ? "nachweis" : L.length > 3 ? "datei-anzahl" : sum > 10 * 1024 * 1024 ? "datei-gross" : "";
+  }
+  file.addEventListener("change", function () { var k = files(); if (k && k !== "nachweis") show(k); else e.hidden = true; });
+  f.addEventListener("submit", function (ev) { var k = files(); if (k) { ev.preventDefault(); show(k); e.scrollIntoView({ block: "center" }); return; } go.disabled = true; go.textContent = "Wird gesendet …"; });
+  window.addEventListener("pageshow", function () { go.disabled = false; go.textContent = "Meldung absenden"; });
+})();
