@@ -4397,6 +4397,356 @@
     "mietkaution-hoehe-ratenzahlung"
    ],
    "updated": "2026-12-26"
+  },
+  {
+   "slug": "wallester-business-firmenkarten",
+   "provKey": "wallester",
+   "name": "Wallester Business",
+   "kat": "Geschäftskonto",
+   "vergleich": [
+    "businessaccounts"
+   ],
+   "title": "Wallester Business: Firmenkarten und Konto, Kosten und Haken",
+   "desc": "300 virtuelle Karten und unbegrenzt viele physische Karten ohne Grundgebühr. Was Wallester Business kostet und warum es keine Einlagensicherung wie bei einer Bank gibt.",
+   "lead": "Wallester Business gibt deiner Firma Konten mit IBAN und Visa-Karten für das Team. Im kostenlosen Tarif sind 300 virtuelle Karten dabei, physische Karten kosten nur den Versand. Wallester ist ein Zahlungsinstitut aus Estland und keine Bank.",
+   "facts": [
+    [
+     "Grundgebühr",
+     "0 € im Tarif Free"
+    ],
+    [
+     "Virtuelle Karten",
+     "300 enthalten, jede weitere 0,35 € im Monat"
+    ],
+    [
+     "Physische Karten",
+     "Ausgabe kostenlos, Versand 5 €, Express 20 €"
+    ],
+    [
+     "Größere Tarife",
+     "Premium 199 € im Monat mit 3.000, Platinum 999 € im Monat mit 18.000 virtuellen Karten"
+    ],
+    [
+     "Währungen",
+     "10, darunter EUR, USD, GBP, PLN und SEK"
+    ],
+    [
+     "Bezahlen mit dem Handy",
+     "Apple Pay, Google Pay und Samsung Pay"
+    ],
+    [
+     "Anbieter",
+     "Wallester AS, Zahlungsinstitut mit Zulassung der estnischen Finanzaufsicht"
+    ],
+    [
+     "Für wen",
+     "Unternehmen; ein Konto für Freelancer ist angekündigt"
+    ]
+   ],
+   "pros": [
+    "Keine monatliche Grundgebühr im Tarif Free",
+    "Eigene Karte und eigenes Limit für jede Person oder jedes Abo",
+    "Belege lassen sich direkt an die Zahlung hängen",
+    "Beliebig viele Nutzer"
+   ],
+   "cons": [
+    "Keine Bank, also keine gesetzliche Einlagensicherung wie beim Girokonto",
+    "Sitz in Estland, Hilfe per Chat, E-Mail und Help Center",
+    "Für Selbstständige ohne Team oft mehr, als du brauchst",
+    "Gebühren für Fremdwährungen stehen in einer eigenen Preisliste"
+   ],
+   "sections": [
+    [
+     "Für wen lohnt sich das?",
+     [
+      "Praktisch ist Wallester, wenn mehrere Personen Geld ausgeben oder viele Abos laufen. Du gibst jedem Abo eine eigene virtuelle Karte und setzt ein Limit. Läuft etwas schief, sperrst du nur diese eine Karte.",
+      "Arbeitest du allein und brauchst vor allem ein Konto für Rechnungen und Steuern, reicht meist ein normales Geschäftskonto."
+     ]
+    ],
+    [
+     "Der Haken: Zahlungsinstitut statt Bank",
+     [
+      "Ein Zahlungsinstitut muss Kundengeld getrennt vom eigenen Vermögen verwahren. Die gesetzliche Einlagensicherung bis 100.000 € gilt aber nur für Banken.",
+      "Lass deshalb nur so viel Geld auf dem Konto, wie du für laufende Ausgaben brauchst, und parke Rücklagen bei einer Bank."
+     ]
+    ],
+    [
+     "So gehst du vor",
+     [
+      "1. Zählen, wie viele Karten du wirklich brauchst.",
+      "2. In der Preisliste die Gebühren für Fremdwährungen und Überweisungen ansehen.",
+      "3. Mit einem oder zwei Abos testen, bevor das ganze Team umzieht."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Ist Wallester Business wirklich kostenlos?",
+     "Der Tarif Free hat keine Grundgebühr. Kosten entstehen für den Versand physischer Karten und ab der 301. virtuellen Karte."
+    ],
+    [
+     "Ist Wallester eine Bank?",
+     "Nein. Wallester AS ist ein Zahlungsinstitut mit Zulassung der estnischen Finanzaufsicht."
+    ],
+    [
+     "Können Freelancer ein Konto eröffnen?",
+     "Ein eigenes Angebot für Freelancer kündigt Wallester an. Bis dahin richtet sich das Konto an Unternehmen."
+    ],
+    [
+     "Gibt es Apple Pay und Google Pay?",
+     "Ja, dazu auch Samsung Pay."
+    ]
+   ],
+   "ctas": [
+    [
+     "Zu Wallester Business",
+     "https://www.financeads.net/tc.php?t=90757C4528102430T"
+    ]
+   ],
+   "sources": [
+    [
+     "Wallester: Preise für Business (Abruf 26.12.2026)",
+     "https://wallester.com/de/business/pricing"
+    ],
+    [
+     "Wallester Business: Konto, Karten und Zulassung (Abruf 26.12.2026)",
+     "https://wallester.com/de/business"
+    ]
+   ],
+   "ratgeber": [
+    "einlagensicherung-100000-euro",
+    "kreditkarte-oder-debitkarte"
+   ],
+   "updated": "2026-12-26"
+  },
+  {
+   "slug": "giromatch-kreditvermittler",
+   "provKey": "giromatch",
+   "name": "GIROMATCH",
+   "kat": "Kredit",
+   "vergleich": [
+    "loans"
+   ],
+   "title": "GIROMATCH: Kreditvermittler im Check, Ablauf und Vorsicht",
+   "desc": "GIROMATCH vermittelt Kredite von 100 bis 10.000 €, auch bei schwacher SCHUFA. Was die Anfrage kostet, wer den Kredit vergibt und wann du es lieber lässt.",
+   "lead": "GIROMATCH ist keine Bank, sondern ein Vermittler aus Frankfurt am Main. Du stellst eine kostenlose Anfrage über 100 bis 10.000 €, und die Plattform sucht einen Kreditgeber. Ob du Geld bekommst und zu welchem Zins, entscheidet allein der Kreditgeber.",
+   "facts": [
+    [
+     "Kreditsumme",
+     "100 bis 10.000 € im Rechner"
+    ],
+    [
+     "Laufzeit",
+     "3 bis 120 Monate im Rechner"
+    ],
+    [
+     "Kosten der Anfrage",
+     "keine, laut Anbieter auch keine Vorkosten"
+    ],
+    [
+     "SCHUFA",
+     "die Anfrage senkt den Score laut Anbieter nicht"
+    ],
+    [
+     "Kreditgeber",
+     "Partnerbanken in Deutschland und im europäischen Ausland"
+    ],
+    [
+     "Verdienst des Vermittlers",
+     "Vergütung vom Partner bei einem Abschluss"
+    ],
+    [
+     "Mindestalter",
+     "18 Jahre"
+    ]
+   ],
+   "pros": [
+    "Eine Anfrage statt vieler einzelner",
+    "Kostenlos und unverbindlich",
+    "Auch kleine Summen ab 100 €"
+   ],
+   "cons": [
+    "Der Zins steht erst im persönlichen Angebot",
+    "Bei schwacher SCHUFA sind Kredite meist deutlich teurer",
+    "Mit dem Angebot können dir auch Karten oder Konten empfohlen werden",
+    "Bei Geldsorgen löst ein neuer Kredit das Problem selten"
+   ],
+   "sections": [
+    [
+     "Bevor du anfragst",
+     [
+      "Rechne aus, welche Rate du jeden Monat sicher zahlen kannst. Vergleiche danach den effektiven Jahreszins und nicht die Rate, denn eine lange Laufzeit macht die Rate klein und den Kredit teuer.",
+      "Zahle nie etwas im Voraus. Wer vor der Auszahlung Geld verlangt, ist unseriös, egal wie der Anbieter heißt."
+     ]
+    ],
+    [
+     "Achte auf Zusatzprodukte",
+     [
+      "Bekommst du statt eines Kredits eine Prepaid-Karte, eine Versicherung oder ein Abo angeboten, ist das kein Kredit. Unterschreibe nur, was du wirklich wolltest."
+     ]
+    ],
+    [
+     "Wenn das Geld schon länger nicht reicht",
+     [
+      "Dann hilft eine Schuldnerberatung mehr als der nächste Kredit. Bei gemeinnützigen Stellen wie Caritas, Diakonie oder Verbraucherzentrale ist sie meist kostenlos."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Ist GIROMATCH eine Bank?",
+     "Nein, eine Kreditplattform. Den Vertrag schließt du mit einem Kreditgeber."
+    ],
+    [
+     "Kostet die Anfrage etwas?",
+     "Nein. GIROMATCH bekommt laut eigener Angabe Geld von seinen Partnern, wenn ein Vertrag zustande kommt."
+    ],
+    [
+     "Schadet die Anfrage meiner SCHUFA?",
+     "Laut GIROMATCH nicht. Üblich ist dafür eine Konditionsanfrage, die andere Banken nicht sehen."
+    ],
+    [
+     "Bekomme ich sicher einen Kredit?",
+     "Nein. GIROMATCH verspricht selbst keinen Erfolg."
+    ]
+   ],
+   "ctas": [
+    [
+     "Kostenlos bei GIROMATCH anfragen",
+     "https://www.financeads.net/tc.php?t=90757C148732895T"
+    ]
+   ],
+   "sources": [
+    [
+     "GIROMATCH: Startseite und Fragen (Abruf 26.12.2026)",
+     "https://www.giromatch.com/"
+    ],
+    [
+     "GIROMATCH: Kredit (Abruf 26.12.2026)",
+     "https://www.giromatch.com/kredit"
+    ],
+    [
+     "Verbraucherzentrale: Unseriöse Kredite erkennen",
+     "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/unserioese-kreditvermittler-erkennen-haeufige-fallen-11480"
+    ]
+   ],
+   "ratgeber": [
+    "kredit-trotz-schufa-serioes",
+    "schufa-auskunft-kostenlos",
+    "neues-kreditrecht-2026"
+   ],
+   "updated": "2026-12-26"
+  },
+  {
+   "slug": "nextwiser-etf-rentenversicherung",
+   "provKey": "nextwiser",
+   "name": "Nextwiser",
+   "kat": "Altersvorsorge",
+   "vergleich": [
+    "roboadvisor",
+    "retirementbrokerageaccounts"
+   ],
+   "title": "Nextwiser: ETF-Anlage im Versicherungsmantel, Kosten im Check",
+   "desc": "Nextwiser klingt nach Vermögensverwaltung, ist aber ein Versicherungsmakler. Was die ETF-Police kostet, für wen sie passt und wann ein Depot besser ist.",
+   "lead": "Bei Nextwiser legst du Geld in ETFs an, aber nicht in einem Depot, sondern über eine Versicherung. Das kann beim Auszahlen Steuern sparen, kostet dafür jedes Jahr mehr als ein einfacher ETF-Sparplan.",
+   "facts": [
+    [
+     "Was es ist",
+     "Versicherungsmakler, Betreiber Waywiser Technologies GmbH in Leverkusen"
+    ],
+    [
+     "Wo das Geld liegt",
+     "bei der gewählten Versicherungsgesellschaft"
+    ],
+    [
+     "Anlage",
+     "weltweite ETFs und Fonds, unter anderem von BlackRock, Vanguard und J.P. Morgan"
+    ],
+    [
+     "Kosten laut Anbieter",
+     "im Schnitt 0,5 bis 0,99 % im Jahr, dazu die Kosten der ETFs"
+    ],
+    [
+     "Beratung",
+     "kostenlos, bezahlt wird sie über die Kosten des Produkts"
+    ],
+    [
+     "Sparrate",
+     "im Rechner ab 25 € im Monat"
+    ],
+    [
+     "Entnahmen",
+     "je nach Produkt in der Regel jederzeit"
+    ]
+   ],
+   "pros": [
+    "Persönliche Beratung auch per Video und WhatsApp",
+    "Beiträge lassen sich anpassen",
+    "Halbe Steuer auf Gewinne möglich, wenn der Vertrag 12 Jahre läuft und du bei der Auszahlung mindestens 62 bist"
+   ],
+   "cons": [
+    "Jedes Jahr teurer als ein ETF-Sparplan im eigenen Depot",
+    "Wer früh kündigt, verliert oft Geld durch die Abschlusskosten",
+    "Der Steuervorteil fällt weg, wenn du früher an das Geld musst",
+    "Welche Versicherung dahintersteht, erfährst du erst in der Beratung"
+   ],
+   "sections": [
+    [
+     "Depot oder Police?",
+     [
+      "Ein ETF-Sparplan im Depot ist einfacher und flexibler. Für die meisten ist er der bessere Start.",
+      "Eine Police kann passen, wenn du sicher bis mindestens 62 sparst, das Geld vorher nicht brauchst und die Beratung wirklich nutzt."
+     ]
+    ],
+    [
+     "Das solltest du vor der Unterschrift fragen",
+     [
+      "1. Wie hoch sind die Effektivkosten einschließlich ETFs in Prozent pro Jahr?",
+      "2. Wie viel Geld bekomme ich zurück, wenn ich nach 3, 5 oder 10 Jahren kündige?",
+      "3. Welche Versicherungsgesellschaft ist mein Vertragspartner?"
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Ist Nextwiser ein Robo-Advisor?",
+     "Es sieht ähnlich aus. Laut Impressum ist der Betreiber aber Versicherungsmakler, und das Geld liegt bei einer Versicherung."
+    ],
+    [
+     "Was kostet Nextwiser?",
+     "Der Anbieter nennt im Schnitt 0,5 bis 0,99 % im Jahr plus die Kosten der ETFs. Deine genauen Kosten stehen im Angebot."
+    ],
+    [
+     "Was passiert bei einer Pleite von Nextwiser?",
+     "Laut Nextwiser fällt dann nur der Service weg. Dein Vertrag besteht mit der Versicherungsgesellschaft."
+    ]
+   ],
+   "ctas": [
+    [
+     "Zu Nextwiser",
+     "https://www.financeads.net/tc.php?t=90757C4516102064T"
+    ]
+   ],
+   "sources": [
+    [
+     "Nextwiser: Häufige Fragen (Abruf 26.12.2026)",
+     "https://nextwiser.com/faq"
+    ],
+    [
+     "Nextwiser: Impressum (Abruf 26.12.2026)",
+     "https://nextwiser.com/impress"
+    ],
+    [
+     "Verbraucherzentrale Hamburg: Steuervorteile von Rentenversicherungen",
+     "https://www.vzhh.de/themen/versicherungen/lebens-rentenversicherung/steuervorteile-von-rentenversicherungen-nutzen-besser-nicht"
+    ]
+   ],
+   "ratgeber": [
+    "fondspolice-oder-etf-depot",
+    "etf-sparplan-fuer-einsteiger",
+    "altersvorsorgedepot-2027"
+   ],
+   "updated": "2026-12-26"
   }
  ]
 }
