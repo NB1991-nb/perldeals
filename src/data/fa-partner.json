@@ -4144,6 +4144,259 @@
     "girokonto-wechseln-kontowechselhilfe"
    ],
    "updated": "2026-12-24"
+  },
+  {
+   "slug": "psd-bank-karlsruhe-neustadt-girokonto",
+   "provKey": "psdkarlsruhe",
+   "name": "PSD Bank Karlsruhe-Neustadt GiroDirekt",
+   "kat": "Girokonto",
+   "vergleich": [
+    "currentaccounts"
+   ],
+   "title": "PSD Bank Karlsruhe-Neustadt: 100 € Prämie und der Haken",
+   "desc": "100 € Startprämie und 12 Monate ohne Kontogebühr ab 1.000 € Gehaltseingang. Was das Girokonto danach kostet und wie der Dispo aussieht.",
+   "lead": "Die PSD Bank Karlsruhe-Neustadt zahlt 100 € Startprämie, wenn erstmals regelmäßig mindestens 1.000 € Gehalt oder Rente im Monat auf dem PSD GiroDirekt eingehen. Beim ersten Girokonto dort entfällt außerdem die Kontogebühr für 12 Monate. Danach kostet es bis zu 4,90 € im Monat, wenn du sonst keine Produkte der Bank nutzt.",
+   "facts": [
+    [
+     "Startprämie",
+     "100 €, das Kontingent ist begrenzt"
+    ],
+    [
+     "Voraussetzung",
+     "erstmals mindestens 1.000 € Gehalt oder Rente im Monat"
+    ],
+    [
+     "Kontoführung im ersten Jahr",
+     "0 € bei 1.000 € Gehaltseingang (nur beim ersten Girokonto dort)"
+    ],
+    [
+     "Kontoführung danach",
+     "4,90 € im Monat, 2,45 € mit zwei und 0 € mit drei Bonus-Bausteinen"
+    ],
+    [
+     "Unter 28 Jahren",
+     "kostenlos"
+    ],
+    [
+     "Girocard als Plastikkarte",
+     "12 € im Jahr, unter 28 kostenlos"
+    ],
+    [
+     "Digitale Girocard und virtuelle Debit Mastercard",
+     "kostenlos"
+    ],
+    [
+     "Dispozins",
+     "6,40 % im Jahr (variabel)"
+    ],
+    [
+     "Zinsen auf dem Konto",
+     "1 % bis 20.000 € mit drei, 2 % bis 50.000 € mit vier Bausteinen"
+    ],
+    [
+     "Bargeld",
+     "kostenlos an rund 13.600 Automaten im BankCard-ServiceNetz"
+    ],
+    [
+     "Preise gültig",
+     "ab 1. Januar 2027, laut Bank"
+    ]
+   ],
+   "pros": [
+    "100 € Prämie bei neuem Gehaltseingang",
+    "Niedriger Dispozins",
+    "Unter 28 Jahren dauerhaft kostenlos",
+    "Echtzeitüberweisungen und Apple Pay",
+    "Kontowechselservice"
+   ],
+   "cons": [
+    "Nach 12 Monaten bis zu 4,90 € im Monat",
+    "Girocard aus Plastik kostet 12 € im Jahr",
+    "Dauerhaft kostenlos nur mit drei Bausteinen",
+    "Prämie kommt nicht automatisch, du musst sie anfordern"
+   ],
+   "sections": [
+    [
+     "So bekommst du die 100 €",
+     [
+      "1. Konto eröffnen oder ein vorhandenes PSD GiroDirekt nutzen, auf dem bisher kein Gehalt einging.",
+      "2. Gehalt oder Rente umstellen. Es müssen regelmäßig mindestens 1.000 € im Monat eingehen.",
+      "3. Nach dem ersten Eingang die Prämie im OnlineBanking anfordern. Ohne diesen Antrag gibt es kein Geld."
+     ]
+    ],
+    [
+     "Der Haken: das zweite Jahr",
+     [
+      "Die Bank belohnt Kunden, die mehrere Produkte nutzen. Der Gehaltseingang zählt als ein Baustein. Weitere gibt es zum Beispiel für einen Sparplan, einen Bausparvertrag oder eine Mitgliedschaft ab 20 Anteilen.",
+      "Nutzt du nur das Gehaltskonto, zahlst du nach 12 Monaten 4,90 € im Monat, also 58,80 € im Jahr. Mit Plastik-Girocard sind es 70,80 €.",
+      "Schließe keinen Sparplan oder Bausparvertrag nur ab, um die Kontogebühr zu sparen. Rechne vorher, ob sich das Produkt für dich lohnt."
+     ]
+    ],
+    [
+     "Für wen lohnt es sich?",
+     [
+      "Für alle unter 28, für Kunden, die ohnehin mehrere Produkte bei einer Bank haben, und für Leute, die ab und zu den Dispo brauchen. Trag dir sonst einen Termin nach elf Monaten ein und vergleiche dann neu."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Wann wird die Prämie ausgezahlt?",
+     "Sobald das erste Gehalt von mindestens 1.000 € eingegangen ist und du die Prämie im OnlineBanking beantragt hast."
+    ],
+    [
+     "Bekommen auch Bestandskunden die 100 €?",
+     "Ja, wenn auf dem vorhandenen PSD GiroDirekt erstmals regelmäßig mindestens 1.000 € Gehalt eingehen."
+    ],
+    [
+     "Ist das Konto dauerhaft kostenlos?",
+     "Nur unter 28 Jahren oder mit mindestens drei Bausteinen im Bonusprogramm."
+    ],
+    [
+     "Wie lange läuft die Aktion?",
+     "Ein Enddatum nennt die Bank nicht, das Kontingent ist aber begrenzt."
+    ]
+   ],
+   "ctas": [
+    [
+     "Konto bei der PSD Bank Karlsruhe-Neustadt ansehen",
+     "https://www.financeads.net/tc.php?t=90757C5565130921T"
+    ]
+   ],
+   "sources": [
+    [
+     "PSD Bank Karlsruhe-Neustadt: Aktion 100 € Startprämie (Abruf 26.12.2026)",
+     "https://www.psd-karlsruhe-neustadt.de/kampagnen/aktion-neue-gehaltsgirokonten.html"
+    ],
+    [
+     "PSD Bank Karlsruhe-Neustadt: Girokonto und Preise",
+     "https://www.psd-karlsruhe-neustadt.de/produkte/girokonto-karten/girokonto.html"
+    ],
+    [
+     "PSD Bank Karlsruhe-Neustadt: BonusProgramm",
+     "https://www.psd-karlsruhe-neustadt.de/produkte/girokonto-karten/psd-bonusprogramm.html"
+    ]
+   ],
+   "ratgeber": [
+    "girokonto-wechseln-kontowechselhilfe"
+   ],
+   "updated": "2026-12-26"
+  },
+  {
+   "slug": "depositdirect-mietkaution",
+   "provKey": "depositdirect",
+   "name": "DepositDirect Mietkaution",
+   "kat": "Mietkaution",
+   "vergleich": [
+    "rentaldepositinsurances"
+   ],
+   "title": "DepositDirect: Mieten ohne Barkaution, Kosten und Haken",
+   "desc": "Mietkautionsbestätigung statt Barkaution: 1.500 € Kaution kosten 5,25 € im Monat. Wer am Ende zahlt und wann sich DepositDirect lohnt.",
+   "lead": "Mit DepositDirect gibst du dem Vermieter eine Bestätigung statt der Barkaution. Bei 1.500 € Kaution kostet das 5,25 € im Monat bei jährlicher Zahlung, also 63 € im Jahr. Dein Geld bleibt auf dem Konto. Die Beiträge bekommst du aber nicht zurück, und berechtigte Forderungen des Vermieters musst du selbst erstatten.",
+   "facts": [
+    [
+     "Beispiel 1.500 € Kaution",
+     "5,25 € im Monat bei jährlicher Zahlung, also 63 € im Jahr"
+    ],
+    [
+     "Kautionshöhe",
+     "500 bis 15.000 €"
+    ],
+    [
+     "Zahlungsweise",
+     "monatlich, vierteljährlich, halbjährlich oder jährlich"
+    ],
+    [
+     "Zusatzgebühren",
+     "keine für Verwaltung und Ausstellung"
+    ],
+    [
+     "Für wen",
+     "private Mietwohnungen, noch nicht für Gewerberäume"
+    ],
+    [
+     "Zustellung",
+     "per E-Mail nach der Prüfung"
+    ],
+    [
+     "Kündigung",
+     "zum Monatsende, der Vermieter muss die Sicherheit freigeben"
+    ],
+    [
+     "Art des Vertrags",
+     "Mitgliedschaft, keine Versicherung"
+    ]
+   ],
+   "pros": [
+    "Die Kaution bleibt auf deinem Konto",
+    "Bestehende Barkaution lässt sich mit Zustimmung des Vermieters ablösen",
+    "Zum Monatsende kündbar",
+    "Zahlungspause bei betrieblicher Arbeitslosigkeit möglich"
+   ],
+   "cons": [
+    "Beiträge sind weg, eine Barkaution bekommst du zurück",
+    "Du haftest weiter für Schäden und offene Miete",
+    "Keine Versicherung",
+    "Der Vermieter muss zustimmen"
+   ],
+   "sections": [
+    [
+     "Wann lohnt sich das?",
+     [
+      "Bei 1.500 € Kaution zahlst du in drei Jahren 189 € und in zehn Jahren 630 €. Hast du das Geld übrig, ist die Barkaution günstiger, denn die bekommst du nach dem Auszug zurück.",
+      "Sinnvoll kann es sein, wenn du noch auf die alte Kaution wartest oder sonst einen teuren Dispo nutzen müsstest."
+     ]
+    ],
+    [
+     "Der Haken: Du zahlst am Ende doch",
+     [
+      "Die Bestätigung sichert den Vermieter ab, nicht dich. Zahlt DepositDirect bei einem berechtigten Anspruch, holt es sich den Betrag von dir zurück.",
+      "Halte den Zustand der Wohnung beim Ein- und Auszug mit Protokoll und Fotos fest."
+     ]
+    ],
+    [
+     "So gehst du vor",
+     [
+      "1. Den Vermieter fragen, ob er eine Mietkautionsbestätigung akzeptiert.",
+      "2. Beitrag für deine Kautionshöhe berechnen und mit einer Bürgschaft vergleichen.",
+      "3. Vor dem Abschluss das Informationsblatt lesen, vor allem zu Kündigung und Rückzahlung."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Was kostet DepositDirect?",
+     "Bei 1.500 € Kaution 5,25 € im Monat, wenn du jährlich zahlst. Bei anderer Kautionshöhe oder Zahlungsweise ändert sich der Beitrag."
+    ],
+    [
+     "Ist das eine Versicherung?",
+     "Nein. DepositDirect nennt es Mitgliedschaft. Zahlt der Anbieter an deinen Vermieter, musst du den Betrag erstatten."
+    ],
+    [
+     "Muss der Vermieter zustimmen?",
+     "Ja, wenn im Mietvertrag eine Barkaution vereinbart ist."
+    ],
+    [
+     "Wie kündige ich?",
+     "Zum Monatsende. Kläre vorher mit dem Vermieter, wie er die Sicherheit freigibt."
+    ]
+   ],
+   "ctas": [
+    [
+     "Beitrag bei DepositDirect berechnen",
+     "https://www.financeads.net/tc.php?t=90757C4843112628T"
+    ]
+   ],
+   "sources": [
+    [
+     "DepositDirect: Beitragsrechner und häufige Fragen (Abruf 26.12.2026)",
+     "https://depositdirect.net/de"
+    ]
+   ],
+   "ratgeber": [
+    "mietkaution-hoehe-ratenzahlung"
+   ],
+   "updated": "2026-12-26"
   }
  ]
 }
