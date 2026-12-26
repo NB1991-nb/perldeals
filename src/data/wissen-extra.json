@@ -5427,7 +5427,7 @@
    "slug": "dhl-paketpreise-2026",
    "title": "DHL Paketpreise 2026: Päckchen ab 4,19 €, Paket ab 6,19 €",
    "desc": "DHL Päckchen S kostet 4,19 €, M 5,19 €. Pakete: 2 kg 6,19 € (nur online), 5 kg 7,69 €, 10 kg 10,49 €, 20 kg 18,99 €, 31,5 kg 23,99 €. Ab 1.1.2027 gelten neue Preise.",
-   "lead": "Kurze Antwort: Bei DHL kostet national das Päckchen S (bis 2 kg, 35 × 25 × 10 cm) 4,19 € und das Päckchen M (60 × 30 × 15 cm) 5,19 € – beide ohne Sendungsverfolgung und Haftung. Pakete mit Tracking und Haftung kosten 6,19 € (2 kg, nur online), 7,69 € (5 kg), 10,49 € (10 kg), 18,99 € (20 kg) und 23,99 € (31,5 kg). DHL kündigt für den 1. Januar 2027 neue Preise an.",
+   "lead": "Kurze Antwort: Bei DHL kostet national das Päckchen S (bis 2 kg, 35 × 25 × 10 cm) 4,19 € und das Päckchen M (60 × 30 × 15 cm) 5,19 € – beide ohne Sendungsverfolgung und Haftung. Pakete mit Tracking und Haftung kosten 6,19 € (2 kg, nur online), 7,69 € (5 kg), 10,49 € (10 kg), 18,99 € (20 kg) und 23,99 € (31,5 kg). Ab dem 1. Januar 2027 gelten neue, höhere Preise. Du findest sie unter Porto 2027.",
    "sections": [
     [
      "Päckchen",
@@ -5477,6 +5477,7 @@
     ]
    ],
    "links": [
+    "/wissen/porto-2027-brief-paket-preise/",
     "/wissen/hermes-paketpreise-2026/",
     "/wissen/dhl-vs-hermes-paket/",
     "/wissen/sammelkarten-versenden/"
