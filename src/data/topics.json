@@ -2824,5 +2824,19 @@
    "Prüfe vor dem Kauf die genaue Nummer der Patrone und das Modell deines Druckers.",
    "Bei Patronen anderer Hersteller kann der Drucker eine Warnung zeigen. Lies vorher Erfahrungen zu deinem Modell."
   ]
+ },
+ {
+  "slug": "tintentankdrucker",
+  "kw": "Tintentankdrucker",
+  "h": "Tintentankdrucker im Angebot",
+  "re": "EcoTank|Tintentank|Smart ?Tank",
+  "group": "computer",
+  "intro": "Drucker mit nachfüllbaren Tanks statt Patronen – vor allem Epson EcoTank mit geprüftem Rabatt.",
+  "tips": [
+   "Der Kaufpreis ist höher als bei Patronendruckern, dafür kostet jede Seite weniger. Das rechnet sich vor allem, wenn du regelmäßig druckst.",
+   "Druckst du nur selten, kann Tinte in den Düsen eintrocknen. Drucke dann alle ein bis zwei Wochen eine farbige Seite.",
+   "Prüfe, ob das Modell automatisch beidseitig druckt und einen Einzug für mehrere Blätter hat.",
+   "Vergleiche, wie viel Tinte im Lieferumfang ist und was die Nachfüllflaschen kosten."
+  ]
  }
 ]

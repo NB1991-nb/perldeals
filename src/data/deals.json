@@ -3,6 +3,234 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "hot-wheels-racing-formel-1-rennstrecke-mit-3-spielzeugautos-st-nx6q",
+      "asin": "B0G43WNX6Q",
+      "brand": "Hot Wheels",
+      "cat": "toys",
+      "now": 23.99,
+      "was": 49.99,
+      "title": {
+        "de": "Hot Wheels Racing Formel 1 Rennstrecke mit 3 Spielzeugautos | Strecken-Set mit 3 Autos im Maßstab 1:64 (McLaren F1 Team, Oracle Red …",
+        "en": "Hot Wheels Racing Formel 1 Rennstrecke mit 3 Spielzeugautos | Strecken-Set mit 3 Autos im Maßstab 1:64 (McLaren F1 Team, Oracle Red …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 26.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-26T07:22:00+01:00",
+      "checked": "2026-12-26T07:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "epson-ecotank-et-2955-tintentankdrucker-fuer-vielbeschaeftigte-kgdv",
+      "asin": "B0GJTBKGDV",
+      "brand": "Epson",
+      "cat": "computer",
+      "now": 199.6,
+      "was": 359.99,
+      "title": {
+        "de": "Epson EcoTank ET-2955 Tintentankdrucker | für vielbeschäftigte Haushalte | WLAN | A4 | Drucken, Kopieren, Scannen | 3.7 cm LCD-Display …",
+        "en": "Epson EcoTank ET-2955 Tintentankdrucker | für vielbeschäftigte Haushalte | WLAN | A4 | Drucken, Kopieren, Scannen | 3.7 cm LCD-Display …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 26.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-26T07:22:00+01:00",
+      "checked": "2026-12-26T07:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
+      "id": "epson-ecotank-et-2959-tintentankdrucker-fuer-vielbeschaeftigte-nsbf",
+      "asin": "B0GK95NSBF",
+      "brand": "Epson",
+      "cat": "computer",
+      "now": 199.2,
+      "was": 359.99,
+      "title": {
+        "de": "Epson EcoTank ET-2959 Tintentankdrucker | für vielbeschäftigte Haushalte | WLAN | A4 | Drucken, Kopieren, Scannen | 3.7 cm LCD-Display …",
+        "en": "Epson EcoTank ET-2959 Tintentankdrucker | für vielbeschäftigte Haushalte | WLAN | A4 | Drucken, Kopieren, Scannen | 3.7 cm LCD-Display …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 26.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-26T07:22:00+01:00",
+      "checked": "2026-12-26T07:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
+      "id": "haarschneidemaschine-trimmer-barttrimmer-herren-led-anzeige-ha-6f1h",
+      "asin": "B0HHN36F1H",
+      "brand": "MZGO",
+      "cat": "beauty",
+      "now": 17.98,
+      "was": 28.99,
+      "title": {
+        "de": "Haarschneidemaschine, Trimmer Barttrimmer Herren LED Anzeige Haartrimmer Herren Konturen Haartrimmer Konturen Haarschneidemaschine …",
+        "en": "Haarschneidemaschine, Trimmer Barttrimmer Herren LED Anzeige Haartrimmer Herren Konturen Haartrimmer Konturen Haarschneidemaschine …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch MZGO Direct⭐⭐⭐⭐⭐ (Marketplace).",
+        "en": "Amazon price via Amazon API on 26.12.2026; reference = list price (RRP) per Amazon. Sold by MZGO Direct⭐⭐⭐⭐⭐ (marketplace)."
+      },
+      "added": "2026-12-26T07:22:00+01:00",
+      "checked": "2026-12-26T07:22:00+01:00",
+      "validUntil": "2027-01-08"
+    },
+    {
+      "id": "talisman-die-magische-quest-brettspiel-5-auflage-deutsche-vers-m22d",
+      "asin": "B0D47SM22D",
+      "brand": "Avalon Hill",
+      "cat": "toys",
+      "now": 37.99,
+      "was": 59.99,
+      "title": {
+        "de": "Talisman: Die magische Quest Brettspiel, 5. Auflage - Deutsche Version, Mehrfarbig.",
+        "en": "Talisman: Die magische Quest Brettspiel, 5. Auflage - Deutsche Version, Mehrfarbig."
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 26.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-26T07:22:00+01:00",
+      "checked": "2026-12-26T07:22:00+01:00",
+      "validUntil": "2027-01-08"
+    },
+    {
+      "id": "epson-ecotank-et-4955-a4-multifunktionsdrucker-mit-wi-fi-airpr-dsvx",
+      "asin": "B0GK9CDSVX",
+      "brand": "Epson",
+      "cat": "computer",
+      "now": 341.85,
+      "was": 529.99,
+      "title": {
+        "de": "Epson EcoTank ET-4955 A4-Multifunktionsdrucker mit Wi-Fi & AirPrint Tintentank, automatischem Dokumenteneinzug, Duplexdruck, Scannen …",
+        "en": "Epson EcoTank ET-4955 A4-Multifunktionsdrucker mit Wi-Fi & AirPrint Tintentank, automatischem Dokumenteneinzug, Duplexdruck, Scannen …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 26.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-26T07:22:00+01:00",
+      "checked": "2026-12-26T07:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
+      "id": "hama-microsd-microsdhc-microsdxc-karte-256gb-80mb-s-uebertragu-ge8i",
+      "asin": "B01M1OGE8I",
+      "brand": "Hama",
+      "cat": "computer",
+      "now": 54.88,
+      "was": 73,
+      "title": {
+        "de": "Hama microSD | microSDHC | microSDXC Karte 256GB 80MB/s Übertragungsgeschwindigkeit Class 10 microSD Speicherkarte im Mini-Format Mini …",
+        "en": "Hama microSD | microSDHC | microSDXC Karte 256GB 80MB/s Übertragungsgeschwindigkeit Class 10 microSD Speicherkarte im Mini-Format Mini …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 26.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-26T07:22:00+01:00",
+      "checked": "2026-12-26T07:22:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "yardcare-v100-maehroboter-ohne-begrenzungskabel-rasenroboter-m-czvl",
+      "asin": "B0FX28CZVL",
+      "brand": "YARDCARE",
+      "cat": "garden",
+      "now": 309.98,
+      "was": 399.99,
+      "title": {
+        "de": "YARDCARE V100 Mähroboter ohne Begrenzungskabel Rasenroboter mit Kamera, Hindernisvermeidung, Vision Navigation, 4 Ah Akku Rasenmäher …",
+        "en": "YARDCARE V100 Mähroboter ohne Begrenzungskabel Rasenroboter mit Kamera, Hindernisvermeidung, Vision Navigation, 4 Ah Akku Rasenmäher …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch YARDCARE Direct US (Marketplace).",
+        "en": "Amazon price via Amazon API on 26.12.2026; reference = list price (RRP) per Amazon. Sold by YARDCARE Direct US (marketplace)."
+      },
+      "added": "2026-12-26T07:22:00+01:00",
+      "checked": "2026-12-26T07:22:00+01:00",
+      "validUntil": "2027-01-08"
+    },
+    {
+      "id": "ugreen-sd-kartenleser-micro-sd-usb-c-card-reader-sd-3-0-170mb-t8dc",
+      "asin": "B08CS8T8DC",
+      "brand": "UGREEN",
+      "cat": "computer",
+      "now": 9.99,
+      "was": 12.97,
+      "title": {
+        "de": "UGREEN SD Kartenleser Micro SD USB C Card Reader (SD 3.0) | 170MB/S Kartenlesegerät USB C Card Reader, kompatibel mit iPhone 17 Serien …",
+        "en": "UGREEN SD Kartenleser Micro SD USB C Card Reader (SD 3.0) | 170MB/S Kartenlesegerät USB C Card Reader, kompatibel mit iPhone 17 Serien …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch UGREEN GROUP LIMITED UK (Marketplace).",
+        "en": "Amazon price via Amazon API on 26.12.2026; reference = list price (RRP) per Amazon. Sold by UGREEN GROUP LIMITED UK (marketplace)."
+      },
+      "added": "2026-12-26T07:22:00+01:00",
+      "checked": "2026-12-26T07:22:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "bedsure-bettwaesche-135x200-baumwolle-4teilig-blau-streifen-ba-wbl8",
+      "asin": "B09VGQWBL8",
+      "brand": "BEDSURE",
+      "cat": "home",
+      "now": 40.32,
+      "was": 50.99,
+      "title": {
+        "de": "BEDSURE Bettwäsche 135x200 Baumwolle 4teilig - Blau Streifen | Baumwolle Bettwäsche mit Reißverschluss, ÖKO-TEX Wendbar, 2 Bettbezug …",
+        "en": "BEDSURE Bettwäsche 135x200 Baumwolle 4teilig - Blau Streifen | Baumwolle Bettwäsche mit Reißverschluss, ÖKO-TEX Wendbar, 2 Bettbezug …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Bedsure EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 26.12.2026; reference = list price (RRP) per Amazon. Sold by Bedsure EU (marketplace)."
+      },
+      "added": "2026-12-26T07:22:00+01:00",
+      "checked": "2026-12-26T07:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "motorola-nursery-am24-babyphone-audio-digitales-babyfon-mit-de-vp00",
+      "asin": "B0000YVP00",
+      "brand": "Motorola Nursery",
+      "cat": "toys",
+      "now": 28.39,
+      "was": 35.99,
+      "title": {
+        "de": "Motorola Nursery AM24 Babyphone Audio - Digitales Babyfon mit DECT-Technologie zur Audio-Überwachung-Raumtemperaturanzeige- Mikrofon …",
+        "en": "Motorola Nursery AM24 Babyphone Audio - Digitales Babyfon mit DECT-Technologie zur Audio-Überwachung-Raumtemperaturanzeige- Mikrofon …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 26.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-26T07:22:00+01:00",
+      "checked": "2026-12-26T07:22:00+01:00",
+      "validUntil": "2027-01-25"
+    },
+    {
+      "id": "tragbarer-monitor-15-6-zoll-full-hd-1080p-ips-usb-c-monitor-fu-z5sh",
+      "asin": "B0GG92Z5SH",
+      "brand": "Kenowa",
+      "cat": "computer",
+      "now": 44.79,
+      "was": 55.99,
+      "title": {
+        "de": "Tragbarer Monitor 15,6 Zoll, Full HD 1080P IPS, USB-C Monitor für Laptop | Mobiler Monitor mit Lautsprecher, USB-C & HDMI Externed …",
+        "en": "Tragbarer Monitor 15,6 Zoll, Full HD 1080P IPS, USB-C Monitor für Laptop | Mobiler Monitor mit Lautsprecher, USB-C & HDMI Externed …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch QPHQMY (Marketplace).",
+        "en": "Amazon price via Amazon API on 26.12.2026; reference = was-price per Amazon. Sold by QPHQMY (marketplace)."
+      },
+      "added": "2026-12-26T07:22:00+01:00",
+      "checked": "2026-12-26T07:22:00+01:00",
+      "validUntil": "2027-01-02"
+    },
+    {
       "id": "fanttik-e1-max-mini-elektro-schraubendreher-set-50-in-1-magnet-wrx2",
       "asin": "B0BGWRWRX2",
       "brand": "Fanttik",

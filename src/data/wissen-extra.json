@@ -5600,7 +5600,7 @@
    "slug": "briefporto-2026",
    "title": "Briefporto 2026: Was kostet ein Brief?",
    "desc": "Standardbrief und Postkarte kosten 2026 je 0,95 €, Kompaktbrief 1,10 €, Großbrief 1,80 €, Maxibrief 2,90 €. Einschreiben Einwurf +2,35 €, Warensendung bis 1 kg 2,70 €.",
-   "lead": "Kurze Antwort: Ein Standardbrief bis 20 g kostet bei der Deutschen Post 0,95 €, ebenso eine Postkarte. Kompaktbrief bis 50 g: 1,10 €, Großbrief bis 500 g: 1,80 €, Maxibrief bis 1.000 g: 2,90 €. Für ein Einschreiben Einwurf kommen 2,35 € dazu, für ein persönliches Einschreiben 2,65 €. Eine Warensendung bis 1.000 g kostet 2,70 €.",
+   "lead": "Kurze Antwort: Ein Standardbrief bis 20 g kostet bei der Deutschen Post 0,95 €, ebenso eine Postkarte. Kompaktbrief bis 50 g: 1,10 €, Großbrief bis 500 g: 1,80 €, Maxibrief bis 1.000 g: 2,90 €. Für ein Einschreiben Einwurf kommen 2,35 € dazu, für ein persönliches Einschreiben 2,65 €. Eine Warensendung bis 1.000 g kostet 2,70 €. Achtung: Ab dem 1. Januar 2027 gelten neue, höhere Preise. Du findest sie unter Porto 2027.",
    "sections": [
     [
      "Briefe",
@@ -5656,6 +5656,7 @@
     ]
    ],
    "links": [
+    "/wissen/porto-2027-brief-paket-preise/",
     "/wissen/dhl-paketpreise-2026/",
     "/wissen/sammelkarten-versenden/"
    ],
@@ -13803,6 +13804,188 @@
      "Kreuzfahrt günstig buchen"
     ]
    ]
+  },
+  {
+   "slug": "deutschlandticket-2027-preis-kuendigen",
+   "title": "Deutschlandticket 2027: Preis, Kündigung und Bahn-Frist",
+   "desc": "Ab Januar 2027 kostet das Deutschlandticket 66,80 € statt 63 €. Bahn-Abos ohne Zustimmung enden am 31. Dezember. So reaktivierst oder kündigst du rechtzeitig.",
+   "lead": "Kurze Antwort: Das Deutschlandticket kostet ab dem 1. Januar 2027 66,80 € im Monat, bisher sind es 63 €. Hast du dein Abo bei der Deutschen Bahn und der Erhöhung nicht zugestimmt, endet es am 31. Dezember 2026. Bis dahin kannst du es im DB Navigator oder im Aboportal noch reaktivieren.",
+   "sections": [
+    [
+     "Was kostet das Ticket 2027?",
+     [
+      "66,80 € im Monat, das sind 3,80 € mehr als 2026.",
+      "Aufs Jahr gerechnet: 801,60 € statt 756 €.",
+      "Der Preis ist bei allen Anbietern gleich. Ein Wechsel zu einer anderen App macht das Ticket also nicht billiger."
+     ]
+    ],
+    [
+     "Bahn-Kunden: bis 31. Dezember prüfen",
+     [
+      "Die Bahn hat eine Zustimmung zum neuen Preis verlangt, die Frist dafür lief am 30. November 2026 ab.",
+      "Steht bei deinem Abo „Kündigung eingeleitet“, kannst du es bis zum 31. Dezember 2026 über „Abo reaktivieren“ fortsetzen.",
+      "Hast du dein Ticket erst ab dem 15. Oktober 2026 bestellt, brauchst du nicht extra zuzustimmen.",
+      "Bei anderen Anbietern gelten eigene Abläufe. Sieh dort in der App oder in der Mail zum neuen Preis nach."
+     ]
+    ],
+    [
+     "So kündigst du",
+     [
+      "Das Abo ist monatlich kündbar, jeweils bis zum 10. eines Monats zum Monatsende.",
+      "Kündigst du bis zum 10. Januar 2027, läuft das Ticket noch bis zum 31. Januar.",
+      "Pausieren kannst du, indem du kündigst und später neu bestellst."
+     ]
+    ],
+    [
+     "Lohnt es sich noch?",
+     [
+      "Teile 66,80 € durch den Preis deiner Einzelfahrt. Bei 3,50 € pro Fahrt lohnt es sich ab 20 Fahrten im Monat, also ab etwa 10 Tagen mit Hin- und Rückfahrt.",
+      "Vergleiche auch die normale Monatskarte deines Verkehrsverbunds. Fährst du nur kurze Strecken, kann sie günstiger sein.",
+      "Frag deinen Arbeitgeber nach dem Jobticket: Es kostet 2027 63,46 €, und der Arbeitgeber muss mindestens 25 % des Ticketpreises zuschießen."
+     ]
+    ],
+    [
+     "Wo gilt das Ticket?",
+     [
+      "In Bussen, U-Bahnen, Straßenbahnen, S-Bahnen und Regionalzügen (RB und RE) in ganz Deutschland.",
+      "Nicht in ICE, IC, EC und FlixTrain. Ohne gültiges Ticket kostet eine Kontrolle mindestens 60 €."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Wie viel kostet das Deutschlandticket ab Januar 2027?",
+     "66,80 € im Monat."
+    ],
+    [
+     "Mein Bahn-Abo ist gekündigt, was kann ich tun?",
+     "Bis zum 31. Dezember 2026 kannst du es im DB Navigator oder im Aboportal reaktivieren. Danach musst du neu bestellen."
+    ],
+    [
+     "Bis wann muss ich kündigen?",
+     "Bis zum 10. eines Monats, dann endet das Abo zum Monatsende."
+    ],
+    [
+     "Gibt es das Ticket irgendwo günstiger?",
+     "Der reguläre Preis ist überall gleich. Günstiger wird es zum Beispiel über das Jobticket."
+    ]
+   ],
+   "sources": [
+    [
+     "Deutsche Bahn: Deutschland-Ticket",
+     "https://www.bahn.de/angebot/regio/deutschland-ticket"
+    ],
+    [
+     "ZDFheute: Preis ab Januar 2027",
+     "https://www.zdfheute.de/politik/deutschland/deutschlandticket-preis-2027-regionalverkehr-nahverkehr-100.html"
+    ],
+    [
+     "bahnpedia.de: Deutschlandticket 2027, Jobticket und Reaktivierung",
+     "https://bahnpedia.de/deutschlandticket-2027/"
+    ]
+   ],
+   "links": [
+    "/geld/ratgeber/was-aendert-sich-2027-geld/",
+    "/geld/ratgeber/minijob-2027-verdienstgrenze/"
+   ],
+   "figures": []
+  },
+  {
+   "slug": "porto-2027-brief-paket-preise",
+   "title": "Porto 2027: Neue Preise für Briefe und DHL-Pakete",
+   "desc": "Ab 1. Januar 2027 kostet der Standardbrief 1,15 € statt 0,95 €. Alle neuen Preise für Briefe, Warensendung, Päckchen und Pakete und wie du beim Versand sparst.",
+   "lead": "Kurze Antwort: Ab dem 1. Januar 2027 kosten Standardbrief und Postkarte 1,15 € statt 0,95 €. Der Großbrief steigt auf 2,35 €, die Warensendung bis 1 kg auf 3,10 €. Auch DHL-Pakete werden teurer, vor allem in der Filiale. Mit der Online-Marke zahlst du weniger. Bis zum 31. Dezember 2026 gelten noch die alten Preise.",
+   "sections": [
+    [
+     "Briefe ab 1. Januar 2027",
+     [
+      "Postkarte: 1,15 € (bisher 0,95 €).",
+      "Standardbrief bis 20 g: 1,15 € (bisher 0,95 €).",
+      "Kompaktbrief bis 50 g: 1,25 € (bisher 1,10 €).",
+      "Großbrief: 2,35 € (bisher 1,80 €). Dafür darf er jetzt bis 1.000 g wiegen und 3 cm hoch sein, bisher waren es 500 g und 2 cm.",
+      "Maxibrief: 5,00 € (bisher 2,90 €). Er darf bis 2.000 g wiegen, aber nur noch 3 cm hoch sein, bisher waren es 5 cm.",
+      "Die Zuschläge für Einschreiben im Inland bleiben gleich."
+     ]
+    ],
+    [
+     "Warensendung",
+     [
+      "Bis 1 kg: 3,10 € (bisher 2,70 €).",
+      "Bis 2 kg: 4,00 € (bisher 3,55 €).",
+      "Sie ist für Waren bis 5 cm Höhe gedacht. Briefe und Grußkarten dürfen nicht hinein."
+     ]
+    ],
+    [
+     "DHL-Päckchen und Pakete",
+     [
+      "Päckchen S: Filiale 5,19 €, online 4,49 €.",
+      "Päckchen M: Filiale 5,79 €, online 5,19 €.",
+      "Paket bis 2 kg: Filiale 6,79 €, online 6,19 €.",
+      "Paket bis 5 kg: Filiale 8,29 €, online 7,69 €.",
+      "Paket bis 10 kg: Filiale 12,49 €, online 11,49 €.",
+      "Paket bis 20 kg: Filiale 20,99 €, online 19,99 €.",
+      "Paket bis 31,5 kg: Filiale 25,99 €, online 24,99 €.",
+      "Neu bei Päckchen: Sie dürfen höchstens 1 kg wiegen, haben aber eine Sendungsverfolgung und sind bis 20 € abgesichert."
+     ]
+    ],
+    [
+     "So sparst du beim Versand",
+     [
+      "1. Paketmarke online kaufen statt in der Filiale. Das spart je nach Größe 0,60 bis 1 €.",
+      "2. Kleine Waren bis 5 cm Höhe als Warensendung verschicken.",
+      "3. Für kleine Pakete auch Hermes und DPD vergleichen: /wissen/guenstigster-paketdienst-2026/.",
+      "4. Hast du noch 0,95-€-Marken? Dann klebst du beim Standardbrief ab Januar 0,20 € dazu."
+     ]
+    ],
+    [
+     "Sind die Preise schon endgültig?",
+     [
+      "Die Bundesnetzagentur hat sie am 18. Dezember 2026 vorläufig genehmigt. Sie gelten damit ab dem 1. Januar 2027. Die endgültige Entscheidung ist für das Frühjahr 2027 angekündigt."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Was kostet ein Brief ab 2027?",
+     "1,15 € für den Standardbrief bis 20 g."
+    ],
+    [
+     "Kann ich alte Briefmarken noch nutzen?",
+     "Ja, du musst aber die Differenz dazukleben. Bei einer 0,95-€-Marke sind das für den Standardbrief 0,20 €."
+    ],
+    [
+     "Was kostet ein DHL-Paket bis 5 kg 2027?",
+     "8,29 € in der Filiale und 7,69 € online."
+    ],
+    [
+     "Was kostet eine Warensendung 2027?",
+     "3,10 € bis 1 kg und 4,00 € bis 2 kg."
+    ],
+    [
+     "Wird das Einschreiben teurer?",
+     "Der Zuschlag im Inland bleibt gleich. Durch das höhere Briefporto zahlst du insgesamt trotzdem etwas mehr."
+    ]
+   ],
+   "sources": [
+    [
+     "DHL Group: Briefporto und Produkte zum 1. Januar 2027",
+     "https://group.dhl.com/de/presse/pressemitteilungen/2026/deutsche-post-ag-passt-briefporto-und-produkte-zum-ersten-januar-2027-an.html"
+    ],
+    [
+     "inside digital: Neue Preise für Briefe und Pakete 2027",
+     "https://www.inside-digital.de/news/briefe-und-pakete-werden-2027-teurer-post-dhl"
+    ],
+    [
+     "teltarif.de: Briefporto 2027",
+     "https://www.teltarif.de/briefporto-portoerhoehung-deutsche-post-bundesnetzagentur-2027/news/106734.html"
+    ]
+   ],
+   "links": [
+    "/wissen/guenstigster-paketdienst-2026/",
+    "/wissen/dhl-paketpreise-2026/",
+    "/wissen/sammelkarten-versenden/"
+   ],
+   "figures": []
   }
  ]
 }
