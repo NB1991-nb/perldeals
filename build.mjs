@@ -404,7 +404,7 @@ function buildShopIndex(lang){
 function layout({lang, pathFor, title, description, body, ld = [], bodyClass = "", type = "website", noindex = false, idx = "", scripts = [], image = "", single = false, lastmod = "", esPath = ""}){
   // 13.11.: Seiten ohne eigenes Bild bekommen eine Text-Teilen-Karte (scripts/og-pages.mjs rendert sie nach dem Build)
   let img = image;
-  if (!img && !noindex) { try { const pth = pathFor(lang) || "/"; const slug = (pth.replace(/^\/|\/$/g, "").replace(/[^a-z0-9]+/gi, "-") || "start").slice(0, 120); img = `/assets/og/page/${slug}.jpg`; OG_PAGES.set(slug, {t: title.replace(/ · perldeals$/, ""), p: pth}); } catch (e) {} }
+  if (!img && !noindex) { try { const pth = pathFor(lang) || "/"; const slug = (pth.replace(/^\/|\/$/g, "").replace(/[^a-z0-9]+/gi, "-") || "start").slice(0, 120); img = `/assets/og/page/${slug}.jpg${/^\/(geld\/(ratgeber|anbieter)|vegan-|shop-check)/.test(pth) ? "?v=2" : ""}`; /* v=2: Facebook merkt sich alte Bilder je Adresse */ OG_PAGES.set(slug, {t: title.replace(/ · perldeals$/, ""), p: pth}); } catch (e) {} }
   img = img || "/assets/og/default.jpg";
   let AKSHOW = false; try { AKSHOW = lang === "de" && !/^\/reseller\/(karten-ankauf|ankauf)\//.test(pathFor("de") || "") && !noindex; } catch (e) {}
   // SEO lengths: titles ≤ 65 visible chars, descriptions 70–158
