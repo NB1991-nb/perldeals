@@ -1868,19 +1868,25 @@
   {
    "slug": "was-aendert-sich-2027-geld",
    "kat": "Steuern",
-   "updated": "2026-12-21",
+   "updated": "2026-12-26",
    "title": "Was ändert sich 2027 bei Geld, Steuern und Rente? Die wichtigsten Neuerungen",
-   "desc": "Neu 2027: Kindergeld 267 €, Grundfreibetrag 12.564 €, Arbeitnehmer-Pauschbetrag 1.430 €, Mindestlohn 14,60 €, Minijob 633 €, Riester-Aus und Altersvorsorgedepot, Frühstartrente, höhere Zuzahlungen.",
-   "lead": "Zum Jahreswechsel ändert sich einiges rund ums Geld: mehr Kindergeld, höhere Freibeträge, ein neues Altersvorsorgedepot statt Riester und die Frühstartrente für Kinder. Hier die wichtigsten beschlossenen Punkte laut Verbraucherzentrale (Stand 4. Dezember 2026).",
+   "desc": "Was 2027 sicher kommt und was noch offen ist: Mindestlohn 14,60 €, Minijob 633 €, Altersvorsorgedepot. Mehr Kindergeld und höhere Freibeträge sind noch nicht beschlossen.",
+   "lead": "Zum Jahreswechsel ändert sich einiges rund ums Geld: höherer Mindestlohn, ein neues Altersvorsorgedepot statt Riester und die Frühstartrente für Kinder. Noch nicht beschlossen ist die Steuerreform mit mehr Kindergeld und höheren Freibeträgen. Dafür gelten im Januar 2027 zunächst die Werte von 2026 (Stand 26. Dezember 2026).",
    "sections": [
     [
-     "Steuern und Einkommen",
+     "Steuern und Einkommen: das ist sicher",
      [
-      "Grundfreibetrag: 12.564 Euro (2027), 12.900 Euro (2028).",
-      "Arbeitnehmer-Pauschbetrag: plus 200 Euro auf 1.430 Euro im Jahr.",
-      "Kindergeld: 267 Euro im Monat (+8 Euro); Kinderfreibetrag 7.128 Euro.",
-      "Handwerkerleistungen: nur noch 15 % statt 20 % absetzbar, höchstens 900 statt 1.200 Euro.",
-      "Mindestlohn: 14,60 Euro pro Stunde; Minijob-Grenze 633 Euro im Monat."
+      "Mindestlohn: 14,60 Euro pro Stunde; Minijob-Grenze 633 Euro im Monat. Mehr: /geld/ratgeber/minijob-2027-verdienstgrenze/."
+     ]
+    ],
+    [
+     "Steuerreform: geplant, aber noch nicht beschlossen",
+     [
+      "Bundestag und Bundesrat müssen noch zustimmen. Die Koalition will das im Januar nachholen, die Regeln könnten rückwirkend zum 1. Januar gelten.",
+      "Grundfreibetrag: weiter 12.348 Euro, geplant 12.564 Euro.",
+      "Kindergeld: weiter 259 Euro im Monat, geplant 267 Euro. Mehr: /geld/ratgeber/kindergeld-2027-hoehe-auszahlung/.",
+      "Arbeitnehmer-Pauschbetrag: weiter 1.230 Euro, geplant 1.430 Euro.",
+      "Handwerkerleistungen: weiter 20 % absetzbar, höchstens 1.200 Euro. Geplant sind nur noch 15 % und höchstens 900 Euro. Es zählt das Jahr, in dem du zahlst."
      ]
     ],
     [
@@ -1917,11 +1923,11 @@
    "faq": [
     [
      "Wie hoch ist das Kindergeld 2027?",
-     "267 Euro pro Monat und Kind."
+     "Im Januar 2027 weiter 259 Euro pro Monat und Kind. Geplant sind 267 Euro, beschlossen ist das noch nicht."
     ],
     [
      "Wie hoch ist der Grundfreibetrag 2027?",
-     "12.564 Euro."
+     "Vorerst weiter 12.348 Euro. Geplant sind 12.564 Euro, möglicherweise rückwirkend zum 1. Januar 2027."
     ],
     [
      "Kann ich 2027 noch einen Riester-Vertrag abschließen?",
@@ -1936,6 +1942,14 @@
     [
      "Verbraucherzentrale: Neue Gesetze 2027 – Was ändert sich für Verbraucher:innen? (Stand 04.12.2026)",
      "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791"
+    ],
+    [
+     "Bundesregierung: Einkommensteuerreform 2027 (Stand 18.12.2026)",
+     "https://www.bundesregierung.de/breg-de/service/fragen-und-antworten/einkommensteuerreform-2027-2451192"
+    ],
+    [
+     "finanz.de: Neue Steuerregeln 2027, was fix ist und was offen",
+     "https://www.finanz.de/news/neue-steuerregeln-2027-aenderungen-11003/"
     ]
    ],
    "vergleich": [
@@ -2516,7 +2530,7 @@
   {
    "slug": "einkommensteuerreform-2027-freibetraege",
    "kat": "Steuern",
-   "updated": "2026-12-22",
+   "updated": "2026-12-26",
    "title": "Einkommensteuerreform 2027: Grundfreibetrag, Kinderfreibetrag und Kindergeld",
    "desc": "Geplant ab 2027: Grundfreibetrag 12.564 €, Kinderfreibetrag 10.056 €, Kindergeld 267 € pro Monat; 2028 weitere Stufe. Die Reform ist laut Bundesregierung (Stand 18.12.2026) noch im parlamentarischen Verfahren.",
    "lead": "Die Bundesregierung will Steuerzahler ab 2027 entlasten. Wichtig: Laut Bundesregierung (Stand 18.12.2026) befindet sich die Reform noch im parlamentarischen Verfahren – Bundestag und Bundesrat müssen noch zustimmen. Die Zahlen sind also geplant, nicht endgültig.",
@@ -2536,7 +2550,8 @@
     [
      "Stand des Verfahrens",
      [
-      "Das Kabinett hat den Entwurf am 2. September 2026 beschlossen. Bundestag und Bundesrat müssen noch zustimmen. Wir aktualisieren diese Seite, sobald es Neuigkeiten gibt. Was sich 2027 sonst ändert: /geld/ratgeber/was-aendert-sich-2027-geld/."
+      "Das Kabinett hat den Entwurf am 2. September 2026 beschlossen. Bundestag und Bundesrat müssen noch zustimmen. Wir aktualisieren diese Seite, sobald es Neuigkeiten gibt. Was sich 2027 sonst ändert: /geld/ratgeber/was-aendert-sich-2027-geld/.",
+      "Vor Weihnachten hat sich die Koalition nicht geeinigt. Im Januar 2027 gelten deshalb zunächst die Werte von 2026: Grundfreibetrag 12.348 Euro und Kindergeld 259 Euro. Ein rückwirkender Start zum 1. Januar ist möglich. Mehr: /geld/ratgeber/kindergeld-2027-hoehe-auszahlung/."
      ]
     ]
    ],
@@ -2558,6 +2573,10 @@
     [
      "Bundesregierung: Einkommensteuerreform 2027 (Stand 18.12.2026)",
      "https://www.bundesregierung.de/breg-de/service/fragen-und-antworten/einkommensteuerreform-2027-2451192"
+    ],
+    [
+     "finanz.de: Neue Steuerregeln 2027",
+     "https://www.finanz.de/news/neue-steuerregeln-2027-aenderungen-11003/"
     ]
    ],
    "vergleich": []
@@ -3063,6 +3082,94 @@
     ]
    ],
    "vergleich": []
+  },
+  {
+   "slug": "kindergeld-2027-hoehe-auszahlung",
+   "kat": "Steuern",
+   "updated": "2026-12-26",
+   "title": "Kindergeld 2027: Warum im Januar noch 259 € kommen",
+   "desc": "Das höhere Kindergeld von 267 € ist noch nicht beschlossen. Im Januar 2027 gibt es weiter 259 € je Kind. Stand, Nachzahlung und Auszahlung.",
+   "lead": "Kurze Antwort: Im Januar 2027 bekommst du weiter 259 € Kindergeld im Monat je Kind. Geplant sind 267 €, die Reform ist aber noch nicht beschlossen (Stand 22. Dezember 2026). Sie könnte rückwirkend kommen. Dann gäbe es für jeden Monat 8 € je Kind nachgezahlt.",
+   "sections": [
+    [
+     "Was ist geplant und was gilt?",
+     [
+      "Jetzt: 259 € im Monat je Kind.",
+      "Geplant für 2027: 267 €, also 96 € mehr im Jahr.",
+      "Geplant für 2028: 272 €.",
+      "Der Kinderfreibetrag soll von 6.828 auf 7.128 € steigen. Dazu kommen wie bisher 2.928 € für Betreuung, Erziehung und Ausbildung."
+     ]
+    ],
+    [
+     "Warum kommt die Erhöhung später?",
+     [
+      "Das höhere Kindergeld hängt an der Einkommensteuerreform. Union und SPD haben sich vor Weihnachten nicht geeinigt.",
+      "Bundestag und Bundesrat müssen noch zustimmen. Die nächste reguläre Sitzung des Bundesrats ist am 29. Januar 2027.",
+      "Mehr zur Reform: /geld/ratgeber/einkommensteuerreform-2027-freibetraege/."
+     ]
+    ],
+    [
+     "Musst du etwas tun?",
+     [
+      "Nein. Wird die Erhöhung beschlossen, passt die Familienkasse die Zahlung an. Vorsicht bei Mails oder SMS, die für „mehr Kindergeld“ deine Bankdaten abfragen.",
+      "Plane für Januar und Februar mit 259 €."
+     ]
+    ],
+    [
+     "Wann wird im Januar gezahlt?",
+     [
+      "Die ersten Zahlungen gehen am 8. Januar 2027 raus. Dein Termin hängt von der letzten Ziffer deiner Kindergeldnummer ab."
+     ]
+    ],
+    [
+     "Neu ab 2027: Kindergeld ohne Antrag",
+     [
+      "Ab dem Frühjahr 2027 sollen Eltern, die schon Kindergeld bekommen, für ein weiteres Kind keinen Antrag mehr stellen müssen. Für das erste Kind soll das gegen Jahresende folgen.",
+      "Bis dahin stellst du den Antrag wie gewohnt. Rückwirkend gibt es Kindergeld in der Regel nur für sechs Monate."
+     ]
+    ],
+    [
+     "Geld fürs Kind anlegen",
+     [
+      "Wie du einen Teil davon langfristig anlegst, steht hier: /geld/ratgeber/geldanlage-fuer-kinder/."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Wie hoch ist das Kindergeld im Januar 2027?",
+     "259 € im Monat je Kind."
+    ],
+    [
+     "Wird die Erhöhung nachgezahlt?",
+     "Das ist möglich, aber noch nicht beschlossen."
+    ],
+    [
+     "Wann kommt das Kindergeld im Januar 2027?",
+     "Ab dem 8. Januar. Der genaue Tag richtet sich nach der letzten Ziffer deiner Kindergeldnummer."
+    ],
+    [
+     "Muss ich das höhere Kindergeld beantragen?",
+     "Nein, eine beschlossene Erhöhung bekommst du automatisch."
+    ]
+   ],
+   "sources": [
+    [
+     "ms-aktuell: Kindergeld 2027 steigt vorerst nicht (22.12.2026)",
+     "https://ms-aktuell.de/welt/kindergeld-2027-22-12-2026/"
+    ],
+    [
+     "Bundesregierung: Einkommensteuerreform 2027 (Stand 18.12.2026)",
+     "https://www.bundesregierung.de/breg-de/service/fragen-und-antworten/einkommensteuerreform-2027-2451192"
+    ],
+    [
+     "finanz.de: Neue Steuerregeln 2027",
+     "https://www.finanz.de/news/neue-steuerregeln-2027-aenderungen-11003/"
+    ]
+   ],
+   "vergleich": [
+    "juniordepots"
+   ]
   }
  ]
 }
