@@ -5,61 +5,71 @@
     "n": "Haferdrink ungesüßt",
     "b": "Aldi",
     "q": "1l",
-    "c": "4061464811218"
+    "c": "4061464811218",
+    "i": "406/146/481/1218/front_de.70.200.jpg"
    },
    {
     "n": "Barista Haferdrink",
     "b": "dmBio",
     "q": "1l",
-    "c": "4067796003079"
+    "c": "4067796003079",
+    "i": "406/779/600/3079/front_de.12.200.jpg"
    },
    {
     "n": "Haferdrink - sanft und cremig Hafer",
     "b": "Danone",
     "q": "1 l",
-    "c": "5411188116028"
+    "c": "5411188116028",
+    "i": "541/118/811/6028/front_de.173.200.jpg"
    },
    {
     "n": "Haferdrink Natur",
     "b": "dmBio",
     "q": "1l",
-    "c": "4067796002003"
+    "c": "4067796002003",
+    "i": "406/779/600/2003/front_de.13.200.jpg"
    },
    {
     "n": "netto BioBio Haferdrink Naturell 100% Vegan 1l 0.79€",
     "b": "BioBio",
     "q": "1l",
-    "c": "4316268692908"
+    "c": "4316268692908",
+    "i": "431/626/869/2908/front_de.37.200.jpg"
    },
    {
     "n": "Barista Haferdrink mit Soja",
     "b": "dmBio",
     "q": "1l",
-    "c": "4066447577327"
+    "c": "4066447577327",
+    "i": "406/644/757/7327/front_en.4.200.jpg"
    },
    {
     "n": "Haferdrink Naturell 100% Vegan",
     "b": "BioBio",
     "q": "1 l",
-    "c": "4316268687829"
+    "c": "4316268687829",
+    "i": "431/626/868/7829/front_de.3.200.jpg"
    },
    {
     "n": "Alpro Haferdrink für Kinder 1-3+, Drink zum heranwachsen 1L",
     "b": "alpro",
     "q": "1 l",
-    "c": "5411188135289"
+    "c": "5411188135289",
+    "i": "541/118/813/5289/front_en.3.200.jpg"
    },
    {
     "n": "Haferdrink",
     "b": "My Vay BIO",
     "q": "1l",
-    "c": "4061462240133"
+    "c": "4061462240133",
+    "i": "406/146/224/0133/front_en.17.200.jpg"
    },
    {
     "n": "Provamel Bio Haferdrink, no sugars 1L",
     "b": "Provamel",
     "q": "1 l",
-    "c": "5411188129554"
+    "c": "5411188129554",
+    "i": "541/118/812/9554/front_de.17.200.jpg"
    }
   ],
   "sojadrink": [
@@ -67,61 +77,71 @@
     "n": "Alpro Sojadrink, Schokoladen-Geschmack, Protein 1L",
     "b": "alpro",
     "q": "1045 g",
-    "c": "5411188130055"
+    "c": "5411188130055",
+    "i": "541/118/813/0055/front_en.252.200.jpg"
    },
    {
     "n": "Alpro Sojadrink, Ungesüßt fresh",
     "b": "alpro",
     "q": "1 l",
-    "c": "5411188106814"
+    "c": "5411188106814",
+    "i": "541/118/810/6814/front_en.19.200.jpg"
    },
    {
     "n": "Alpro Sojadrink, Barista 1L",
     "b": "alpro",
     "q": "1 l",
-    "c": "5411188115434"
+    "c": "5411188115434",
+    "i": "541/118/811/5434/front_de.82.200.jpg"
    },
    {
     "n": "Sojadrink natur",
     "b": "dmBio",
     "q": "1l",
-    "c": "4067796002089"
+    "c": "4067796002089",
+    "i": "406/779/600/2089/front_de.32.200.jpg"
    },
    {
     "n": "My Vay Sojadrink Gezoet",
     "b": "My Vay",
     "q": "1000 ml",
-    "c": "4065019008566"
+    "c": "4065019008566",
+    "i": "406/501/900/8566/front_nl.52.200.jpg"
    },
    {
     "n": "K-take it veggie Bio Sojadrink ungesüßt",
     "b": "Kaufland",
     "q": "1 l",
-    "c": "4063367405761"
+    "c": "4063367405761",
+    "i": "406/336/740/5761/front_de.32.200.jpg"
    },
    {
     "n": "My Vay Sojadrink Ongezoet",
     "b": "My Vay",
     "q": "1000 gram",
-    "c": "4065019008580"
+    "c": "4065019008580",
+    "i": "406/501/900/8580/front_en.3.200.jpg"
    },
    {
     "n": "Sojadrink Naturell",
     "b": "BioBio",
     "q": "1 l",
-    "c": "4316268687850"
+    "c": "4316268687850",
+    "i": "431/626/868/7850/front_de.24.200.jpg"
    },
    {
     "n": "Alpro Sojadrink, Vanille-Geschmack 250ml",
     "b": "alpro",
     "q": "0.25 l",
-    "c": "5411188121770"
+    "c": "5411188121770",
+    "i": "541/118/812/1770/front_en.44.200.jpg"
    },
    {
     "n": "Sojadrink Natur",
     "b": "My Vay",
     "q": "1 l",
-    "c": "4061462919121"
+    "c": "4061462919121",
+    "i": "406/146/291/9121/front_de.65.200.jpg"
    }
   ],
   "mandeldrink": [
@@ -129,61 +149,71 @@
     "n": "Alpro Mandeldrink, Original 1L",
     "b": "Danone Belux nv",
     "q": "1 L",
-    "c": "5411188110835"
+    "c": "5411188110835",
+    "i": "541/118/811/0835/front_en.704.200.jpg"
    },
    {
     "n": "Alpro Mandeldrink Weiß Ungesüßt, Ungeröstet 1 LT",
     "b": "alpro",
     "q": "1 l",
-    "c": "5411188122661"
+    "c": "5411188122661",
+    "i": "541/118/812/2661/front_de.150.200.jpg"
    },
    {
     "n": "Barista Mandeldrink",
     "b": "alpro",
     "q": "1 l",
-    "c": "5411188129899"
+    "c": "5411188129899",
+    "i": "541/118/812/9899/front_en.86.200.jpg"
    },
    {
     "n": "Mandeldrink ungesüßt Bio",
     "b": "My Vay",
     "q": "1l",
-    "c": "4061459133899"
+    "c": "4061459133899",
+    "i": "406/145/913/3899/front_de.95.200.jpg"
    },
    {
     "n": "Mandeldrink ungesüßt",
     "b": "Edeka",
     "q": "1l",
-    "c": "4311501720745"
+    "c": "4311501720745",
+    "i": "431/150/172/0745/front_de.61.200.jpg"
    },
    {
     "n": "Mandeldrink Ungesüßt",
     "b": "Allos",
     "q": "1 l",
-    "c": "4016249143558"
+    "c": "4016249143558",
+    "i": "401/624/914/3558/front_de.37.200.jpg"
    },
    {
     "n": "Mandeldrink Natur",
     "b": "My Vay",
     "q": "1000 ml",
-    "c": "4061462213625"
+    "c": "4061462213625",
+    "i": "406/146/221/3625/front_en.10.200.jpg"
    },
    {
     "n": "K-take it veggie Bio Mandeldrink ungesüßt",
     "b": "K-take it veggie",
     "q": "1 l",
-    "c": "4337185832819"
+    "c": "4337185832819",
+    "i": "433/718/583/2819/front_en.30.200.jpg"
    },
    {
     "n": "Mandeldrink ungesüßt Milchersatz",
     "b": "BioBio",
     "q": "1l",
-    "c": "4316268705660"
+    "c": "4316268705660",
+    "i": "431/626/870/5660/front_de.9.200.jpg"
    },
    {
     "n": "K-take it veggie Bio Mandeldrink gesüßt",
     "b": "K-take it veggie",
     "q": "1 l",
-    "c": "4337185832888"
+    "c": "4337185832888",
+    "i": "433/718/583/2888/front_en.10.200.jpg"
    }
   ],
   "kochcreme": [
@@ -191,61 +221,71 @@
     "n": "Vegane Kochcreme",
     "b": "Edeka",
     "q": "250ml",
-    "c": "4311501735176"
+    "c": "4311501735176",
+    "i": "431/150/173/5176/front_de.54.200.jpg"
    },
    {
     "n": "My Veggie Kochcreme",
     "b": "Edeka",
     "q": "200ml",
-    "c": "4311501015049"
+    "c": "4311501015049",
+    "i": "431/150/101/5049/front_de.22.200.jpg"
    },
    {
     "n": "My Veggie Kochcreme Soja",
     "b": "Edeka Bio",
     "q": "200ml",
-    "c": "4311501015056"
+    "c": "4311501015056",
+    "i": "431/150/101/5056/front_de.18.200.jpg"
    },
    {
     "n": "Kochcreme Hafercreme (vegan) - K take it veggie",
     "b": "K-take it veggie",
     "q": "200 ml",
-    "c": "4337185282096"
+    "c": "4337185282096",
+    "i": "433/718/528/2096/front_en.29.200.jpg"
    },
    {
     "n": "Bio Kochcreme Soja",
     "b": "Kaufland",
     "q": "",
-    "c": "4337185144271"
+    "c": "4337185144271",
+    "i": "433/718/514/4271/front_de.9.200.jpg"
    },
    {
     "n": "K-take it veggie Bio Kokos Kochcreme",
     "b": "K-take it veggie",
     "q": "200 ml",
-    "c": "4337185854736"
+    "c": "4337185854736",
+    "i": "433/718/585/4736/front_en.12.200.jpg"
    },
    {
     "n": "Kochcreme auf Pflanzenöl- und Haferbasis (vegan) - K take it veggie",
     "b": "CBS",
     "q": "250ml",
-    "c": "4063367390166"
+    "c": "4063367390166",
+    "i": "406/336/739/0166/front_de.13.200.jpg"
    },
    {
     "n": "Bio Hafer Kochcreme",
     "b": "Berief",
     "q": "200 ml",
-    "c": "4004790106801"
+    "c": "4004790106801",
+    "i": "400/479/010/6801/front_de.15.200.jpg"
    },
    {
     "n": "Bio Soja Kochcreme",
     "b": "Berief",
     "q": "200ml",
-    "c": "4260095207005"
+    "c": "4260095207005",
+    "i": "426/009/520/7005/front_de.19.200.jpg"
    },
    {
     "n": "Frische Bio Hafer Kochcreme",
     "b": "Velike",
     "q": "200ml",
-    "c": "4063608500064"
+    "c": "4063608500064",
+    "i": "406/360/850/0064/front_de.10.200.jpg"
    }
   ],
   "schlagcreme": [
@@ -253,61 +293,71 @@
     "n": "Cremefine Schlagcreme pflanzlich",
     "b": "Rama",
     "q": "200ml",
-    "c": "8719200207301"
+    "c": "8719200207301",
+    "i": "871/920/020/7301/front_de.29.200.jpg"
    },
    {
     "n": "Vegane Schlagcreme",
     "b": "dmBio",
     "q": "250ml",
-    "c": "4066447672770"
+    "c": "4066447672770",
+    "i": "406/644/767/2770/front_de.26.200.jpg"
    },
    {
     "n": "Schlagcreme",
     "b": "LeHA",
     "q": "200ml",
-    "c": "4260024180089"
+    "c": "4260024180089",
+    "i": "426/002/418/0089/front_en.81.200.jpg"
    },
    {
     "n": "Schlagcreme (vegan) - K take it veggie",
     "b": "Kaufland",
     "q": "200ml",
-    "c": "4063367127533"
+    "c": "4063367127533",
+    "i": "406/336/712/7533/front_de.3.200.jpg"
    },
    {
     "n": "Gesüßte Schlagcreme",
     "b": "Schlagfix",
     "q": "200ml",
-    "c": "4260024180096"
+    "c": "4260024180096",
+    "i": "426/002/418/0096/front_fr.6.200.jpg"
    },
    {
     "n": "Vegane Schlagcreme",
     "b": "Food for Future",
     "q": "200 ml",
-    "c": "21645532"
+    "c": "21645532",
+    "i": "000/002/164/5532/front_de.25.200.jpg"
    },
    {
     "n": "Schlagcreme",
     "b": "Biovegan",
     "q": "",
-    "c": "4005394285725"
+    "c": "4005394285725",
+    "i": "400/539/428/5725/front_de.3.200.jpg"
    },
    {
     "n": "zum Dessert Schlagcreme",
     "b": "Bedda",
     "q": "",
-    "c": "4056924001407"
+    "c": "4056924001407",
+    "i": "405/692/400/1407/front_de.3.200.jpg"
    },
    {
     "n": "Vegane Schlagcreme zum sprühen",
     "b": "Food for Future",
     "q": "200ml",
-    "c": "4260024181024"
+    "c": "4260024181024",
+    "i": "426/002/418/1024/front_de.7.200.jpg"
    },
    {
     "n": "Rama schlagcreme Vegan",
     "b": "Rama",
     "q": "1",
-    "c": "91204205"
+    "c": "91204205",
+    "i": "000/009/120/4205/front_de.3.200.jpg"
    }
   ],
   "margarine": [
@@ -315,61 +365,71 @@
     "n": "Margarine",
     "b": "Rama",
     "q": "400g",
-    "c": "8719200233041"
+    "c": "8719200233041",
+    "i": "871/920/023/3041/front_de.58.200.jpg"
    },
    {
     "n": "Sonnenblumenmargarine",
     "b": "Vita Dor",
     "q": "500g",
-    "c": "4056489135760"
+    "c": "4056489135760",
+    "i": "405/648/913/5760/front_en.72.200.jpg"
    },
    {
     "n": "Becel ProActiv Margarine",
     "b": "Becel",
     "q": "250g",
-    "c": "8719200263543"
+    "c": "8719200263543",
+    "i": "871/920/026/3543/front_de.29.200.jpg"
    },
    {
     "n": "Margarine Deli Original",
     "b": "Walter Rau Lebensmittelwerke GmbH",
     "q": "450g",
-    "c": "4026400205520"
+    "c": "4026400205520",
+    "i": "402/640/020/5520/front_en.14.200.jpg"
    },
    {
     "n": "Margarine Rama",
     "b": "Flora Food",
     "q": "725g",
-    "c": "8719200262485"
+    "c": "8719200262485",
+    "i": "871/920/026/2485/front_de.33.200.jpg"
    },
    {
     "n": "Margarine im Becher",
     "b": "Alnatura",
     "q": "250 g",
-    "c": "4104420077324"
+    "c": "4104420077324",
+    "i": "410/442/007/7324/front_en.28.200.jpg"
    },
    {
     "n": "Pflanzen Margarine",
     "b": "Vita d'Or",
     "q": "500g",
-    "c": "4056489665526"
+    "c": "4056489665526",
+    "i": "405/648/966/5526/front_de.4.200.jpg"
    },
    {
     "n": "Sonnenblumen Margarine",
     "b": "GUT&GÜNSTIG",
     "q": "500g",
-    "c": "4311596042159"
+    "c": "4311596042159",
+    "i": "431/159/604/2159/front_en.46.200.jpg"
    },
    {
     "n": "Deli Reform Active Halbfettmargarine",
     "b": "Deli Reform",
     "q": "250g",
-    "c": "40264370"
+    "c": "40264370",
+    "i": "000/004/026/4370/front_de.29.200.jpg"
    },
    {
     "n": "Pflanzen Margarine",
     "b": "ja!",
     "q": "500g",
-    "c": "4337256727051"
+    "c": "4337256727051",
+    "i": "433/725/672/7051/front_de.22.200.jpg"
    }
   ],
   "käse": [
@@ -377,7 +437,8 @@
     "n": "Käse Tomate und Olive",
     "b": "Max und Biene",
     "q": "150 g",
-    "c": "8711842306435"
+    "c": "8711842306435",
+    "i": "871/184/230/6435/front_en.7.200.jpg"
    }
   ],
   "feta": [
@@ -385,19 +446,22 @@
     "n": "Soya Feta",
     "b": "Soyananda",
     "q": "200g",
-    "c": "7610612004261"
+    "c": "7610612004261",
+    "i": "761/061/200/4261/front_fr.9.200.jpg"
    },
    {
     "n": "Pflanzlicher Feta",
     "b": "Patris",
     "q": "",
-    "c": "4002468232838"
+    "c": "4002468232838",
+    "i": "400/246/823/2838/front_de.3.200.jpg"
    },
    {
     "n": "Feta g.u",
     "b": "Edeka Bio",
     "q": "200 g",
-    "c": "4311501748787"
+    "c": "4311501748787",
+    "i": "431/150/174/8787/front_de.16.200.jpg"
    }
   ],
   "mozzarella": [
@@ -405,49 +469,57 @@
     "n": "Munchy Mozzarella flavour grated",
     "b": "Oddlygood;Valio",
     "q": "150g",
-    "c": "6408430342761"
+    "c": "6408430342761",
+    "i": "640/843/034/2761/front_en.21.200.jpg"
    },
    {
     "n": "Mozzarella vegan",
     "b": "Mondarella",
     "q": "150g",
-    "c": "4260710351762"
+    "c": "4260710351762",
+    "i": "426/071/035/1762/front_en.3.200.jpg"
    },
    {
     "n": "Mozzarella vegan",
     "b": "VegEatal",
     "q": "1pcs",
-    "c": "8054144880808"
+    "c": "8054144880808",
+    "i": "805/414/488/0808/front_en.3.200.jpg"
    },
    {
     "n": "Mozzarella Style Basilikum",
     "b": "Bedda",
     "q": "125 g",
-    "c": "4056924006457"
+    "c": "4056924006457",
+    "i": "405/692/400/6457/front_de.5.200.jpg"
    },
    {
     "n": "Mozzarella Geschmack scheiben",
     "b": "Violife",
     "q": "140 g",
-    "c": "5202390017063"
+    "c": "5202390017063",
+    "i": "520/239/001/7063/front_de.38.200.jpg"
    },
    {
     "n": "Dairy free Mozzarella",
     "b": "Earth Grown",
     "q": "",
-    "c": "4099100344929"
+    "c": "4099100344929",
+    "i": "409/910/034/4929/front_en.10.200.jpg"
    },
    {
     "n": "Pizza Mozzarella",
     "b": "Pizza Lorenzo",
     "q": "1 x 350 g",
-    "c": "4015271001737"
+    "c": "4015271001737",
+    "i": "401/527/100/1737/front_en.7.200.jpg"
    },
    {
     "n": "Mozzarella Geschmack",
     "b": "Vanozza",
     "q": "160g",
-    "c": "4170000102366"
+    "c": "4170000102366",
+    "i": "417/000/010/2366/front_de.3.200.jpg"
    }
   ],
   "frischkäse": [],
@@ -456,61 +528,71 @@
     "n": "Danone ALPRO® Joghurt Soja Heidelbeere 400g",
     "b": "Danone Belux nv",
     "q": "400 g",
-    "c": "5411188137993"
+    "c": "5411188137993",
+    "i": "541/118/813/7993/front_de.172.200.jpg"
    },
    {
     "n": "Alpro Joghurtalternative auf Sojabasis, Natur mit Hafer, 500 g",
     "b": "alpro",
     "q": "0.5 kg",
-    "c": "5411188124269"
+    "c": "5411188124269",
+    "i": "541/118/812/4269/front_en.100.200.jpg"
    },
    {
     "n": "Danone ALPRO® Joghurt Soja Natur ungesüßt",
     "b": "alpro",
     "q": "400 g",
-    "c": "5411188138099"
+    "c": "5411188138099",
+    "i": "541/118/813/8099/front_en.183.200.jpg"
    },
    {
     "n": "Danone ALPRO® Joghurt Soja Vanille 400g",
     "b": "alpro",
     "q": "400 g",
-    "c": "5411188137955"
+    "c": "5411188137955",
+    "i": "541/118/813/7955/front_de.63.200.jpg"
    },
    {
     "n": "EDEKA Alpro Danone ALPRO® Joghurt Soja Hafer 400g 1.99€ 1kg 4.98€",
     "b": "alpro",
     "q": "400 g",
-    "c": "5411188138112"
+    "c": "5411188138112",
+    "i": "541/118/813/8112/front_de.22.200.jpg"
    },
    {
     "n": "Alpro Soja-Joghurtalternative Ananas Passionsfrucht ohne Zuckerzusatz, 400g, gekühlt, vega",
     "b": "alpro",
     "q": "400 g",
-    "c": "5411188133759"
+    "c": "5411188133759",
+    "i": "541/118/813/3759/front_de.64.200.jpg"
    },
    {
     "n": "Danone ALPRO® Joghurt Soja Kirsch 400g",
     "b": "alpro",
     "q": "400 g",
-    "c": "5411188137931"
+    "c": "5411188137931",
+    "i": "541/118/813/7931/front_en.70.200.jpg"
    },
    {
     "n": "Joghurtalternative Kokos Natur",
     "b": "dmBio",
     "q": "160 g",
-    "c": "4067796017427"
+    "c": "4067796017427",
+    "i": "406/779/601/7427/front_de.22.200.jpg"
    },
    {
     "n": "Alpro Soja-Joghurtalternative Himbeere-Cranberry, 150g, cup",
     "b": "alpro",
     "q": "0.15 kg",
-    "c": "5411188126430"
+    "c": "5411188126430",
+    "i": "541/118/812/6430/front_de.87.200.jpg"
    },
    {
     "n": "Danone ALPRO® Joghurt Soja Kokos natur 400g",
     "b": "alpro",
     "q": "0.4 kg",
-    "c": "5411188138723"
+    "c": "5411188138723",
+    "i": "541/118/813/8723/front_de.18.200.jpg"
    }
   ],
   "skyr": [
@@ -518,31 +600,36 @@
     "n": "Skyr alternative",
     "b": "alpro",
     "q": "0.4 kg",
-    "c": "5411188128588"
+    "c": "5411188128588",
+    "i": "541/118/812/8588/front_en.220.200.jpg"
    },
    {
     "n": "Skyr Alternative Vanille aus Soja",
     "b": "alpro",
     "q": "400 g",
-    "c": "5411188128601"
+    "c": "5411188128601",
+    "i": "541/118/812/8601/front_de.151.200.jpg"
    },
    {
     "n": "Skyr Alternative Mango aus Soja",
     "b": "alpro",
     "q": "400 g",
-    "c": "5411188128625"
+    "c": "5411188128625",
+    "i": "541/118/812/8625/front_de.137.200.jpg"
    },
    {
     "n": "Plant-based Skyr style creamy lemon",
     "b": "Migros",
     "q": "170g",
-    "c": "7613404606056"
+    "c": "7613404606056",
+    "i": "761/340/460/6056/front_fr.9.200.jpg"
    },
    {
     "n": "Skyr Alternative Heidelbeere Brombeere",
     "b": "alpro",
     "q": "400g",
-    "c": "5411188143130"
+    "c": "5411188143130",
+    "i": "541/118/814/3130/front_de.4.200.jpg"
    }
   ],
   "quark": [
@@ -550,37 +637,43 @@
     "n": "Quark Alternative",
     "b": "Harvest Moon",
     "q": "190 g",
-    "c": "42438502"
+    "c": "42438502",
+    "i": "000/004/243/8502/front_de.3.200.jpg"
    },
    {
     "n": "Altenative zu Quark",
     "b": "Sojade",
     "q": "400g",
-    "c": "3273227082587"
+    "c": "3273227082587",
+    "i": "327/322/708/2587/front_de.36.200.jpg"
    },
    {
     "n": "Alternativ zu quark bourbon vanille",
     "b": "Sojade",
     "q": "400 g",
-    "c": "3273227682602"
+    "c": "3273227682602",
+    "i": "327/322/768/2602/front_fr.15.200.jpg"
    },
    {
     "n": "Vegane Quark Alternative Kräuter",
     "b": "Kaufland",
     "q": "1pcs",
-    "c": "4020300961494"
+    "c": "4020300961494",
+    "i": "402/030/096/1494/front_de.3.200.jpg"
    },
    {
     "n": "So Soja! Alternative zu Quark Himbeere",
     "b": "Sojade",
     "q": "400 g",
-    "c": "3273227682619"
+    "c": "3273227682619",
+    "i": "327/322/768/2619/front_de.3.200.jpg"
    },
    {
     "n": "Kräuter Quark Alternative",
     "b": "Harvest Moon",
     "q": "",
-    "c": "42438519"
+    "c": "42438519",
+    "i": "000/004/243/8519/front_de.3.200.jpg"
    }
   ],
   "rührei": [],
@@ -589,19 +682,22 @@
     "n": "Eiersatz Vegan",
     "b": "Sondey",
     "q": "250g",
-    "c": "20115784"
+    "c": "20115784",
+    "i": "000/002/011/5784/front_en.78.200.jpg"
    },
    {
     "n": "Bio-Eiersatz",
     "b": "Aldi",
     "q": "15g",
-    "c": "4061459729290"
+    "c": "4061459729290",
+    "i": "406/145/972/9290/front_de.3.200.jpg"
    },
    {
     "n": "veganer Eiersatz",
     "b": "REWE Bio",
     "q": "1pcs",
-    "c": "4337256581424"
+    "c": "4337256581424",
+    "i": "433/725/658/1424/front_de.4.200.jpg"
    }
   ],
   "agavendicksaft": [
@@ -609,61 +705,71 @@
     "n": "Agavendicksaft",
     "b": "Alnatura",
     "q": "350 g",
-    "c": "4104420024564"
+    "c": "4104420024564",
+    "i": "410/442/002/4564/front_en.132.200.jpg"
    },
    {
     "n": "Agavendicksaft",
     "b": "dmBio",
     "q": "250ml",
-    "c": "4066447413052"
+    "c": "4066447413052",
+    "i": "406/644/741/3052/front_de.22.200.jpg"
    },
    {
     "n": "Agavendicksaft",
     "b": "REWE Bio",
     "q": "250ml",
-    "c": "4337256552059"
+    "c": "4337256552059",
+    "i": "433/725/655/2059/front_de.62.200.jpg"
    },
    {
     "n": "Agavendicksaft",
     "b": "enerBIO",
     "q": "500ml",
-    "c": "4305615982557"
+    "c": "4305615982557",
+    "i": "430/561/598/2557/front_en.4.200.jpg"
    },
    {
     "n": "ALDI Nord BIO Agavendicksaft Natürliche Süße; besonders mild im Geschmack; kontrolliert ök",
     "b": "Aldi",
     "q": "360ml",
-    "c": "4061462055959"
+    "c": "4061462055959",
+    "i": "406/146/205/5959/front_en.4.200.jpg"
    },
    {
     "n": "Agavendicksaft",
     "b": "Kaufland Bio",
     "q": "360ml",
-    "c": "4063367284960"
+    "c": "4063367284960",
+    "i": "406/336/728/4960/front_de.3.200.jpg"
    },
    {
     "n": "Bio Agavendicksaft",
     "b": "Naturland Aldi",
     "q": "360.0 ml",
-    "c": "4068706526770"
+    "c": "4068706526770",
+    "i": "406/870/652/6770/front_de.4.200.jpg"
    },
    {
     "n": "Bio Agavendicksaft aus Mexiko",
     "b": "Maribee",
     "q": "490g",
-    "c": "4056489132455"
+    "c": "4056489132455",
+    "i": "405/648/913/2455/front_de.46.200.jpg"
    },
    {
     "n": "Agavendicksaft",
     "b": "Bio Primo",
     "q": "250ml",
-    "c": "2200276024238"
+    "c": "2200276024238",
+    "i": "220/027/602/4238/front_de.4.200.jpg"
    },
    {
     "n": "Agavendicksaft, Bio",
     "b": "Aldi Eigenmarke",
     "q": "1pcs",
-    "c": "4061459695694"
+    "c": "4061459695694",
+    "i": "406/145/969/5694/front_de.9.200.jpg"
    }
   ],
   "ahornsirup": [
@@ -671,61 +777,71 @@
     "n": "Ahornsirup Grad A",
     "b": "Alnatura",
     "q": "330 g",
-    "c": "4104420021013"
+    "c": "4104420021013",
+    "i": "410/442/002/1013/front_en.118.200.jpg"
    },
    {
     "n": "Ahornsirup",
     "b": "Alnatura",
     "q": "500 g",
-    "c": "4104420021037"
+    "c": "4104420021037",
+    "i": "410/442/002/1037/front_en.116.200.jpg"
    },
    {
     "n": "Ahornsirup Grad A",
     "b": "dmBio",
     "q": "250ml",
-    "c": "4067796084849"
+    "c": "4067796084849",
+    "i": "406/779/608/4849/front_en.20.200.jpg"
    },
    {
     "n": "Ahornsirup Grad C",
     "b": "dmBio",
     "q": "375 ml",
-    "c": "4067796084863"
+    "c": "4067796084863",
+    "i": "406/779/608/4863/front_de.4.200.jpg"
    },
    {
     "n": "Ahornsirup",
     "b": "enerBIO",
     "q": "250ml",
-    "c": "4305615666921"
+    "c": "4305615666921",
+    "i": "430/561/566/6921/front_en.9.200.jpg"
    },
    {
     "n": "Ahornsirup",
     "b": "REWE Bio",
     "q": "250ml",
-    "c": "4337256898362"
+    "c": "4337256898362",
+    "i": "433/725/689/8362/front_de.32.200.jpg"
    },
    {
     "n": "Ahornsirup",
     "b": "Kaufland",
     "q": "250ml",
-    "c": "4011316013307"
+    "c": "4011316013307",
+    "i": "401/131/601/3307/front_de.3.200.jpg"
    },
    {
     "n": "Ahornsirup",
     "b": "Rapunzel",
     "q": "250ml",
-    "c": "4006040300014"
+    "c": "4006040300014",
+    "i": "400/604/030/0014/front_en.26.200.jpg"
    },
    {
     "n": "Ahornsirup Grad C",
     "b": "Rapunzel",
     "q": "375ml",
-    "c": "4006040300212"
+    "c": "4006040300212",
+    "i": "400/604/030/0212/front_de.31.200.jpg"
    },
    {
     "n": "Ahornsirup aus Kanada Grad A",
     "b": "Bio-Zentrale",
     "q": "250ml",
-    "c": "4005009134097"
+    "c": "4005009134097",
+    "i": "400/500/913/4097/front_de.28.200.jpg"
    }
   ],
   "schokocreme": [
@@ -733,55 +849,64 @@
     "n": "Schokocreme Haselnuss",
     "b": "dmBio",
     "q": "400 g",
-    "c": "4066447576221"
+    "c": "4066447576221",
+    "i": "406/644/757/6221/front_de.52.200.jpg"
    },
    {
     "n": "Schokocreme Nuss-Nougat",
     "b": "dmBio",
     "q": "400 g",
-    "c": "4067796079753"
+    "c": "4067796079753",
+    "i": "406/779/607/9753/front_de.3.200.jpg"
    },
    {
     "n": "Bio Zartbitter Schokocreme",
     "b": "REWE Bio",
     "q": "400g",
-    "c": "4337256422345"
+    "c": "4337256422345",
+    "i": "433/725/642/2345/front_de.18.200.jpg"
    },
    {
     "n": "Schokocreme Zartbitter",
     "b": "dmBio",
     "q": "400 g",
-    "c": "4058172812002"
+    "c": "4058172812002",
+    "i": "405/817/281/2002/front_en.32.200.jpg"
    },
    {
     "n": "Schokocreme Zartbitter",
     "b": "dm",
     "q": "400 g",
-    "c": "4058172451294"
+    "c": "4058172451294",
+    "i": "405/817/245/1294/front_de.63.200.jpg"
    },
    {
     "n": "lizza Schokocreme",
     "b": "lizza",
     "q": "1pcs",
-    "c": "4260634421237"
+    "c": "4260634421237",
+    "i": "426/063/442/1237/front_de.3.200.jpg"
    },
    {
     "n": "Bio Schokocreme",
     "b": "Penny",
     "q": "400g",
-    "c": "21677014"
+    "c": "21677014",
+    "i": "000/002/167/7014/front_de.17.200.jpg"
    },
    {
     "n": "Vegane schokocreme",
     "b": "",
     "q": "",
-    "c": "4033963338138"
+    "c": "4033963338138",
+    "i": "403/396/333/8138/front_de.3.200.jpg"
    },
    {
     "n": "Haselnuss Schokocreme",
     "b": "",
     "q": "",
-    "c": "4260000814137"
+    "c": "4260000814137",
+    "i": "426/000/081/4137/front_de.3.200.jpg"
    }
   ],
   "nougat": [
@@ -789,61 +914,71 @@
     "n": "Nougat Bits",
     "b": "CROWNFIELDS",
     "q": "750g",
-    "c": "20101268"
+    "c": "20101268",
+    "i": "000/002/010/1268/front_en.165.200.jpg"
    },
    {
     "n": "dm Bio Nuss Nougat Creme",
     "b": "dmBio",
     "q": "400g",
-    "c": "4067796213058"
+    "c": "4067796213058",
+    "i": "406/779/621/3058/front_en.24.200.jpg"
    },
    {
     "n": "Nuss Nougat Creme",
     "b": "ener Bio",
     "q": "400g",
-    "c": "4305615990569"
+    "c": "4305615990569",
+    "i": "430/561/599/0569/front_de.3.200.jpg"
    },
    {
     "n": "Nougat Bits",
     "b": "Edeka",
     "q": "750g",
-    "c": "4311501720073"
+    "c": "4311501720073",
+    "i": "431/150/172/0073/front_de.43.200.jpg"
    },
    {
     "n": "Nougat Bits",
     "b": "ja!",
     "q": "750g",
-    "c": "4337256436649"
+    "c": "4337256436649",
+    "i": "433/725/643/6649/front_en.46.200.jpg"
    },
    {
     "n": "Gefüllte Nougat Pockets",
     "b": "K-Classic",
     "q": "750 g",
-    "c": "4063367446207"
+    "c": "4063367446207",
+    "i": "406/336/744/6207/front_de.39.200.jpg"
    },
    {
     "n": "Creamy Balls Nuss Nougat",
     "b": "enerBIO",
     "q": "60g",
-    "c": "4305615754338"
+    "c": "4305615754338",
+    "i": "430/561/575/4338/front_de.12.200.jpg"
    },
    {
     "n": "Nuss nougat creme vegan",
     "b": "K-Bio Organic",
     "q": "400g",
-    "c": "4063367324758"
+    "c": "4063367324758",
+    "i": "406/336/732/4758/front_de.14.200.jpg"
    },
    {
     "n": "Nougat Edelbitter",
     "b": "Share",
     "q": "100g",
-    "c": "4260556672540"
+    "c": "4260556672540",
+    "i": "426/055/667/2540/front_de.50.200.jpg"
    },
    {
     "n": "Hafer Doppelkeks Nougat",
     "b": "Alnatura",
     "q": "330 g",
-    "c": "4104420242494"
+    "c": "4104420242494",
+    "i": "410/442/024/2494/front_en.3.200.jpg"
    }
   ],
   "schokolade": [
@@ -851,61 +986,71 @@
     "n": "Eat Natural Vegan - Erdnüsse, Kokos & dunkle Schokolade",
     "b": "Eat Natural",
     "q": "3 x 40 g",
-    "c": "8000500435618"
+    "c": "8000500435618",
+    "i": "800/050/043/5618/front_de.37.200.jpg"
    },
    {
     "n": "Edel-Bitter Schokolade Kakao 85 %",
     "b": "REWE Bio",
     "q": "100g",
-    "c": "4388844216297"
+    "c": "4388844216297",
+    "i": "438/884/421/6297/front_de.89.200.jpg"
    },
    {
     "n": "Schokolade, Edelbitter 90%",
     "b": "dmBio",
     "q": "100g",
-    "c": "4067796195422"
+    "c": "4067796195422",
+    "i": "406/779/619/5422/front_en.17.200.jpg"
    },
    {
     "n": "Schweizer Edel-Zartbitter Schokolade",
     "b": "Schokoliebe",
     "q": "100g",
-    "c": "4316268666763"
+    "c": "4316268666763",
+    "i": "431/626/866/6763/front_de.27.200.jpg"
    },
    {
     "n": "Edelbitter- Schokolade",
     "b": "Aldi",
     "q": "50g",
-    "c": "4061459208078"
+    "c": "4061459208078",
+    "i": "406/145/920/8078/front_de.23.200.jpg"
    },
    {
     "n": "Schokolade, Feine Bitter, 70 % Kakao",
     "b": "dm",
     "q": "100g",
-    "c": "4067796194548"
+    "c": "4067796194548",
+    "i": "406/779/619/4548/front_de.6.200.jpg"
    },
    {
     "n": "Feine Bitter Schokolade",
     "b": "Alnatura",
     "q": "100 g",
-    "c": "4104420222472"
+    "c": "4104420222472",
+    "i": "410/442/022/2472/front_en.46.200.jpg"
    },
    {
     "n": "Feine Bitter Schokolade Bio",
     "b": "dmBio",
     "q": "100g",
-    "c": "4066447704105"
+    "c": "4066447704105",
+    "i": "406/644/770/4105/front_de.27.200.jpg"
    },
    {
     "n": "Danone ALPRO® Trink Soja Schokolade 1L",
     "b": "alpro",
     "q": "1 l",
-    "c": "5411188138464"
+    "c": "5411188138464",
+    "i": "541/118/813/8464/front_de.30.200.jpg"
    },
    {
     "n": "Danone ALPRO® Dessert Soja Schokolade High Protein 200g",
     "b": "alpro",
     "q": "1 pièce (200 g)",
-    "c": "5411188137863"
+    "c": "5411188137863",
+    "i": "541/118/813/7863/front_en.40.200.jpg"
    }
   ],
   "zartbitter": [
@@ -913,61 +1058,71 @@
     "n": "Lebkuchen Hearts, Pretzels & Stars Zartbitter",
     "b": "Favorina",
     "q": "500g",
-    "c": "20154653"
+    "c": "20154653",
+    "i": "000/002/015/4653/front_de.131.200.jpg"
    },
    {
     "n": "Lebkuchen Zartbitter",
     "b": "Weiss",
     "q": "500g",
-    "c": "4003160110301"
+    "c": "4003160110301",
+    "i": "400/316/011/0301/front_de.25.200.jpg"
    },
    {
     "n": "Schokocrème Zartbitter",
     "b": "dmBio",
     "q": "400g",
-    "c": "4066447576245"
+    "c": "4066447576245",
+    "i": "406/644/757/6245/front_de.38.200.jpg"
    },
    {
     "n": "Reiswaffeln, Schoko Zartbitter, glutenfrei",
     "b": "dmBio",
     "q": "100g",
-    "c": "4067796140309"
+    "c": "4067796140309",
+    "i": "406/779/614/0309/front_de.22.200.jpg"
    },
    {
     "n": "Doppelkekse Dinkel Zartbitter",
     "b": "dmBio",
     "q": "330g",
-    "c": "4066447704181"
+    "c": "4066447704181",
+    "i": "406/644/770/4181/front_de.27.200.jpg"
    },
    {
     "n": "Zartbitter Creme",
     "b": "Alnatura",
     "q": "350 g",
-    "c": "4104420145580"
+    "c": "4104420145580",
+    "i": "410/442/014/5580/front_en.97.200.jpg"
    },
    {
     "n": "Zartbitter Schoko Reiswaffeln Bio",
     "b": "Alnatura",
     "q": "100 g",
-    "c": "4104420222878"
+    "c": "4104420222878",
+    "i": "410/442/022/2878/front_en.28.200.jpg"
    },
    {
     "n": "Reiswaffeln zartbitter",
     "b": "REWE Bio",
     "q": "100g",
-    "c": "4337256465755"
+    "c": "4337256465755",
+    "i": "433/725/646/5755/front_de.29.200.jpg"
    },
    {
     "n": "Schokolierte Himbeeren in Zartbitter",
     "b": "dmBio",
     "q": "50g",
-    "c": "4066447256628"
+    "c": "4066447256628",
+    "i": "406/644/725/6628/front_de.5.200.jpg"
    },
    {
     "n": "Zartbitter Hafer Crunchy",
     "b": "Alnatura",
     "q": "375 g",
-    "c": "4104420257306"
+    "c": "4104420257306",
+    "i": "410/442/025/7306/front_en.21.200.jpg"
    }
   ],
   "fruchtgummi": [
@@ -975,61 +1130,71 @@
     "n": "Granatapfel Sauerkirsch Fruchtgummi",
     "b": "Sweet Land",
     "q": "250 g",
-    "c": "4061459167887"
+    "c": "4061459167887",
+    "i": "406/145/916/7887/front_de.13.200.jpg"
    },
    {
     "n": "Fruchtgummi",
     "b": "Katjes",
     "q": "175 g",
-    "c": "4037400344652"
+    "c": "4037400344652",
+    "i": "403/740/034/4652/front_de.12.200.jpg"
    },
    {
     "n": "Veganer Fruchtgummi Saure Erdbeeren",
     "b": "Spar",
     "q": "200g",
-    "c": "9100000808840"
+    "c": "9100000808840",
+    "i": "910/000/080/8840/front_en.6.200.jpg"
    },
    {
     "n": "Fruchtgummi Apfel-Himbeere",
     "b": "Freche Freunde",
     "q": "",
-    "c": "4260618525807"
+    "c": "4260618525807",
+    "i": "426/061/852/5807/front_de.3.200.jpg"
    },
    {
     "n": "Fruchtgummi Bunte Blüten Vegan",
     "b": "Luehders",
     "q": "",
-    "c": "4009371243210"
+    "c": "4009371243210",
+    "i": "400/937/124/3210/front_en.4.200.jpg"
    },
    {
     "n": "Cola Flaschen Fruchtgummi Vegan",
     "b": "HEIMATGUT",
     "q": "",
-    "c": "4260350922865"
+    "c": "4260350922865",
+    "i": "426/035/092/2865/front_de.3.200.jpg"
    },
    {
     "n": "Fruchtgummi vegan - Rote Mischung",
     "b": "Heimatgut",
     "q": "100 g",
-    "c": "4260350922827"
+    "c": "4260350922827",
+    "i": "426/035/092/2827/front_de.7.200.jpg"
    },
    {
     "n": "Vitamin Sea Fruchtgummi",
     "b": "not guilty",
     "q": "90 g",
-    "c": "3663458006108"
+    "c": "3663458006108",
+    "i": "366/345/800/6108/front_de.13.200.jpg"
    },
    {
     "n": "Chill mal Fruchtgummi Vegan",
     "b": "Sweet-Land",
     "q": "275 g",
-    "c": "4061459681253"
+    "c": "4061459681253",
+    "i": "406/145/968/1253/front_en.7.200.jpg"
    },
    {
     "n": "Saurer Apfel Fruchtgummi",
     "b": "Bananeneira",
     "q": "175g",
-    "c": "4260348152144"
+    "c": "4260348152144",
+    "i": "426/034/815/2144/front_de.4.200.jpg"
    }
   ],
   "gummi": [
@@ -1037,49 +1202,57 @@
     "n": "Lach Gummi- Sauer Stars",
     "b": "Nimm2",
     "q": "250g",
-    "c": "4014400931914"
+    "c": "4014400931914",
+    "i": "401/440/093/1914/front_de.17.200.jpg"
    },
    {
     "n": "Veganer Fruchtgummi Saure Erdbeeren",
     "b": "Spar",
     "q": "200g",
-    "c": "9100000808840"
+    "c": "9100000808840",
+    "i": "910/000/080/8840/front_en.6.200.jpg"
    },
    {
     "n": "Gummi Stäbchen super sauer",
     "b": "Red Band",
     "q": "500g",
-    "c": "8713800102851"
+    "c": "8713800102851",
+    "i": "871/380/010/2851/front_en.4.200.jpg"
    },
    {
     "n": "Gummi candy",
     "b": "paw patrol",
     "q": "",
-    "c": "4014600208410"
+    "c": "4014600208410",
+    "i": "401/460/020/8410/front_ru.5.200.jpg"
    },
    {
     "n": "Fruttibio Bio-Fruchtgummi Cola-Fläschchen",
     "b": "Vantastic Foods",
     "q": "75 g",
-    "c": "4260119114661"
+    "c": "4260119114661",
+    "i": "426/011/911/4661/front_de.5.200.jpg"
    },
    {
     "n": "Fruchtgummi Bänder Erdbeer",
     "b": "Vidal",
     "q": "400 g",
-    "c": "8413178370851"
+    "c": "8413178370851",
+    "i": "841/317/837/0851/front_de.4.200.jpg"
    },
    {
     "n": "Fruchtgummi Purple Smoothie",
     "b": "Rio d'Oro",
     "q": "200g",
-    "c": "4061458165358"
+    "c": "4061458165358",
+    "i": "406/145/816/5358/front_en.18.200.jpg"
    },
    {
     "n": "Saure Gummi Gauner",
     "b": "Frisia",
     "q": "",
-    "c": "5411011400164"
+    "c": "5411011400164",
+    "i": "541/101/140/0164/front_de.3.200.jpg"
    }
   ],
   "kekse": [
@@ -1087,37 +1260,43 @@
     "n": "Prinzen Rolle - Doppelkekse",
     "b": "Sondey",
     "q": "500 g",
-    "c": "4335619082960"
+    "c": "4335619082960",
+    "i": "433/561/908/2960/front_de.35.200.jpg"
    },
    {
     "n": "Doppelkekse Dinkel Zartbitter",
     "b": "dmBio",
     "q": "330g",
-    "c": "4066447704181"
+    "c": "4066447704181",
+    "i": "406/644/770/4181/front_de.27.200.jpg"
    },
    {
     "n": "Vollkornkekse mit Früchten",
     "b": "Barilla",
     "q": "250 g ℮",
-    "c": "8076809540179"
+    "c": "8076809540179",
+    "i": "807/680/954/0179/front_de.108.200.jpg"
    },
    {
     "n": "Doppelkekse, glutenfrei",
     "b": "dmBio",
     "q": "230g",
-    "c": "4066447422962"
+    "c": "4066447422962",
+    "i": "406/644/742/2962/front_de.12.200.jpg"
    },
    {
     "n": "Simply seeds Bio Haferkekse mit Schokolade",
     "b": "Hammermühle",
     "q": "150 g",
-    "c": "4015537002720"
+    "c": "4015537002720",
+    "i": "401/553/700/2720/front_en.4.200.jpg"
    },
    {
     "n": "Penny: Glasnudeln / Lidl: Kekse",
     "b": "Sondey",
     "q": "Penny: 100 g / Lidl:",
-    "c": "20263836"
+    "c": "20263836",
+    "i": "000/002/026/3836/front_en.52.200.jpg"
    }
   ],
   "cookies": [
@@ -1125,61 +1304,71 @@
     "n": "Cookies",
     "b": "Sondey",
     "q": "225g",
-    "c": "4335619057487"
+    "c": "4335619057487",
+    "i": "433/561/905/7487/front_de.90.200.jpg"
    },
    {
     "n": "Cookies Pépites",
     "b": "Le Moulin du Pivert",
     "q": "175 g",
-    "c": "3268350120237"
+    "c": "3268350120237",
+    "i": "326/835/012/0237/front_fr.66.200.jpg"
    },
    {
     "n": "Gluten free cookies",
     "b": "GALLETAS GULLON S.A.",
     "q": "200g",
-    "c": "8410376017359"
+    "c": "8410376017359",
+    "i": "841/037/601/7359/front_en.50.200.jpg"
    },
    {
     "n": "Cookies, Hafer",
     "b": "dmBio",
     "q": "300 g",
-    "c": "4067796209327"
+    "c": "4067796209327",
+    "i": "406/779/620/9327/front_de.25.200.jpg"
    },
    {
     "n": "Chocolate Mountain Cookies",
     "b": "Griesson",
     "q": "150g",
-    "c": "4001518116999"
+    "c": "4001518116999",
+    "i": "400/151/811/6999/front_en.38.200.jpg"
    },
    {
     "n": "Chocolate Mountain Cookies Big Nut",
     "b": "Griesson",
     "q": "150g",
-    "c": "4001518117033"
+    "c": "4001518117033",
+    "i": "400/151/811/7033/front_de.8.200.jpg"
    },
    {
     "n": "Griesson Chocolate Mountain Cookies Crispy Brownie 4001518117019 Mürbegebäck mit Zartbitte",
     "b": "Chocolate Mountains",
     "q": "",
-    "c": "4001518117019"
+    "c": "4001518117019",
+    "i": "400/151/811/7019/front_de.11.200.jpg"
    },
    {
     "n": "Hafer Cookies",
     "b": "enerBIO",
     "q": "175g",
-    "c": "4305615780818"
+    "c": "4305615780818",
+    "i": "430/561/578/0818/front_de.3.200.jpg"
    },
    {
     "n": "Vegan Cookies Dark chocolate and caramel",
     "b": "Vemondo",
     "q": "200 g (24 x 8,33 g)",
-    "c": "4056489526926"
+    "c": "4056489526926",
+    "i": "405/648/952/6926/front_de.43.200.jpg"
    },
    {
     "n": "Vegan Protein Bar Cookies & Cream Geschmack",
     "b": "IronMaxx",
     "q": "40g",
-    "c": "4056489207078"
+    "c": "4056489207078",
+    "i": "405/648/920/7078/front_de.33.200.jpg"
    }
   ],
   "eis": [
@@ -1187,61 +1376,71 @@
     "n": "Bourbon Vanille Eis vegan",
     "b": "Cremissimo",
     "q": "413g",
-    "c": "8711327618671"
+    "c": "8711327618671",
+    "i": "871/132/761/8671/front_de.23.200.jpg"
    },
    {
     "n": "ACE Eis",
     "b": "Bruno Gelato",
     "q": "600 g, 900 ml",
-    "c": "4260059824972"
+    "c": "4260059824972",
+    "i": "426/005/982/4972/front_de.8.200.jpg"
    },
    {
     "n": "Peanut Butter & Cookie Eis aus Mandelbasis",
     "b": "Vehappy",
     "q": "407g",
-    "c": "4316268682374"
+    "c": "4316268682374",
+    "i": "431/626/868/2374/front_de.20.200.jpg"
    },
    {
     "n": "Veganes Eis Cookie Dough",
     "b": "Vemondo",
     "q": "500 ml, 400 g",
-    "c": "4056489424758"
+    "c": "4056489424758",
+    "i": "405/648/942/4758/front_de.23.200.jpg"
    },
    {
     "n": "ALDI EIS MUCCI Swip Orange je 6 Stück 1.99€ 6x110-ml-Packung Liter = 3.02€ Tiefkühlprodukt",
     "b": "Aldi",
     "q": "110ml",
-    "c": "4061458030960"
+    "c": "4061458030960",
+    "i": "406/145/803/0960/front_de.23.200.jpg"
    },
    {
     "n": "Veganes Eis Dessert Stracciatella",
     "b": "Vemondo",
     "q": "",
-    "c": "4056489526957"
+    "c": "4056489526957",
+    "i": "405/648/952/6957/front_de.3.200.jpg"
    },
    {
     "n": "ALDI EIS MUCCI Swip Lemon je 6 Stück 1.99€ 6x110-ml-Packung Liter = 3.02€ Tiefkühlprodukt",
     "b": "Aldi",
     "q": "",
-    "c": "4061461153953"
+    "c": "4061461153953",
+    "i": "406/146/115/3953/front_de.8.200.jpg"
    },
    {
     "n": "Veganes Vanille Eis auf Haferbasis",
     "b": "K-Take It Veggie",
     "q": "500ml | 300g",
-    "c": "4105470027802"
+    "c": "4105470027802",
+    "i": "410/547/002/7802/front_en.6.200.jpg"
    },
    {
     "n": "Kokos Eis vegan (TK)",
     "b": "Alnatura",
     "q": "340 g",
-    "c": "4104420225107"
+    "c": "4104420225107",
+    "i": "410/442/022/5107/front_en.27.200.jpg"
    },
    {
     "n": "Eis Tee",
     "b": "Rauch",
     "q": "0,33l",
-    "c": "90087523"
+    "c": "90087523",
+    "i": "000/009/008/7523/front_en.4.200.jpg"
    }
   ],
   "sorbet": [
@@ -1249,61 +1448,71 @@
     "n": "Helado sorbete de mango",
     "b": "Gelatelli",
     "q": "600 g, 1000 ml",
-    "c": "20548407"
+    "c": "20548407",
+    "i": "000/002/054/8407/front_en.30.200.jpg"
    },
    {
     "n": "Zitronensorbet 4008211004400",
     "b": "Mövenpick",
     "q": "630g / 850ml",
-    "c": "4008211004400"
+    "c": "4008211004400",
+    "i": "400/821/100/4400/front_de.37.200.jpg"
    },
    {
     "n": "Raspberry Sorbet",
     "b": "Aldi",
     "q": "500ml",
-    "c": "4088600379531"
+    "c": "4088600379531",
+    "i": "408/860/037/9531/front_en.5.200.jpg"
    },
    {
     "n": "Mango Sorbet",
     "b": "REWE",
     "q": "385 g / 500 ml",
-    "c": "4337256074131"
+    "c": "4337256074131",
+    "i": "433/725/607/4131/front_de.35.200.jpg"
    },
    {
     "n": "Sorbet Mango",
     "b": "Gusto Surgelato",
     "q": "360 g / 500 ml",
-    "c": "4251675140072"
+    "c": "4251675140072",
+    "i": "425/167/514/0072/front_de.13.200.jpg"
    },
    {
     "n": "Zitronen Sorbet 4337256076340",
     "b": "REWE",
     "q": "350g / 500 ml",
-    "c": "4337256076340"
+    "c": "4337256076340",
+    "i": "433/725/607/6340/front_de.19.200.jpg"
    },
    {
     "n": "Sorbet au citron",
     "b": "Deluxe",
     "q": "665 g (1 L)",
-    "c": "20548476"
+    "c": "20548476",
+    "i": "000/002/054/8476/front_es.65.200.jpg"
    },
    {
     "n": "Bio-Mango-Sorbet am Stiel",
     "b": "Dennree",
     "q": "90ml",
-    "c": "4021851061091"
+    "c": "4021851061091",
+    "i": "402/185/106/1091/front_de.13.200.jpg"
    },
    {
     "n": "Mango Sorbet (TK)",
     "b": "Alnatura",
     "q": "360 g",
-    "c": "4104420223851"
+    "c": "4104420223851",
+    "i": "410/442/022/3851/front_de.32.200.jpg"
    },
    {
     "n": "Mango Sorbet",
     "b": "Gelatelli",
     "q": "",
-    "c": "4335619016705"
+    "c": "4335619016705",
+    "i": "433/561/901/6705/front_en.3.200.jpg"
    }
   ],
   "sojagranulat": [
@@ -1311,7 +1520,8 @@
     "n": "Sojagranulat",
     "b": "Vitality",
     "q": "1.5kg",
-    "c": "9002033103872"
+    "c": "9002033103872",
+    "i": "900/203/310/3872/front_de.3.200.jpg"
    }
   ],
   "salami": [
@@ -1319,61 +1529,71 @@
     "n": "Vegane Mühlen Salami - Klassisch",
     "b": "Rügenwalder Mühle",
     "q": "80 g",
-    "c": "4000405005316"
+    "c": "4000405005316",
+    "i": "400/040/500/5316/front_de.139.200.jpg"
    },
    {
     "n": "Vegane Mühlen Salami - Feinschmecker Art",
     "b": "Rügenwalder Mühle",
     "q": "80g",
-    "c": "4000405002476"
+    "c": "4000405002476",
+    "i": "400/040/500/2476/front_de.62.200.jpg"
    },
    {
     "n": "Veganer Hauchgenuss Mediterrane Kräuter-Typ Salami",
     "b": "Rügenwalder Mühle",
     "q": "70g",
-    "c": "4000405003251"
+    "c": "4000405003251",
+    "i": "400/040/500/3251/front_en.10.200.jpg"
    },
    {
     "n": "Vegane Mühlen Salami Peperoni",
     "b": "Rügenwalder Mühle",
     "q": "80g",
-    "c": "4000405002971"
+    "c": "4000405002971",
+    "i": "400/040/500/2971/front_de.6.200.jpg"
    },
    {
     "n": "Vegane Salami, klassisch geräuchert",
     "b": "Aldi",
     "q": "80 g (18 x 4,21 g)",
-    "c": "4047247775489"
+    "c": "4047247775489",
+    "i": "404/724/777/5489/front_de.36.200.jpg"
    },
    {
     "n": "Veggie Salami",
     "b": "Alnatura",
     "q": "50 g",
-    "c": "42239499"
+    "c": "42239499",
+    "i": "000/004/223/9499/front_en.41.200.jpg"
    },
    {
     "n": "Salami aus Seitan",
     "b": "Alantura",
     "q": "80 g",
-    "c": "4104420245761"
+    "c": "4104420245761",
+    "i": "410/442/024/5761/front_en.15.200.jpg"
    },
    {
     "n": "vegane Mühlen Salami",
     "b": "Rügenwalder Mühle",
     "q": "80g",
-    "c": "4000405002469"
+    "c": "4000405002469",
+    "i": "400/040/500/2469/front_de.3.200.jpg"
    },
    {
     "n": "vegane Mühlen Salami XXL",
     "b": "Rügenwalder Mühle",
     "q": "",
-    "c": "4000405003343"
+    "c": "4000405003343",
+    "i": "400/040/500/3343/front_de.4.200.jpg"
    },
    {
     "n": "Vegane Mühlen Salami bunter Pfeffer",
     "b": "Rügenwalder Mühle",
     "q": "80 g (7 x 11,43 g)",
-    "c": "4000405005415"
+    "c": "4000405005415",
+    "i": "400/040/500/5415/front_de.50.200.jpg"
    }
   ],
   "aufschnitt": [
@@ -1381,61 +1601,71 @@
     "n": "Veganer Aufschnitt Mortadella-Art",
     "b": "Vemondo",
     "q": "125g",
-    "c": "4335619063006"
+    "c": "4335619063006",
+    "i": "433/561/906/3006/front_en.3.200.jpg"
    },
    {
     "n": "Aufschnitt mit Pfeffer",
     "b": "Vemondo",
     "q": "125 g",
-    "c": "4335619063037"
+    "c": "4335619063037",
+    "i": "433/561/906/3037/front_de.21.200.jpg"
    },
    {
     "n": "Veganer Mühlen Aufschnitt Gartenkräuter - Typ Hähnchen",
     "b": "Rügenwalder Mühle",
     "q": "70 g",
-    "c": "4000405003404"
+    "c": "4000405003404",
+    "i": "400/040/500/3404/front_de.6.200.jpg"
    },
    {
     "n": "Veganer Aufschnitt Grillgemüse",
     "b": "Aldi",
     "q": "100g",
-    "c": "4061464976467"
+    "c": "4061464976467",
+    "i": "406/146/497/6467/front_de.16.200.jpg"
    },
    {
     "n": "Veganer Aufschnitt Mit Schnittlauch",
     "b": "Vemondo",
     "q": "125 g",
-    "c": "4335619063013"
+    "c": "4335619063013",
+    "i": "433/561/906/3013/front_en.33.200.jpg"
    },
    {
     "n": "Paprika Aufschnitt VEGAN",
     "b": "REWE",
     "q": "100 g",
-    "c": "4337256941914"
+    "c": "4337256941914",
+    "i": "433/725/694/1914/front_de.11.200.jpg"
    },
    {
     "n": "Aufschnitt Typ Lyoner",
     "b": "REWE",
     "q": "100 g",
-    "c": "4337256927550"
+    "c": "4337256927550",
+    "i": "433/725/692/7550/front_de.5.200.jpg"
    },
    {
     "n": "Veganer Aufschnitt mit Grillgemüse",
     "b": "Vemondo",
     "q": "125 g",
-    "c": "4335619063020"
+    "c": "4335619063020",
+    "i": "433/561/906/3020/front_en.32.200.jpg"
    },
    {
     "n": "Aufschnitt Pfeffer",
     "b": "Aldi",
     "q": "100g",
-    "c": "4061464976450"
+    "c": "4061464976450",
+    "i": "406/146/497/6450/front_de.32.200.jpg"
    },
    {
     "n": "Veganer Aufschnitt Nach Art Lyoner Mit Pikanter Paprika",
     "b": "Edeka",
     "q": "",
-    "c": "4311501106136"
+    "c": "4311501106136",
+    "i": "431/150/110/6136/front_de.3.200.jpg"
    }
   ],
   "leberwurst": [
@@ -1443,61 +1673,71 @@
     "n": "Aufstrich Typ Leberwurst",
     "b": "REWE Beste Wahl",
     "q": "125g",
-    "c": "4337256765039"
+    "c": "4337256765039",
+    "i": "433/725/676/5039/front_de.15.200.jpg"
    },
    {
     "n": "Leberwurst aus Linsen",
     "b": "Hedi",
     "q": "140g",
-    "c": "4260515260085"
+    "c": "4260515260085",
+    "i": "426/051/526/0085/front_de.35.200.jpg"
    },
    {
     "n": "Veganer Aufstrich Typ feine Leberwurst",
     "b": "Food for Future",
     "q": "1pcs",
-    "c": "21139277"
+    "c": "21139277",
+    "i": "000/002/113/9277/front_de.3.200.jpg"
    },
    {
     "n": "Vegan Wie Leberwurst",
     "b": "Zwergenwiese",
     "q": "140g",
-    "c": "4019736012658"
+    "c": "4019736012658",
+    "i": "401/973/601/2658/front_de.4.200.jpg"
    },
    {
     "n": "Veganer Brotaufstrich Leberwurst Art mit Schnittlauch",
     "b": "My Vay",
     "q": "",
-    "c": "4061459716023"
+    "c": "4061459716023",
+    "i": "406/145/971/6023/front_de.6.200.jpg"
    },
    {
     "n": "Vegane Streichwurst Feine Leberwurst",
     "b": "Vitam",
     "q": "110 g",
-    "c": "4011437042101"
+    "c": "4011437042101",
+    "i": "401/143/704/2101/front_de.27.200.jpg"
    },
    {
     "n": "Leberwurst Soja",
     "b": "Vitam",
     "q": "120 g",
-    "c": "4011437042118"
+    "c": "4011437042118",
+    "i": "401/143/704/2118/front_de.28.200.jpg"
    },
    {
     "n": "Vegane Leberwurst",
     "b": "Sonnen Bassermann",
     "q": "",
-    "c": "8710991005527"
+    "c": "8710991005527",
+    "i": "871/099/100/5527/front_de.3.200.jpg"
    },
    {
     "n": "Brotaufstrich, Wie Leberwurst",
     "b": "dmBio",
     "q": "110 gr.",
-    "c": "4066447910674"
+    "c": "4066447910674",
+    "i": "406/644/791/0674/front_de.3.200.jpg"
    },
    {
     "n": "wie Pfälzer Leberwurst",
     "b": "Tartex",
     "q": "120g",
-    "c": "4005514075021"
+    "c": "4005514075021",
+    "i": "400/551/407/5021/front_de.4.200.jpg"
    }
   ],
   "bratwurst": [
@@ -1505,61 +1745,71 @@
     "n": "Rügenwalder Vegetarische Bratwurst",
     "b": "Rügenwalder Mühle",
     "q": "180g",
-    "c": "4000405001523"
+    "c": "4000405001523",
+    "i": "400/040/500/1523/front_en.81.200.jpg"
    },
    {
     "n": "Vegane Mühlen Bratwurst",
     "b": "Rügenwalder Mühle",
     "q": "180 g",
-    "c": "4000405001752"
+    "c": "4000405001752",
+    "i": "400/040/500/1752/front_de.60.200.jpg"
    },
    {
     "n": "vegane Bratwurst",
     "b": "Vemondo",
     "q": "200g",
-    "c": "4056489787853"
+    "c": "4056489787853",
+    "i": "405/648/978/7853/front_en.16.200.jpg"
    },
    {
     "n": "Tofu Bratwurst",
     "b": "enerBio Rossmann",
     "q": "250g",
-    "c": "4305615677910"
+    "c": "4305615677910",
+    "i": "430/561/567/7910/front_en.9.200.jpg"
    },
    {
     "n": "Rote Bratwurst aus Seitan",
     "b": "Alnatura",
     "q": "150 g",
-    "c": "40045283"
+    "c": "40045283",
+    "i": "000/004/004/5283/front_en.25.200.jpg"
    },
    {
     "n": "vegane Bratwurst",
     "b": "endori",
     "q": "220 g",
-    "c": "4251349107981"
+    "c": "4251349107981",
+    "i": "425/134/910/7981/front_de.5.200.jpg"
    },
    {
     "n": "Like Bratwurst",
     "b": "Like Meat",
     "q": "200 g",
-    "c": "4260380661833"
+    "c": "4260380661833",
+    "i": "426/038/066/1833/front_de.53.200.jpg"
    },
    {
     "n": "Vegane Bratwurst",
     "b": "Vehappy",
     "q": "200g",
-    "c": "4316268709859"
+    "c": "4316268709859",
+    "i": "431/626/870/9859/front_de.5.200.jpg"
    },
    {
     "n": "Rote Bratwurst aus Seitan (haltbar)",
     "b": "Alnatura",
     "q": "100 g",
-    "c": "40045115"
+    "c": "40045115",
+    "i": "000/004/004/5115/front_en.7.200.jpg"
    },
    {
     "n": "vegane Bratwurst",
     "b": "My Vay",
     "q": "200 g",
-    "c": "4061463651341"
+    "c": "4061463651341",
+    "i": "406/146/365/1341/front_de.27.200.jpg"
    }
   ],
   "schnitzel": [
@@ -1567,61 +1817,71 @@
     "n": "Veganes Schnitzel",
     "b": "Lidl",
     "q": "200g",
-    "c": "4056489790457"
+    "c": "4056489790457",
+    "i": "405/648/979/0457/front_en.79.200.jpg"
    },
    {
     "n": "veganes knuspriges Schnitzel Hähnchen-Art",
     "b": "Vivera",
     "q": "200 g",
-    "c": "8718300875700"
+    "c": "8718300875700",
+    "i": "871/830/087/5700/front_de.55.200.jpg"
    },
    {
     "n": "Like Schnitzel",
     "b": "Like Meat",
     "q": "180 g",
-    "c": "4260380665152"
+    "c": "4260380665152",
+    "i": "426/038/066/5152/front_de.30.200.jpg"
    },
    {
     "n": "Schnitzel vegan",
     "b": "Betty Bossi",
     "q": "",
-    "c": "7627536289889"
+    "c": "7627536289889",
+    "i": "762/753/628/9889/front_en.3.200.jpg"
    },
    {
     "n": "Vegane Schnitzel - Klassik",
     "b": "My Vay",
     "q": "200 g",
-    "c": "4061458265423"
+    "c": "4061458265423",
+    "i": "406/145/826/5423/front_de.52.200.jpg"
    },
    {
     "n": "Vegane Mini-Schnitzel Classic",
     "b": "Vemondo",
     "q": "300 g",
-    "c": "4056489442363"
+    "c": "4056489442363",
+    "i": "405/648/944/2363/front_de.22.200.jpg"
    },
    {
     "n": "vegane Schnitzel",
     "b": "take it veggie",
     "q": "200g",
-    "c": "4262360010037"
+    "c": "4262360010037",
+    "i": "426/236/001/0037/front_de.10.200.jpg"
    },
    {
     "n": "Vegane Schnitzel Paprika-Tomate",
     "b": "Aldi",
     "q": "200g",
-    "c": "4061458265454"
+    "c": "4061458265454",
+    "i": "406/145/826/5454/front_de.32.200.jpg"
    },
    {
     "n": "Vegane Schnitzel",
     "b": "Food for Future",
     "q": "200 g",
-    "c": "21764882"
+    "c": "21764882",
+    "i": "000/002/176/4882/front_de.12.200.jpg"
    },
    {
     "n": "Vegan Schnitzel",
     "b": "REWE",
     "q": "2 x 200 g",
-    "c": "4337256673273"
+    "c": "4337256673273",
+    "i": "433/725/667/3273/front_de.27.200.jpg"
    }
   ],
   "nuggets": [
@@ -1629,61 +1889,71 @@
     "n": "Vegane Mühlen Nuggets Klassisch",
     "b": "Rügenwalder Mühle",
     "q": "180g",
-    "c": "4000405005033"
+    "c": "4000405005033",
+    "i": "400/040/500/5033/front_en.115.200.jpg"
    },
    {
     "n": "Vegane Nuggets",
     "b": "Vemondo",
     "q": "300g",
-    "c": "4056489223252"
+    "c": "4056489223252",
+    "i": "405/648/922/3252/front_pt.89.200.jpg"
    },
    {
     "n": "Nuggets",
     "b": "Cornatur",
     "q": "1pcs",
-    "c": "7610745612128"
+    "c": "7610745612128",
+    "i": "761/074/561/2128/front_fr.25.200.jpg"
    },
    {
     "n": "Nuggets",
     "b": "Iglo",
     "q": "250g",
-    "c": "4250241209205"
+    "c": "4250241209205",
+    "i": "425/024/120/9205/front_de.53.200.jpg"
    },
    {
     "n": "My Veggie Vegane Nuggets",
     "b": "Edeka",
     "q": "300 g",
-    "c": "4311501006016"
+    "c": "4311501006016",
+    "i": "431/150/100/6016/front_de.28.200.jpg"
    },
    {
     "n": "Vegane Bio-Nuggets auf Basis von Soja, paniert mit Cornflakes, gebraten",
     "b": "The Vegan Cow",
     "q": "180 g",
-    "c": "4260289420838"
+    "c": "4260289420838",
+    "i": "426/028/942/0838/front_de.28.200.jpg"
    },
    {
     "n": "Nuggets auf Basis von Pflanzenproteinen",
     "b": "REWE Beste Wahl",
     "q": "300g",
-    "c": "4337256690195"
+    "c": "4337256690195",
+    "i": "433/725/669/0195/front_de.31.200.jpg"
    },
    {
     "n": "vegane „Chicken“ Nuggets",
     "b": "Iglo",
     "q": "250g",
-    "c": "4250241208628"
+    "c": "4250241208628",
+    "i": "425/024/120/8628/front_de.34.200.jpg"
    },
    {
     "n": "Like Nuggets",
     "b": "Like Meat",
     "q": "180g",
-    "c": "4260380665138"
+    "c": "4260380665138",
+    "i": "426/038/066/5138/front_de.23.200.jpg"
    },
    {
     "n": "Vegane Abendteuer Nuggets mit Sojaprotein",
     "b": "Rügenwalder Mühle",
     "q": "180g",
-    "c": "4000405002810"
+    "c": "4000405002810",
+    "i": "400/040/500/2810/front_de.16.200.jpg"
    }
   ],
   "filet": [
@@ -1691,61 +1961,71 @@
     "n": "Tofu Bratfilets Japanische Art",
     "b": "Taifun",
     "q": "160g",
-    "c": "4012359144003"
+    "c": "4012359144003",
+    "i": "401/235/914/4003/front_fr.99.200.jpg"
    },
    {
     "n": "Thick-cut Filet",
     "b": "Juicy marbles",
     "q": "2 x 113 g",
-    "c": "3830074230365"
+    "c": "3830074230365",
+    "i": "383/007/423/0365/front_en.10.200.jpg"
    },
    {
     "n": "Plant-based Filet (Hähnchen-Art)",
     "b": "The Green Mountain",
     "q": "240 g",
-    "c": "7610227954937"
+    "c": "7610227954937",
+    "i": "761/022/795/4937/front_de.26.200.jpg"
    },
    {
     "n": "like chicken Filet",
     "b": "Like Meat",
     "q": "180 g",
-    "c": "4260380664483"
+    "c": "4260380664483",
+    "i": "426/038/066/4483/front_de.35.200.jpg"
    },
    {
     "n": "Lupinen Filet",
     "b": "alberts",
     "q": "200 g",
-    "c": "4010238792000"
+    "c": "4010238792000",
+    "i": "401/023/879/2000/front_de.37.200.jpg"
    },
    {
     "n": "Vegane Filets",
     "b": "Green Legend",
     "q": "160 g",
-    "c": "4045992036121"
+    "c": "4045992036121",
+    "i": "404/599/203/6121/front_de.10.200.jpg"
    },
    {
     "n": "Veganes Filet",
     "b": "die Ohne",
     "q": "200g",
-    "c": "9003021137220"
+    "c": "9003021137220",
+    "i": "900/302/113/7220/front_de.16.200.jpg"
    },
    {
     "n": "Chick-Eria Filets",
     "b": "The Vegetarian Butcher",
     "q": "180 g",
-    "c": "8720182436627"
+    "c": "8720182436627",
+    "i": "872/018/243/6627/front_de.9.200.jpg"
    },
    {
     "n": "Veganes Filet Spinat & Käse-Alternative",
     "b": "Vivera",
     "q": "200 g",
-    "c": "8718300861123"
+    "c": "8718300861123",
+    "i": "871/830/086/1123/front_de.4.200.jpg"
    },
    {
     "n": "Vegane Filets Sweet Peppwr",
     "b": "Greenlegend",
     "q": "160g",
-    "c": "4045992043617"
+    "c": "4045992043617",
+    "i": "404/599/204/3617/front_de.15.200.jpg"
    }
   ],
   "fischstäbchen": [],
@@ -1754,25 +2034,29 @@
     "n": "Wie Thunfisch Creme",
     "b": "Nabio",
     "q": "135 g",
-    "c": "4013182024685"
+    "c": "4013182024685",
+    "i": "401/318/202/4685/front_de.6.200.jpg"
    },
    {
     "n": "Veganer Brotaufstrich Thunfisch Art",
     "b": "mein veggie tag",
     "q": "150 g",
-    "c": "4061458223980"
+    "c": "4061458223980",
+    "i": "406/145/822/3980/front_de.17.200.jpg"
    },
    {
     "n": "Veganer Thunfisch",
     "b": "Zeastar",
     "q": "230g",
-    "c": "8719992994076"
+    "c": "8719992994076",
+    "i": "871/999/299/4076/front_de.3.200.jpg"
    },
    {
     "n": "Vegan aufs Brot Thunfisch Salat",
     "b": "",
     "q": "",
-    "c": "4051009032819"
+    "c": "4051009032819",
+    "i": "405/100/903/2819/front_de.3.200.jpg"
    }
   ],
   "lachs": [
@@ -1780,19 +2064,22 @@
     "n": "Veganer lachs",
     "b": "Vivera",
     "q": "200g",
-    "c": "8718300884382"
+    "c": "8718300884382",
+    "i": "871/830/088/4382/front_de.31.200.jpg"
    },
    {
     "n": "Senf-Dill Sauce für Graved Lachs",
     "b": "Kochs",
     "q": "140ml",
-    "c": "40594279"
+    "c": "40594279",
+    "i": "000/004/059/4279/front_de.33.200.jpg"
    },
    {
     "n": "Filet Inspired by Salmon (Lachs)",
     "b": "Revo",
     "q": "",
-    "c": "9180006251727"
+    "c": "9180006251727",
+    "i": "918/000/625/1727/front_de.8.200.jpg"
    }
   ],
   "mayonnaise": [
@@ -1800,61 +2087,71 @@
     "n": "Vegane Mayonnaise",
     "b": "Heinz",
     "q": "215g",
-    "c": "8410066140619"
+    "c": "8410066140619",
+    "i": "841/006/614/0619/front_de.20.200.jpg"
    },
    {
     "n": "My Veggie Salatmayonnaise",
     "b": "Edeka",
     "q": "250ml",
-    "c": "4311501456712"
+    "c": "4311501456712",
+    "i": "431/150/145/6712/front_de.50.200.jpg"
    },
    {
     "n": "Vegane mayonnaise",
     "b": "Spar Veggie",
     "q": "245g",
-    "c": "9100000706887"
+    "c": "9100000706887",
+    "i": "910/000/070/6887/front_en.4.200.jpg"
    },
    {
     "n": "Mayonnaise vegan",
     "b": "Miracel Whip",
     "q": "250ml",
-    "c": "7622201680206"
+    "c": "7622201680206",
+    "i": "762/220/168/0206/front_de.3.200.jpg"
    },
    {
     "n": "Mayonnaise Vegan",
     "b": "Hellmann's",
     "q": "1pcs",
-    "c": "8720182811011"
+    "c": "8720182811011",
+    "i": "872/018/281/1011/front_de.17.200.jpg"
    },
    {
     "n": "Vegane Salat-Mayonnaise",
     "b": "Eden",
     "q": "250 ml",
-    "c": "4005047220707"
+    "c": "4005047220707",
+    "i": "400/504/722/0707/front_de.35.200.jpg"
    },
    {
     "n": "Vegane Delikatess Mayonnaise",
     "b": "Kania",
     "q": "500 ml",
-    "c": "4335619293274"
+    "c": "4335619293274",
+    "i": "433/561/929/3274/front_en.24.200.jpg"
    },
    {
     "n": "Vegane Salat Mayonnaise",
     "b": "Jütro",
     "q": "250 ml",
-    "c": "4025891135491"
+    "c": "4025891135491",
+    "i": "402/589/113/5491/front_de.9.200.jpg"
    },
    {
     "n": "Vegane Salatmayonnaise",
     "b": "REWE",
     "q": "250 ml",
-    "c": "4388844211070"
+    "c": "4388844211070",
+    "i": "438/884/421/1070/front_de.34.200.jpg"
    },
    {
     "n": "Vegane BIO Knoblauch Mayonnaise",
     "b": "Veggy friends",
     "q": "225ml",
-    "c": "4260177113958"
+    "c": "4260177113958",
+    "i": "426/017/711/3958/front_en.10.200.jpg"
    }
   ],
   "remoulade": [
@@ -1862,61 +2159,71 @@
     "n": "My Veggie Remoulade",
     "b": "Edeka Bio",
     "q": "250ml",
-    "c": "4311501493366"
+    "c": "4311501493366",
+    "i": "431/150/149/3366/front_en.8.200.jpg"
    },
    {
     "n": "Remoulade",
     "b": "REWE Bio",
     "q": "250ml",
-    "c": "4337256258647"
+    "c": "4337256258647",
+    "i": "433/725/625/8647/front_de.20.200.jpg"
    },
    {
     "n": "Vegane Remoulade ohne Ei",
     "b": "Naturata",
     "q": "180g",
-    "c": "4024297014843"
+    "c": "4024297014843",
+    "i": "402/429/701/4843/front_en.34.200.jpg"
    },
    {
     "n": "Vegane remoulade",
     "b": "Jütro",
     "q": "250 ml",
-    "c": "4063367494857"
+    "c": "4063367494857",
+    "i": "406/336/749/4857/front_de.16.200.jpg"
    },
    {
     "n": "Vegane Fisch-Stäbchen (mit veganer Remoulade)",
     "b": "Vegetarisch Lecker",
     "q": "190 g",
-    "c": "4061458051118"
+    "c": "4061458051118",
+    "i": "406/145/805/1118/front_de.15.200.jpg"
    },
    {
     "n": "Salatcreme à la Remoulade",
     "b": "Vitam",
     "q": "225ml",
-    "c": "4011437044761"
+    "c": "4011437044761",
+    "i": "401/143/704/4761/front_de.13.200.jpg"
    },
    {
     "n": "Remoulade",
     "b": "Born",
     "q": "250ml",
-    "c": "4400191079476"
+    "c": "4400191079476",
+    "i": "440/019/107/9476/front_de.14.200.jpg"
    },
    {
     "n": "Vegane Bio Remoulade",
     "b": "Veggy Friends",
     "q": "",
-    "c": "4260177113941"
+    "c": "4260177113941",
+    "i": "426/017/711/3941/front_de.3.200.jpg"
    },
    {
     "n": "Vegane Remoulade",
     "b": "REWE Bio",
     "q": "",
-    "c": "4337256095174"
+    "c": "4337256095174",
+    "i": "433/725/609/5174/front_de.3.200.jpg"
    },
    {
     "n": "Pflanzliche Remoulade",
     "b": "Vegan leben",
     "q": "",
-    "c": "4306205095824"
+    "c": "4306205095824",
+    "i": "430/620/509/5824/front_en.4.200.jpg"
    }
   ],
   "gemüsebrühe": [
@@ -1924,31 +2231,36 @@
     "n": "Gemüsebrühe",
     "b": "Rapunzel",
     "q": "4kg",
-    "c": "4006040025030"
+    "c": "4006040025030",
+    "i": "400/604/002/5030/front_fr.3.200.jpg"
    },
    {
     "n": "Gemüsebrühe",
     "b": "Jesewitzer Vollwertkücke",
     "q": "390ml",
-    "c": "4260133340855"
+    "c": "4260133340855",
+    "i": "426/013/334/0855/front_en.5.200.jpg"
    },
    {
     "n": "Gemüsebrühe",
     "b": "Cenovis",
     "q": "12pcs",
-    "c": "4000345072522"
+    "c": "4000345072522",
+    "i": "400/034/507/2522/front_fr.7.200.jpg"
    },
    {
     "n": "Bio Würze u Gemüsebrühe",
     "b": "Pfiffikus",
     "q": "450g",
-    "c": "4260160140022"
+    "c": "4260160140022",
+    "i": "426/016/014/0022/front_fr.3.200.jpg"
    },
    {
     "n": "Live Fresh Basis für Gemüsebrühe",
     "b": "Live fresh",
     "q": "",
-    "c": "4260596132714"
+    "c": "4260596132714",
+    "i": "426/059/613/2714/front_en.3.200.jpg"
    }
   ],
   "pesto": [
@@ -1956,61 +2268,71 @@
     "n": "Vegane Pesto Sauce mit Basilikum",
     "b": "Barilla",
     "q": "195 g",
-    "c": "8076809572569"
+    "c": "8076809572569",
+    "i": "807/680/957/2569/front_it.177.200.jpg"
    },
    {
     "n": "Pesto Rustico - Pomodori Secchi",
     "b": "Barilla G. e R. Fratelli SpA",
     "q": "200g",
-    "c": "8076809576574"
+    "c": "8076809576574",
+    "i": "807/680/957/6574/front_en.67.200.jpg"
    },
    {
     "n": "Pesto Rustico",
     "b": "Barilla",
     "q": "200 g",
-    "c": "8076809576598"
+    "c": "8076809576598",
+    "i": "807/680/957/6598/front_en.125.200.jpg"
    },
    {
     "n": "Pesto Basilika",
     "b": "Vemondo",
     "q": "190g",
-    "c": "4056489441281"
+    "c": "4056489441281",
+    "i": "405/648/944/1281/front_en.34.200.jpg"
    },
    {
     "n": "Pesto alla Calabrese",
     "b": "Vemondo",
     "q": "190g",
-    "c": "4056489441304"
+    "c": "4056489441304",
+    "i": "405/648/944/1304/front_sv.111.200.jpg"
    },
    {
     "n": "Pesto Basilico",
     "b": "Alnatura",
     "q": "130 g",
-    "c": "4104420031326"
+    "c": "4104420031326",
+    "i": "410/442/003/1326/front_en.60.200.jpg"
    },
    {
     "n": "Pesto Verde au basilic",
     "b": "Bio Organica Italia",
     "q": "140 g",
-    "c": "8029689025793"
+    "c": "8029689025793",
+    "i": "802/968/902/5793/front_de.34.200.jpg"
    },
    {
     "n": "Pesto Basilikum, Limette und Cashew",
     "b": "PPURA",
     "q": "120g",
-    "c": "7640143671168"
+    "c": "7640143671168",
+    "i": "764/014/367/1168/front_de.33.200.jpg"
    },
    {
     "n": "Pesto Rustico Verdure Mediterranee",
     "b": "Barilla",
     "q": "200g",
-    "c": "8076809576581"
+    "c": "8076809576581",
+    "i": "807/680/957/6581/front_de.69.200.jpg"
    },
    {
     "n": "Pesto verde bio",
     "b": "REWE Bio",
     "q": "130g",
-    "c": "4337256473699"
+    "c": "4337256473699",
+    "i": "433/725/647/3699/front_de.3.200.jpg"
    }
   ],
   "chips": [
@@ -2018,61 +2340,71 @@
     "n": "Bananenchips",
     "b": "Seeberger",
     "q": "150g",
-    "c": "4008258274019"
+    "c": "4008258274019",
+    "i": "400/825/827/4019/front_en.54.200.jpg"
    },
    {
     "n": "Chipsfrisch ungarisch",
     "b": "funny-frisch",
     "q": "150g",
-    "c": "4003586101310"
+    "c": "4003586101310",
+    "i": "400/358/610/1310/front_de.64.200.jpg"
    },
    {
     "n": "Linsen Chips",
     "b": "Lima",
     "q": "90 g e",
-    "c": "5411788047043"
+    "c": "5411788047043",
+    "i": "541/178/804/7043/front_fr.73.200.jpg"
    },
    {
     "n": "Lays Chips",
     "b": "Lay's",
     "q": "150g",
-    "c": "4062139005864"
+    "c": "4062139005864",
+    "i": "406/213/900/5864/front_en.59.200.jpg"
    },
    {
     "n": "Chips Natur",
     "b": "Pural",
     "q": "125 g",
-    "c": "3184340004809"
+    "c": "3184340004809",
+    "i": "318/434/000/4809/front_fr.21.200.jpg"
    },
    {
     "n": "Mais Chips natur",
     "b": "Alnatura",
     "q": "125 g",
-    "c": "4104420239340"
+    "c": "4104420239340",
+    "i": "410/442/023/9340/front_en.30.200.jpg"
    },
    {
     "n": "EDEKA funnyfrisch Chipsfrisch gesalzen",
     "b": "funny-frisch",
     "q": "150g",
-    "c": "4003586101389"
+    "c": "4003586101389",
+    "i": "400/358/610/1389/front_en.37.200.jpg"
    },
    {
     "n": "Tortilla Chips Avocado Guacamole Flavour",
     "b": "Mister Free'd",
     "q": "135 g",
-    "c": "5060367450578"
+    "c": "5060367450578",
+    "i": "506/036/745/0578/front_en.16.200.jpg"
    },
    {
     "n": "Chipsfrisch Oriental",
     "b": "funny-frisch",
     "q": "150g",
-    "c": "4003586100399"
+    "c": "4003586100399",
+    "i": "400/358/610/0399/front_de.3.200.jpg"
    },
    {
     "n": "Riffel Chips",
     "b": "Snack Day",
     "q": "200g",
-    "c": "20095000"
+    "c": "20095000",
+    "i": "000/002/009/5000/front_de.86.200.jpg"
    }
   ],
   "flips": [
@@ -2080,61 +2412,71 @@
     "n": "Linsen Flips",
     "b": "Alnatura",
     "q": "75 g",
-    "c": "4104420206656"
+    "c": "4104420206656",
+    "i": "410/442/020/6656/front_en.49.200.jpg"
    },
    {
     "n": "Erdnuss Flips",
     "b": "ja!",
     "q": "200 g",
-    "c": "4337256324786"
+    "c": "4337256324786",
+    "i": "433/725/632/4786/front_de.19.200.jpg"
    },
    {
     "n": "Pea flips",
     "b": "KoRo",
     "q": "150 g",
-    "c": "4260718290018"
+    "c": "4260718290018",
+    "i": "426/071/829/0018/front_de.15.200.jpg"
    },
    {
     "n": "Zweifel Peanut Flips",
     "b": "Zweifel",
     "q": "120 g",
-    "c": "7610095145000"
+    "c": "7610095145000",
+    "i": "761/009/514/5000/front_en.35.200.jpg"
    },
    {
     "n": "Party Erdnuss Flips",
     "b": "xox",
     "q": "450g",
-    "c": "4031446504513"
+    "c": "4031446504513",
+    "i": "403/144/650/4513/front_de.14.200.jpg"
    },
    {
     "n": "Protein Flips Paprika",
     "b": "ahead",
     "q": "50g",
-    "c": "4260562940664"
+    "c": "4260562940664",
+    "i": "426/056/294/0664/front_de.10.200.jpg"
    },
    {
     "n": "Protein Flips",
     "b": "dm",
     "q": "50g",
-    "c": "4067796188257"
+    "c": "4067796188257",
+    "i": "406/779/618/8257/front_fr.10.200.jpg"
    },
    {
     "n": "Hirse Flips",
     "b": "dmBio",
     "q": "75 g",
-    "c": "4010355502100"
+    "c": "4010355502100",
+    "i": "401/035/550/2100/front_de.4.200.jpg"
    },
    {
     "n": "Knusper - Flips",
     "b": "Erdbär",
     "q": "25g",
-    "c": "4260249142060"
+    "c": "4260249142060",
+    "i": "426/024/914/2060/front_de.6.200.jpg"
    },
    {
     "n": "Mais-Hirse Flips",
     "b": "REWE Bio",
     "q": "",
-    "c": "4388860253443"
+    "c": "4388860253443",
+    "i": "438/886/025/3443/front_de.25.200.jpg"
    }
   ],
   "granola": [
@@ -2142,61 +2484,71 @@
     "n": "Lizis high protein granola nuts and seeds",
     "b": "Lizi's",
     "q": "350 g",
-    "c": "5060092030977"
+    "c": "5060092030977",
+    "i": "506/009/203/0977/front_en.82.200.jpg"
    },
    {
     "n": "Nutty Granola",
     "b": "deliciously ella",
     "q": "380g",
-    "c": "5060482841565"
+    "c": "5060482841565",
+    "i": "506/048/284/1565/front_en.46.200.jpg"
    },
    {
     "n": "Kerne & Saaten Granola",
     "b": "dmBio",
     "q": "500g",
-    "c": "4067796000269"
+    "c": "4067796000269",
+    "i": "406/779/600/0269/front_hr.37.200.jpg"
    },
    {
     "n": "ORGANIC GRANOLA BITES strawberry",
     "b": "MadeGood",
     "q": "4.25 oz (120 g)",
-    "c": "0687456223537"
+    "c": "0687456223537",
+    "i": "068/745/622/3537/front_en.27.200.jpg"
    },
    {
     "n": "Kokos Mandel Granola",
     "b": "dmBio",
     "q": "500g",
-    "c": "4067796000221"
+    "c": "4067796000221",
+    "i": "406/779/600/0221/front_hr.26.200.jpg"
    },
    {
     "n": "Waldbeer Granola",
     "b": "Ener BIO",
     "q": "500 g",
-    "c": "4068134046598"
+    "c": "4068134046598",
+    "i": "406/813/404/6598/front_de.4.200.jpg"
    },
    {
     "n": "Erdnuss-Kakao Granola",
     "b": "3Bears",
     "q": "325g",
-    "c": "4260462985925"
+    "c": "4260462985925",
+    "i": "426/046/298/5925/front_de.15.200.jpg"
    },
    {
     "n": "Wholey granola choc sea salt",
     "b": "Wholey",
     "q": "300 g",
-    "c": "4260582961694"
+    "c": "4260582961694",
+    "i": "426/058/296/1694/front_de.6.200.jpg"
    },
    {
     "n": "Kerne & Saaten Granola",
     "b": "Bio Kaufland",
     "q": "500g",
-    "c": "4008713708820"
+    "c": "4008713708820",
+    "i": "400/871/370/8820/front_de.5.200.jpg"
    },
    {
     "n": "Hafer-Crunch Granola",
     "b": "3Bears",
     "q": "325g",
-    "c": "4260462985901"
+    "c": "4260462985901",
+    "i": "426/046/298/5901/front_de.7.200.jpg"
    }
   ],
   "müsli": [
@@ -2204,61 +2556,71 @@
     "n": "Müsli Crunchy, Hafer Beeren, glutenfrei",
     "b": "dmBio",
     "q": "350g",
-    "c": "4066447422825"
+    "c": "4066447422825",
+    "i": "406/644/742/2825/front_en.3.200.jpg"
    },
    {
     "n": "Original müsli",
     "b": "Rapunzel",
     "q": "750g",
-    "c": "4006040419952"
+    "c": "4006040419952",
+    "i": "400/604/041/9952/front_fr.4.200.jpg"
    },
    {
     "n": "Basis Müsli 5-Kornmix",
     "b": "Gut Bio",
     "q": "750g",
-    "c": "4061464836297"
+    "c": "4061464836297",
+    "i": "406/146/483/6297/front_de.3.200.jpg"
    },
    {
     "n": "Protein Müsli",
     "b": "Seitenbacher",
     "q": "454g",
-    "c": "4008391003705"
+    "c": "4008391003705",
+    "i": "400/839/100/3705/front_en.16.200.jpg"
    },
    {
     "n": "Freche Freunde Eddas Knusper Müsli",
     "b": "Freche Freunde",
     "q": "1",
-    "c": "4262367680387"
+    "c": "4262367680387",
+    "i": "426/236/768/0387/front_de.13.200.jpg"
    },
    {
     "n": "Müsli Dinkel & Früchte",
     "b": "Bio",
     "q": "500g",
-    "c": "4061462577680"
+    "c": "4061462577680",
+    "i": "406/146/257/7680/front_it.9.200.jpg"
    },
    {
     "n": "Müsli Knusper Schoko-Orange",
     "b": "Kölln",
     "q": "500 g",
-    "c": "4000540003499"
+    "c": "4000540003499",
+    "i": "400/054/000/3499/front_fr.4.200.jpg"
    },
    {
     "n": "Hafer knusper müsli",
     "b": "Alnavit",
     "q": "1pcs",
-    "c": "42305163"
+    "c": "42305163",
+    "i": "000/004/230/5163/front_fr.44.200.jpg"
    },
    {
     "n": "Super Grain Muesli",
     "b": "my Müsli",
     "q": "575 g",
-    "c": "4260188785311"
+    "c": "4260188785311",
+    "i": "426/018/878/5311/front_fr.4.200.jpg"
    },
    {
     "n": "Müsli to drink, Heidelbeere, Himbeere, Cassis",
     "b": "Rosengarten",
     "q": "",
-    "c": "4005967002087"
+    "c": "4005967002087",
+    "i": "400/596/700/2087/front_en.3.200.jpg"
    }
   ],
   "apfelsaft": [
@@ -2266,61 +2628,71 @@
     "n": "ALDI RIO D'ORO Apfelsaft naturtrüb 100 % Premium Direktsaft 1.49€ 2023 1l 1.19€ 2024 1l 1.",
     "b": "Rio d'Oro",
     "q": "1l",
-    "c": "4061458061117"
+    "c": "4061458061117",
+    "i": "406/145/806/1117/front_de.186.200.jpg"
    },
    {
     "n": "Apfelsaft auf Rollwagen",
     "b": "Solevita",
     "q": "1l",
-    "c": "20008024"
+    "c": "20008024",
+    "i": "000/002/000/8024/front_de.97.200.jpg"
    },
    {
     "n": "Apfelsaft",
     "b": "Solevita",
     "q": "1.5l",
-    "c": "4056489126683"
+    "c": "4056489126683",
+    "i": "405/648/912/6683/front_en.11.200.jpg"
    },
    {
     "n": "Bio Apfelsaft Naturtrüb",
     "b": "Solevita",
     "q": "1l",
-    "c": "4056489027201"
+    "c": "4056489027201",
+    "i": "405/648/902/7201/front_de.32.200.jpg"
    },
    {
     "n": "Apfelsaft naturtrüb",
     "b": "Alnatura",
     "q": "1048 g",
-    "c": "4104420071728"
+    "c": "4104420071728",
+    "i": "410/442/007/1728/front_en.55.200.jpg"
    },
    {
     "n": "Bio-Apfelsaft naturtrüb",
     "b": "Aldi",
     "q": "1 L",
-    "c": "4047247003124"
+    "c": "4047247003124",
+    "i": "404/724/700/3124/front_de.56.200.jpg"
    },
    {
     "n": "Apfelsaft (naturtrüb)",
     "b": "REWE Beste Wahl",
     "q": "1l",
-    "c": "4337256752381"
+    "c": "4337256752381",
+    "i": "433/725/675/2381/front_de.14.200.jpg"
    },
    {
     "n": "Apfelsaft natürtrüb",
     "b": "REWE Bio",
     "q": "1l",
-    "c": "4337256605694"
+    "c": "4337256605694",
+    "i": "433/725/660/5694/front_de.26.200.jpg"
    },
    {
     "n": "Apfelsaft Rio D‘Oro",
     "b": "Rio d'Oro",
     "q": "1l",
-    "c": "4061461718084"
+    "c": "4061461718084",
+    "i": "406/146/171/8084/front_it.15.200.jpg"
    },
    {
     "n": "Bio Apfelsaft",
     "b": "Natur Gut",
     "q": "1l",
-    "c": "26333571"
+    "c": "26333571",
+    "i": "000/002/633/3571/front_de.3.200.jpg"
    }
   ],
   "tofu": [
@@ -2328,61 +2700,71 @@
     "n": "Tofu nature",
     "b": "Bjorg",
     "q": "400g (2X200)",
-    "c": "3229820762692"
+    "c": "3229820762692",
+    "i": "322/982/076/2692/front_en.234.200.jpg"
    },
    {
     "n": "Räuchertofu Mandel-Sesam",
     "b": "Taifun",
     "q": "200 g",
-    "c": "4012359113108"
+    "c": "4012359113108",
+    "i": "401/235/911/3108/front_de.146.200.jpg"
    },
    {
     "n": "Tofu Bratfilets Japanische Art",
     "b": "Taifun",
     "q": "160g",
-    "c": "4012359144003"
+    "c": "4012359144003",
+    "i": "401/235/914/4003/front_fr.99.200.jpg"
    },
    {
     "n": "Tofu rosso",
     "b": "Taifun",
     "q": "200g",
-    "c": "4012359114303"
+    "c": "4012359114303",
+    "i": "401/235/911/4303/front_fr.59.200.jpg"
    },
    {
     "n": "Räuchertofu klassik",
     "b": "Taifun",
     "q": "200g",
-    "c": "4012359111104"
+    "c": "4012359111104",
+    "i": "401/235/911/1104/front_de.71.200.jpg"
    },
    {
     "n": "Räuchertofu Black Forest",
     "b": "Taifun",
     "q": "200g",
-    "c": "4012359113405"
+    "c": "4012359113405",
+    "i": "401/235/911/3405/front_en.78.200.jpg"
    },
    {
     "n": "Tofu Basilico",
     "b": "Taifun",
     "q": "200g",
-    "c": "4012359114204"
+    "c": "4012359114204",
+    "i": "401/235/911/4204/front_fr.28.200.jpg"
    },
    {
     "n": "Räucher-Tofu",
     "b": "REWE Bio +vegan",
     "q": "350g",
-    "c": "4337256250122"
+    "c": "4337256250122",
+    "i": "433/725/625/0122/front_de.13.200.jpg"
    },
    {
     "n": "Tofu Natur",
     "b": "Taifun",
     "q": "200g",
-    "c": "4012359110107"
+    "c": "4012359110107",
+    "i": "401/235/911/0107/front_en.84.200.jpg"
    },
    {
     "n": "Tofu Natur",
     "b": "Vemondo",
     "q": "400g",
-    "c": "4056489616214"
+    "c": "4056489616214",
+    "i": "405/648/961/6214/front_de.50.200.jpg"
    }
   ],
   "tempeh": [
@@ -2390,61 +2772,71 @@
     "n": "Black-Bean Tempeh Tamari",
     "b": "tempehmanufaktur",
     "q": "200 g",
-    "c": "4260397821060"
+    "c": "4260397821060",
+    "i": "426/039/782/1060/front_de.26.200.jpg"
    },
    {
     "n": "Soja-Tempeh Natur",
     "b": "Tempehmanufaktur",
     "q": "200g",
-    "c": "4260397821022"
+    "c": "4260397821022",
+    "i": "426/039/782/1022/front_de.76.200.jpg"
    },
    {
     "n": "Lupinen-Tempeh Wildkräuter",
     "b": "tempehmanufaktur",
     "q": "170 g",
-    "c": "4260397821282"
+    "c": "4260397821282",
+    "i": "426/039/782/1282/front_de.30.200.jpg"
    },
    {
     "n": "Tempeh schwarze Bohnen Rosmarin & Zitrone",
     "b": "peaceful delicious",
     "q": "200g",
-    "c": "4262413240022"
+    "c": "4262413240022",
+    "i": "426/241/324/0022/front_fr.3.200.jpg"
    },
    {
     "n": "Soja-Tempeh Gyros- Gewürze",
     "b": "tempehmanufaktur",
     "q": "200g",
-    "c": "4260397821121"
+    "c": "4260397821121",
+    "i": "426/039/782/1121/front_de.41.200.jpg"
    },
    {
     "n": "Tempeh Burger Smoky Paprika",
     "b": "Tempehmanufaktur",
     "q": "200 g",
-    "c": "4260397821213"
+    "c": "4260397821213",
+    "i": "426/039/782/1213/front_de.13.200.jpg"
    },
    {
     "n": "Tempeh",
     "b": "peaceful delicious",
     "q": "200g",
-    "c": "4262413240008"
+    "c": "4262413240008",
+    "i": "426/241/324/0008/front_de.35.200.jpg"
    },
    {
     "n": "Bio Tempeh Natur",
     "b": "Nur Nur Natur",
     "q": "200 g",
-    "c": "4061462246746"
+    "c": "4061462246746",
+    "i": "406/146/224/6746/front_de.40.200.jpg"
    },
    {
     "n": "Sojabohnen-Tempeh mit Sesam & Knoblauch",
     "b": "Peaceful Delicious",
     "q": "200 g",
-    "c": "4270000413209"
+    "c": "4270000413209",
+    "i": "427/000/041/3209/front_de.29.200.jpg"
    },
    {
     "n": "Tempeh Natur",
     "b": "Aldi",
     "q": "",
-    "c": "4047247999090"
+    "c": "4047247999090",
+    "i": "404/724/799/9090/front_de.28.200.jpg"
    }
   ],
   "seitan": [
@@ -2452,61 +2844,71 @@
     "n": "Seitan Salsiccia",
     "b": "Grün Gold",
     "q": "240 g",
-    "c": "4260389050737"
+    "c": "4260389050737",
+    "i": "426/038/905/0737/front_de.32.200.jpg"
    },
    {
     "n": "Seitan",
     "b": "dmBio",
     "q": "",
-    "c": "4067796202779"
+    "c": "4067796202779",
+    "i": "406/779/620/2779/front_en.8.200.jpg"
    },
    {
     "n": "Végé poivrés - Veganes Virginia Steak au Seitan",
     "b": "Wheaty",
     "q": "175g",
-    "c": "4032277005279"
+    "c": "4032277005279",
+    "i": "403/227/700/5279/front_fr.43.200.jpg"
    },
    {
     "n": "Rote Bratwurst aus Seitan",
     "b": "Alnatura",
     "q": "150 g",
-    "c": "40045283"
+    "c": "40045283",
+    "i": "000/004/004/5283/front_en.25.200.jpg"
    },
    {
     "n": "Rote Bratwurst aus Seitan (haltbar)",
     "b": "Alnatura",
     "q": "100 g",
-    "c": "40045115"
+    "c": "40045115",
+    "i": "000/004/004/5115/front_en.7.200.jpg"
    },
    {
     "n": "Salami aus Seitan",
     "b": "Alantura",
     "q": "80 g",
-    "c": "4104420245761"
+    "c": "4104420245761",
+    "i": "410/442/024/5761/front_en.15.200.jpg"
    },
    {
     "n": "Seitan Smoked Rolle",
     "b": "GrünGold",
     "q": "210 g",
-    "c": "4260389052847"
+    "c": "4260389052847",
+    "i": "426/038/905/2847/front_en.13.200.jpg"
    },
    {
     "n": "Seitan Bratwurst, nach Chorizo-Art gewürzt",
     "b": "dmBio",
     "q": "130 g",
-    "c": "4067796185195"
+    "c": "4067796185195",
+    "i": "406/779/618/5195/front_en.5.200.jpg"
    },
    {
     "n": "Seitan Bratwurst Chorizo-Art",
     "b": "Ener Bio",
     "q": "130g",
-    "c": "4305615686691"
+    "c": "4305615686691",
+    "i": "430/561/568/6691/front_es.35.200.jpg"
    },
    {
     "n": "Seitan Wild West Burger",
     "b": "Rossmann",
     "q": "200g",
-    "c": "4305615835860"
+    "c": "4305615835860",
+    "i": "430/561/583/5860/front_de.23.200.jpg"
    }
   ],
   "kokosmilch": [
@@ -2514,61 +2916,71 @@
     "n": "Kokosmilch",
     "b": "Alnatura",
     "q": "388 g",
-    "c": "4104420034327"
+    "c": "4104420034327",
+    "i": "410/442/003/4327/front_en.57.200.jpg"
    },
    {
     "n": "Kokosmilch",
     "b": "dmBio",
     "q": "400ml",
-    "c": "4067796063882"
+    "c": "4067796063882",
+    "i": "406/779/606/3882/front_en.10.200.jpg"
    },
    {
     "n": "Kokosmilch fettreduziert",
     "b": "Aldi",
     "q": "400ml",
-    "c": "4061458070461"
+    "c": "4061458070461",
+    "i": "406/145/807/0461/front_de.52.200.jpg"
    },
    {
     "n": "Kichererbseneintopf mit Kokosmilch",
     "b": "dmBio",
     "q": "400g",
-    "c": "4067796097184"
+    "c": "4067796097184",
+    "i": "406/779/609/7184/front_de.9.200.jpg"
    },
    {
     "n": "Kokosmilch",
     "b": "Bamboo Garden",
     "q": "400ml",
-    "c": "4023900545507"
+    "c": "4023900545507",
+    "i": "402/390/054/5507/front_en.4.200.jpg"
    },
    {
     "n": "So good so veggie aus Kokosmilch Natur",
     "b": "Andros",
     "q": "350 g",
-    "c": "4250950115026"
+    "c": "4250950115026",
+    "i": "425/095/011/5026/front_de.9.200.jpg"
    },
    {
     "n": "Kokosmilch Klein",
     "b": "Alnatura",
     "q": "200 g",
-    "c": "4104420033641"
+    "c": "4104420033641",
+    "i": "410/442/003/3641/front_en.75.200.jpg"
    },
    {
     "n": "Kokosmilch (BIO)",
     "b": "dmBio",
     "q": "200ml",
-    "c": "4066447490725"
+    "c": "4066447490725",
+    "i": "406/644/749/0725/front_en.3.200.jpg"
    },
    {
     "n": "Kokosmilch",
     "b": "enerBIO",
     "q": "400ml",
-    "c": "4305615837918"
+    "c": "4305615837918",
+    "i": "430/561/583/7918/front_de.36.200.jpg"
    },
    {
     "n": "Kokosmilch",
     "b": "Rapunzel",
     "q": "1pcs",
-    "c": "4006040538196"
+    "c": "4006040538196",
+    "i": "400/604/053/8196/front_de.82.200.jpg"
    }
   ],
   "hummus": [
@@ -2576,61 +2988,71 @@
     "n": "Hummus Classic",
     "b": "Vemondo",
     "q": "200 g",
-    "c": "20757809"
+    "c": "20757809",
+    "i": "000/002/075/7809/front_en.156.200.jpg"
    },
    {
     "n": "Hummus Natur",
     "b": "Aldi Suisse",
     "q": "200g",
-    "c": "4061458024068"
+    "c": "4061458024068",
+    "i": "406/145/802/4068/front_de.124.200.jpg"
    },
    {
     "n": "Hummus Classic",
     "b": "Chef Select",
     "q": "200 g",
-    "c": "4056489456544"
+    "c": "4056489456544",
+    "i": "405/648/945/6544/front_en.59.200.jpg"
    },
    {
     "n": "Hummus , Natur",
     "b": "NOA",
     "q": "175g",
-    "c": "4058094300014"
+    "c": "4058094300014",
+    "i": "405/809/430/0014/front_en.38.200.jpg"
    },
    {
     "n": "Hummus Pikant mit Chili verfeinert",
     "b": "Chef Select",
     "q": "200 g",
-    "c": "20810405"
+    "c": "20810405",
+    "i": "000/002/081/0405/front_en.70.200.jpg"
    },
    {
     "n": "Hummus - Pikant",
     "b": "Kühlmann",
     "q": "200g",
-    "c": "4061458024037"
+    "c": "4061458024037",
+    "i": "406/145/802/4037/front_de.116.200.jpg"
    },
    {
     "n": "Hummus Natur",
     "b": "Edeka Bio",
     "q": "180g",
-    "c": "4311501748367"
+    "c": "4311501748367",
+    "i": "431/150/174/8367/front_de.3.200.jpg"
    },
    {
     "n": "Hummus",
     "b": "REWE Bio",
     "q": "200 g",
-    "c": "4337256745185"
+    "c": "4337256745185",
+    "i": "433/725/674/5185/front_de.23.200.jpg"
    },
    {
     "n": "Hummus getrocknete Tomaten mit Sesam",
     "b": "Chef Select",
     "q": "200g",
-    "c": "4056489471158"
+    "c": "4056489471158",
+    "i": "405/648/947/1158/front_de.24.200.jpg"
    },
    {
     "n": "Hummus Natur",
     "b": "ja!",
     "q": "200g",
-    "c": "4337256666428"
+    "c": "4337256666428",
+    "i": "433/725/666/6428/front_de.10.200.jpg"
    }
   ],
   "ketchup": [
@@ -2638,61 +3060,71 @@
     "n": "Tomato Ketchup",
     "b": "Heinz",
     "q": "250g",
-    "c": "87157215"
+    "c": "87157215",
+    "i": "000/008/715/7215/front_en.208.200.jpg"
    },
    {
     "n": "Gewürz Ketchup Curry",
     "b": "Hela",
     "q": "800ml",
-    "c": "4027400148008"
+    "c": "4027400148008",
+    "i": "402/740/014/8008/front_en.38.200.jpg"
    },
    {
     "n": "Tomatenketchup",
     "b": "Delikato",
     "q": "500 ml",
-    "c": "4061463721204"
+    "c": "4061463721204",
+    "i": "406/146/372/1204/front_de.31.200.jpg"
    },
    {
     "n": "Hellmann's Tomato Ketchup",
     "b": "Hellmann's",
     "q": "473g",
-    "c": "8711200344130"
+    "c": "8711200344130",
+    "i": "871/120/034/4130/front_en.34.200.jpg"
    },
    {
     "n": "Tomatenketchup",
     "b": "ja!",
     "q": "500ml",
-    "c": "4337256871174"
+    "c": "4337256871174",
+    "i": "433/725/687/1174/front_de.18.200.jpg"
    },
    {
     "n": "Tomaten Ketchup",
     "b": "Kania",
     "q": "500ml",
-    "c": "4056489139393"
+    "c": "4056489139393",
+    "i": "405/648/913/9393/front_pt.5.200.jpg"
    },
    {
     "n": "Tomatenketchup",
     "b": "Heinz",
     "q": "1.35kg",
-    "c": "8715700218427"
+    "c": "8715700218427",
+    "i": "871/570/021/8427/front_en.68.200.jpg"
    },
    {
     "n": "Tomaten Ketchup",
     "b": "dm",
     "q": "450ml",
-    "c": "4058172287459"
+    "c": "4058172287459",
+    "i": "405/817/228/7459/front_cs.42.200.jpg"
    },
    {
     "n": "Tomaten Ketchup",
     "b": "Alnatura",
     "q": "566 g",
-    "c": "4104420031500"
+    "c": "4104420031500",
+    "i": "410/442/003/1500/front_en.102.200.jpg"
    },
    {
     "n": "Ketchup Zero",
     "b": "Heinz",
     "q": "570ml",
-    "c": "8715700125374"
+    "c": "8715700125374",
+    "i": "871/570/012/5374/front_de.4.200.jpg"
    }
   ],
   "senf": [
@@ -2700,61 +3132,71 @@
     "n": "Senf mittelscharf",
     "b": "Baut'zner",
     "q": "200ml",
-    "c": "4012860003110"
+    "c": "4012860003110",
+    "i": "401/286/000/3110/front_de.297.200.jpg"
    },
    {
     "n": "Senf Mittelscharfer Delikatess Senf frisch vermahlen",
     "b": "Thomy",
     "q": "200ml",
-    "c": "40056050"
+    "c": "40056050",
+    "i": "000/004/005/6050/front_en.138.200.jpg"
    },
    {
     "n": "Senf mittelscharfer",
     "b": "Bautzner",
     "q": "300ml",
-    "c": "4012860005664"
+    "c": "4012860005664",
+    "i": "401/286/000/5664/front_de.89.200.jpg"
    },
    {
     "n": "Delikatess Senf mittelscharf",
     "b": "Delikato",
     "q": "250ml",
-    "c": "4047247962919"
+    "c": "4047247962919",
+    "i": "404/724/796/2919/front_de.42.200.jpg"
    },
    {
     "n": "Senf mittelscharf",
     "b": "Alnatura",
     "q": "196 g",
-    "c": "4104420209152"
+    "c": "4104420209152",
+    "i": "410/442/020/9152/front_en.99.200.jpg"
    },
    {
     "n": "Löwensenf Medium pikant",
     "b": "Löwensenf",
     "q": "250ml",
-    "c": "42094692"
+    "c": "42094692",
+    "i": "000/004/209/4692/front_de.66.200.jpg"
    },
    {
     "n": "Senf mittelscharf",
     "b": "dmBio",
     "q": "200ml",
-    "c": "4066447518238"
+    "c": "4066447518238",
+    "i": "406/644/751/8238/front_de.3.200.jpg"
    },
    {
     "n": "Löwensenf extra scharf 42094722 Senf scharf",
     "b": "EDEKA Löwensenf",
     "q": "250ml",
-    "c": "42094722"
+    "c": "42094722",
+    "i": "000/004/209/4722/front_de.57.200.jpg"
    },
    {
     "n": "Original Estragon Senf",
     "b": "Mautner Markhof",
     "q": "200g",
-    "c": "9011900139616"
+    "c": "9011900139616",
+    "i": "901/190/013/9616/front_de.42.200.jpg"
    },
    {
     "n": "Senf mittelscharf",
     "b": "Born",
     "q": "200ml",
-    "c": "4400191060542"
+    "c": "4400191060542",
+    "i": "440/019/106/0542/front_de.24.200.jpg"
    }
   ],
   "nudeln": [
@@ -2762,61 +3204,71 @@
     "n": "Nudeln Spaghetti",
     "b": "Baresa",
     "q": "500g",
-    "c": "4013159604599"
+    "c": "4013159604599",
+    "i": "401/315/960/4599/front_en.86.200.jpg"
    },
    {
     "n": "Nudeln, Fusilli aus roten Linsen",
     "b": "dmBio",
     "q": "300 g",
-    "c": "4067796096347"
+    "c": "4067796096347",
+    "i": "406/779/609/6347/front_en.60.200.jpg"
    },
    {
     "n": "Nudeln, Spaghetti aus Vollkorn, No.3",
     "b": "dmBio",
     "q": "500g",
-    "c": "4067796096323"
+    "c": "4067796096323",
+    "i": "406/779/609/6323/front_de.3.200.jpg"
    },
    {
     "n": "kichererbsennudeln",
     "b": "Combino",
     "q": "250 gram",
-    "c": "4056489206842"
+    "c": "4056489206842",
+    "i": "405/648/920/6842/front_en.48.200.jpg"
    },
    {
     "n": "Mie Nudeln",
     "b": "Bamboo Garden",
     "q": "250g",
-    "c": "4023900545446"
+    "c": "4023900545446",
+    "i": "402/390/054/5446/front_de.16.200.jpg"
    },
    {
     "n": "Eliche, Nudeln",
     "b": "Delverde",
     "q": "250g",
-    "c": "8000270019711"
+    "c": "8000270019711",
+    "i": "800/027/001/9711/front_de.51.200.jpg"
    },
    {
     "n": "Nudeln, Spaghetti aus Hartweizen, No.3",
     "b": "dmBio",
     "q": "500g",
-    "c": "4067796064834"
+    "c": "4067796064834",
+    "i": "406/779/606/4834/front_de.39.200.jpg"
    },
    {
     "n": "Nudeln, Farfalle aus Vollkorn No.85",
     "b": "dmBio",
     "q": "500g",
-    "c": "4067796167498"
+    "c": "4067796167498",
+    "i": "406/779/616/7498/front_de.4.200.jpg"
    },
    {
     "n": "Penny: Glasnudeln / Lidl: Kekse",
     "b": "Sondey",
     "q": "Penny: 100 g / Lidl:",
-    "c": "20263836"
+    "c": "20263836",
+    "i": "000/002/026/3836/front_en.52.200.jpg"
    },
    {
     "n": "Nudeln aus Naturreis",
     "b": "fairtrade original",
     "q": "225g",
-    "c": "8711741356579"
+    "c": "8711741356579",
+    "i": "871/174/135/6579/front_de.6.200.jpg"
    }
   ],
   "brot": [
@@ -2824,61 +3276,71 @@
     "n": "Eiweißreiches Weizenvollkornbrot",
     "b": "Grafschafter",
     "q": "500g",
-    "c": "4056489206026"
+    "c": "4056489206026",
+    "i": "405/648/920/6026/front_de.81.200.jpg"
    },
    {
     "n": "Eiweißbrot",
     "b": "Goldähren",
     "q": "500 g",
-    "c": "4061458055734"
+    "c": "4061458055734",
+    "i": "406/145/805/5734/front_de.182.200.jpg"
    },
    {
     "n": "Harry Brot Vital + Fit",
     "b": "Harry",
     "q": "500g",
-    "c": "4071800001012"
+    "c": "4071800001012",
+    "i": "407/180/000/1012/front_de.92.200.jpg"
    },
    {
     "n": "Das Pure - Bio-Haferbrot",
     "b": "Nur Nur Natur",
     "q": "300g",
-    "c": "4061462084256"
+    "c": "4061462084256",
+    "i": "406/146/208/4256/front_de.21.200.jpg"
    },
    {
     "n": "Vital & Fit Mehrkornbrot mit Leinsamen und Sonnenblumenkernen",
     "b": "Grafschafter",
     "q": "500g",
-    "c": "20568610"
+    "c": "20568610",
+    "i": "000/002/056/8610/front_de.84.200.jpg"
    },
    {
     "n": "Eiweissbrot",
     "b": "Harry",
     "q": "500 g",
-    "c": "4071800041766"
+    "c": "4071800041766",
+    "i": "407/180/004/1766/front_de.123.200.jpg"
    },
    {
     "n": "Balance Brot",
     "b": "Grafschafter",
     "q": "500g",
-    "c": "4056489123972"
+    "c": "4056489123972",
+    "i": "405/648/912/3972/front_de.68.200.jpg"
    },
    {
     "n": "Brot Mein Knusperbrot Roggen",
     "b": "Leicht & Cross",
     "q": "125g",
-    "c": "4008404001018"
+    "c": "4008404001018",
+    "i": "400/840/400/1018/front_de.92.200.jpg"
    },
    {
     "n": "Knäckebrot, Saaten Mix",
     "b": "dmBio",
     "q": "200g",
-    "c": "4066447707267"
+    "c": "4066447707267",
+    "i": "406/644/770/7267/front_de.3.200.jpg"
    },
    {
     "n": "Roggen Vollkorn Brot",
     "b": "Alnatura",
     "q": "500 g",
-    "c": "4104420224728"
+    "c": "4104420224728",
+    "i": "410/442/022/4728/front_en.73.200.jpg"
    }
   ],
   "pizza": [
@@ -2886,61 +3348,71 @@
     "n": "Gerieben Pizza",
     "b": "SimplyV",
     "q": "180g",
-    "c": "4260444962807"
+    "c": "4260444962807",
+    "i": "426/044/496/2807/front_de.15.200.jpg"
    },
    {
     "n": "Pizzateig auf Backpapier mit Tomatensauce",
     "b": "Cucina - ALDI",
     "q": "600 g (400 g + 200 g",
-    "c": "4061458013178"
+    "c": "4061458013178",
+    "i": "406/145/801/3178/front_de.52.200.jpg"
    },
    {
     "n": "Frischer 100 % Dinkel Blech-Pizzateig",
     "b": "Tante Fanny",
     "q": "400 g (1 Stk)",
-    "c": "9120003413490"
+    "c": "9120003413490",
+    "i": "912/000/341/3490/front_en.33.200.jpg"
    },
    {
     "n": "Ristorante Pizza Margherita Pomodori",
     "b": "Dr. Oetker",
     "q": "340g",
-    "c": "4001724039655"
+    "c": "4001724039655",
+    "i": "400/172/403/9655/front_de.73.200.jpg"
    },
    {
     "n": "pizza Zeit mild",
     "b": "Milram",
     "q": "150g",
-    "c": "4036300221933"
+    "c": "4036300221933",
+    "i": "403/630/022/1933/front_de.3.200.jpg"
    },
    {
     "n": "Frischer Pizzateig",
     "b": "Chef Select",
     "q": "350 g",
-    "c": "4056489869061"
+    "c": "4056489869061",
+    "i": "405/648/986/9061/front_de.21.200.jpg"
    },
    {
     "n": "Pizza Margarita Pomodori",
     "b": "Vemondo",
     "q": "340 g",
-    "c": "4056489988137"
+    "c": "4056489988137",
+    "i": "405/648/998/8137/front_de.3.200.jpg"
    },
    {
     "n": "Pizza Box (Teig)",
     "b": "GUT&GÜNSTIG",
     "q": "600 g",
-    "c": "4311596464869"
+    "c": "4311596464869",
+    "i": "431/159/646/4869/front_de.35.200.jpg"
    },
    {
     "n": "Pizza Base, glutenfrei",
     "b": "Schär",
     "q": "2pcs",
-    "c": "8008698033210"
+    "c": "8008698033210",
+    "i": "800/869/803/3210/front_de.15.200.jpg"
    },
    {
     "n": "Bio Pizza Bianca Vegan 4250073459984 Pizza belegt mit vebaner weißer Sauce auf Cashewkernb",
     "b": "Follow food",
     "q": "280g",
-    "c": "4250073459984"
+    "c": "4250073459984",
+    "i": "425/007/345/9984/front_de.17.200.jpg"
    }
   ],
   "riegel": [
@@ -2948,61 +3420,71 @@
     "n": "Hafer Riegel Kakao",
     "b": "Alnatura",
     "q": "60 g",
-    "c": "4104420209466"
+    "c": "4104420209466",
+    "i": "410/442/020/9466/front_en.39.200.jpg"
    },
    {
     "n": "Dattel-Erdnuss Riegel (3er)",
     "b": "REWE Bio",
     "q": "90g",
-    "c": "4337256723923"
+    "c": "4337256723923",
+    "i": "433/725/672/3923/front_de.6.200.jpg"
    },
    {
     "n": "Hafer Riegel Heidelbeere",
     "b": "Alnatura",
     "q": "60 g",
-    "c": "4104420225770"
+    "c": "4104420225770",
+    "i": "410/442/022/5770/front_en.60.200.jpg"
    },
    {
     "n": "Erdnussriegel, Peanuts in Caramel",
     "b": "Mr. Tom",
     "q": "80 g",
-    "c": "4021700800109"
+    "c": "4021700800109",
+    "i": "402/170/080/0109/front_de.49.200.jpg"
    },
    {
     "n": "Nussriegel, Kakao Nibs & Cashew",
     "b": "dmBio",
     "q": "40 g",
-    "c": "4067796041019"
+    "c": "4067796041019",
+    "i": "406/779/604/1019/front_en.7.200.jpg"
    },
    {
     "n": "Müsli Riegel Ahorn-Dattel",
     "b": "Alnatura",
     "q": "150 g",
-    "c": "4104420221833"
+    "c": "4104420221833",
+    "i": "410/442/022/1833/front_de.59.200.jpg"
    },
    {
     "n": "Fruchtriegel, Mango",
     "b": "dmBio",
     "q": "40g",
-    "c": "4066447218541"
+    "c": "4066447218541",
+    "i": "406/644/721/8541/front_de.25.200.jpg"
    },
    {
     "n": "Müsliriegel, Hafer Kakao",
     "b": "dmBio",
     "q": "35g",
-    "c": "4066447203431"
+    "c": "4066447203431",
+    "i": "406/644/720/3431/front_de.3.200.jpg"
    },
    {
     "n": "Alnatura Hafer-Riegel Mandel & Haselnuss 4104420225800 Bio Haferriegel mit Mandeln und Has",
     "b": "Alnatura",
     "q": "60 g",
-    "c": "4104420225800"
+    "c": "4104420225800",
+    "i": "410/442/022/5800/front_en.26.200.jpg"
    },
    {
     "n": "Haferkraft Müsliriegel Mandel-Karamell",
     "b": "Corny",
     "q": "140g",
-    "c": "4011800523817"
+    "c": "4011800523817",
+    "i": "401/180/052/3817/front_de.50.200.jpg"
    }
   ],
   "kakao": [
@@ -3010,61 +3492,71 @@
     "n": "Kakao",
     "b": "Belbake",
     "q": "200 g",
-    "c": "4056489061267"
+    "c": "4056489061267",
+    "i": "405/648/906/1267/front_cs.61.200.jpg"
    },
    {
     "n": "Kakao Caotina Original",
     "b": "Caotina",
     "q": "500g",
-    "c": "7612100906125"
+    "c": "7612100906125",
+    "i": "761/210/090/6125/front_de.75.200.jpg"
    },
    {
     "n": "Haferkraft Kakao - Zero Zuckerzusatz",
     "b": "Corny",
     "q": "140 g (4 x 35 g)",
-    "c": "4011800593810"
+    "c": "4011800593810",
+    "i": "401/180/059/3810/front_de.39.200.jpg"
    },
    {
     "n": "Edel-Bitter Schokolade Kakao 85 %",
     "b": "REWE Bio",
     "q": "100g",
-    "c": "4388844216297"
+    "c": "4388844216297",
+    "i": "438/884/421/6297/front_de.89.200.jpg"
    },
    {
     "n": "Hafermilch Kakao",
     "b": "Oatly",
     "q": "1l",
-    "c": "7394376616136"
+    "c": "7394376616136",
+    "i": "739/437/661/6136/front_de.68.200.jpg"
    },
    {
     "n": "Kakao, schwach entölt",
     "b": "dmBio",
     "q": "125g",
-    "c": "4058172485558"
+    "c": "4058172485558",
+    "i": "405/817/248/5558/front_en.4.200.jpg"
    },
    {
     "n": "Caotina Noir 500g Kakaohaltiges Getränkepulver mit echter Schweizer Zartbitter-Schokolade.",
     "b": "Caotina",
     "q": "500g",
-    "c": "7612100906262"
+    "c": "7612100906262",
+    "i": "761/210/090/6262/front_en.40.200.jpg"
    },
    {
     "n": "Kakao Dinkel Porrige",
     "b": "dmBio",
     "q": "500 g",
-    "c": "4067796081626"
+    "c": "4067796081626",
+    "i": "406/779/608/1626/front_de.36.200.jpg"
    },
    {
     "n": "Schokolade, Feine Bitter, 70 % Kakao",
     "b": "dm",
     "q": "100g",
-    "c": "4067796194548"
+    "c": "4067796194548",
+    "i": "406/779/619/4548/front_de.6.200.jpg"
    },
    {
     "n": "Alnatura Haselnuss-Dattel Creme 4104420244986 Bio Haselnuss-Dattel Kakao Creme",
     "b": "Alnatura",
     "q": "240 g",
-    "c": "4104420244986"
+    "c": "4104420244986",
+    "i": "410/442/024/4986/front_en.22.200.jpg"
    }
   ],
   "marmelade": [
@@ -3072,61 +3564,71 @@
     "n": "Waldbeermarmelade",
     "b": "ZUEGG",
     "q": "320g",
-    "c": "80298410"
+    "c": "80298410",
+    "i": "000/008/029/8410/front_fr.34.200.jpg"
    },
    {
     "n": "Marmelade Feige",
     "b": "Zuegg",
     "q": "330g",
-    "c": "80298403"
+    "c": "80298403",
+    "i": "000/008/029/8403/front_de.56.200.jpg"
    },
    {
     "n": "Marmelade Erdbeere",
     "b": "Schwartau",
     "q": "270g",
-    "c": "4011800176112"
+    "c": "4011800176112",
+    "i": "401/180/017/6112/front_de.51.200.jpg"
    },
    {
     "n": "Marmelade",
     "b": "Zentis",
     "q": "185g",
-    "c": "42447207"
+    "c": "42447207",
+    "i": "000/004/244/7207/front_en.20.200.jpg"
    },
    {
     "n": "Samt Marmelade Himbeere",
     "b": "Samt",
     "q": "270g",
-    "c": "4011800176211"
+    "c": "4011800176211",
+    "i": "401/180/017/6211/front_de.56.200.jpg"
    },
    {
     "n": "Marmelade weniger Zucker",
     "b": "Schwartau",
     "q": "300g",
-    "c": "4011800844110"
+    "c": "4011800844110",
+    "i": "401/180/084/4110/front_de.3.200.jpg"
    },
    {
     "n": "Marmelade - Erdbeere, Extra",
     "b": "Schwartau",
     "q": "600g",
-    "c": "4011800803711"
+    "c": "4011800803711",
+    "i": "401/180/080/3711/front_de.52.200.jpg"
    },
    {
     "n": "Marmelade - Extra Schwarz-Kirsche",
     "b": "Schwartau",
     "q": "340g",
-    "c": "4011800841614"
+    "c": "4011800841614",
+    "i": "401/180/084/1614/front_en.30.200.jpg"
    },
    {
     "n": "Konfitüre Wildbeeren Gelee Marmelade",
     "b": "Schwartau",
     "q": "340gr",
-    "c": "4011800841911"
+    "c": "4011800841911",
+    "i": "401/180/084/1911/front_de.23.200.jpg"
    },
    {
     "n": "Marmelade Aprikose",
     "b": "Rigoni di Asiago",
     "q": "250g",
-    "c": "8001505007015"
+    "c": "8001505007015",
+    "i": "800/150/500/7015/front_en.11.200.jpg"
    }
   ],
   "erdnussbutter": [
@@ -3134,55 +3636,64 @@
     "n": "Bio-Erdnussbutter mit knackigen Erdnussstückchen",
     "b": "Whole Earth",
     "q": "340g",
-    "c": "5013665115632"
+    "c": "5013665115632",
+    "i": "501/366/511/5632/front_en.54.200.jpg"
    },
    {
     "n": "Erdnussbutter",
     "b": "Maribel",
     "q": "350 g",
-    "c": "4056489886235"
+    "c": "4056489886235",
+    "i": "405/648/988/6235/front_de.34.200.jpg"
    },
    {
     "n": "Erdnussbutter Crunchy",
     "b": "Alnatura",
     "q": "250 g",
-    "c": "4104420021242"
+    "c": "4104420021242",
+    "i": "410/442/002/1242/front_en.99.200.jpg"
    },
    {
     "n": "Erdnussbutter",
     "b": "Terrasana",
     "q": "500g",
-    "c": "8713576100136"
+    "c": "8713576100136",
+    "i": "871/357/610/0136/front_fr.33.200.jpg"
    },
    {
     "n": "Rewe erdnussbutter",
     "b": "REWE",
     "q": "250",
-    "c": "4337256576604"
+    "c": "4337256576604",
+    "i": "433/725/657/6604/front_de.3.200.jpg"
    },
    {
     "n": "Erdnussbutter - Creamy",
     "b": "Grandessa",
     "q": "340 g",
-    "c": "4061461337018"
+    "c": "4061461337018",
+    "i": "406/146/133/7018/front_en.21.200.jpg"
    },
    {
     "n": "Erdnussbutter - Crunchy",
     "b": "Calvé",
     "q": "210g",
-    "c": "8711200337965"
+    "c": "8711200337965",
+    "i": "871/120/033/7965/front_de.36.200.jpg"
    },
    {
     "n": "Erdnussbutter",
     "b": "Calvé",
     "q": "210g",
-    "c": "8711200337941"
+    "c": "8711200337941",
+    "i": "871/120/033/7941/front_en.4.200.jpg"
    },
    {
     "n": "creamy Erdnussbutter",
     "b": "REWE Bio",
     "q": "250 g",
-    "c": "4388860613650"
+    "c": "4388860613650",
+    "i": "438/886/061/3650/front_de.30.200.jpg"
    }
   ],
   "falafel": [
@@ -3190,61 +3701,71 @@
     "n": "Falafel",
     "b": "Bauck Mühle",
     "q": "160 g",
-    "c": "4015637823942"
+    "c": "4015637823942",
+    "i": "401/563/782/3942/front_fr.74.200.jpg"
    },
    {
     "n": "Falafel",
     "b": "Vemondo",
     "q": "200g",
-    "c": "4335619295087"
+    "c": "4335619295087",
+    "i": "433/561/929/5087/front_de.3.200.jpg"
    },
    {
     "n": "Vegane Falafel",
     "b": "Aldi",
     "q": "200 g",
-    "c": "4047247646635"
+    "c": "4047247646635",
+    "i": "404/724/764/6635/front_de.75.200.jpg"
    },
    {
     "n": "falafel bällchen",
     "b": "REWE",
     "q": "1pcs",
-    "c": "4337256857086"
+    "c": "4337256857086",
+    "i": "433/725/685/7086/front_de.21.200.jpg"
    },
    {
     "n": "Falafel XXL",
     "b": "Vemondo",
     "q": "240 g",
-    "c": "4335619295070"
+    "c": "4335619295070",
+    "i": "433/561/929/5070/front_de.15.200.jpg"
    },
    {
     "n": "Organic Falafels Bio",
     "b": "Florentin",
     "q": "240 g",
-    "c": "8714685000010"
+    "c": "8714685000010",
+    "i": "871/468/500/0010/front_en.80.200.jpg"
    },
    {
     "n": "Falafel",
     "b": "Alnatura",
     "q": "200 g",
-    "c": "4104420228184"
+    "c": "4104420228184",
+    "i": "410/442/022/8184/front_en.48.200.jpg"
    },
    {
     "n": "Falafel",
     "b": "Bauch Hof",
     "q": "160g",
-    "c": "4015637822952"
+    "c": "4015637822952",
+    "i": "401/563/782/2952/front_de.68.200.jpg"
    },
    {
     "n": "Vegane Falafel",
     "b": "Garden Gourmet",
     "q": "190g",
-    "c": "7290013998088"
+    "c": "7290013998088",
+    "i": "729/001/399/8088/front_de.86.200.jpg"
    },
    {
     "n": "Falafel",
     "b": "dmBio",
     "q": "175g",
-    "c": "4067796002188"
+    "c": "4067796002188",
+    "i": "406/779/600/2188/front_en.5.200.jpg"
    }
   ],
   "gnocchi": [
@@ -3252,61 +3773,71 @@
     "n": "Gnocchi",
     "b": "REWE Beste Wahl",
     "q": "1000g",
-    "c": "4337256675017"
+    "c": "4337256675017",
+    "i": "433/725/667/5017/front_de.3.200.jpg"
    },
    {
     "n": "Gnocchi - Kartoffel",
     "b": "Cucina",
     "q": "600 g",
-    "c": "4061462648359"
+    "c": "4061462648359",
+    "i": "406/146/264/8359/front_de.7.200.jpg"
    },
    {
     "n": "Gnocchi Süßkartoffel",
     "b": "Bürger",
     "q": "500g",
-    "c": "4075600122465"
+    "c": "4075600122465",
+    "i": "407/560/012/2465/front_en.37.200.jpg"
    },
    {
     "n": "Gnocchi mit Spinat & Basilikum",
     "b": "Bürger",
     "q": "500 g",
-    "c": "4075600122472"
+    "c": "4075600122472",
+    "i": "407/560/012/2472/front_de.17.200.jpg"
    },
    {
     "n": "Nudeln, Gnocchi aus Kartoffeln & Sommerdinkel",
     "b": "dmBio",
     "q": "400g",
-    "c": "4058172848742"
+    "c": "4058172848742",
+    "i": "405/817/284/8742/front_de.53.200.jpg"
    },
    {
     "n": "Bio Gnocchi",
     "b": "Alnavit",
     "q": "250g",
-    "c": "42354345"
+    "c": "42354345",
+    "i": "000/004/235/4345/front_de.34.200.jpg"
    },
    {
     "n": "Kartoffel-Gnocchi",
     "b": "Bürger",
     "q": "500g",
-    "c": "4075600135984"
+    "c": "4075600135984",
+    "i": "407/560/013/5984/front_de.20.200.jpg"
    },
    {
     "n": "Gnocchi",
     "b": "Edeka Bio",
     "q": "400 g",
-    "c": "4311501737903"
+    "c": "4311501737903",
+    "i": "431/150/173/7903/front_de.13.200.jpg"
    },
    {
     "n": "Gnocchi - Spinat & Basilikum",
     "b": "Cucina",
     "q": "400g",
-    "c": "4061462648199"
+    "c": "4061462648199",
+    "i": "406/146/264/8199/front_de.3.200.jpg"
    },
    {
     "n": "Gnocchi mit Rote Beete",
     "b": "Bürger",
     "q": "500g",
-    "c": "4075600122489"
+    "c": "4075600122489",
+    "i": "407/560/012/2489/front_de.16.200.jpg"
    }
   ],
   "aufstrich": [
@@ -3314,61 +3845,71 @@
     "n": "Aufstrich Gegrillte Paprika Belugalinse",
     "b": "dmBio",
     "q": "135g",
-    "c": "4066447486155"
+    "c": "4066447486155",
+    "i": "406/644/748/6155/front_de.18.200.jpg"
    },
    {
     "n": "Aufstrich Süßkartoffel Walnuss",
     "b": "dmBio",
     "q": "135g",
-    "c": "4066447709605"
+    "c": "4066447709605",
+    "i": "406/644/770/9605/front_de.4.200.jpg"
    },
    {
     "n": "Aufstrich Typ Leberwurst",
     "b": "REWE Beste Wahl",
     "q": "125g",
-    "c": "4337256765039"
+    "c": "4337256765039",
+    "i": "433/725/676/5039/front_de.15.200.jpg"
    },
    {
     "n": "Bio Tomate Basilikum Aufstrich",
     "b": "KoRo",
     "q": "380g",
-    "c": "4255582807103"
+    "c": "4255582807103",
+    "i": "425/558/280/7103/front_de.36.200.jpg"
    },
    {
     "n": "oatly Aufstrich Gurke & Knoblauch 7394376617157 Aufstrich auf fermentierter Haferbasis, Gu",
     "b": "Oatly",
     "q": "150g",
-    "c": "7394376617157"
+    "c": "7394376617157",
+    "i": "739/437/661/7157/front_de.48.200.jpg"
    },
    {
     "n": "Knallerbse, Kichererbse Tomate Aufstrich",
     "b": "Nabio",
     "q": "140g",
-    "c": "4013182020717"
+    "c": "4013182020717",
+    "i": "401/318/202/0717/front_de.71.200.jpg"
    },
    {
     "n": "Aufstrich Rote Beete Meerrettich",
     "b": "dmBio",
     "q": "180g",
-    "c": "4067796064773"
+    "c": "4067796064773",
+    "i": "406/779/606/4773/front_de.14.200.jpg"
    },
    {
     "n": "Aufstrich „Bruschesto“",
     "b": "Zwergenwiese",
     "q": "160g",
-    "c": "4019736007333"
+    "c": "4019736007333",
+    "i": "401/973/600/7333/front_de.68.200.jpg"
    },
    {
     "n": "Aufstrich Hanf",
     "b": "dmBio",
     "q": "135 g",
-    "c": "4066447486193"
+    "c": "4066447486193",
+    "i": "406/644/748/6193/front_de.31.200.jpg"
    },
    {
     "n": "Tomate-Basilikum Aufstrich",
     "b": "Edeka Bio",
     "q": "180g",
-    "c": "4311501619469"
+    "c": "4311501619469",
+    "i": "431/150/161/9469/front_de.19.200.jpg"
    }
   ],
   "lasagne": [
@@ -3376,61 +3917,71 @@
     "n": "Vegan Lasagne",
     "b": "Vemondo",
     "q": "400g",
-    "c": "4056489482017"
+    "c": "4056489482017",
+    "i": "405/648/948/2017/front_de.40.200.jpg"
    },
    {
     "n": "Fix Lasagne",
     "b": "Knorr",
     "q": "52g",
-    "c": "8717163935163"
+    "c": "8717163935163",
+    "i": "871/716/393/5163/front_de.36.200.jpg"
    },
    {
     "n": "Linsen Lasagne",
     "b": "Explore Cousine",
     "q": "250g",
-    "c": "7640164291079"
+    "c": "7640164291079",
+    "i": "764/016/429/1079/front_en.23.200.jpg"
    },
    {
     "n": "My Veggie Lasagne mit Linsen-Bolognese",
     "b": "Edeka",
     "q": "400g",
-    "c": "4311501026649"
+    "c": "4311501026649",
+    "i": "431/150/102/6649/front_de.23.200.jpg"
    },
    {
     "n": "Bio-Dinkel Lasagne",
     "b": "Spar Natur*pur",
     "q": "250g",
-    "c": "9100000440132"
+    "c": "9100000440132",
+    "i": "910/000/044/0132/front_de.18.200.jpg"
    },
    {
     "n": "Veggie Lasagne mit Tofu",
     "b": "Maggi",
     "q": "49g",
-    "c": "7613035714922"
+    "c": "7613035714922",
+    "i": "761/303/571/4922/front_de.3.200.jpg"
    },
    {
     "n": "Vegane Lasagne",
     "b": "Edeka",
     "q": "400g",
-    "c": "4311501122044"
+    "c": "4311501122044",
+    "i": "431/150/112/2044/front_de.5.200.jpg"
    },
    {
     "n": "Rein Pflanzlich Vegane Lasagne",
     "b": "Food for Future",
     "q": "400g",
-    "c": "20227227"
+    "c": "20227227",
+    "i": "000/002/022/7227/front_de.22.200.jpg"
    },
    {
     "n": "Basis für Lasagne",
     "b": "Knorr",
     "q": "1pcs",
-    "c": "8712100470301"
+    "c": "8712100470301",
+    "i": "871/210/047/0301/front_en.5.200.jpg"
    },
    {
     "n": "Lasagne",
     "b": "Knorr",
     "q": "60g",
-    "c": "8712100795619"
+    "c": "8712100795619",
+    "i": "871/210/079/5619/front_en.9.200.jpg"
    }
   ],
   "popcorn": [
@@ -3438,61 +3989,71 @@
     "n": "Popcorn süss",
     "b": "Snack Day",
     "q": "100g",
-    "c": "20141486"
+    "c": "20141486",
+    "i": "000/002/014/1486/front_en.36.200.jpg"
    },
    {
     "n": "Popcorn salzig",
     "b": "Mcennedy",
     "q": "3x100g",
-    "c": "20657529"
+    "c": "20657529",
+    "i": "000/002/065/7529/front_en.58.200.jpg"
    },
    {
     "n": "ORIGINAL POPCORN",
     "b": "SKINNY POP",
     "q": "14g",
-    "c": "0850251004643"
+    "c": "0850251004643",
+    "i": "085/025/100/4643/front_en.110.200.jpg"
    },
    {
     "n": "Mikrowellen Popcorn salzig",
     "b": "Snaktastic",
     "q": "300 g",
-    "c": "20042431"
+    "c": "20042431",
+    "i": "000/002/004/2431/front_en.42.200.jpg"
    },
    {
     "n": "Popcorn Süss",
     "b": "Heimatgut",
     "q": "90g",
-    "c": "4260350920885"
+    "c": "4260350920885",
+    "i": "426/035/092/0885/front_de.40.200.jpg"
    },
    {
     "n": "EDEKA hayunga Seeberger Popcorn-Mais 500g 2,19 € 4,38 €/kg",
     "b": "Seeberger",
     "q": "500g",
-    "c": "4008258528020"
+    "c": "4008258528020",
+    "i": "400/825/852/8020/front_de.45.200.jpg"
    },
    {
     "n": "Mikrowellen-Popcorn salzig",
     "b": "Seeberger",
     "q": "90 g",
-    "c": "4008258527054"
+    "c": "4008258527054",
+    "i": "400/825/852/7054/front_de.15.200.jpg"
    },
    {
     "n": "Barista Edition Popcorn Flavor",
     "b": "Oatly",
     "q": "1l",
-    "c": "7394376623707"
+    "c": "7394376623707",
+    "i": "739/437/662/3707/front_de.4.200.jpg"
    },
    {
     "n": "Mikrowellen Popcorn Salted (3 x 90g)",
     "b": "Kelly",
     "q": "270g",
-    "c": "9000159190073"
+    "c": "9000159190073",
+    "i": "900/015/919/0073/front_de.34.200.jpg"
    },
    {
     "n": "Mikrowellenpopcorn süß",
     "b": "Chio",
     "q": "100g",
-    "c": "4001242108574"
+    "c": "4001242108574",
+    "i": "400/124/210/8574/front_de.3.200.jpg"
    }
   ],
   "cappuccino": [
@@ -3500,61 +4061,71 @@
     "n": "Kaffee, Hafer Cappuccino",
     "b": "dmBio",
     "q": "230 ml",
-    "c": "4066447199628"
+    "c": "4066447199628",
+    "i": "406/644/719/9628/front_en.6.200.jpg"
    },
    {
     "n": "Hafer Drink Cappuccino",
     "b": "Alnatura",
     "q": "236 g",
-    "c": "4104420204263"
+    "c": "4104420204263",
+    "i": "410/442/020/4263/front_en.43.200.jpg"
    },
    {
     "n": "Vegan Typ Cappuccino - Haselnuss",
     "b": "Aldi",
     "q": "96 g (8 x 12 g)",
-    "c": "4061458221566"
+    "c": "4061458221566",
+    "i": "406/145/822/1566/front_de.3.200.jpg"
    },
    {
     "n": "Charm Cocoa Magic Cappuccino",
     "b": "Lovechock",
     "q": "70g",
-    "c": "8720574842036"
+    "c": "8720574842036",
+    "i": "872/057/484/2036/front_de.26.200.jpg"
    },
    {
     "n": "Soja Cappuccino",
     "b": "dmBio",
     "q": "230 ml",
-    "c": "4010355107114"
+    "c": "4010355107114",
+    "i": "401/035/510/7114/front_de.9.200.jpg"
    },
    {
     "n": "Vegan Typ Cappuccino - Karamell",
     "b": "Aldi",
     "q": "96 g (8 x 12 g)",
-    "c": "4061458221573"
+    "c": "4061458221573",
+    "i": "406/145/822/1573/front_de.3.200.jpg"
    },
    {
     "n": "Pflanzlicher cappuccino",
     "b": "Vegan Leben",
     "q": "300g",
-    "c": "4306205164223"
+    "c": "4306205164223",
+    "i": "430/620/516/4223/front_de.3.200.jpg"
    },
    {
     "n": "Protein Choc White Cappuccino",
     "b": "raccoon",
     "q": "",
-    "c": "4260560440661"
+    "c": "4260560440661",
+    "i": "426/056/044/0661/front_en.4.200.jpg"
    },
    {
     "n": "Veo Cappuccino Style",
     "b": "Ehrmann",
     "q": "230 ml",
-    "c": "4002971308907"
+    "c": "4002971308907",
+    "i": "400/297/130/8907/front_de.3.200.jpg"
    },
    {
     "n": "Bio cappuccino hafer",
     "b": "grow.",
     "q": "250 ml",
-    "c": "4270003016445"
+    "c": "4270003016445",
+    "i": "427/000/301/6445/front_de.15.200.jpg"
    }
   ],
   "espresso": [
@@ -3562,61 +4133,71 @@
     "n": "Vegane Fruitballs Dattel Espresso Banane",
     "b": "Vemondo",
     "q": "144g",
-    "c": "4056489484219"
+    "c": "4056489484219",
+    "i": "405/648/948/4219/front_en.25.200.jpg"
    },
    {
     "n": "Kaffee, Espresso, gemahlen",
     "b": "dmBio",
     "q": "250 g",
-    "c": "4058172487316"
+    "c": "4058172487316",
+    "i": "405/817/248/7316/front_de.11.200.jpg"
    },
    {
     "n": "Espresso ganze Bohnen",
     "b": "dmBio",
     "q": "1pcs",
-    "c": "4066447232752"
+    "c": "4066447232752",
+    "i": "406/644/723/2752/front_de.3.200.jpg"
    },
    {
     "n": "Espresso",
     "b": "enerBIO",
     "q": "1000g",
-    "c": "4305615663715"
+    "c": "4305615663715",
+    "i": "430/561/566/3715/front_en.15.200.jpg"
    },
    {
     "n": "Espresso de Peru, gemahlen",
     "b": "dmBio",
     "q": "250g",
-    "c": "4066447088281"
+    "c": "4066447088281",
+    "i": "406/644/708/8281/front_de.4.200.jpg"
    },
    {
     "n": "Espresso ganze Bohne",
     "b": "Alnatura",
     "q": "500 g",
-    "c": "4104420038769"
+    "c": "4104420038769",
+    "i": "410/442/003/8769/front_en.3.200.jpg"
    },
    {
     "n": "Chico Dragee Espresso",
     "b": "Vivani",
     "q": "75 g",
-    "c": "4044889005110"
+    "c": "4044889005110",
+    "i": "404/488/900/5110/front_de.6.200.jpg"
    },
    {
     "n": "Espresso Herbtini 3er-Pack",
     "b": "Underberg",
     "q": "60 ml (3 x 20 ml)",
-    "c": "4034100001205"
+    "c": "4034100001205",
+    "i": "403/410/000/1205/front_de.7.200.jpg"
    },
    {
     "n": "DM Bio Espresso Gemahlen",
     "b": "dmBio",
     "q": "260 g",
-    "c": "4010355321497"
+    "c": "4010355321497",
+    "i": "401/035/532/1497/front_en.141.200.jpg"
    },
    {
     "n": "Espresso ganze Bohne (dm Bio)",
     "b": "dmBio",
     "q": "1 kg",
-    "c": "4058172783784"
+    "c": "4058172783784",
+    "i": "405/817/278/3784/front_de.25.200.jpg"
    }
   ],
   "pudding": [
@@ -3624,61 +4205,71 @@
     "n": "Vanillepudding mit Bourbon-Vanille (3x35 g)",
     "b": "dmBio",
     "q": "3x35 g",
-    "c": "4058172925146"
+    "c": "4058172925146",
+    "i": "405/817/292/5146/front_de.23.200.jpg"
    },
    {
     "n": "Pudding Vanillegeschmack",
     "b": "Belbake",
     "q": "37g",
-    "c": "20003357"
+    "c": "20003357",
+    "i": "000/002/000/3357/front_de.36.200.jpg"
    },
    {
     "n": "High Protein Pudding Schoko",
     "b": "Vemondo",
     "q": "200 g e",
-    "c": "4335619149564"
+    "c": "4335619149564",
+    "i": "433/561/914/9564/front_en.45.200.jpg"
    },
    {
     "n": "Pudding Choco Plant-Based Almond",
     "b": "Zott",
     "q": "150g",
-    "c": "4014500520360"
+    "c": "4014500520360",
+    "i": "401/450/052/0360/front_de.3.200.jpg"
    },
    {
     "n": "Pudding Choco",
     "b": "Zott",
     "q": "140g",
-    "c": "4014500521626"
+    "c": "4014500521626",
+    "i": "401/450/052/1626/front_de.25.200.jpg"
    },
    {
     "n": "Vegan Chocolate flavour pudding",
     "b": "Ehrmann",
     "q": "200 g",
-    "c": "4002971317909"
+    "c": "4002971317909",
+    "i": "400/297/131/7909/front_de.21.200.jpg"
    },
    {
     "n": "Vanille Pudding",
     "b": "REWE Bio",
     "q": "1pcs",
-    "c": "4388860737257"
+    "c": "4388860737257",
+    "i": "438/886/073/7257/front_de.18.200.jpg"
    },
    {
     "n": "Vegan Pudding auf Kokosbasis Vanille",
     "b": "Müller",
     "q": "300 g",
-    "c": "4025500275235"
+    "c": "4025500275235",
+    "i": "402/550/027/5235/front_en.18.200.jpg"
    },
    {
     "n": "Love it! Pflanzlicher Pudding Bourbon-Vanille",
     "b": "Dr. Oetker",
     "q": "180g",
-    "c": "4023600016642"
+    "c": "4023600016642",
+    "i": "402/360/001/6642/front_de.3.200.jpg"
    },
    {
     "n": "Love it! Pflanzlicher Pudding Schokolade",
     "b": "Dr. Oetker",
     "q": "180g",
-    "c": "4023600016666"
+    "c": "4023600016666",
+    "i": "402/360/001/6666/front_de.8.200.jpg"
    }
   ],
   "waffeln": [
@@ -3686,61 +4277,71 @@
     "n": "Linsenwaffeln, gesalzen",
     "b": "dmBio",
     "q": "100g",
-    "c": "4066447562644"
+    "c": "4066447562644",
+    "i": "406/644/756/2644/front_de.13.200.jpg"
    },
    {
     "n": "Linsen Waffeln",
     "b": "Alnatura",
     "q": "44 g",
-    "c": "4104420208254"
+    "c": "4104420208254",
+    "i": "410/442/020/8254/front_en.60.200.jpg"
    },
    {
     "n": "Maiswaffeln, natur",
     "b": "dmBio",
     "q": "110g",
-    "c": "4066447584035"
+    "c": "4066447584035",
+    "i": "406/644/758/4035/front_de.22.200.jpg"
    },
    {
     "n": "Reiswaffeln, Schoko Zartbitter, glutenfrei",
     "b": "dmBio",
     "q": "100g",
-    "c": "4067796140309"
+    "c": "4067796140309",
+    "i": "406/779/614/0309/front_de.22.200.jpg"
    },
    {
     "n": "Maiswaffeln, gesalzen",
     "b": "dmBio",
     "q": "110unknown",
-    "c": "4066447562682"
+    "c": "4066447562682",
+    "i": "406/644/756/2682/front_de.11.200.jpg"
    },
    {
     "n": "Mais Amaranth Waffeln",
     "b": "Alnatura",
     "q": "115 g",
-    "c": "4104420139565"
+    "c": "4104420139565",
+    "i": "410/442/013/9565/front_en.68.200.jpg"
    },
    {
     "n": "Neapolitaner Waffeln",
     "b": "Manner",
     "q": "75g",
-    "c": "9000331697048"
+    "c": "9000331697048",
+    "i": "900/033/169/7048/front_en.61.200.jpg"
    },
    {
     "n": "Kichererbsenwaffeln",
     "b": "dmBio",
     "q": "100g",
-    "c": "4067796064179"
+    "c": "4067796064179",
+    "i": "406/779/606/4179/front_de.24.200.jpg"
    },
    {
     "n": "Original Neapolitaner Waffeln",
     "b": "Manner",
     "q": "75g",
-    "c": "9000331604275"
+    "c": "9000331604275",
+    "i": "900/033/160/4275/front_en.124.200.jpg"
    },
    {
     "n": "Reiswaffeln, Sesam",
     "b": "dmBio",
     "q": "100g",
-    "c": "4066447584059"
+    "c": "4066447584059",
+    "i": "406/644/758/4059/front_de.21.200.jpg"
    }
   ],
   "soße": [
@@ -3748,7 +4349,8 @@
     "n": "Süß sauer soße",
     "b": "Vitasia",
     "q": "460g",
-    "c": "20015190"
+    "c": "20015190",
+    "i": "000/002/001/5190/front_es.7.200.jpg"
    }
   ],
   "curry": [
@@ -3756,61 +4358,71 @@
     "n": "Gewürz Ketchup Curry",
     "b": "Hela",
     "q": "800ml",
-    "c": "4027400148008"
+    "c": "4027400148008",
+    "i": "402/740/014/8008/front_en.38.200.jpg"
    },
    {
     "n": "Mango Papaya und Curry Streichcreme",
     "b": "REWE Bio",
     "q": "180g",
-    "c": "4337256398817"
+    "c": "4337256398817",
+    "i": "433/725/639/8817/front_de.3.200.jpg"
    },
    {
     "n": "Hummus Dattel Curry",
     "b": "NOA",
     "q": "175g",
-    "c": "4058094300113"
+    "c": "4058094300113",
+    "i": "405/809/430/0113/front_de.3.200.jpg"
    },
    {
     "n": "Vemondo Papaya Mango Curry Veganer Brotaufstrich 4056489846901 Bio Brotaufstrich mit Mango",
     "b": "Vemondo",
     "q": "180g",
-    "c": "4056489846901"
+    "c": "4056489846901",
+    "i": "405/648/984/6901/front_de.7.200.jpg"
    },
    {
     "n": "Veganer Hauchgenuss Curry - Typ Hähnchen",
     "b": "Rügenwalder Mühle",
     "q": "1pcs",
-    "c": "4000405001745"
+    "c": "4000405001745",
+    "i": "400/040/500/1745/front_de.58.200.jpg"
    },
    {
     "n": "Gemüse Pfanne Curry Kokos",
     "b": "Frosta",
     "q": "480g",
-    "c": "4008366007196"
+    "c": "4008366007196",
+    "i": "400/836/600/7196/front_en.42.200.jpg"
    },
    {
     "n": "Hummus al curry",
     "b": "Vemondo",
     "q": "200 g",
-    "c": "20998318"
+    "c": "20998318",
+    "i": "000/002/099/8318/front_de.40.200.jpg"
    },
    {
     "n": "Streichcreme Curry Mango Papaya",
     "b": "Alnatura",
     "q": "180 g",
-    "c": "4104420239012"
+    "c": "4104420239012",
+    "i": "410/442/023/9012/front_en.25.200.jpg"
    },
    {
     "n": "Pommes Snack Curry Barbecue Zak 175 Gram (mcennedy)",
     "b": "Mcennedy",
     "q": "175g",
-    "c": "20335052"
+    "c": "20335052",
+    "i": "000/002/033/5052/front_en.5.200.jpg"
    },
    {
     "n": "Grüne Currypaste",
     "b": "Cock Brand",
     "q": "400g",
-    "c": "0084909002365"
+    "c": "0084909002365",
+    "i": "008/490/900/2365/front_fr.96.200.jpg"
    }
   ],
   "suppe": [
@@ -3818,61 +4430,71 @@
     "n": "Suppenliebe Buchstaben Suppe",
     "b": "Knorr",
     "q": "1l",
-    "c": "8712566332090"
+    "c": "8712566332090",
+    "i": "871/256/633/2090/front_en.125.200.jpg"
    },
    {
     "n": "Buchstaben Suppe",
     "b": "Maggi",
     "q": "1000ml",
-    "c": "7613036042000"
+    "c": "7613036042000",
+    "i": "761/303/604/2000/front_en.65.200.jpg"
    },
    {
     "n": "Karotten Kokos Suppe",
     "b": "Alnatura",
     "q": "395 g",
-    "c": "4104420205444"
+    "c": "4104420205444",
+    "i": "410/442/020/5444/front_en.25.200.jpg"
    },
    {
     "n": "Tomaten Gespenster Suppe",
     "b": "Maggi",
     "q": "500ml",
-    "c": "7613039470343"
+    "c": "7613039470343",
+    "i": "761/303/947/0343/front_en.8.200.jpg"
    },
    {
     "n": "Karottencremesuppe mit Kokos",
     "b": "Andechser Natur",
     "q": "380ml",
-    "c": "4260195546066"
+    "c": "4260195546066",
+    "i": "426/019/554/6066/front_de.14.200.jpg"
    },
    {
     "n": "Rote Linsen Suppe",
     "b": "Alnatura",
     "q": "390 g",
-    "c": "4104420205482"
+    "c": "4104420205482",
+    "i": "410/442/020/5482/front_en.19.200.jpg"
    },
    {
     "n": "BIO KARTOFFEL CREME SUPPE",
     "b": "Tress Brüder",
     "q": "",
-    "c": "4260189685467"
+    "c": "4260189685467",
+    "i": "426/018/968/5467/front_de.3.200.jpg"
    },
    {
     "n": "Suppe Rewe Bio Tomatensuppe",
     "b": "REWE Bio",
     "q": "375ml",
-    "c": "4337256335478"
+    "c": "4337256335478",
+    "i": "433/725/633/5478/front_de.11.200.jpg"
    },
    {
     "n": "Rote Linsen Suppe",
     "b": "Wünschdirmahl",
     "q": "389g",
-    "c": "4260195546028"
+    "c": "4260195546028",
+    "i": "426/019/554/6028/front_de.3.200.jpg"
    },
    {
     "n": "Süsskartoffel Suppe mit Cashew & Kokosmilch",
     "b": "Followfood",
     "q": "375 ml",
-    "c": "4260655551227"
+    "c": "4260655551227",
+    "i": "426/065/555/1227/front_de.30.200.jpg"
    }
   ],
   "kuchen": [
@@ -3880,37 +4502,43 @@
     "n": "Lebkuchen Hearts, Pretzels & Stars Zartbitter",
     "b": "Favorina",
     "q": "500g",
-    "c": "20154653"
+    "c": "20154653",
+    "i": "000/002/015/4653/front_de.131.200.jpg"
    },
    {
     "n": "Lebkuchen Zartbitter",
     "b": "Weiss",
     "q": "500g",
-    "c": "4003160110301"
+    "c": "4003160110301",
+    "i": "400/316/011/0301/front_de.25.200.jpg"
    },
    {
     "n": "Lebkuchen Herzen",
     "b": "Weiss",
     "q": "150g",
-    "c": "4003160279404"
+    "c": "4003160279404",
+    "i": "400/316/027/9404/front_de.43.200.jpg"
    },
    {
     "n": "WINTERTRAUM Gefüllte Lebkuchenherzen - Zartbitterschokolade 300g 2.19€ 1kg 14.80€",
     "b": "Wintertraum",
     "q": "300g",
-    "c": "4061458109765"
+    "c": "4061458109765",
+    "i": "406/145/810/9765/front_de.118.200.jpg"
    },
    {
     "n": "Schoko-Lebkuchen - Zartbitterschokolade",
     "b": "Aldi",
     "q": "500g",
-    "c": "4061458133319"
+    "c": "4061458133319",
+    "i": "406/145/813/3319/front_de.95.200.jpg"
    },
    {
     "n": "gefüllte Lebkuchenherzen mit Aprikosen-Fruchtfüllung, Zartbitter",
     "b": "Weiss",
     "q": "300g",
-    "c": "4003160270302"
+    "c": "4003160270302",
+    "i": "400/316/027/0302/front_de.41.200.jpg"
    }
   ],
   "limonade": [
@@ -3918,61 +4546,71 @@
     "n": "Bio Limonade Ingwer & Zitrone naturtrüb",
     "b": "Proviant",
     "q": "330 ml",
-    "c": "4260178730437"
+    "c": "4260178730437",
+    "i": "426/017/873/0437/front_de.15.200.jpg"
    },
    {
     "n": "Genuss Limonade Johannisbeere-Holunder",
     "b": "Teinacher",
     "q": "0.33l",
-    "c": "4051913101342"
+    "c": "4051913101342",
+    "i": "405/191/310/1342/front_de.17.200.jpg"
    },
    {
     "n": "Vilsa limonade Orange",
     "b": "vilsa",
     "q": "0,7l",
-    "c": "4104450001207"
+    "c": "4104450001207",
+    "i": "410/445/000/1207/front_de.15.200.jpg"
    },
    {
     "n": "Genuss Limonade Orange-Mandarine",
     "b": "Teinacher",
     "q": "0,75 l",
-    "c": "4051913101038"
+    "c": "4051913101038",
+    "i": "405/191/310/1038/front_de.16.200.jpg"
    },
    {
     "n": "Genuss Limonade",
     "b": "Teinacher",
     "q": "",
-    "c": "4051913101199"
+    "c": "4051913101199",
+    "i": "405/191/310/1199/front_de.3.200.jpg"
    },
    {
     "n": "Limonade Mit Zitronen-Holunderbeerengeschmack",
     "b": "Aldi Bio",
     "q": "",
-    "c": "4061463571816"
+    "c": "4061463571816",
+    "i": "406/146/357/1816/front_de.3.200.jpg"
    },
    {
     "n": "Bio Limonade Zitrone naturtrüb",
     "b": "Proviant",
     "q": "24pcs",
-    "c": "4260178730116"
+    "c": "4260178730116",
+    "i": "426/017/873/0116/front_fr.21.200.jpg"
    },
    {
     "n": "Genuss Limonade Zitrone",
     "b": "Teinacher",
     "q": "0,75l",
-    "c": "4051913101069"
+    "c": "4051913101069",
+    "i": "405/191/310/1069/front_de.15.200.jpg"
    },
    {
     "n": "Bio Limonade Spanische Orange",
     "b": "Vöslauer",
     "q": "0.5l",
-    "c": "90097997"
+    "c": "90097997",
+    "i": "000/009/009/7997/front_fr.3.200.jpg"
    },
    {
     "n": "Bio Limonade Himbeere-Brombeere",
     "b": "Vöslauer",
     "q": "0.5 l",
-    "c": "90097980"
+    "c": "90097980",
+    "i": "000/009/009/7980/front_de.10.200.jpg"
    }
   ],
   "burger": [
@@ -3980,61 +4618,71 @@
     "n": "Beyond Burger",
     "b": "BEYOND BURGER",
     "q": "113g",
-    "c": "1230000068017"
+    "c": "1230000068017",
+    "i": "123/000/006/8017/front_en.69.200.jpg"
    },
    {
     "n": "Sensational Burger aus Sojaprotein",
     "b": "Garden Gourmet",
     "q": "226g",
-    "c": "7613036915076"
+    "c": "7613036915076",
+    "i": "761/303/691/5076/front_de.161.200.jpg"
    },
    {
     "n": "Crunchy Burger con lenticchie, zucca e pomodori secchi",
     "b": "Vemondo",
     "q": "160 g",
-    "c": "4335619023352"
+    "c": "4335619023352",
+    "i": "433/561/902/3352/front_en.3.200.jpg"
    },
    {
     "n": "Burger vegetale al pomodoro",
     "b": "Unconventional",
     "q": "2 x 110 g",
-    "c": "8002670504057"
+    "c": "8002670504057",
+    "i": "800/267/050/4057/front_it.3.200.jpg"
    },
    {
     "n": "2 Pains Burgers / Buns Bio au Sésame",
     "b": "L'Angélus",
     "q": "2 x 75 g",
-    "c": "3419390407059"
+    "c": "3419390407059",
+    "i": "341/939/040/7059/front_fr.46.200.jpg"
    },
    {
     "n": "Black Bean-Cashew Burger",
     "b": "Alnatura",
     "q": "160 g",
-    "c": "4104420228153"
+    "c": "4104420228153",
+    "i": "410/442/022/8153/front_en.41.200.jpg"
    },
    {
     "n": "Vegan Burger Sauce",
     "b": "Nestlé",
     "q": "300 ml / 314 g",
-    "c": "7613287248497"
+    "c": "7613287248497",
+    "i": "761/328/724/8497/front_de.35.200.jpg"
    },
    {
     "n": "Vegane Crispy Chickimicki Burger",
     "b": "The Vegetarian Butcher",
     "q": "180g",
-    "c": "8720182095206"
+    "c": "8720182095206",
+    "i": "872/018/209/5206/front_de.14.200.jpg"
    },
    {
     "n": "XXL Burger Buns mit Sesam",
     "b": "Lidl",
     "q": "300g",
-    "c": "20364045"
+    "c": "20364045",
+    "i": "000/002/036/4045/front_de.84.200.jpg"
    },
    {
     "n": "Vegan burger",
     "b": "Chef Select",
     "q": "200 g",
-    "c": "4056489219477"
+    "c": "4056489219477",
+    "i": "405/648/921/9477/front_en.31.200.jpg"
    }
   ],
   "protein": [
@@ -4042,61 +4690,71 @@
     "n": "Alpro Sojadrink, Schokoladen-Geschmack, Protein 1L",
     "b": "alpro",
     "q": "1045 g",
-    "c": "5411188130055"
+    "c": "5411188130055",
+    "i": "541/118/813/0055/front_en.252.200.jpg"
    },
    {
     "n": "High Protein Wraps",
     "b": "LIDL",
     "q": "320 gram",
-    "c": "4056489983507"
+    "c": "4056489983507",
+    "i": "405/648/998/3507/front_en.135.200.jpg"
    },
    {
     "n": "Lizis high protein granola nuts and seeds",
     "b": "Lizi's",
     "q": "350 g",
-    "c": "5060092030977"
+    "c": "5060092030977",
+    "i": "506/009/203/0977/front_en.82.200.jpg"
    },
    {
     "n": "High Protein Soja Drink",
     "b": "alpro",
     "q": "1 pièce (1032 g)",
-    "c": "5411188130031"
+    "c": "5411188130031",
+    "i": "541/118/813/0031/front_en.179.200.jpg"
    },
    {
     "n": "High Protein Sojadrink",
     "b": "Vemondo",
     "q": "1000 ml",
-    "c": "4056489689720"
+    "c": "4056489689720",
+    "i": "405/648/968/9720/front_en.62.200.jpg"
    },
    {
     "n": "Protein Knäcke Kürbiskern",
     "b": "Dr. Karg's",
     "q": "150 g",
-    "c": "4033634028689"
+    "c": "4033634028689",
+    "i": "403/363/402/8689/front_en.27.200.jpg"
    },
    {
     "n": "High Protein Sojamilch Schoko-Geschmack",
     "b": "Vemondo",
     "q": "1l",
-    "c": "4056489749455"
+    "c": "4056489749455",
+    "i": "405/648/974/9455/front_en.57.200.jpg"
    },
    {
     "n": "High Protein Eiweißbrot",
     "b": "Mestemacher",
     "q": "250g",
-    "c": "4000446011376"
+    "c": "4000446011376",
+    "i": "400/044/601/1376/front_de.137.200.jpg"
    },
    {
     "n": "Sensational Burger aus Sojaprotein",
     "b": "Garden Gourmet",
     "q": "226g",
-    "c": "7613036915076"
+    "c": "7613036915076",
+    "i": "761/303/691/5076/front_de.161.200.jpg"
    },
    {
     "n": "Vegan Protein Bar (Almond Cookie Dough)",
     "b": "Ironmaxx",
     "q": "40 g",
-    "c": "4056489388685"
+    "c": "4056489388685",
+    "i": "405/648/938/8685/front_en.22.200.jpg"
    }
   ]
  },
