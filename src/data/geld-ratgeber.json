@@ -3326,6 +3326,107 @@
    "vergleich": [
     "loans"
    ]
+  },
+  {
+   "slug": "kaufpreisaufteilung-vermietete-immobilie-2027",
+   "kat": "Steuern",
+   "updated": "2026-12-26",
+   "title": "Kaufpreisaufteilung 2027: Neue Regeln für Vermieter",
+   "desc": "Grundstück oder Gebäude? Der neue § 6f EStG regelt, wie der Kaufpreis einer vermieteten Immobilie aufgeteilt wird und wann das Finanzamt ein Gutachten verlangt.",
+   "lead": "Abschreiben darfst du nur das Gebäude, nicht den Boden. Für Kaufverträge, die nach dem 22. Dezember 2026 wirksam werden, steht im Gesetz, wie der Preis aufgeteilt wird: zuerst zählt der Kaufvertrag, sonst die Rechnung nach amtlichen Regeln. Willst du davon abweichen, brauchst du ein Gutachten mit Besichtigung.",
+   "sections": [
+    [
+     "Kurz gesagt",
+     [
+      "Schreib eine realistische Aufteilung schon in den Kaufvertrag. Das Finanzamt übernimmt sie, solange sie die echten Werte nicht grundsätzlich verfehlt und wirtschaftlich haltbar ist.",
+      "Fehlt sie, rechnet das Finanzamt meist mit der kostenlosen Arbeitshilfe des Bundesfinanzministeriums."
+     ]
+    ],
+    [
+     "Warum die Aufteilung Geld wert ist",
+     [
+      "Ein Gebäude nutzt sich ab, ein Grundstück nicht. Darum zählt für die Abschreibung nur der Gebäudeanteil samt anteiliger Kosten für Notar, Makler und Grunderwerbsteuer.",
+      "Beispiel: Du zahlst mit Nebenkosten 300.000 €, der Satz liegt bei 2 %. Bei 60 % Gebäudeanteil schreibst du 3.600 € im Jahr ab, bei 75 % sind es 4.500 €. Bei 40 % Steuersatz macht der Unterschied 360 € im Jahr aus."
+     ]
+    ],
+    [
+     "So hoch ist die Abschreibung",
+     [
+      "Fertiggestellt ab 2023: 3 % im Jahr.",
+      "Fertiggestellt 1925 bis 2022: 2 % im Jahr.",
+      "Fertiggestellt vor 1925: 2,5 % im Jahr."
+     ]
+    ],
+    [
+     "Das regelt der neue § 6f EStG",
+     [
+      "1. Steht eine haltbare Aufteilung im Kaufvertrag, gilt sie auch für die Steuer.",
+      "2. Sonst werden Bodenwert und Gebäudewert nach der Immobilienwertermittlungsverordnung ermittelt. Der Kaufpreis wird im selben Verhältnis geteilt.",
+      "3. Das Ergebnis der Arbeitshilfe des Ministeriums darf dafür verwendet werden.",
+      "4. Eine andere Aufteilung musst du mit einem Gutachten nachweisen. Der Sachverständige muss die Immobilie persönlich besichtigen und öffentlich bestellt und vereidigt oder nach DIN EN ISO/IEC 17024 zertifiziert sein."
+     ]
+    ],
+    [
+     "Du hast früher gekauft?",
+     [
+      "Die neue Regel gilt nur für Verträge, die nach der Verkündung am 22. Dezember 2026 wirksam wurden. Für ältere Käufe bleibt es bei der bisherigen Rechtsprechung.",
+      "Der Bundesfinanzhof hat 2020 entschieden, dass ein Gericht eine unhaltbare Aufteilung im Vertrag nicht einfach durch das Ergebnis der damaligen Arbeitshilfe ersetzen darf (IX R 26/19)."
+     ]
+    ],
+    [
+     "So gehst du vor",
+     [
+      "1. Arbeitshilfe des Ministeriums ausfüllen und den Gebäudeanteil notieren.",
+      "2. Vor dem Notartermin mit Verkäufer und Steuerberatung eine begründete Aufteilung abstimmen und in den Vertrag schreiben.",
+      "3. Unterlagen aufheben: Bodenrichtwert, Fotos, Nachweise über Modernisierungen.",
+      "4. Weicht das Finanzamt stark ab, erst ausrechnen, was ein höherer Anteil pro Jahr bringt. Dann entscheiden, ob sich ein Gutachten lohnt."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Gilt § 6f EStG auch für mein Eigenheim?",
+     "Wohnst du selbst darin, schreibst du in der Regel nichts ab. Dann spielt die Aufteilung für diesen Zweck keine Rolle."
+    ],
+    [
+     "Reicht ein Gutachten ohne Besichtigung?",
+     "Bei Verträgen nach dem 22. Dezember 2026 nicht, wenn du damit von der Aufteilung nach der Arbeitshilfe abweichen willst. Das Gesetz verlangt eine Besichtigung vor Ort."
+    ],
+    [
+     "Was kostet die Arbeitshilfe des Ministeriums?",
+     "Nichts. Du kannst sie auf der Website des Bundesfinanzministeriums herunterladen."
+    ],
+    [
+     "Kann ich einfach 90 % für das Gebäude in den Vertrag schreiben?",
+     "Nur, wenn das zu den echten Werten passt. Verfehlt die Aufteilung die Wertverhältnisse grundsätzlich, muss das Finanzamt sie nicht übernehmen."
+    ]
+   ],
+   "sources": [
+    [
+     "Bundesgesetzblatt: Jahressteuergesetz 2026, verkündet am 22.12.2026 (BGBl. 2026 I Nr. 408)",
+     "https://www.recht.bund.de/bgbl/1/2026/408/VO.html"
+    ],
+    [
+     "Bundesrat, Drucksache 693/26: Wortlaut des § 6f EStG und Anwendungsregel (PDF)",
+     "https://dserver.bundestag.de/brd/2026/0693-26.pdf"
+    ],
+    [
+     "Bundesfinanzministerium: Arbeitshilfe zur Kaufpreisaufteilung, Stand März 2026",
+     "https://www.bundesfinanzministerium.de/Datenportal/Daten/frei-nutzbare-produkte/Anwendungen/Kaufpreisaufteilung-Grundstuecke/Kaufpreisaufteilung-Grundstuecke.html"
+    ],
+    [
+     "PwC: BFH-Urteil IX R 26/19 zur Kaufpreisaufteilung",
+     "https://blogs.pwc.de/de/steuern-und-recht/article/228496/update-kaufpreisaufteilung-bei-erwerb-einer-vermieteten-eigentumswohnung/?func=pdf"
+    ],
+    [
+     "Steuerberatung Schröder: Aufteilung, Nebenkosten und AfA-Sätze",
+     "https://www.steuerschroeder.de/aufteilung_kaufpreises_immobilien.html"
+    ]
+   ],
+   "vergleich": [
+    "taxsoftware",
+    "mortgages"
+   ]
   }
  ]
 }

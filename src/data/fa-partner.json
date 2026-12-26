@@ -4747,6 +4747,144 @@
     "altersvorsorgedepot-2027"
    ],
    "updated": "2026-12-26"
+  },
+  {
+   "slug": "kaufpreis-aufteilung-gutachten",
+   "provKey": "kaufpreisaufteilung",
+   "name": "Kaufpreis-Aufteilung.com",
+   "kat": "Immobilien-Gutachten",
+   "vergleich": [
+    "taxsoftware",
+    "mortgages"
+   ],
+   "title": "Kaufpreis-Aufteilung.com: Gutachten, Kosten und der neue § 6f",
+   "desc": "Was das Gutachten zur Kaufpreisaufteilung kostet, was drinsteht und worauf Vermieter bei Käufen nach dem 22. Dezember 2026 achten müssen.",
+   "lead": "Kaufpreis-Aufteilung.com teilt den Preis einer vermieteten Immobilie per Gutachten in Grundstück und Gebäude auf. Die erste Einschätzung ist kostenlos. Hast du nach dem 22. Dezember 2026 gekauft, frag vorher nach der Besichtigung vor Ort, denn die verlangt jetzt das Gesetz.",
+   "facts": [
+    [
+     "Erste Einschätzung",
+     "kostenlos"
+    ],
+    [
+     "Gutachten bis 250.000 € Kaufpreis",
+     "708,05 €"
+    ],
+    [
+     "250.000 bis 500.000 €",
+     "946,05 €"
+    ],
+    [
+     "500.000 bis 750.000 €",
+     "1.184,05 €"
+    ],
+    [
+     "750.000 € bis 1 Mio. €",
+     "1.422,05 €"
+    ],
+    [
+     "Über 1 Mio. €",
+     "1.660,05 €"
+    ],
+    [
+     "Umfang",
+     "im Schnitt 10 bis 15 Seiten"
+    ],
+    [
+     "Gutachter",
+     "nach DIN EN ISO/IEC 17024 zertifiziert, laut Anbieter"
+    ],
+    [
+     "Anbieter",
+     "DIMBEG GmbH, Herzebrock-Clarholz"
+    ]
+   ],
+   "pros": [
+    "Kostenlose Einschätzung vor dem Auftrag",
+    "Feste Preise nach Höhe des Kaufpreises",
+    "Du bekommst erst einen Entwurf zum Prüfen",
+    "Geld-zurück-Garantie, falls das Finanzgericht gegen dich entscheidet, laut Anbieter"
+   ],
+   "cons": [
+    "Eine Besichtigung vor Ort nennt die Preisseite nicht",
+    "Die Preisliste gilt laut Website für Aufträge bis 31.07.2026, frag nach dem aktuellen Preis",
+    "Zur Dauer stehen dort zwei Angaben: 4 bis 6 Wochen und wenige Tage",
+    "Lohnt sich nur bei vermieteten Immobilien"
+   ],
+   "sections": [
+    [
+     "Für wen lohnt sich das?",
+     [
+      "Du vermietest, und das Finanzamt setzt einen hohen Bodenanteil an, zum Beispiel in einer teuren Großstadtlage. Je höher der Gebäudeanteil, desto mehr schreibst du jedes Jahr ab.",
+      "Rechne vorher: Bei 300.000 € Gesamtkosten und 2 % Abschreibung bringen 15 Prozentpunkte mehr Gebäudeanteil 900 € mehr Abschreibung im Jahr. Bei 40 % Steuersatz sind das 360 €."
+     ]
+    ],
+    [
+     "Das hat sich im Dezember 2026 geändert",
+     [
+      "Für Kaufverträge, die nach dem 22. Dezember 2026 wirksam werden, gilt § 6f EStG. Willst du von der amtlichen Berechnung abweichen, muss ein öffentlich bestellter oder zertifizierter Sachverständiger die Immobilie persönlich besichtigt haben.",
+      "Lass dir deshalb vor dem Auftrag schriftlich bestätigen, dass die Besichtigung dabei ist und was sie kostet. Bei älteren Käufen gilt diese Vorgabe nicht."
+     ]
+    ],
+    [
+     "So gehst du vor",
+     [
+      "1. Kostenlose Arbeitshilfe des Bundesfinanzministeriums ausfüllen.",
+      "2. Kostenlose Einschätzung holen und beide Werte vergleichen.",
+      "3. Mit der Steuerberatung klären, ob der Unterschied die Kosten trägt.",
+      "4. Preis, Besichtigung und Garantie schriftlich bestätigen lassen."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Muss das Finanzamt das Gutachten anerkennen?",
+     "Nein, es prüft jeden Fall. Bei neuen Kaufverträgen muss das Gutachten außerdem die Vorgaben des § 6f EStG erfüllen."
+    ],
+    [
+     "Geht es auch kostenlos?",
+     "Ja. Die Arbeitshilfe des Bundesfinanzministeriums kostet nichts. Ihr Ergebnis darf für die Steuer verwendet werden."
+    ],
+    [
+     "Wann ist der beste Zeitpunkt?",
+     "Vor dem Notartermin. Dann kann die begründete Aufteilung direkt in den Kaufvertrag."
+    ],
+    [
+     "Hilft das auch bei selbst bewohnten Immobilien?",
+     "In der Regel nicht, weil du dort nichts abschreibst."
+    ]
+   ],
+   "ctas": [
+    [
+     "Zur kostenlosen Einschätzung",
+     "https://www.financeads.net/tc.php?t=90757C4650106520T"
+    ]
+   ],
+   "sources": [
+    [
+     "Kaufpreis-Aufteilung.com: Kosten (Abruf 26.12.2026)",
+     "https://kaufpreis-aufteilung.com/kosten/"
+    ],
+    [
+     "Kaufpreis-Aufteilung.com: Ablauf und Garantie (Abruf 26.12.2026)",
+     "https://kaufpreis-aufteilung.com/"
+    ],
+    [
+     "Bundesgesetzblatt: Jahressteuergesetz 2026, verkündet am 22.12.2026 (BGBl. 2026 I Nr. 408)",
+     "https://www.recht.bund.de/bgbl/1/2026/408/VO.html"
+    ],
+    [
+     "Bundesrat, Drucksache 693/26: Wortlaut des § 6f EStG und Anwendungsregel (PDF)",
+     "https://dserver.bundestag.de/brd/2026/0693-26.pdf"
+    ],
+    [
+     "Bundesfinanzministerium: Arbeitshilfe zur Kaufpreisaufteilung, Stand März 2026",
+     "https://www.bundesfinanzministerium.de/Datenportal/Daten/frei-nutzbare-produkte/Anwendungen/Kaufpreisaufteilung-Grundstuecke/Kaufpreisaufteilung-Grundstuecke.html"
+    ]
+   ],
+   "ratgeber": [
+    "kaufpreisaufteilung-vermietete-immobilie-2027"
+   ],
+   "updated": "2026-12-26"
   }
  ]
 }
