@@ -3,6 +3,82 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "kopfhoerer-kabellos-bluetooth-5-4-70h-in-ear-bluetooth-sportko-s1dg",
+      "asin": "B0HVBYS1DG",
+      "brand": "Ordtop",
+      "cat": "headphones",
+      "now": 19.99,
+      "was": 89.99,
+      "title": {
+        "de": "Kopfhörer Kabellos Bluetooth 5.4, 70H In Ear Bluetooth Sportkopfhörer IP8 | 4 ENC-Mics für Klare Anrufe, 6D HiFi-Stereo mit Tiefer …",
+        "en": "Kopfhörer Kabellos Bluetooth 5.4, 70H In Ear Bluetooth Sportkopfhörer IP8 | 4 ENC-Mics für Klare Anrufe, 6D HiFi-Stereo mit Tiefer …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch ShuoY (Marketplace).",
+        "en": "Amazon price via Amazon API on 26.12.2026; reference = was-price per Amazon. Sold by ShuoY (marketplace)."
+      },
+      "added": "2026-12-26T13:22:00+01:00",
+      "checked": "2026-12-26T13:22:00+01:00",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "bluetooth-lautsprecher-mit-licht-25w-musikbox-bluetooth-5-4-mi-lwpq",
+      "asin": "B0HPN2LWPQ",
+      "brand": "Tiksounds",
+      "cat": "speaker",
+      "now": 29.99,
+      "was": 129.99,
+      "title": {
+        "de": "Bluetooth Lautsprecher mit Licht, 25W Musikbox Bluetooth 5.4 mit Dualen Bass-Treibern, TWS Koppelbar Stereo Sound, 24H Akku Boxen, IPX7 …",
+        "en": "Bluetooth Lautsprecher mit Licht, 25W Musikbox Bluetooth 5.4 mit Dualen Bass-Treibern, TWS Koppelbar Stereo Sound, 24H Akku Boxen, IPX7 …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch shen zhen shi nan ling wei ke ji you xian gong si (Marketplace).",
+        "en": "Amazon price via Amazon API on 26.12.2026; reference = was-price per Amazon. Sold by shen zhen shi nan ling wei ke ji you xian gong si (marketplace)."
+      },
+      "added": "2026-12-26T13:22:00+01:00",
+      "checked": "2026-12-26T13:22:00+01:00",
+      "validUntil": "2027-01-02"
+    },
+    {
+      "id": "workpro-akkuschrauber-18v-20v-akku-bohrschrauber-mit-16-teilig-fjvr",
+      "asin": "B08CTVFJVR",
+      "brand": "WORKPRO",
+      "cat": "tools",
+      "now": 31.49,
+      "was": 44.99,
+      "title": {
+        "de": "WORKPRO Akkuschrauber 18V/20V Akku-Bohrschrauber mit 16-Teiligem Zubehör | Drehmoment 25NM und variable Drehzahlen, LED-Licht …",
+        "en": "WORKPRO Akkuschrauber 18V/20V Akku-Bohrschrauber mit 16-Teiligem Zubehör | Drehmoment 25NM und variable Drehzahlen, LED-Licht …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch GreatStarTools (Marketplace).",
+        "en": "Amazon price via Amazon API on 26.12.2026; reference = was-price per Amazon. Sold by GreatStarTools (marketplace)."
+      },
+      "added": "2026-12-26T13:22:00+01:00",
+      "checked": "2026-12-26T13:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "dreo-luftreiniger-mit-waschbarem-hepa-schlafmodus-filter-fuer-9dfb",
+      "asin": "B0HCZF9DFB",
+      "brand": "DREO",
+      "cat": "home",
+      "now": 179.99,
+      "was": 229.99,
+      "title": {
+        "de": "DREO Luftreiniger mit Waschbarem HEPA-Schlafmodus-Filter für Große Räume | bis zu 102㎡, PM2.5-Monitor, App-/ Alexa-Steuerung, Entfernt …",
+        "en": "DREO Luftreiniger mit Waschbarem HEPA-Schlafmodus-Filter für Große Räume | bis zu 102㎡, PM2.5-Monitor, App-/ Alexa-Steuerung, Entfernt …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 26.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-26T13:22:00+01:00",
+      "checked": "2026-12-26T13:22:00+01:00",
+      "validUntil": "2027-01-08"
+    },
+    {
       "id": "amazon-fire-tv-stick-4k-max-und-amazon-ethernetadapter-31mp",
       "asin": "B0FTMS31MP",
       "brand": "Amazon",
