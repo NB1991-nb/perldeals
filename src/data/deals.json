@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "filterkartusche-fuer-brita-on-tap-hf-v-v-mf-wasserhahn-600l-wa-lbp8",
+      "asin": "B0FV2QLBP8",
+      "brand": "Caehomly",
+      "cat": "kitchen",
+      "now": 26.99,
+      "was": 34.99,
+      "title": {
+        "de": "Filterkartusche für Brita On Tap HF/V/V-MF Wasserhahn 600L, Wasserfilter für BRITA On Tap V Filterkartusche (4 Stück)",
+        "en": "Filterkartusche für Brita On Tap HF/V/V-MF Wasserhahn 600L, Wasserfilter für BRITA On Tap V Filterkartusche (4 Stück)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Youbei-DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 26.12.2026; reference = was-price per Amazon. Sold by Youbei-DE (marketplace)."
+      },
+      "added": "2026-12-26T15:22:00+01:00",
+      "checked": "2026-12-26T15:22:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
       "id": "krysenix-pg2-kabelgebundenes-gaming-headset-fuer-ps4-ps5-pc-xb-w6w4",
       "asin": "B0HGX8W6W4",
       "brand": "Krysenix",
