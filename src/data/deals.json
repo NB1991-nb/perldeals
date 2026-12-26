@@ -3,6 +3,44 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "amazon-echo-dot-5-gen-tiefseeblau-packung-mit-2-smarter-wlan-u-8223",
+      "asin": "B0CQTJ8223",
+      "brand": "Amazon",
+      "cat": "smarthome",
+      "now": 59.98,
+      "was": 179.98,
+      "title": {
+        "de": "Amazon Echo Dot (5. Gen.), Tiefseeblau (Packung mit 2) | Smarter WLAN- und Bluetooth-Lautsprecher, Mit gigantischem, sattem Klang, Mit …",
+        "en": "Amazon Echo Dot (5. Gen.), Tiefseeblau (Packung mit 2) | Smarter WLAN- und Bluetooth-Lautsprecher, Mit gigantischem, sattem Klang, Mit …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 26.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-26T19:22:00+01:00",
+      "checked": "2026-12-26T19:22:00+01:00",
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "lego-speed-champions-bugatti-centodieci-hypersportwagen-77240-cthv",
+      "asin": "B0DWF3CTHV",
+      "brand": "LEGO",
+      "cat": "toys",
+      "now": 19.99,
+      "was": 26.99,
+      "title": {
+        "de": "LEGO Speed Champions Bugatti Centodieci Hypersportwagen 77240 | Spielzeug ab 9 Jahren, Jungen & Mädchen, Rennauto zum Bauen und …",
+        "en": "LEGO Speed Champions Bugatti Centodieci Hypersportwagen 77240 | Spielzeug ab 9 Jahren, Jungen & Mädchen, Rennauto zum Bauen und …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 26.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-26T19:22:00+01:00",
+      "checked": "2026-12-26T19:22:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
       "id": "filterkartusche-fuer-brita-on-tap-hf-v-v-mf-wasserhahn-600l-wa-lbp8",
       "asin": "B0FV2QLBP8",
       "brand": "Caehomly",
