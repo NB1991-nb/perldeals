@@ -1,0 +1,1 @@
+# Eigene Ausnahmen des Shop-Checks: eine Domain je Zeile, ohne www. Für diese Adressen (samt Unteradressen) zeigen wir keinen Listeneintrag.

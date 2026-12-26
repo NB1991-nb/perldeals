@@ -1397,7 +1397,8 @@
     [
      "7. Fakeshop-Finder der Verbraucherzentrale nutzen",
      [
-      "Der kostenlose Fakeshop-Finder der Verbraucherzentrale prüft eine Shop-Adresse und zeigt eine Einschätzung, technische Auffälligkeiten und vorhandene Bewertungen. Du findest ihn unter verbraucherzentrale.de/fakeshopfinder-71560. Das ersetzt nicht deinen eigenen Blick, ist aber ein guter schneller Check."
+      "Der kostenlose Fakeshop-Finder der Verbraucherzentrale prüft eine Shop-Adresse und zeigt eine Einschätzung, technische Auffälligkeiten und vorhandene Bewertungen. Du findest ihn unter verbraucherzentrale.de/fakeshopfinder-71560. Das ersetzt nicht deinen eigenen Blick, ist aber ein guter schneller Check.",
+      "Einen ersten schnellen Blick auf Warnlisten, Alter und Name einer Adresse bekommst du mit unserem Shop-Check: /shop-check/."
      ]
     ],
     [
@@ -1447,6 +1448,7 @@
     ]
    ],
    "links": [
+    "/shop-check/",
     "/black-friday/",
     "/wissen/fake-rabatte-erkennen/",
     "/wissen/preisalarm-einrichten/",

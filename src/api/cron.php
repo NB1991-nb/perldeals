@@ -522,6 +522,8 @@ if ((int)$berlin->format('G') === 3) {
         }
     }
 }
+/* ---------- Shop-Check: Warnlisten höchstens einmal täglich laden ---------- */
+try { require_once __DIR__ . '/lib/shopcheck.php'; foreach (sc_refresh() as $l) echo "shopcheck $l\n"; } catch (Throwable $e) { fwrite(STDERR, "shopcheck: " . get_class($e) . "\n"); }
 $pdo->exec("DELETE FROM rate_limits WHERE window_start < UNIX_TIMESTAMP() - 86400");
 // data minimisation: email addresses that were never confirmed are deleted after 7 days (pending requests cascade)
 $pdo->exec("DELETE FROM users WHERE verified_at IS NULL AND created_at < UTC_TIMESTAMP() - INTERVAL 7 DAY");
