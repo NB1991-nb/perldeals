@@ -13,7 +13,7 @@ pd_same_origin();
 
 function vf_fetch(array $p): ?array {
     $c = curl_init('https://world.openfoodfacts.org/cgi/search.pl?' . http_build_query($p + ['json' => 1, 'action' => 'process', 'sort_by' => 'unique_scans_n',
-        'tagtype_0' => 'countries', 'tag_contains_0' => 'contains', 'tag_0' => 'en:germany', 'fields' => 'code,product_name,product_name_de,brands,quantity,labels_tags,ingredients_analysis_tags,categories_tags,ingredients_text,ingredients_text_de']));
+        'tagtype_0' => 'countries', 'tag_contains_0' => 'contains', 'tag_0' => 'en:germany', 'fields' => 'code,product_name,product_name_de,brands,quantity,labels_tags,ingredients_analysis_tags,categories_tags,ingredients_text,ingredients_text_de,image_front_small_url']));
     $buf = '';
     curl_setopt_array($c, [CURLOPT_FOLLOWLOCATION => false, CURLOPT_PROTOCOLS => CURLPROTO_HTTPS, CURLOPT_CONNECTTIMEOUT => 4, CURLOPT_TIMEOUT => 12, CURLOPT_ENCODING => '',
         CURLOPT_USERAGENT => 'perldeals-vegan-finder/1.0 (kontakt@perldeals.com)',
@@ -58,7 +58,7 @@ function vf_pick(array $products, array $words, array $bad, int $max, bool $labe
         $key = mb_strtolower($brand . '|' . preg_replace('/[^\p{L}]+/u', '', $name));
         if (isset($seen[$key])) continue;
         $seen[$key] = true;
-        $out[] = ['n' => $name, 'b' => $brand, 'q' => vf_clean($p['quantity'] ?? '', 20), 'c' => $code, 'l' => $lab, 'h' => $hit];
+        $out[] = ['n' => $name, 'b' => $brand, 'q' => vf_clean($p['quantity'] ?? '', 20), 'c' => $code, 'l' => $lab, 'i' => preg_match('~^https://images\.openfoodfacts\.org/images/products/([\d/]+/front_[a-z]{2}\.\d+\.200\.jpg)$~D', (string)($p['image_front_small_url'] ?? ''), $im) ? $im[1] : '', 'h' => $hit];
     }
     usort($out, fn($a, $b) => $b['h'] <=> $a['h']);
     return array_map(function ($x) { unset($x['h']); return $x; }, array_slice($out, 0, $max));
@@ -73,7 +73,7 @@ try {
     if ($term === '' || mb_strlen($term) > 60) pd_fail(400, 'invalid');
     if (!pd_rate('vegan|' . pd_ip_key(), 12, 60) || !pd_rate('vegan-h|' . pd_ip_key(), 90, 3600)) pd_fail(429, 'rate');
     $dir = pd_webroot() . '/private/vegan'; if (!is_dir($dir)) @mkdir($dir, 0700, true);
-    $file = $dir . '/' . pd_hmac('vegan|3|' . $term) . '.json';
+    $file = $dir . '/' . pd_hmac('vegan|4|' . $term) . '.json';
     if (is_file($file) && filemtime($file) > time() - 7 * 86400 && is_array($c = json_decode((string)file_get_contents($file), true))) pd_json($c + ['cache' => true]);
     if (!pd_rate('vegan-off', 8, 60)) pd_fail(429, 'busy'); // Open Food Facts erlaubt höchstens 10 Suchen je Minute
     $bad = json_decode((string)@file_get_contents(pd_webroot() . '/data/vegan-marken-nein.json'), true) ?: [];

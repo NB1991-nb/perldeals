@@ -951,8 +951,9 @@ a.hs-geld,a.hs-geld:hover{text-decoration:none}
 .vf-ok{background:var(--accent);color:var(--accent-ink)}.vf-un{background:transparent;color:var(--ink);border:1.5px dashed var(--hot)}
 .vf-note{margin:0;font-size:14.5px;border-left:3px solid var(--hot);padding-left:10px}
 .vf-go{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:auto 0 0!important;padding-top:6px}.vf-go .btn{font-size:14.5px;padding:10px 15px}.vf-src{font-size:14.5px}
-.vf-tip{font-size:15px}.vf-wait{margin:20px 0;color:var(--muted)}
+.vf-slot:empty{display:none}.vf-tip{font-size:15px}.vf-wait{margin:20px 0;color:var(--muted)}
 .vf-last{margin:26px 0 0;padding:14px 16px;border-radius:12px;background:var(--surface-2);font-weight:600}
 .vf-how{margin-top:34px;color:var(--muted);font-size:15px}.vf-how summary{cursor:pointer;font-weight:600}.vf-how .prose{margin-top:10px}
 @media(max-width:560px){.vf-top{min-height:52vh}.vf-form{padding-left:18px}.vf-form input{font-size:17px}}
 .vf-has .vf-ex{display:none}.vf-how{text-align:center}.vf-how .prose{text-align:left;margin-left:auto;margin-right:auto}
+.vf-img{align-self:stretch;height:150px;border-radius:10px;background:#fff;display:grid;place-items:center;overflow:hidden;margin-bottom:4px}.vf-img img{width:100%;height:150px;object-fit:contain;padding:8px;box-sizing:border-box}

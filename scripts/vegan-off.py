@@ -39,3 +39,15 @@ for w in [x for v in T.values() for x in v]:
     o.sort(key=lambda x:not x['b']); D['items'][w]=o[:10]; print(w,len(o),flush=True)
     D.update(_info='Open Food Facts (openfoodfacts.org), Open Database License. Nur Produkte mit Vegan-Kennzeichnung UND veganer Zutatenprüfung.',stand=time.strftime('%Y-%m-%d'),konzept=T)
     json.dump(D,open(F,'w'),ensure_ascii=False,indent=1); time.sleep(7)
+# Zweiter Durchgang: Produktbild je Artikel (Pfad bei images.openfoodfacts.org, CC BY-SA; ausgeliefert über /api/vegan-bild.php)
+for L in D['items'].values():
+    for x in L:
+        if 'i' in x: continue
+        try:
+            u='https://world.openfoodfacts.org/api/v2/product/%s?fields=image_front_small_url'%x['c']
+            j=json.load(urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'perldeals-vegan-finder/1.0 (kontakt@perldeals.com)'}),timeout=20))
+            m=re.match(r'https://images\.openfoodfacts\.org/images/products/([\d/]+/front_[a-z]{2}\.\d+\.200\.jpg)$',(j.get('product') or {}).get('image_front_small_url') or '')
+            x['i']=m.group(1) if m else ''
+        except Exception: pass
+        time.sleep(.7)
+json.dump(D,open(F,'w'),ensure_ascii=False,indent=1); print('Bilder',sum(1 for L in D['items'].values() for x in L if x.get('i')),flush=True)

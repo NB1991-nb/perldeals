@@ -3,7 +3,7 @@
 (function () {
   "use strict";
   var form = document.getElementById("vf-form"); if (!form) return;
-  var inp = document.getElementById("vf-q"), out = document.getElementById("vf-out"), tag = form.getAttribute("data-tag"), DB = null, run = 0;
+  var inp = document.getElementById("vf-q"), out = document.getElementById("vf-out"), tag = form.getAttribute("data-tag"), DB = null, run = 0, typing = false, key = "", last = "", timer = 0, net = 0;
   var STOP = /^(vegan\w*|pflanzlich\w*|alternative\w*|ersatz|ersetzen|statt|ohne|mit|zu|zum|zur|f(ü|ue)r|der|die|das|den|dem|ein|eine|einen|einem|ist|sind|gibt|es|was|welche\w*|kann|ich|man|suche|finde|bitte|und|oder|von|in|im|als|wie|wo|kaufen|nehmen|marke|produkt\w*)$/;
   var PLANT = /^(mandel|erdnuss|kokos|hafer|soja|reis|cashew|nuss|haselnuss|kakao|shea|hanf|erbsen|dinkel|kürbiskern|sesam|tofu)/;
   function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
@@ -15,18 +15,26 @@
 
   // bestes Thema: längstes Suchwort, das als ganzes Wort oder (ab 5 Buchstaben) am Ende eines zusammengesetzten Worts vorkommt
   function topic(q) {
-    var best = null, len = 0, W = q.split(" ");
+    key = ""; var best = null, len = 0, W = q.split(" ");
     DB.items.forEach(function (t) { t.k.forEach(function (k) {
       var hit = (" " + q + " ").indexOf(" " + k + " ") >= 0 || (k.length >= 4 && W.some(function (w) { return w === k + "n" || w === k + "e" || w === k + "s" || w === k + "er" || (k.length >= 5 && w.length > k.length && w.slice(-k.length) === k && !PLANT.test(w)); }));
-      if (hit && k.length > len) { best = t; len = k.length; }
+      if (hit && k.length > len) { best = t; len = k.length; key = k; }
     }); });
+    // beim Tippen reicht der Wortanfang („Schoko“ → Schokolade)
+    if (!best && typing && q.length >= 2) DB.items.forEach(function (t) { t.k.forEach(function (k) { if (k.indexOf(q) === 0 && (!best || k.length < len)) { best = t; len = k.length; } }); });
     return best;
   }
   var EIGEN = [[/\bdm(bio)?\b/, "dm"], [/\baldi\b|my vay|mein veggie tag/, "Aldi"], [/\bedeka\b|my veggie/, "Edeka"], [/\brewe\b|\bja!/, "Rewe"], [/kaufland|k-take|k take|k-bio/, "Kaufland"], [/\blidl\b|vemondo|milbona/, "Lidl"], [/\bnetto\b|biobio/, "Netto"], [/\bpenny\b|food for future/, "Penny"], [/enerbio|rossmann/, "Rossmann"], [/\bspar\b/, "Spar"], [/müller bio/, "Müller"]];
   function eigen(p) { var x = (p.b + " " + p.n).toLowerCase(); for (var i = 0; i < EIGEN.length; i++) if (EIGEN[i][0].test(x)) return EIGEN[i][1]; return ""; }
+  function img(src) {
+    var w = el("span", "vf-img"); if (!src) return null;
+    var i = el("img"); i.src = src; i.alt = ""; i.loading = "lazy"; i.decoding = "async"; i.referrerPolicy = "no-referrer";
+    i.onerror = function () { w.remove(); }; w.appendChild(i); return w;
+  }
+  function put(li, src) { var w = img(src); if (w) li.appendChild(w); }
   function badge(ok, text) { return el("span", "vf-b " + (ok ? "vf-ok" : "vf-un"), text); }
   function own(p) {
-    var li = el("li", "vf-card"), ok = p.s === "ok";
+    var li = el("li", "vf-card"), ok = p.s === "ok"; put(li, p.im);
     li.appendChild(badge(ok, ok ? "Vegan laut Shop" : "Bitte prüfen"));
     li.appendChild(el("strong", "", p.t));
     li.appendChild(el("span", "vf-m", p.sh + (p.p ? " · " + euro(p.p) : "")));
@@ -34,7 +42,7 @@
     var b = el("p", "vf-go"); b.appendChild(link(p.u, "Zum Angebot", false, "btn btn-primary")); li.appendChild(b); return li;
   }
   function food(p, ok) {
-    var li = el("li", "vf-card");
+    var li = el("li", "vf-card"); put(li, p.i ? "/api/vegan-bild.php?p=" + encodeURIComponent(p.i) : "");
     li.appendChild(badge(ok, ok ? "Vegan gekennzeichnet" : "Unklar"));
     li.appendChild(el("strong", "", p.n));
     li.appendChild(el("span", "vf-m", [p.b, p.q].filter(Boolean).join(" · ")));
@@ -47,11 +55,23 @@
     var s = el("a", "vf-src", "Zutaten ansehen"); s.href = "https://de.openfoodfacts.org/produkt/" + encodeURIComponent(p.c); s.target = "_blank"; s.rel = "nofollow noopener"; b.appendChild(s);
     li.appendChild(b); return li;
   }
+  function amzCard(p, care) {
+    var li = el("li", "vf-card"); put(li, p.im);
+    li.appendChild(badge(true, p.v === 2 ? "Vegan laut Anbieter" : "Vegan laut Beschreibung"));
+    var t = el("strong", "", p.t.length > 95 ? p.t.slice(0, 95).replace(/\s+\S*$/, "") + " …" : p.t); t.title = p.t; li.appendChild(t);
+    li.appendChild(el("span", "vf-m", [p.b, p.p ? euro(p.p) : ""].filter(Boolean).join(" · ")));
+    if (care) li.appendChild(el("p", "vf-note", "Ob die Marke auf Tierversuche verzichtet, haben wir nicht geprüft."));
+    var b = el("p", "vf-go"); b.appendChild(link("https://www.amazon.de/dp/" + encodeURIComponent(p.a) + "?tag=" + tag, "Bei Amazon ansehen", true, "btn btn-primary")); li.appendChild(b); return li;
+  }
+  function api(path, body) {
+    return fetch(path, { method: "POST", headers: { "Content-Type": "application/json" }, credentials: "omit", body: JSON.stringify(body) }).then(function (r) { return r.json(); }).catch(function () { return { ok: false }; });
+  }
+  function amzSec(j, care) { return sec("Bei Amazon", j.items.map(function (p) { return amzCard(p, care); }), "Preise inkl. MwSt., ggf. zzgl. Versand, Stand " + j.at + ". Sie können sich geändert haben."); }
   function sec(h, items, sub) { var s = el("section", "vf-sec"); s.appendChild(el("h2", "", h)); if (sub) s.appendChild(el("p", "vf-sub", sub)); var u = el("ul", "vf-grid"); items.forEach(function (i) { u.appendChild(i); }); s.appendChild(u); return s; }
 
   function stock(t, words) {
     var L = [], seen = {};
-    var keys = t ? (t.o || []) : Object.keys(DB.food).filter(function (k) { return words.some(function (w) { return w === k || w === k + "n" || w === k + "s" || (k.length > 4 && w.slice(-k.length) === k); }); });
+    var keys = t && t.o && t.o.length ? t.o : Object.keys(DB.food).filter(function (k) { return words.some(function (w) { return w === k || w === k + "n" || w === k + "s" || (k.length > 4 && w.slice(-k.length) === k) || (typing && w.length >= 3 && k.indexOf(w) === 0); }); });
     // je Suchwort abwechselnd, damit die Auswahl gemischt ist
     for (var i = 0; i < 10; i++) keys.forEach(function (k) { var p = (DB.food[k] || [])[i]; if (p && !seen[p.c]) { seen[p.c] = 1; L.push(p); } });
     return L.filter(function (p) { return !eigen(p); }).concat(L.filter(eigen));
@@ -59,6 +79,7 @@
   // höchstens 9: zuerst Marken, dazu bis zu drei Eigenmarken aus dem Supermarkt
   function mix(S) { var a = S.filter(function (p) { return !eigen(p); }), e = S.filter(eigen); return a.slice(0, Math.max(6, 9 - e.length)).concat(e).slice(0, 9); }
   function answer(raw) {
+    clearTimeout(net);
     var id = ++run, q = norm(raw), words = q.split(" ").filter(function (w) { return w.length > 1 && !STOP.test(w); }), t = topic(q);
     out.textContent = ""; out.hidden = false;
     if (!words.length && !t) { out.appendChild(el("p", "vf-say", "Sag mir ein Produkt, zum Beispiel Milch, Gummibärchen oder Lederschuhe.")); return; }
@@ -76,7 +97,9 @@
       out.appendChild(say);
     }
     var mine = DB.own.filter(function (p) { return t ? p.k.indexOf(t.t) >= 0 : words.some(function (w) { return w.length > 3 && norm(p.t).indexOf(w) >= 0; }); })
-      .sort(function (a, b) { return (a.s === "ok" ? 0 : 1) - (b.s === "ok" ? 0 : 1); }).slice(0, 6);
+      .sort(function (a, b) { return (a.s === "ok" ? 0 : 2) - (b.s === "ok" ? 0 : 2) + (a.sh === "Amazon" ? 0 : 1) - (b.sh === "Amazon" ? 0 : 1); }).slice(0, 6);
+    // Amazon zuerst (Nico 26.12.): Platz oben freihalten, die Treffer kommen live
+    var slot = el("div", "vf-slot"); slot.appendChild(el("p", "vf-wait", "Ich suche passende vegane Produkte bei Amazon …")); out.appendChild(slot);
     if (mine.length) out.appendChild(sec("Von uns geprüfte Produkte", mine.map(own)));
     var noFood = t && t.c !== "food", S = noFood ? [] : stock(t, words);
     if (S.length) out.appendChild(sec("Vegan gekennzeichnete Lebensmittel", mix(S).map(function (p) { return food(p, true); }), "Aus der offenen Datenbank Open Food Facts, Stand " + DB.stand + "."));
@@ -87,32 +110,58 @@
         var b = el("p", "vf-go"); b.appendChild(link(amz(m + " " + word), "Bei Amazon suchen", true, "btn btn-ghost")); li.appendChild(b); return li;
       }), "Achte in den Treffern darauf, dass wirklich diese Marke auf dem Produkt steht."));
     }
-    var end = function (empty, down) {
+    var tail = el("div"); out.appendChild(tail);
+    var care = !!(t && t.c === "care"), own1 = words.join(" ").slice(0, 60);
+    var term = t ? (key.length >= 4 ? key : String(t.q || own1).replace(/\bvegan\w*\b/gi, "").trim() || own1) : own1;
+    function end(empty) {
       if (empty) {
-        var e = el("div", "vf-say"); e.appendChild(el("h2", "", down ? "Dazu habe ich noch keine geprüften Produkte" : "Dazu habe ich nichts sicher Veganes gefunden"));
-        e.appendChild(el("p", "", "Ich zeige nur Produkte, bei denen die Kennzeichnung klar ist. Achte beim Suchen auf das V-Label oder die Veganblume."));
-        var p = el("p", "vf-go"); p.appendChild(link(amz("vegan " + words.join(" ")), "Bei Amazon weitersuchen", true, "btn btn-ghost")); e.appendChild(p);
-        e.appendChild(el("p", "vf-sub", "Unklar: Die Treffer dort haben wir nicht geprüft.")); out.appendChild(e);
+        var e = el("div", "vf-say"); e.appendChild(el("h2", "", "Noch nichts sicher Veganes gefunden"));
+        e.appendChild(el("p", "", "Die ausführliche Suche schaut breiter nach und dauert ein paar Sekunden."));
+        var p = el("p", "vf-go"), b = el("button", "btn btn-primary", "Ausführliche Suche starten"); b.type = "button"; p.appendChild(b); e.appendChild(p); tail.appendChild(e);
+        b.addEventListener("click", function () {
+          b.disabled = true; b.textContent = "Ich suche …";
+          api("/api/vegan-amazon.php", { q: own1 || term, tief: 1 }).then(function (j) {
+            if (id !== run) return; p.remove(); e.textContent = "";
+            if (j.ok && j.items.length) { e.remove(); tail.insertBefore(amzSec(j, care), tail.firstChild); return; }
+            e.appendChild(el("h2", "", j.ok ? "Auch ausführlich nichts sicher Veganes gefunden" : "Die Suche ist gerade überlastet"));
+            e.appendChild(el("p", "", j.ok ? "Wir haben den Suchbegriff notiert und suchen selbst weiter. Schau später noch einmal vorbei." : "Versuch es in einer Minute noch einmal."));
+            var g = el("p", "vf-go"); g.appendChild(link(amz("vegan " + (own1 || term)), "Selbst bei Amazon suchen", true, "btn btn-ghost")); e.appendChild(g);
+            e.appendChild(el("p", "vf-sub", "Diese Treffer haben wir nicht geprüft."));
+          });
+        });
       }
-      out.appendChild(el("p", "vf-last", "Bitte schau vor dem Kauf noch einmal auf die Produktinformationen. Rezepturen und Sorten können sich ändern."));
-    };
-    if (noFood || S.length >= 3) return end(false);
-    // Vorrat reicht nicht: live suchen
-    var wait = el("p", "vf-wait", "Ich suche live weiter …"); out.appendChild(wait);
-    fetch("/api/vegan.php", { method: "POST", headers: { "Content-Type": "application/json" }, credentials: "omit", body: JSON.stringify({ q: words.join(" ").slice(0, 60) }) })
-      .then(function (r) { return r.json(); }).catch(function () { return { ok: false }; })
-      .then(function (j) {
-        if (id !== run) return; wait.remove();
-        var have = {}; S.forEach(function (p) { have[p.c] = 1; });
-        var a = (j.safe || []).filter(function (p) { return !have[p.c]; }), m = j.maybe || [];
-        if (a.length) out.appendChild(sec("Live gefunden: vegan gekennzeichnet", a.map(function (p) { return food(p, true); }), "Gerade bei Open Food Facts nachgeschlagen."));
-        if (m.length) out.appendChild(sec("Unklar: bitte selbst prüfen", m.map(function (p) { return food(p, false); })));
-        if (!j.ok) out.appendChild(el("p", "vf-sub", "Die Live-Suche ist gerade überlastet. Versuch es in einer Minute noch einmal."));
-        end(!t && !mine.length && !S.length && !a.length && !m.length, !j.ok);
+      tail.appendChild(el("p", "vf-last", "Bitte schau vor dem Kauf noch einmal auf die Produktinformationen. Rezepturen und Sorten können sich ändern."));
+    }
+    if (term.length < 3) { slot.remove(); return end(!typing && !mine.length && !S.length); }
+    // beim Tippen erst fragen, wenn kurz Pause ist
+    net = setTimeout(function () {
+      api("/api/vegan-amazon.php", { q: term }).then(function (j) {
+        if (id !== run) return; slot.textContent = "";
+        var n = j.ok ? j.items.length : 0; if (n) slot.appendChild(amzSec(j, care)); else slot.remove();
+        if (noFood || S.length + n >= 3) return end(!n && !mine.length && !S.length);
+        var wait = el("p", "vf-wait", "Ich suche weiter bei Lebensmitteln …"); tail.appendChild(wait);
+        api("/api/vegan.php", { q: own1 || term }).then(function (f) {
+          if (id !== run) return; wait.remove();
+          var have = {}; S.forEach(function (p) { have[p.c] = 1; });
+          var a = (f.safe || []).filter(function (p) { return !have[p.c]; }), m = f.maybe || [];
+          if (a.length) tail.appendChild(sec("Live gefunden: vegan gekennzeichnet", a.map(function (p) { return food(p, true); }), "Gerade bei Open Food Facts nachgeschlagen."));
+          if (m.length) tail.appendChild(sec("Unklar: bitte selbst prüfen", m.map(function (p) { return food(p, false); })));
+          end(!n && !mine.length && !S.length && !a.length);
+        });
       });
+    }, typing ? 700 : 0);
   }
-  function go(v) { inp.value = v; load().then(function () { answer(v); document.body.classList.add("vf-has"); out.focus({ preventScroll: true }); form.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth" }); })
+  function go(v) { clearTimeout(timer); typing = false; last = norm(v); inp.value = v; load().then(function () { answer(v); document.body.classList.add("vf-has"); out.focus({ preventScroll: true }); form.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth" }); })
     .catch(function () { out.hidden = false; out.textContent = "Das hat gerade nicht geklappt. Lade die Seite bitte neu."; }); }
+  inp.addEventListener("focus", load, { once: true });
+  inp.addEventListener("input", function () {
+    clearTimeout(timer);
+    timer = setTimeout(function () {
+      var v = inp.value, q = norm(v); if (q === last) return; last = q;
+      if (q.length < 2) { run++; clearTimeout(net); out.hidden = true; out.textContent = ""; return; }
+      load().then(function () { typing = true; answer(v); document.body.classList.add("vf-has"); }).catch(function () {});
+    }, 160);
+  });
   form.addEventListener("submit", function (e) { e.preventDefault(); if (inp.value.trim()) go(inp.value); else inp.focus(); });
   document.querySelectorAll("[data-vf]").forEach(function (b) { b.addEventListener("click", function () { go(b.getAttribute("data-vf")); }); });
 })();

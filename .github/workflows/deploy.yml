@@ -119,6 +119,8 @@ jobs:
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           CRON_KEY: ${{ secrets.CRON_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          AMAZON_CREDENTIAL_ID: ${{ secrets.AMAZON_CREDENTIAL_ID }}
+          AMAZON_CREDENTIAL_SECRET: ${{ secrets.AMAZON_CREDENTIAL_SECRET }}
         run: |
           if [ -z "$DB_HOST" ] || [ -z "$DB_PASSWORD" ] || [ -z "$SMTP_PASSWORD" ]; then
             echo "Datenbank- oder Mail-Secrets fehlen noch: Konten und Preisalarme bleiben deaktiviert."; exit 0
@@ -126,7 +128,7 @@ jobs:
           DIR="${SFTP_DIR:-/perldeals}"
           PRIV="${DIR%/}/private"
           umask 077
-          node -e 'const e=process.env;const c={db_host:e.DB_HOST,db_name:e.DB_NAME,db_user:e.DB_USER,db_pass:e.DB_PASSWORD,smtp_host:"smtp.ionos.de",smtp_port:587,smtp_user:"kontakt@perldeals.com",smtp_pass:e.SMTP_PASSWORD,cron_key:e.CRON_KEY||"",anthropic_key:e.ANTHROPIC_API_KEY||""};process.stdout.write("<?php\nreturn json_decode(base64_decode(\x27"+Buffer.from(JSON.stringify(c)).toString("base64")+"\x27), true);\n")' > perldeals-config.php
+          node -e 'const e=process.env;const c={db_host:e.DB_HOST,db_name:e.DB_NAME,db_user:e.DB_USER,db_pass:e.DB_PASSWORD,smtp_host:"smtp.ionos.de",smtp_port:587,smtp_user:"kontakt@perldeals.com",smtp_pass:e.SMTP_PASSWORD,cron_key:e.CRON_KEY||"",anthropic_key:e.ANTHROPIC_API_KEY||"",amazon_id:(e.AMAZON_CREDENTIAL_ID||"").trim(),amazon_secret:(e.AMAZON_CREDENTIAL_SECRET||"").trim()};process.stdout.write("<?php\nreturn json_decode(base64_decode(\x27"+Buffer.from(JSON.stringify(c)).toString("base64")+"\x27), true);\n")' > perldeals-config.php
           printf 'Require all denied\n' > deny.htaccess
           lftp -u "$SFTP_USER","$SFTP_PASSWORD" "sftp://$SFTP_HOST" -e "set sftp:auto-confirm yes; mkdir -p $PRIV; put perldeals-config.php -o $PRIV/perldeals-config.php; put deny.htaccess -o $PRIV/.htaccess; chmod 600 $PRIV/perldeals-config.php; quit"
           rm -f perldeals-config.php deny.htaccess
