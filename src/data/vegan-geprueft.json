@@ -1,0 +1,175 @@
+{
+ "_info": "Prüfergebnis der veganen Produkte im Vegan-Finder. s ok = im Shop als vegan gekennzeichnet und geprüft; hinweis = mit Vermerk zeigen. Ohne Eintrag: Vermerk „noch nicht geprüft“.",
+ "items": {
+  "otto-skechers-bobs-b-flex-vegan": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "otto-affenzahn-vegan-warmy": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "otto-neosupps-vegan-protein": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "otto-fsa-vegan-protein": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "otto-rhein-b12-lutschtabletten": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "otto-dr-martens-1460-vegan": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "otto-mazine-vegan-wool-bomber": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "otto-mazine-vegan-wool-blouson": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "otto-buffalo-trail-one-vegan": {
+   "s": "hinweis",
+   "c": "2026-12-26",
+   "n": "Der Shop nennt es vegan und das Obermaterial Kunstfaser, erwähnt im Text aber auch „hochwertiges Leder“. Frag im Zweifel nach."
+  },
+  "otto-buffalo-binary-athena-vegan": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "otto-tan-tomi-shopper-vegan": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "otto-yes-vegan-protein-schoko-600g": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "myprotein-flavdrops": {
+   "s": "hinweis",
+   "c": "2026-12-26",
+   "n": "Die Sorten Erdbeere und Himbeere sind laut Myprotein nicht vegan, die übrigen schon."
+  },
+  "myprotein-schoko-nussbutter": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "myprotein-naturbelassene-erdnussbutter": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "myprotein-creatine-monohydrat": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "myprotein-green-superfoods": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "myprotein-pflanzliche-protein-supermischung": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "myprotein-zuckerfreier-sirup": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "100percentpure-brightening-serum-feuchtigkeitsserum": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "100percentpure-fruit-pigmented-better-naked-palette-makeup-palette": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "myprotein-sojaprotein-isolat": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "myprotein-erbsenprotein-isolat": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "myprotein-pulverisierte-erdnussbutter": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "myprotein-l-carnitin-aminosauren": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "myprotein-the-energy-gel": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "myprotein-naturbelassene-mandelbutter": {
+   "s": "hinweis",
+   "c": "2026-12-26",
+   "n": "Die Sorte Kokos enthält Honig und ist nicht vegan. Die reine Mandelbutter ist es."
+  },
+  "myprotein-veganes-omega-3": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "myprotein-creapure-creatin": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "myprotein-magnesium-fruchtgummis": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "myprotein-pre-workout-gel": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "myprotein-prabiotische-inulin-ballaststoffe": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "myprotein-apfelessig-gummies": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "myprotein-zink": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "myprotein-vitamin-c-plus": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "myprotein-omega-3-6-9-fruchtgummis": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "myprotein-calcium-magnesium": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "myprotein-l-glutamin-aminosauren": {
+   "s": "ok",
+   "c": "2026-12-26"
+  },
+  "bruno-banani-bb-energy-deodorant-body-spray-holziger-maskuline-fl8c": {
+   "s": "hinweis",
+   "c": "2026-12-26",
+   "n": "Laut Titel vegane Formel. Ob die Marke auf Tierversuche verzichtet, ist nicht geklärt."
+  },
+  "mancave-duschgel-geschenkset-herren-4-x-500ml-vier-duefte-meer-l7vd": {
+   "s": "hinweis",
+   "c": "2026-12-26",
+   "n": "Laut Titel vegan. Ob die Marke auf Tierversuche verzichtet, haben wir noch nicht geprüft."
+  },
+  "lavera-anti-uv-fluid-lsf-30-schuetzt-vor-mnkw": {
+   "s": "hinweis",
+   "c": "2026-12-26",
+   "n": "Laut Titel vegan. Nicht alle Produkte der Marke sind vegan, prüfe genau dieses."
+  }
+ }
+}

@@ -1,0 +1,862 @@
+{
+ "items": {
+  "haferdrink": [
+   {
+    "n": "Haferdrink ungesüßt",
+    "b": "Aldi",
+    "q": "1l",
+    "c": "4061464811218"
+   },
+   {
+    "n": "Barista Haferdrink",
+    "b": "dmBio",
+    "q": "1l",
+    "c": "4067796003079"
+   },
+   {
+    "n": "Haferdrink - sanft und cremig Hafer",
+    "b": "Danone",
+    "q": "1 l",
+    "c": "5411188116028"
+   },
+   {
+    "n": "Haferdrink Natur",
+    "b": "dmBio",
+    "q": "1l",
+    "c": "4067796002003"
+   },
+   {
+    "n": "netto BioBio Haferdrink Naturell 100% Vegan 1l 0.79€",
+    "b": "BioBio",
+    "q": "1l",
+    "c": "4316268692908"
+   },
+   {
+    "n": "Barista Haferdrink mit Soja",
+    "b": "dmBio",
+    "q": "1l",
+    "c": "4066447577327"
+   },
+   {
+    "n": "Haferdrink Naturell 100% Vegan",
+    "b": "BioBio",
+    "q": "1 l",
+    "c": "4316268687829"
+   },
+   {
+    "n": "Alpro Haferdrink für Kinder 1-3+, Drink zum heranwachsen 1L",
+    "b": "alpro",
+    "q": "1 l",
+    "c": "5411188135289"
+   },
+   {
+    "n": "Haferdrink",
+    "b": "My Vay BIO",
+    "q": "1l",
+    "c": "4061462240133"
+   },
+   {
+    "n": "Provamel Bio Haferdrink, no sugars 1L",
+    "b": "Provamel",
+    "q": "1 l",
+    "c": "5411188129554"
+   }
+  ],
+  "sojadrink": [
+   {
+    "n": "Alpro Sojadrink, Schokoladen-Geschmack, Protein 1L",
+    "b": "alpro",
+    "q": "1045 g",
+    "c": "5411188130055"
+   },
+   {
+    "n": "Alpro Sojadrink, Ungesüßt fresh",
+    "b": "alpro",
+    "q": "1 l",
+    "c": "5411188106814"
+   },
+   {
+    "n": "Alpro Sojadrink, Barista 1L",
+    "b": "alpro",
+    "q": "1 l",
+    "c": "5411188115434"
+   },
+   {
+    "n": "Sojadrink natur",
+    "b": "dmBio",
+    "q": "1l",
+    "c": "4067796002089"
+   },
+   {
+    "n": "My Vay Sojadrink Gezoet",
+    "b": "My Vay",
+    "q": "1000 ml",
+    "c": "4065019008566"
+   },
+   {
+    "n": "K-take it veggie Bio Sojadrink ungesüßt",
+    "b": "Kaufland",
+    "q": "1 l",
+    "c": "4063367405761"
+   },
+   {
+    "n": "My Vay Sojadrink Ongezoet",
+    "b": "My Vay",
+    "q": "1000 gram",
+    "c": "4065019008580"
+   },
+   {
+    "n": "Sojadrink Naturell",
+    "b": "BioBio",
+    "q": "1 l",
+    "c": "4316268687850"
+   },
+   {
+    "n": "Alpro Sojadrink, Vanille-Geschmack 250ml",
+    "b": "alpro",
+    "q": "0.25 l",
+    "c": "5411188121770"
+   },
+   {
+    "n": "Sojadrink Natur",
+    "b": "My Vay",
+    "q": "1 l",
+    "c": "4061462919121"
+   }
+  ],
+  "mandeldrink": [
+   {
+    "n": "Alpro Mandeldrink, Original 1L",
+    "b": "Danone Belux nv",
+    "q": "1 L",
+    "c": "5411188110835"
+   },
+   {
+    "n": "Alpro Mandeldrink Weiß Ungesüßt, Ungeröstet 1 LT",
+    "b": "alpro",
+    "q": "1 l",
+    "c": "5411188122661"
+   },
+   {
+    "n": "Barista Mandeldrink",
+    "b": "alpro",
+    "q": "1 l",
+    "c": "5411188129899"
+   },
+   {
+    "n": "Mandeldrink ungesüßt Bio",
+    "b": "My Vay",
+    "q": "1l",
+    "c": "4061459133899"
+   },
+   {
+    "n": "Mandeldrink ungesüßt",
+    "b": "Edeka",
+    "q": "1l",
+    "c": "4311501720745"
+   },
+   {
+    "n": "Mandeldrink Ungesüßt",
+    "b": "Allos",
+    "q": "1 l",
+    "c": "4016249143558"
+   },
+   {
+    "n": "Mandeldrink Natur",
+    "b": "My Vay",
+    "q": "1000 ml",
+    "c": "4061462213625"
+   },
+   {
+    "n": "K-take it veggie Bio Mandeldrink ungesüßt",
+    "b": "K-take it veggie",
+    "q": "1 l",
+    "c": "4337185832819"
+   },
+   {
+    "n": "Mandeldrink ungesüßt Milchersatz",
+    "b": "BioBio",
+    "q": "1l",
+    "c": "4316268705660"
+   },
+   {
+    "n": "K-take it veggie Bio Mandeldrink gesüßt",
+    "b": "K-take it veggie",
+    "q": "1 l",
+    "c": "4337185832888"
+   }
+  ],
+  "kochcreme": [
+   {
+    "n": "Vegane Kochcreme",
+    "b": "Edeka",
+    "q": "250ml",
+    "c": "4311501735176"
+   },
+   {
+    "n": "My Veggie Kochcreme",
+    "b": "Edeka",
+    "q": "200ml",
+    "c": "4311501015049"
+   },
+   {
+    "n": "My Veggie Kochcreme Soja",
+    "b": "Edeka Bio",
+    "q": "200ml",
+    "c": "4311501015056"
+   },
+   {
+    "n": "Kochcreme Hafercreme (vegan) - K take it veggie",
+    "b": "K-take it veggie",
+    "q": "200 ml",
+    "c": "4337185282096"
+   },
+   {
+    "n": "Bio Kochcreme Soja",
+    "b": "Kaufland",
+    "q": "",
+    "c": "4337185144271"
+   },
+   {
+    "n": "K-take it veggie Bio Kokos Kochcreme",
+    "b": "K-take it veggie",
+    "q": "200 ml",
+    "c": "4337185854736"
+   },
+   {
+    "n": "Kochcreme auf Pflanzenöl- und Haferbasis (vegan) - K take it veggie",
+    "b": "CBS",
+    "q": "250ml",
+    "c": "4063367390166"
+   },
+   {
+    "n": "Bio Hafer Kochcreme",
+    "b": "Berief",
+    "q": "200 ml",
+    "c": "4004790106801"
+   },
+   {
+    "n": "Bio Soja Kochcreme",
+    "b": "Berief",
+    "q": "200ml",
+    "c": "4260095207005"
+   },
+   {
+    "n": "Frische Bio Hafer Kochcreme",
+    "b": "Velike",
+    "q": "200ml",
+    "c": "4063608500064"
+   }
+  ],
+  "schlagcreme": [
+   {
+    "n": "Cremefine Schlagcreme pflanzlich",
+    "b": "Rama",
+    "q": "200ml",
+    "c": "8719200207301"
+   },
+   {
+    "n": "Vegane Schlagcreme",
+    "b": "dmBio",
+    "q": "250ml",
+    "c": "4066447672770"
+   },
+   {
+    "n": "Schlagcreme",
+    "b": "LeHA",
+    "q": "200ml",
+    "c": "4260024180089"
+   },
+   {
+    "n": "Schlagcreme (vegan) - K take it veggie",
+    "b": "Kaufland",
+    "q": "200ml",
+    "c": "4063367127533"
+   },
+   {
+    "n": "Gesüßte Schlagcreme",
+    "b": "Schlagfix",
+    "q": "200ml",
+    "c": "4260024180096"
+   },
+   {
+    "n": "Vegane Schlagcreme",
+    "b": "Food for Future",
+    "q": "200 ml",
+    "c": "21645532"
+   },
+   {
+    "n": "Schlagcreme",
+    "b": "Biovegan",
+    "q": "",
+    "c": "4005394285725"
+   },
+   {
+    "n": "zum Dessert Schlagcreme",
+    "b": "Bedda",
+    "q": "",
+    "c": "4056924001407"
+   },
+   {
+    "n": "Vegane Schlagcreme zum sprühen",
+    "b": "Food for Future",
+    "q": "200ml",
+    "c": "4260024181024"
+   },
+   {
+    "n": "Rama schlagcreme Vegan",
+    "b": "Rama",
+    "q": "1",
+    "c": "91204205"
+   }
+  ],
+  "margarine": [
+   {
+    "n": "Margarine",
+    "b": "Rama",
+    "q": "400g",
+    "c": "8719200233041"
+   },
+   {
+    "n": "Sonnenblumenmargarine",
+    "b": "Vita Dor",
+    "q": "500g",
+    "c": "4056489135760"
+   },
+   {
+    "n": "Becel ProActiv Margarine",
+    "b": "Becel",
+    "q": "250g",
+    "c": "8719200263543"
+   },
+   {
+    "n": "Margarine Deli Original",
+    "b": "Walter Rau Lebensmittelwerke GmbH",
+    "q": "450g",
+    "c": "4026400205520"
+   },
+   {
+    "n": "Margarine Rama",
+    "b": "Flora Food",
+    "q": "725g",
+    "c": "8719200262485"
+   },
+   {
+    "n": "Margarine im Becher",
+    "b": "Alnatura",
+    "q": "250 g",
+    "c": "4104420077324"
+   },
+   {
+    "n": "Pflanzen Margarine",
+    "b": "Vita d'Or",
+    "q": "500g",
+    "c": "4056489665526"
+   },
+   {
+    "n": "Sonnenblumen Margarine",
+    "b": "GUT&GÜNSTIG",
+    "q": "500g",
+    "c": "4311596042159"
+   },
+   {
+    "n": "Deli Reform Active Halbfettmargarine",
+    "b": "Deli Reform",
+    "q": "250g",
+    "c": "40264370"
+   },
+   {
+    "n": "Pflanzen Margarine",
+    "b": "ja!",
+    "q": "500g",
+    "c": "4337256727051"
+   }
+  ],
+  "käse": [
+   {
+    "n": "Käse Tomate und Olive",
+    "b": "Max und Biene",
+    "q": "150 g",
+    "c": "8711842306435"
+   }
+  ],
+  "feta": [
+   {
+    "n": "Soya Feta",
+    "b": "Soyananda",
+    "q": "200g",
+    "c": "7610612004261"
+   },
+   {
+    "n": "Pflanzlicher Feta",
+    "b": "Patris",
+    "q": "",
+    "c": "4002468232838"
+   },
+   {
+    "n": "Feta g.u",
+    "b": "Edeka Bio",
+    "q": "200 g",
+    "c": "4311501748787"
+   }
+  ],
+  "mozzarella": [
+   {
+    "n": "Munchy Mozzarella flavour grated",
+    "b": "Oddlygood;Valio",
+    "q": "150g",
+    "c": "6408430342761"
+   },
+   {
+    "n": "Mozzarella vegan",
+    "b": "Mondarella",
+    "q": "150g",
+    "c": "4260710351762"
+   },
+   {
+    "n": "Mozzarella vegan",
+    "b": "VegEatal",
+    "q": "1pcs",
+    "c": "8054144880808"
+   },
+   {
+    "n": "Mozzarella Style Basilikum",
+    "b": "Bedda",
+    "q": "125 g",
+    "c": "4056924006457"
+   },
+   {
+    "n": "Mozzarella Geschmack scheiben",
+    "b": "Violife",
+    "q": "140 g",
+    "c": "5202390017063"
+   },
+   {
+    "n": "Dairy free Mozzarella",
+    "b": "Earth Grown",
+    "q": "",
+    "c": "4099100344929"
+   },
+   {
+    "n": "Pizza Mozzarella",
+    "b": "Pizza Lorenzo",
+    "q": "1 x 350 g",
+    "c": "4015271001737"
+   },
+   {
+    "n": "Mozzarella Geschmack",
+    "b": "Vanozza",
+    "q": "160g",
+    "c": "4170000102366"
+   }
+  ],
+  "frischkäse": [],
+  "joghurt": [
+   {
+    "n": "Danone ALPRO® Joghurt Soja Heidelbeere 400g",
+    "b": "Danone Belux nv",
+    "q": "400 g",
+    "c": "5411188137993"
+   },
+   {
+    "n": "Alpro Joghurtalternative auf Sojabasis, Natur mit Hafer, 500 g",
+    "b": "alpro",
+    "q": "0.5 kg",
+    "c": "5411188124269"
+   },
+   {
+    "n": "Danone ALPRO® Joghurt Soja Natur ungesüßt",
+    "b": "alpro",
+    "q": "400 g",
+    "c": "5411188138099"
+   },
+   {
+    "n": "Danone ALPRO® Joghurt Soja Vanille 400g",
+    "b": "alpro",
+    "q": "400 g",
+    "c": "5411188137955"
+   },
+   {
+    "n": "EDEKA Alpro Danone ALPRO® Joghurt Soja Hafer 400g 1.99€ 1kg 4.98€",
+    "b": "alpro",
+    "q": "400 g",
+    "c": "5411188138112"
+   },
+   {
+    "n": "Alpro Soja-Joghurtalternative Ananas Passionsfrucht ohne Zuckerzusatz, 400g, gekühlt, vega",
+    "b": "alpro",
+    "q": "400 g",
+    "c": "5411188133759"
+   },
+   {
+    "n": "Danone ALPRO® Joghurt Soja Kirsch 400g",
+    "b": "alpro",
+    "q": "400 g",
+    "c": "5411188137931"
+   },
+   {
+    "n": "Joghurtalternative Kokos Natur",
+    "b": "dmBio",
+    "q": "160 g",
+    "c": "4067796017427"
+   },
+   {
+    "n": "Alpro Soja-Joghurtalternative Himbeere-Cranberry, 150g, cup",
+    "b": "alpro",
+    "q": "0.15 kg",
+    "c": "5411188126430"
+   },
+   {
+    "n": "Danone ALPRO® Joghurt Soja Kokos natur 400g",
+    "b": "alpro",
+    "q": "0.4 kg",
+    "c": "5411188138723"
+   }
+  ],
+  "skyr": [
+   {
+    "n": "Skyr alternative",
+    "b": "alpro",
+    "q": "0.4 kg",
+    "c": "5411188128588"
+   },
+   {
+    "n": "Skyr Alternative Vanille aus Soja",
+    "b": "alpro",
+    "q": "400 g",
+    "c": "5411188128601"
+   },
+   {
+    "n": "Skyr Alternative Mango aus Soja",
+    "b": "alpro",
+    "q": "400 g",
+    "c": "5411188128625"
+   },
+   {
+    "n": "Plant-based Skyr style creamy lemon",
+    "b": "Migros",
+    "q": "170g",
+    "c": "7613404606056"
+   },
+   {
+    "n": "Skyr Alternative Heidelbeere Brombeere",
+    "b": "alpro",
+    "q": "400g",
+    "c": "5411188143130"
+   }
+  ],
+  "quark": [
+   {
+    "n": "Quark Alternative",
+    "b": "Harvest Moon",
+    "q": "190 g",
+    "c": "42438502"
+   },
+   {
+    "n": "Altenative zu Quark",
+    "b": "Sojade",
+    "q": "400g",
+    "c": "3273227082587"
+   },
+   {
+    "n": "Alternativ zu quark bourbon vanille",
+    "b": "Sojade",
+    "q": "400 g",
+    "c": "3273227682602"
+   },
+   {
+    "n": "Vegane Quark Alternative Kräuter",
+    "b": "Kaufland",
+    "q": "1pcs",
+    "c": "4020300961494"
+   },
+   {
+    "n": "So Soja! Alternative zu Quark Himbeere",
+    "b": "Sojade",
+    "q": "400 g",
+    "c": "3273227682619"
+   },
+   {
+    "n": "Kräuter Quark Alternative",
+    "b": "Harvest Moon",
+    "q": "",
+    "c": "42438519"
+   }
+  ],
+  "rührei": [],
+  "eiersatz": [
+   {
+    "n": "Eiersatz Vegan",
+    "b": "Sondey",
+    "q": "250g",
+    "c": "20115784"
+   },
+   {
+    "n": "Bio-Eiersatz",
+    "b": "Aldi",
+    "q": "15g",
+    "c": "4061459729290"
+   },
+   {
+    "n": "veganer Eiersatz",
+    "b": "REWE Bio",
+    "q": "1pcs",
+    "c": "4337256581424"
+   }
+  ],
+  "agavendicksaft": [
+   {
+    "n": "Agavendicksaft",
+    "b": "Alnatura",
+    "q": "350 g",
+    "c": "4104420024564"
+   },
+   {
+    "n": "Agavendicksaft",
+    "b": "dmBio",
+    "q": "250ml",
+    "c": "4066447413052"
+   },
+   {
+    "n": "Agavendicksaft",
+    "b": "REWE Bio",
+    "q": "250ml",
+    "c": "4337256552059"
+   },
+   {
+    "n": "Agavendicksaft",
+    "b": "enerBIO",
+    "q": "500ml",
+    "c": "4305615982557"
+   },
+   {
+    "n": "ALDI Nord BIO Agavendicksaft Natürliche Süße; besonders mild im Geschmack; kontrolliert ök",
+    "b": "Aldi",
+    "q": "360ml",
+    "c": "4061462055959"
+   },
+   {
+    "n": "Agavendicksaft",
+    "b": "Kaufland Bio",
+    "q": "360ml",
+    "c": "4063367284960"
+   },
+   {
+    "n": "Bio Agavendicksaft",
+    "b": "Naturland Aldi",
+    "q": "360.0 ml",
+    "c": "4068706526770"
+   },
+   {
+    "n": "Bio Agavendicksaft aus Mexiko",
+    "b": "Maribee",
+    "q": "490g",
+    "c": "4056489132455"
+   },
+   {
+    "n": "Agavendicksaft",
+    "b": "Bio Primo",
+    "q": "250ml",
+    "c": "2200276024238"
+   },
+   {
+    "n": "Agavendicksaft, Bio",
+    "b": "Aldi Eigenmarke",
+    "q": "1pcs",
+    "c": "4061459695694"
+   }
+  ],
+  "ahornsirup": [
+   {
+    "n": "Ahornsirup Grad A",
+    "b": "Alnatura",
+    "q": "330 g",
+    "c": "4104420021013"
+   },
+   {
+    "n": "Ahornsirup",
+    "b": "Alnatura",
+    "q": "500 g",
+    "c": "4104420021037"
+   },
+   {
+    "n": "Ahornsirup Grad A",
+    "b": "dmBio",
+    "q": "250ml",
+    "c": "4067796084849"
+   },
+   {
+    "n": "Ahornsirup Grad C",
+    "b": "dmBio",
+    "q": "375 ml",
+    "c": "4067796084863"
+   },
+   {
+    "n": "Ahornsirup",
+    "b": "enerBIO",
+    "q": "250ml",
+    "c": "4305615666921"
+   },
+   {
+    "n": "Ahornsirup",
+    "b": "REWE Bio",
+    "q": "250ml",
+    "c": "4337256898362"
+   },
+   {
+    "n": "Ahornsirup",
+    "b": "Kaufland",
+    "q": "250ml",
+    "c": "4011316013307"
+   },
+   {
+    "n": "Ahornsirup",
+    "b": "Rapunzel",
+    "q": "250ml",
+    "c": "4006040300014"
+   },
+   {
+    "n": "Ahornsirup Grad C",
+    "b": "Rapunzel",
+    "q": "375ml",
+    "c": "4006040300212"
+   },
+   {
+    "n": "Ahornsirup aus Kanada Grad A",
+    "b": "Bio-Zentrale",
+    "q": "250ml",
+    "c": "4005009134097"
+   }
+  ]
+ },
+ "_info": "Open Food Facts (openfoodfacts.org), Open Database License. Nur Produkte mit Vegan-Kennzeichnung UND veganer Zutatenprüfung.",
+ "stand": "2026-12-26",
+ "konzept": {
+  "milch": [
+   "haferdrink",
+   "sojadrink",
+   "mandeldrink"
+  ],
+  "sahne": [
+   "kochcreme",
+   "schlagcreme"
+  ],
+  "butter": [
+   "margarine"
+  ],
+  "käse": [
+   "käse",
+   "feta",
+   "mozzarella",
+   "frischkäse"
+  ],
+  "joghurt": [
+   "joghurt",
+   "skyr",
+   "quark"
+  ],
+  "ei": [
+   "rührei",
+   "eiersatz"
+  ],
+  "honig": [
+   "agavendicksaft",
+   "ahornsirup"
+  ],
+  "nutella": [
+   "schokocreme",
+   "nougat"
+  ],
+  "schokolade": [
+   "schokolade",
+   "zartbitter"
+  ],
+  "gummibärchen": [
+   "fruchtgummi",
+   "gummi"
+  ],
+  "keks": [
+   "kekse",
+   "cookies"
+  ],
+  "eis": [
+   "eis",
+   "sorbet"
+  ],
+  "hackfleisch": [
+   "hack",
+   "burger",
+   "sojagranulat"
+  ],
+  "wurst": [
+   "salami",
+   "aufschnitt",
+   "leberwurst",
+   "bratwurst"
+  ],
+  "hähnchen": [
+   "schnitzel",
+   "nuggets",
+   "filet"
+  ],
+  "fisch": [
+   "fischstäbchen",
+   "thunfisch",
+   "lachs"
+  ],
+  "mayonnaise": [
+   "mayonnaise",
+   "remoulade"
+  ],
+  "brühe": [
+   "gemüsebrühe"
+  ],
+  "pesto": [
+   "pesto"
+  ],
+  "chips": [
+   "chips",
+   "flips"
+  ],
+  "müsli": [
+   "granola",
+   "müsli"
+  ],
+  "whey": [
+   "protein"
+  ],
+  "saft": [
+   "apfelsaft"
+  ],
+  "": [
+   "tofu",
+   "tempeh",
+   "seitan",
+   "kokosmilch",
+   "hummus",
+   "ketchup",
+   "senf",
+   "nudeln",
+   "brot",
+   "pizza",
+   "riegel",
+   "kakao",
+   "marmelade",
+   "erdnussbutter",
+   "falafel",
+   "gnocchi",
+   "aufstrich",
+   "lasagne",
+   "popcorn",
+   "cappuccino",
+   "espresso",
+   "pudding",
+   "waffeln",
+   "soße",
+   "curry",
+   "suppe",
+   "kuchen",
+   "limonade"
+  ]
+ }
+}

@@ -22339,8 +22339,8 @@
         "en": "Myprotein FlavDrops flavour drops (vegan)"
       },
       "note": {
-        "de": "Laut Myprotein vegan (Kategorie „Vegan“). Preis gilt für die kleinste Packungsgröße bzw. Geschmacksauswahl, Streichpreis laut Shop.",
-        "en": "Vegan according to Myprotein (\"Vegan\" category). Price for the smallest pack size or flavour option; strike price as stated by the shop."
+        "de": "Laut Myprotein vegan (Kategorie „Vegan“). Preis gilt für die kleinste Packungsgröße bzw. Geschmacksauswahl, Streichpreis laut Shop. Achtung: Die Sorten Erdbeere und Himbeere sind laut Myprotein nicht für Veganer geeignet (geprüft 26.12.2026).",
+        "en": "Vegan according to Myprotein (\"Vegan\" category). Price for the smallest pack size or flavour option; strike price as stated by the shop. Note: the strawberry and raspberry flavours are not suitable for vegans according to Myprotein (checked 26 Dec 2026)."
       },
       "imageSrc": "https://static.thcdn.com/productimg/original/10530471-1775243175609855.jpg"
     },
@@ -25108,7 +25108,8 @@
       "note": {
         "de": "Auslaufartikel, solange der Vorrat reicht.",
         "en": "Discontinued item, while stocks last."
-      }
+      },
+      "validUntil": "2026-12-25"
     },
     {
       "id": "100percentpure-fruit-pigmented-better-naked-palette-makeup-palette",
@@ -25249,8 +25250,8 @@
       },
       "imageSrc": "https://static.thcdn.com/productimg/original/10575082-9525178456935886.jpg",
       "note": {
-        "de": "Aus Myproteins veganer Kategorie; Aktion „bis zu 30 % auf Bestseller“, kein Code nötig.",
-        "en": "From Myprotein's vegan range; 'up to 30% off bestsellers', no code needed."
+        "de": "Aus Myproteins veganer Kategorie. Achtung: Die Sorte Kokos enthält Honig und ist nicht vegan (geprüft 26.12.2026). Aktion „bis zu 30 % auf Bestseller“, kein Code nötig.",
+        "en": "From Myprotein's vegan range. Note: the coconut variety contains honey and is not vegan (checked 26 Dec 2026). 'Up to 30% off bestsellers', no code needed."
       }
     },
     {

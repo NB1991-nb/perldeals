@@ -926,3 +926,33 @@ html.dd-lock,html.dd-lock body{overflow:hidden}
 .hs-geld .hs-big b{font:800 clamp(3.2rem,9vw,5rem)/1 var(--f-display);letter-spacing:-.02em}
 .hs-geld .hs-big small{font-size:1.05rem;font-weight:600}
 a.hs-geld,a.hs-geld:hover{text-decoration:none}
+/* Vegan-Finder (26.12.) */
+.vf-page .top-bar,.vf-page .ak-strip{display:none}
+.vf{max-width:900px;padding-bottom:40px}
+.vf-top{min-height:46vh;display:flex;flex-direction:column;justify-content:center;padding:34px 0 10px;text-align:center}
+.vf-has .vf-top{min-height:0;padding-top:22px}
+.vf-top h1{font:800 clamp(27px,4.6vw,42px)/1.18 var(--f-display);margin:0 auto 24px;max-width:20ch;text-wrap:balance}
+.vf-has .vf-top h1{font-size:clamp(20px,3vw,26px);max-width:none;margin-bottom:14px}
+.vf-form{display:flex;align-items:center;gap:8px;width:100%;max-width:720px;margin:0 auto;background:var(--surface);border:1.5px solid var(--muted);border-radius:999px;padding:7px 7px 7px 22px;box-shadow:var(--shadow);scroll-margin-top:130px}
+.vf-form:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.vf-form input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--ink);font:500 18px var(--f-body);padding:12px 0}
+.vf-form input::placeholder{color:var(--muted);opacity:1}
+.vf-form button{flex:0 0 46px;height:46px;border:0;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;cursor:pointer}
+.vf-ex{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:18px auto 0;max-width:720px}.vf-ex .chip{cursor:pointer;font-size:14.5px}
+.vf-out{outline:0;margin-top:22px;text-align:left}
+.vf-say{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:14px;padding:18px 20px}
+.vf-say h2{font:700 21px/1.3 var(--f-display);margin:0 0 8px}.vf-say p{margin:0 0 10px}.vf-say ul{margin:0 0 12px;padding-left:20px}.vf-say li{margin:5px 0}
+.vf-sec{margin-top:28px}.vf-sec h2{font:700 21px/1.3 var(--f-display);margin:0 0 4px}
+.vf-sub{color:var(--muted);font-size:14.5px;margin:6px 0 0!important}
+.vf-grid{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(245px,1fr));gap:12px}
+.vf-card{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:15px 16px;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow-wrap:anywhere}
+.vf-card strong{font:700 16.5px/1.35 var(--f-body)}.vf-m{color:var(--muted);font-size:14.5px}
+.vf-b{font:600 13px/1 var(--f-body);padding:6px 10px;border-radius:999px;border:1px solid var(--accent)}
+.vf-ok{background:var(--accent);color:var(--accent-ink)}.vf-un{background:transparent;color:var(--ink);border:1.5px dashed var(--hot)}
+.vf-note{margin:0;font-size:14.5px;border-left:3px solid var(--hot);padding-left:10px}
+.vf-go{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:auto 0 0!important;padding-top:6px}.vf-go .btn{font-size:14.5px;padding:10px 15px}.vf-src{font-size:14.5px}
+.vf-tip{font-size:15px}.vf-wait{margin:20px 0;color:var(--muted)}
+.vf-last{margin:26px 0 0;padding:14px 16px;border-radius:12px;background:var(--surface-2);font-weight:600}
+.vf-how{margin-top:34px;color:var(--muted);font-size:15px}.vf-how summary{cursor:pointer;font-weight:600}.vf-how .prose{margin-top:10px}
+@media(max-width:560px){.vf-top{min-height:52vh}.vf-form{padding-left:18px}.vf-form input{font-size:17px}}
+.vf-has .vf-ex{display:none}.vf-how{text-align:center}.vf-how .prose{text-align:left;margin-left:auto;margin-right:auto}

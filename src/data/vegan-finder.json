@@ -1,0 +1,734 @@
+{
+ "_info": "Wissensbasis des Vegan-Finders: k = Suchwörter, off = Suchwort für die Live-Suche (nur Lebensmittel), q = Amazon-Suche, own = Treffer in unseren Deals, kind food|care|other. Bei care nur geprüfte Marken, keine Live-Suche.",
+ "items": [
+  {
+   "k": "milch,kuhmilch,vollmilch,milchersatz,kakaodrink,latte,cappuccino,kaffeesahne",
+   "t": "Milch",
+   "why": "Kuhmilch ist ein tierisches Produkt.",
+   "alt": [
+    "Haferdrink: mild, schäumt als „Barista“-Sorte gut im Kaffee",
+    "Sojadrink: am meisten Eiweiß, gut zum Kochen und Backen",
+    "Mandel- oder Erbsendrink als weitere Sorten"
+   ],
+   "off": "Haferdrink",
+   "q": "Haferdrink vegan",
+   "own": "",
+   "kind": "food",
+   "guide": "",
+   "tip": "Nimm Sorten mit zugesetztem Calcium. Bei Bio-Drinks fehlt es oft."
+  },
+  {
+   "k": "sahne,schlagsahne,kochsahne,sprühsahne,creme fraiche,schmand",
+   "t": "Sahne",
+   "why": "Sahne besteht aus Milch.",
+   "alt": [
+    "Hafer- oder Soja-Kochcreme für Soßen",
+    "Pflanzliche Schlagcreme zum Aufschlagen",
+    "Cashewmus mit Wasser für cremige Soßen"
+   ],
+   "off": "Kochcreme",
+   "q": "vegane Kochsahne",
+   "own": "",
+   "kind": "food",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "butter,margarine",
+   "t": "Butter",
+   "why": "Butter ist Milchfett. Auch manche Margarine enthält Molke, Joghurt oder Vitamin D aus Wollfett.",
+   "alt": [
+    "Vegane Margarine oder „Block“ zum Backen",
+    "Rapsöl zum Braten"
+   ],
+   "off": "Margarine vegan",
+   "q": "vegane Butter",
+   "own": "",
+   "kind": "food",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "käse,gouda,mozzarella,feta,frischkäse,parmesan,reibekäse,camembert,pizzakäse,philadelphia,babybel,scheibenkäse",
+   "t": "Käse",
+   "why": "Käse ist aus Milch, viele Sorten enthalten außerdem Lab aus Kälbermägen.",
+   "alt": [
+    "Scheiben oder Streusel auf Kokosöl-Basis zum Überbacken",
+    "Frischkäse-Alternative aus Mandeln oder Lupinen",
+    "Hefeflocken statt Parmesan"
+   ],
+   "off": "vegane Käse Alternative",
+   "q": "vegane Käsealternative",
+   "own": "",
+   "kind": "food",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "joghurt,quark,skyr,pudding",
+   "t": "Joghurt und Quark",
+   "why": "Joghurt, Quark und Skyr sind aus Milch.",
+   "alt": [
+    "Sojajoghurt: am meisten Eiweiß",
+    "Kokos- oder Haferjoghurt für Desserts",
+    "Skyr-Alternative aus Soja"
+   ],
+   "off": "Sojajoghurt",
+   "q": "veganer Joghurt",
+   "own": "",
+   "kind": "food",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "ei,eier,rührei,eiersatz,eischnee,omelett",
+   "t": "Eier",
+   "why": "Eier sind ein tierisches Produkt.",
+   "alt": [
+    "Zum Backen: 1 EL gemahlene Leinsamen mit 3 EL Wasser oder ein halbes Bananenpüree je Ei",
+    "Rührei aus zerbröseltem Tofu mit Kurkuma und Kala-Namak-Salz",
+    "Aquafaba, das Kichererbsenwasser, statt Eischnee"
+   ],
+   "off": "Ei Ersatz",
+   "q": "veganer Ei-Ersatz",
+   "own": "",
+   "kind": "food",
+   "guide": "/wissen/vegan-backen-ersatzprodukte/",
+   "tip": ""
+  },
+  {
+   "k": "honig",
+   "t": "Honig",
+   "why": "Honig stammt von Bienen und ist nicht vegan.",
+   "alt": [
+    "Agavendicksaft oder Ahornsirup",
+    "Löwenzahnsirup, der Honig im Geschmack am nächsten kommt",
+    "Dattelsirup zum Backen"
+   ],
+   "off": "Agavendicksaft",
+   "q": "Agavendicksaft",
+   "own": "",
+   "kind": "food",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "nutella,schokocreme,nougatcreme,nuss-nougat,schokoaufstrich,brotaufstrich süß,nougat",
+   "t": "Nuss-Nougat-Creme",
+   "why": "Bekannte Nuss-Nougat-Cremes enthalten Magermilchpulver.",
+   "alt": [
+    "Nuss-Nougat-Creme ohne Milch, viele dunkle Sorten sind vegan",
+    "Nussmus mit etwas Kakao und Süße"
+   ],
+   "off": "Schokocreme",
+   "q": "vegane Schokocreme",
+   "own": "schoko-nussbutter|erdnussbutter|mandelbutter",
+   "kind": "food",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "schokolade,milchschokolade,vollmilchschokolade,schokoriegel,pralinen,milka,kinderschokolade,kinder schokolade,kinder riegel",
+   "t": "Milchschokolade",
+   "why": "Milchschokolade enthält Milchpulver. Zartbitter ist oft vegan, enthält aber manchmal Butterreinfett.",
+   "alt": [
+    "Zartbitterschokolade ohne Butterreinfett",
+    "Schokolade mit Hafer- oder Mandelpulver statt Milch"
+   ],
+   "off": "vegane Schokolade",
+   "q": "vegane Schokolade",
+   "own": "",
+   "kind": "food",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "gummibärchen,haribo,fruchtgummi,weingummi,gelatine,lakritz,marshmallow,marshmallows,gummibären",
+   "t": "Gummibärchen und Gelatine",
+   "why": "Gelatine wird aus Haut und Knochen von Tieren hergestellt. Bienenwachs und Karmin sind ebenfalls nicht vegan.",
+   "alt": [
+    "Fruchtgummi mit Pektin oder Stärke statt Gelatine",
+    "Agar-Agar oder Pektin statt Gelatine zum Kochen"
+   ],
+   "off": "Fruchtgummi",
+   "q": "vegane Gummibärchen ohne Gelatine",
+   "own": "gummies|fruchtgummis",
+   "kind": "food",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "keks,kekse,cookies,waffeln,kuchen,gebäck,plätzchen,prinzenrolle,kakaokekse",
+   "t": "Kekse und Gebäck",
+   "why": "Viele Kekse enthalten Butter, Milchpulver oder Ei.",
+   "alt": [
+    "Viele einfache Doppelkekse und Haferkekse sind ohne Milch und Ei",
+    "Selbst backen mit Margarine und Pflanzendrink"
+   ],
+   "off": "Kekse",
+   "q": "vegane Kekse",
+   "own": "",
+   "kind": "food",
+   "guide": "/wissen/vegan-backen-ersatzprodukte/",
+   "tip": ""
+  },
+  {
+   "k": "eis,speiseeis,eiscreme",
+   "t": "Eis",
+   "why": "Milcheis enthält Milch oder Sahne.",
+   "alt": [
+    "Eis auf Hafer-, Mandel- oder Kokosbasis",
+    "Fruchtsorbet ohne Milch"
+   ],
+   "off": "veganes Eis",
+   "q": "veganes Eispulver",
+   "own": "",
+   "kind": "food",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "hackfleisch,hack,burger,bulette,frikadelle,burgerpatty,patty",
+   "t": "Hackfleisch und Burger",
+   "why": "Hackfleisch ist tierisch.",
+   "alt": [
+    "Sojagranulat: günstig und lange haltbar",
+    "Veganes Hack aus Erbsen- oder Sojaeiweiß",
+    "Linsen in Bolognese und Chili"
+   ],
+   "off": "veganes Hack",
+   "q": "Sojagranulat",
+   "own": "",
+   "kind": "food",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "wurst,salami,aufschnitt,leberwurst,schinken,wiener,bratwurst,würstchen,speck,bacon",
+   "t": "Wurst",
+   "why": "Wurst enthält Fleisch, vegetarische Sorten oft Hühnereiweiß.",
+   "alt": [
+    "Aufschnitt aus Erbsen- oder Weizeneiweiß",
+    "Vegane Bratwurst zum Grillen",
+    "Räuchertofu statt Speck"
+   ],
+   "off": "veganer Aufschnitt",
+   "q": "vegane Wurst",
+   "own": "",
+   "kind": "food",
+   "guide": "",
+   "tip": "„Vegetarisch“ heißt nicht vegan: Viele vegetarische Sorten enthalten Ei."
+  },
+  {
+   "k": "hähnchen,huhn,schnitzel,nuggets,steak,fleisch,gyros,döner,geschnetzeltes",
+   "t": "Fleisch",
+   "why": "Fleisch ist tierisch.",
+   "alt": [
+    "Sojaschnetzel oder Seitan",
+    "Vegane Schnitzel und Nuggets aus Soja oder Weizen",
+    "Tofu, Tempeh und Jackfruit"
+   ],
+   "off": "veganes Schnitzel",
+   "q": "Sojaschnetzel",
+   "own": "",
+   "kind": "food",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "fisch,lachs,thunfisch,fischstäbchen,garnelen,sushi,kaviar",
+   "t": "Fisch",
+   "why": "Fisch und Meeresfrüchte sind tierisch.",
+   "alt": [
+    "Vegane Fischstäbchen",
+    "Thunfisch-Alternative aus Soja oder Erbsen",
+    "Karottenlachs mit Rauchsalz und Algen"
+   ],
+   "off": "vegane Fischstäbchen",
+   "q": "vegane Thunfisch Alternative",
+   "own": "",
+   "kind": "food",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "fischöl,omega 3,omega-3,omega3,lebertran",
+   "t": "Omega-3 aus Fischöl",
+   "why": "Übliche Omega-3-Kapseln enthalten Fischöl, die Hülle ist oft aus Gelatine.",
+   "alt": [
+    "Omega-3 aus Algenöl mit EPA und DHA in pflanzlicher Kapsel"
+   ],
+   "off": "Algenöl",
+   "q": "veganes Omega 3 Algenöl",
+   "own": "omega-3",
+   "kind": "food",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "mayonnaise,mayo,remoulade,aioli,dressing,salatsoße",
+   "t": "Mayonnaise",
+   "why": "Klassische Mayonnaise enthält Eigelb.",
+   "alt": [
+    "Vegane Mayonnaise aus Rapsöl und Erbsen- oder Sojaeiweiß",
+    "Selbst mixen: Sojadrink, Senf, Zitrone und Öl"
+   ],
+   "off": "vegane Mayonnaise",
+   "q": "vegane Mayonnaise",
+   "own": "",
+   "kind": "food",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "brühe,gemüsebrühe,hühnerbrühe,bouillon,fond",
+   "t": "Brühe",
+   "why": "Hühner- und Rinderbrühe sind tierisch, auch manche Gemüsebrühe enthält Milchzucker.",
+   "alt": [
+    "Gemüsebrühe ohne Milchzucker, am besten mit Vegan-Kennzeichnung"
+   ],
+   "off": "Gemüsebrühe",
+   "q": "vegane Gemüsebrühe",
+   "own": "",
+   "kind": "food",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "pesto",
+   "t": "Pesto",
+   "why": "Pesto enthält meist Parmesan oder Grana Padano.",
+   "alt": [
+    "Pesto ohne Käse mit Cashews oder Tofu",
+    "Selbst mixen mit Hefeflocken"
+   ],
+   "off": "veganes Pesto",
+   "q": "veganes Pesto",
+   "own": "",
+   "kind": "food",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "chips,snacks,knabberzeug,flips",
+   "t": "Chips",
+   "why": "Gewürzte Chips enthalten oft Milchpulver, Käse oder tierische Aromen.",
+   "alt": [
+    "Gesalzene Chips und Erdnussflips ohne Milchpulver"
+   ],
+   "off": "Chips vegan",
+   "q": "vegane Chips",
+   "own": "",
+   "kind": "food",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "müsli,granola,cornflakes,haferflocken,porridge,müsliriegel",
+   "t": "Müsli",
+   "why": "Knuspermüsli enthält oft Honig, Vitamin D aus Wollfett oder Milchschokolade.",
+   "alt": [
+    "Haferflocken pur mit Obst und Nüssen",
+    "Granola mit Ahornsirup statt Honig"
+   ],
+   "off": "Granola",
+   "q": "veganes Müsli",
+   "own": "",
+   "kind": "food",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "whey,proteinpulver,eiweißpulver,eiweisspulver,protein,proteinshake,casein,proteinriegel",
+   "t": "Proteinpulver",
+   "why": "Whey und Casein sind aus Milch.",
+   "alt": [
+    "Erbsenprotein oder Sojaprotein",
+    "Mischungen aus Erbse und Reis"
+   ],
+   "off": "veganes Protein",
+   "q": "veganes Proteinpulver",
+   "own": "protein",
+   "kind": "food",
+   "guide": "/wissen/vegan-proteinquellen-proteinpulver/",
+   "tip": ""
+  },
+  {
+   "k": "kreatin,creatin,creatine",
+   "t": "Kreatin",
+   "why": "Kreatin im Pulver wird künstlich hergestellt. Bei Kapseln kann die Hülle aus Gelatine sein.",
+   "alt": [
+    "Reines Kreatin-Monohydrat als Pulver"
+   ],
+   "off": "",
+   "q": "veganes Kreatin Pulver",
+   "own": "kreatin|creatin",
+   "kind": "food",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "vitamin d,vitamin d3,vitamine,multivitamin,b12,vitamin b12,nahrungsergänzung,magnesium,zink,vitamin c,calcium",
+   "t": "Vitamine und Mineralstoffe",
+   "why": "Vitamin D3 kommt oft aus Wollfett, Kapseln bestehen oft aus Gelatine.",
+   "alt": [
+    "Vitamin D3 aus Flechten",
+    "Tabletten oder Kapseln aus Cellulose",
+    "Vitamin B12 als Lutschtablette oder Tropfen"
+   ],
+   "off": "",
+   "q": "Vitamin D3 vegan Flechten",
+   "own": "vitamin|b12|magnesium|zink|calcium|superfoods",
+   "kind": "other",
+   "guide": "/wissen/vegan-naehrstoffe-b12/",
+   "tip": "Welche Menge für dich passt, klärst du am besten mit einer Arztpraxis oder Ernährungsberatung."
+  },
+  {
+   "k": "kollagen,collagen",
+   "t": "Kollagen",
+   "why": "Kollagen stammt aus Haut, Knochen oder Fischschuppen. Echtes pflanzliches Kollagen gibt es nicht als normales Nahrungsergänzungsmittel.",
+   "alt": [
+    "Eiweißreiche Pflanzenkost mit Vitamin C, das der Körper für die eigene Kollagenbildung braucht"
+   ],
+   "off": "",
+   "q": "",
+   "own": "vitamin-c",
+   "kind": "other",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "wein,sekt,bier,rotwein,weißwein",
+   "t": "Wein und Sekt",
+   "why": "Wein wird manchmal mit Eiweiß, Gelatine oder Fischblase geklärt. Das steht nicht immer auf der Flasche.",
+   "alt": [
+    "Wein mit Vegan-Kennzeichnung"
+   ],
+   "off": "",
+   "q": "veganer Wein",
+   "own": "",
+   "kind": "other",
+   "guide": "",
+   "tip": "Alkohol nur für Erwachsene. Bier nach deutschem Reinheitsgebot kommt in der Regel ohne tierische Zutaten aus."
+  },
+  {
+   "k": "saft,apfelsaft,multivitaminsaft",
+   "t": "Saft",
+   "why": "Klarer Saft kann mit Gelatine geklärt sein, Multivitaminsaft enthält manchmal Vitamin D aus Wollfett.",
+   "alt": [
+    "Naturtrüber Saft",
+    "Saft mit Vegan-Kennzeichnung"
+   ],
+   "off": "Apfelsaft naturtrüb",
+   "q": "Apfelsaft naturtrüb vegan",
+   "own": "",
+   "kind": "food",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "schuhe,lederschuhe,sneaker,stiefel,boots,turnschuhe,winterschuhe,winterstiefel,kinderschuhe",
+   "t": "Schuhe",
+   "why": "Leder, Wollfutter und mancher Klebstoff sind tierisch.",
+   "alt": [
+    "Schuhe aus Textil, Synthetik oder Kunstleder mit Vegan-Kennzeichnung",
+    "Achte auf das Symbol im Schuh: Raute heißt „sonstiges Material“, das Fell-Symbol heißt Leder"
+   ],
+   "off": "",
+   "q": "vegane Schuhe",
+   "own": "sneaker|schnürboots|lauflernschuh",
+   "kind": "other",
+   "guide": "/wissen/vegan-schuhe-leder-alternativen/",
+   "tip": ""
+  },
+  {
+   "k": "leder,lederjacke,jacke,wolle,wollpullover,pullover,mantel,winterjacke,merino,kaschmir",
+   "t": "Leder und Wolle",
+   "why": "Leder, Wolle, Kaschmir und Seide stammen von Tieren.",
+   "alt": [
+    "Jacken aus recyceltem Polyester statt Wolle",
+    "Baumwolle, Leinen und Viskose für Pullover",
+    "Kork, Kunstleder oder pflanzliche Lederalternativen"
+   ],
+   "off": "",
+   "q": "vegane Jacke",
+   "own": "bomberjacke|blouson",
+   "kind": "other",
+   "guide": "/wissen/vegan-schuhe-leder-alternativen/",
+   "tip": ""
+  },
+  {
+   "k": "gürtel,ledergürtel",
+   "t": "Gürtel",
+   "why": "Die meisten Gürtel sind aus Leder.",
+   "alt": [
+    "Gürtel aus Kork, Gewebe oder Kunstleder"
+   ],
+   "off": "",
+   "q": "veganer Gürtel Kork",
+   "own": "gürtel",
+   "kind": "other",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "tasche,handtasche,ledertasche,portemonnaie,geldbörse,rucksack,geldbeutel",
+   "t": "Taschen und Geldbörsen",
+   "why": "Viele Taschen und Geldbörsen sind aus Leder.",
+   "alt": [
+    "Taschen aus Kunstleder, Kork, Baumwolle oder Nylon"
+   ],
+   "off": "",
+   "q": "vegane Handtasche",
+   "own": "shopper",
+   "kind": "other",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "daunen,daunendecke,daunenjacke,bettdecke,kopfkissen,kissen,federkissen",
+   "t": "Daunen und Federn",
+   "why": "Daunen und Federn stammen von Gänsen und Enten.",
+   "alt": [
+    "Bettdecken aus Mikrofaser, Tencel oder Kapok",
+    "Jacken mit Synthetikfüllung"
+   ],
+   "off": "",
+   "q": "vegane Bettdecke ohne Daunen",
+   "own": "",
+   "kind": "other",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "shampoo,duschgel,seife,creme,bodylotion,kosmetik,haarspülung,conditioner",
+   "t": "Pflege",
+   "why": "Pflegeprodukte können Bienenwachs, Wollfett, Honig, Keratin oder Milcheiweiß enthalten. „Vegan“ sagt außerdem nichts über Tierversuche.",
+   "alt": [
+    "Komplett vegane Marken ohne Tierversuche, zum Beispiel Faith in Nature, Ben & Anna oder i+m",
+    "Feste Seife mit Pflanzenöl statt Rindertalg"
+   ],
+   "off": "",
+   "q": "",
+   "own": "",
+   "kind": "care",
+   "guide": "/wissen/vegane-pflegemarken/",
+   "tip": "",
+   "m": [
+    "Faith in Nature",
+    "Ben & Anna",
+    "i+m"
+   ]
+  },
+  {
+   "k": "zahnpasta,zahncreme,mundspülung",
+   "t": "Zahnpasta",
+   "why": "Zahnpasta kann Glycerin tierischer Herkunft, Milcheiweiß oder Bienenprodukte enthalten.",
+   "alt": [
+    "Zahnpasta mit Vegan-Siegel von einer Marke ohne Tierversuche"
+   ],
+   "off": "",
+   "q": "",
+   "own": "",
+   "kind": "care",
+   "guide": "/wissen/vegane-zahnpasta-deo/",
+   "tip": "",
+   "m": [
+    "Ben & Anna",
+    "Himalaya Botanique"
+   ]
+  },
+  {
+   "k": "lippenstift,mascara,make-up,makeup,lidschatten,lippenpflege,lippenbalsam,nagellack,augenbrauen,palette",
+   "t": "Make-up",
+   "why": "Karmin aus Läusen, Bienenwachs und Schellack stecken in vielen Lippenstiften und Mascaras.",
+   "alt": [
+    "Make-up mit Vegan-Kennzeichnung und Pflanzen- oder Synthetikwachsen"
+   ],
+   "off": "",
+   "q": "",
+   "own": "makeup|palette",
+   "kind": "care",
+   "guide": "/wissen/vegan-kosmetik-erkennen/",
+   "tip": ""
+  },
+  {
+   "k": "waschmittel,spülmittel,putzmittel,reiniger,weichspüler,geschirrspülmittel,entkalker",
+   "t": "Putzen und Waschen",
+   "why": "Reiniger können Tenside aus Tierfett oder Ochsengalle enthalten, und einige große Konzerne führen Tierversuche durch.",
+   "alt": [
+    "Marken wie Sonett, Almawin, Klar oder BiOHY"
+   ],
+   "off": "",
+   "q": "",
+   "own": "biohy",
+   "kind": "care",
+   "guide": "",
+   "tip": "",
+   "m": [
+    "Sonett",
+    "Almawin",
+    "BiOHY"
+   ]
+  },
+  {
+   "k": "kerze,kerzen,duftkerze,teelichter,bienenwachskerze",
+   "t": "Kerzen",
+   "why": "Bienenwachs und Stearin aus Tierfett sind nicht vegan.",
+   "alt": [
+    "Kerzen aus Soja- oder Rapswachs mit Vegan-Kennzeichnung"
+   ],
+   "off": "",
+   "q": "vegane Kerzen Sojawachs",
+   "own": "",
+   "kind": "other",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "pinsel,make-up-pinsel,schminkpinsel,bürste,haarbürste,rasierpinsel",
+   "t": "Pinsel und Bürsten",
+   "why": "Echthaarpinsel und Naturborsten stammen von Tieren.",
+   "alt": [
+    "Pinsel und Bürsten mit Synthetikborsten"
+   ],
+   "off": "",
+   "q": "vegane Pinsel Synthetikhaar",
+   "own": "",
+   "kind": "other",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "hundefutter,katzenfutter,hundesnack,leckerli",
+   "t": "Tierfutter",
+   "why": "Übliches Tierfutter enthält Fleisch.",
+   "alt": [
+    "Vegane Hundesnacks als Ergänzung"
+   ],
+   "off": "",
+   "q": "vegane Hundesnacks",
+   "own": "",
+   "kind": "other",
+   "guide": "",
+   "tip": "Sprich eine Futterumstellung vorher mit der Tierarztpraxis ab. Für Katzen ist rein pflanzliches Futter besonders heikel."
+  },
+  {
+   "k": "deo,deodorant,deospray",
+   "t": "Deo",
+   "why": "Deos können Bienenwachs oder Milchbestandteile enthalten. „Vegan“ sagt außerdem nichts über Tierversuche.",
+   "alt": [
+    "Deocreme oder Deostick von komplett veganen Marken"
+   ],
+   "off": "",
+   "q": "",
+   "own": "deodorant",
+   "kind": "care",
+   "guide": "/wissen/vegane-zahnpasta-deo/",
+   "tip": "",
+   "m": [
+    "Ben & Anna",
+    "Wild"
+   ]
+  },
+  {
+   "k": "serum,gesichtscreme,sonnencreme,lsf,gesichtspflege,tagescreme,nachtcreme",
+   "t": "Gesichtspflege und Sonnenschutz",
+   "why": "In Cremes stecken oft Bienenwachs, Wollfett oder tierisches Kollagen und Squalan.",
+   "alt": [
+    "Pflege mit Pflanzenölen und Hyaluron aus Fermentation",
+    "Sonnencreme mit Vegan-Kennzeichnung"
+   ],
+   "off": "",
+   "q": "",
+   "own": "serum|fluid",
+   "kind": "care",
+   "guide": "/wissen/vegan-kosmetik-erkennen/",
+   "tip": "",
+   "m": [
+    "i+m"
+   ]
+  },
+  {
+   "k": "kaffee,espresso,tee,kakao,wasser,limo,limonade,cola",
+   "t": "Kaffee, Tee und Limonade",
+   "why": "Kaffee, Tee und reines Kakaopulver sind von Natur aus vegan. Nicht vegan sind oft Instant-Cappuccino, Trinkschokolade mit Milchpulver und Limonaden mit dem Farbstoff Karmin (E 120).",
+   "alt": [
+    "Kaffee mit Hafer- oder Sojadrink",
+    "Reines Kakaopulver statt Trinkschokolade mit Milchpulver"
+   ],
+   "off": "",
+   "q": "",
+   "own": "",
+   "kind": "food",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "nudeln,pasta,spaghetti,reis,kartoffeln,gnocchi",
+   "t": "Nudeln, Reis und Kartoffeln",
+   "why": "Reis, Kartoffeln und Nudeln aus Hartweizen sind meist vegan. Frische Nudeln und Spätzle enthalten oft Ei, Gnocchi manchmal Milch oder Ei.",
+   "alt": [
+    "Trockene Nudeln aus Hartweizengrieß",
+    "Gnocchi ohne Ei und Milch"
+   ],
+   "off": "",
+   "q": "",
+   "own": "",
+   "kind": "food",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "brot,brötchen,toast,toastbrot,croissant,baguette",
+   "t": "Brot und Brötchen",
+   "why": "Einfaches Brot ist meist vegan. Milchbrötchen, Brioche und Croissants enthalten Butter, Milch oder Ei, manche Brote auch Honig.",
+   "alt": [
+    "Brot aus Mehl, Wasser, Hefe und Salz",
+    "Beim Bäcker nach Milch, Honig und Schmalz fragen"
+   ],
+   "off": "",
+   "q": "",
+   "own": "",
+   "kind": "food",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "obst,gemüse,nüsse,linsen,bohnen,kichererbsen,tofu,tempeh,seitan,hummus,falafel",
+   "t": "Obst, Gemüse, Hülsenfrüchte und Tofu",
+   "why": "Das ist von Natur aus vegan.",
+   "alt": [
+    "Du brauchst hier keinen Ersatz",
+    "Bei Fertigprodukten auf Milch, Honig und Ei achten"
+   ],
+   "off": "",
+   "q": "",
+   "own": "",
+   "kind": "food",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "hafermilch,sojamilch,mandelmilch,reismilch,kokosmilch,haferdrink,sojadrink,mandeldrink,pflanzendrink,pflanzenmilch",
+   "t": "Pflanzendrinks",
+   "why": "Hafer-, Soja-, Mandel-, Reis- und Kokosdrinks sind pflanzlich. Mischgetränke und Desserts damit können trotzdem Milch enthalten.",
+   "alt": [
+    "Sojadrink hat am meisten Eiweiß",
+    "Barista-Sorten schäumen besser",
+    "Sorten mit zugesetztem Calcium sind für jeden Tag die bessere Wahl"
+   ],
+   "off": "",
+   "q": "Haferdrink Barista",
+   "own": "",
+   "kind": "food",
+   "guide": "",
+   "tip": "",
+   "o": [
+    "haferdrink",
+    "sojadrink",
+    "mandeldrink"
+   ]
+  }
+ ]
+}
