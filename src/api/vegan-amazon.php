@@ -4,7 +4,7 @@ declare(strict_types=1);
  * Vegan-Finder: Produkte live über die offizielle Amazon Creators API (kein Auslesen von amazon.de).
  * POST {"q":"butter"}            -> {"ok":true,"items":[…],"at":"26.12.2026, 10:15"}   schnelle Suche (1 Anfrage)
  * POST {"q":"butter","tief":1}   -> breitere Suche (bis 4 Anfragen). Ohne Treffer wird NUR das Suchwort mit Datum notiert (keine IP), damit die Redaktion nachträgt.
- * GET ?offen=1 bzw. POST {"erledigt":["…"]} mit Kopfzeile X-Cron-Key -> notierte Suchwörter ansehen bzw. abhaken.
+ * GET ?offen=1 bzw. POST {"erledigt":["…"]} mit Kopfzeile X-Stats-Key -> notierte Suchwörter ansehen bzw. abhaken.
  * Gezeigt wird nur, was der Anbieter selbst in Titel oder Produktmerkmalen „vegan“ nennt. Preise nur aus der API, mit Zeitstempel, höchstens 1 Stunde alt.
  */
 require __DIR__ . '/lib/bootstrap.php';
@@ -16,7 +16,8 @@ function va_open(callable $fn): array {
     $N = $fn($L); if ($N !== $L) { ftruncate($h, 0); rewind($h); fwrite($h, json_encode($N, JSON_UNESCAPED_UNICODE)); }
     flock($h, LOCK_UN); fclose($h); return $N;
 }
-function va_admin(): bool { $k = (string)(pd_config()['cron_key'] ?? ''); return strlen($k) >= 16 && hash_equals($k, (string)($_SERVER['HTTP_X_CRON_KEY'] ?? '')); }
+const VA_KEY_SHA256 = 'e4b82795613d67f71b73f0a91b1d4c315f6a7503f8c7a9e17be64b956e60db9b'; // derselbe Schlüssel wie stats.php, hier als Kopfzeile X-Stats-Key
+function va_admin(): bool { $k = (string)($_SERVER['HTTP_X_STATS_KEY'] ?? ''); return strlen($k) >= 32 && hash_equals(VA_KEY_SHA256, hash('sha256', $k)); }
 
 function va_http(string $url, array $body, array $head = []): array {
     $c = curl_init($url);
