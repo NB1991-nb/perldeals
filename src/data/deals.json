@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "krups-proaroma-filterkaffeemaschine-mit-glaskanne-1-25l-fuellm-8zzo",
+      "asin": "B00KCL8ZZO",
+      "brand": "KRUPS",
+      "cat": "kitchen",
+      "now": 31.49,
+      "was": 47,
+      "title": {
+        "de": "KRUPS ProAroma Filterkaffeemaschine mit Glaskanne, 1,25L Füllmenge | 10-15 Tassen, 1050W, Schwarz, F30908",
+        "en": "KRUPS ProAroma Filterkaffeemaschine mit Glaskanne, 1,25L Füllmenge | 10-15 Tassen, 1050W, Schwarz, F30908"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 26.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-26T08:05:00+01:00",
+      "checked": "2026-12-26T08:05:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
       "id": "hot-wheels-racing-formel-1-rennstrecke-mit-3-spielzeugautos-st-nx6q",
       "asin": "B0G43WNX6Q",
       "brand": "Hot Wheels",
