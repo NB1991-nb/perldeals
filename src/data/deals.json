@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "amazon-fire-tv-stick-4k-max-und-amazon-ethernetadapter-31mp",
+      "asin": "B0FTMS31MP",
+      "brand": "Amazon",
+      "cat": "tv",
+      "now": 69.43,
+      "was": 131.98,
+      "title": {
+        "de": "Amazon Fire TV Stick 4K Max und Amazon Ethernetadapter",
+        "en": "Amazon Fire TV Stick 4K Max und Amazon Ethernetadapter"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 26.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-26T11:22:00+01:00",
+      "checked": "2026-12-26T11:22:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
       "id": "krups-proaroma-filterkaffeemaschine-mit-glaskanne-1-25l-fuellm-8zzo",
       "asin": "B00KCL8ZZO",
       "brand": "KRUPS",
