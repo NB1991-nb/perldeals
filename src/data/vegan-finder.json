@@ -729,6 +729,311 @@
     "sojadrink",
     "mandeldrink"
    ]
+  },
+  {
+   "k": "axtschutz,axt schutz,axtscheide,axthülle,messerscheide,messerschutz,klingenschutz,messertasche",
+   "t": "Axt- und Messerschutz",
+   "why": "Schutzhüllen für Klingen sind oft aus Leder.",
+   "alt": [
+    "Hüllen aus Nylon oder Canvas",
+    "Klingenschutz aus Kunststoff oder Gummi",
+    "Kork als Material für Messer"
+   ],
+   "off": "",
+   "q": "Axt Klingenschutz Nylon",
+   "own": "",
+   "kind": "other",
+   "guide": "",
+   "tip": "Achte darauf, dass die Hülle zur Klingenlänge passt."
+  },
+  {
+   "k": "handschuhe,lederhandschuhe,arbeitshandschuhe,gartenhandschuhe,winterhandschuhe,motorradhandschuhe,boxhandschuhe",
+   "t": "Handschuhe",
+   "why": "Viele Handschuhe sind aus Leder oder haben Wollfutter.",
+   "alt": [
+    "Synthetikleder oder Mikrofaser",
+    "Nylon mit Nitril-Beschichtung für Garten und Werkstatt",
+    "Fleece aus Polyester für den Winter"
+   ],
+   "off": "",
+   "q": "Handschuhe Synthetikleder",
+   "own": "",
+   "kind": "other",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "werkzeuggürtel,werkzeugtasche,werkzeugrolle",
+   "t": "Werkzeuggürtel und -taschen",
+   "why": "Werkzeuggürtel gibt es oft aus Leder.",
+   "alt": [
+    "Nylon oder Polyester",
+    "Kräftiges Canvas"
+   ],
+   "off": "",
+   "q": "Werkzeuggürtel Nylon",
+   "own": "",
+   "kind": "other",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "hundeleine,hundehalsband,halsband,hundegeschirr,katzenhalsband",
+   "t": "Leine und Halsband",
+   "why": "Leinen und Halsbänder sind häufig aus Leder oder Fettleder.",
+   "alt": [
+    "Gurtband aus Nylon",
+    "Biothane, ein beschichtetes Gurtband",
+    "Seil aus Kunstfaser oder Baumwolle"
+   ],
+   "off": "",
+   "q": "Hundeleine Biothane",
+   "own": "",
+   "kind": "other",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "uhrenarmband,uhrband,lederarmband,armband",
+   "t": "Armbänder",
+   "why": "Uhren- und Schmuckarmbänder sind oft aus Leder.",
+   "alt": [
+    "Edelstahl",
+    "Silikon oder Nylon",
+    "Kork"
+   ],
+   "off": "",
+   "q": "Uhrenarmband Silikon Nylon",
+   "own": "",
+   "kind": "other",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "handyhülle,lederhülle,laptoptasche,laptophülle,tablethülle",
+   "t": "Hüllen",
+   "why": "Bei Klapphüllen steht „Leder“ oft für echtes Leder.",
+   "alt": [
+    "Silikon oder TPU",
+    "Kunstleder",
+    "Filz aus Polyester, nicht aus Wolle"
+   ],
+   "off": "",
+   "q": "Handyhülle Silikon",
+   "own": "",
+   "kind": "other",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "sofa,couch,sessel,ledersofa,ledersessel,bürostuhl",
+   "t": "Sofa, Sessel und Bürostuhl",
+   "why": "Bezüge können aus Leder oder Wolle sein, Kissen Federn enthalten.",
+   "alt": [
+    "Bezug aus Kunstleder, Mikrofaser oder Baumwolle",
+    "Polster aus Schaumstoff statt Federn"
+   ],
+   "off": "",
+   "q": "Sessel Kunstleder",
+   "own": "",
+   "kind": "other",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "teppich,läufer,wollteppich,schaffell",
+   "t": "Teppich",
+   "why": "Viele Teppiche sind aus Schurwolle, Felle stammen vom Tier.",
+   "alt": [
+    "Baumwolle, Jute oder Sisal",
+    "Polypropylen oder Polyester",
+    "Kunstfell"
+   ],
+   "off": "",
+   "q": "Teppich Baumwolle Jute",
+   "own": "",
+   "kind": "other",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "wolldecke,kuscheldecke,wohndecke,tagesdecke",
+   "t": "Decken",
+   "why": "Wohndecken enthalten oft Schafwolle oder Kaschmir.",
+   "alt": [
+    "Baumwolle",
+    "Fleece oder Mikrofaser"
+   ],
+   "off": "",
+   "q": "Kuscheldecke Baumwolle",
+   "own": "",
+   "kind": "other",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "mütze,schal,socken,wollsocken,strickmütze,wintersocken",
+   "t": "Mütze, Schal und Socken",
+   "why": "Warme Strickware enthält oft Wolle, Alpaka oder Kaschmir.",
+   "alt": [
+    "Baumwolle oder Bambusviskose",
+    "Polyacryl oder Fleece"
+   ],
+   "off": "",
+   "q": "Mütze Acryl ohne Wolle",
+   "own": "",
+   "kind": "other",
+   "guide": "",
+   "tip": "Sieh auf das Etikett: Auch Mischgewebe enthält oft etwas Wolle."
+  },
+  {
+   "k": "matratze,topper,matratzenauflage,lattenrost",
+   "t": "Matratze und Topper",
+   "why": "Bezüge und Auflagen können Schurwolle, Seide oder Rosshaar enthalten.",
+   "alt": [
+    "Kern aus Schaumstoff oder Naturlatex",
+    "Bezug aus Baumwolle, Tencel oder Polyester"
+   ],
+   "off": "",
+   "q": "Matratze ohne Schurwolle",
+   "own": "",
+   "kind": "other",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "schuhcreme,schuhpflege,lederfett,lederpflege,imprägnierspray,schuhwachs",
+   "t": "Schuhpflege",
+   "why": "Schuhcreme und Lederfett enthalten oft Bienenwachs oder Wollfett (Lanolin).",
+   "alt": [
+    "Pflege mit Carnaubawachs",
+    "Für Synthetik reicht meist ein feuchtes Tuch"
+   ],
+   "off": "",
+   "q": "vegane Schuhcreme",
+   "own": "",
+   "kind": "other",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "lenkradbezug,lenkradhülle,autositzbezug,sitzbezug,sitzbezüge,schonbezug",
+   "t": "Autobezüge",
+   "why": "Lenkrad- und Sitzbezüge sind oft aus Leder oder Lammfell.",
+   "alt": [
+    "Kunstleder oder Mikrofaser",
+    "Polyester oder Neopren"
+   ],
+   "off": "",
+   "q": "Lenkradbezug Mikrofaser",
+   "own": "",
+   "kind": "other",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "fahrradsattel,sattel,ledersattel",
+   "t": "Fahrradsattel",
+   "why": "Manche Sättel haben einen Bezug aus Leder.",
+   "alt": [
+    "Bezug aus Kunststoff oder Kunstleder",
+    "Gelsattel mit Kunststoffbezug"
+   ],
+   "off": "",
+   "q": "Fahrradsattel Kunstleder",
+   "own": "",
+   "kind": "other",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "fußball,basketball,volleyball,handball,lederball",
+   "t": "Bälle",
+   "why": "Bälle sind heute meist aus Kunststoff, einzelne aber noch aus Leder.",
+   "alt": [
+    "Bälle aus Synthetikleder",
+    "Bälle aus Gummi"
+   ],
+   "off": "",
+   "q": "Fußball Synthetikleder",
+   "own": "",
+   "kind": "other",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "klebstoff,holzleim,leim,bastelkleber,knochenleim,perlleim",
+   "t": "Leim und Klebstoff",
+   "why": "Knochen-, Haut- und Perlleim stammen vom Tier.",
+   "alt": [
+    "Weißleim auf Kunstharzbasis",
+    "Kleber auf Stärkebasis"
+   ],
+   "off": "",
+   "q": "veganer Kleber",
+   "own": "",
+   "kind": "other",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "wandfarbe,holzlasur,holzöl,möbelwachs,schellack,bohnerwachs",
+   "t": "Farben, Öle und Wachse",
+   "why": "Naturfarben können Milcheiweiß (Kasein) enthalten, Möbelwachs oft Bienenwachs. Schellack stammt von Läusen.",
+   "alt": [
+    "Leinöl oder Hartwachsöl mit Carnaubawachs",
+    "Farben, die der Hersteller vegan nennt"
+   ],
+   "off": "",
+   "q": "vegane Wandfarbe",
+   "own": "",
+   "kind": "other",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "kondom,kondome",
+   "t": "Kondome",
+   "why": "Bei der Herstellung von Latex wird teils Milcheiweiß (Kasein) verwendet.",
+   "alt": [
+    "Kondome, die der Hersteller vegan nennt"
+   ],
+   "off": "",
+   "q": "vegane Kondome",
+   "own": "",
+   "kind": "other",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "zahnseide",
+   "t": "Zahnseide",
+   "why": "Zahnseide kann aus echter Seide sein oder Bienenwachs enthalten.",
+   "alt": [
+    "Zahnseide aus Kunstfaser oder Maisstärke",
+    "Beschichtung mit Pflanzenwachs"
+   ],
+   "off": "",
+   "q": "vegane Zahnseide",
+   "own": "",
+   "kind": "other",
+   "guide": "",
+   "tip": ""
+  },
+  {
+   "k": "gitarrengurt,gitarre,gitarrensaiten",
+   "t": "Gitarre und Gurt",
+   "why": "Gurte sind oft aus Leder, Sättel mancher Gitarren aus Knochen.",
+   "alt": [
+    "Gurt aus Nylon oder Baumwolle",
+    "Sattel aus Kunststoff"
+   ],
+   "off": "",
+   "q": "Gitarrengurt Nylon Baumwolle",
+   "own": "",
+   "kind": "other",
+   "guide": "",
+   "tip": ""
   }
  ]
 }

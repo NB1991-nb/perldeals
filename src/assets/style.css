@@ -948,7 +948,7 @@ a.hs-geld,a.hs-geld:hover{text-decoration:none}
 .vf-card{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:15px 16px;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow-wrap:anywhere}
 .vf-card strong{font:700 16.5px/1.35 var(--f-body)}.vf-m{color:var(--muted);font-size:14.5px}
 .vf-b{font:600 13px/1 var(--f-body);padding:6px 10px;border-radius:999px;border:1px solid var(--accent)}
-.vf-ok{background:var(--accent);color:var(--accent-ink)}.vf-un{background:transparent;color:var(--ink);border:1.5px dashed var(--hot)}
+.vf-ok{background:var(--accent);color:var(--accent-ink)}.vf-ne{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}.vf-un{background:transparent;color:var(--ink);border:1.5px dashed var(--hot)}
 .vf-note{margin:0;font-size:14.5px;border-left:3px solid var(--hot);padding-left:10px}
 .vf-go{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:auto 0 0!important;padding-top:6px}.vf-go .btn{font-size:14.5px;padding:10px 15px}.vf-src{font-size:14.5px}
 .vf-slot:empty{display:none}.vf-tip{font-size:15px}.vf-wait{margin:20px 0;color:var(--muted)}
@@ -1016,3 +1016,6 @@ a.hs-geld,a.hs-geld:hover{text-decoration:none}
 [data-s=search]~.vf-form{animation-duration:1.4s}
 @keyframes vfRand{to{--vfa:360deg}}
 @media(prefers-reduced-motion:reduce){.vf-form{animation:none}}
+
+.vf-deep{margin-top:26px}.vf-deep .btn:disabled{opacity:1;cursor:progress}
+.vf-out .vf-sec{scroll-margin-top:210px}
