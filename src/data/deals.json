@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "krysenix-pg2-kabelgebundenes-gaming-headset-fuer-ps4-ps5-pc-xb-w6w4",
+      "asin": "B0HGX8W6W4",
+      "brand": "Krysenix",
+      "cat": "computer",
+      "now": 22.99,
+      "was": 35.99,
+      "title": {
+        "de": "Krysenix PG2 Kabelgebundenes Gaming Headset für PS4, PS5, PC, Xbox,Switch | Surround Sound, 50mm Treiber, Multiplattform Gaming …",
+        "en": "Krysenix PG2 Kabelgebundenes Gaming Headset für PS4, PS5, PC, Xbox,Switch | Surround Sound, 50mm Treiber, Multiplattform Gaming …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 26.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Krysenix Store (Marketplace).",
+        "en": "Amazon price via Amazon API on 26.12.2026; reference = list price (RRP) per Amazon. Sold by Krysenix Store (marketplace)."
+      },
+      "added": "2026-12-26T14:22:00+01:00",
+      "checked": "2026-12-26T14:22:00+01:00",
+      "validUntil": "2026-12-30"
+    },
+    {
       "id": "kopfhoerer-kabellos-bluetooth-5-4-70h-in-ear-bluetooth-sportko-s1dg",
       "asin": "B0HVBYS1DG",
       "brand": "Ordtop",

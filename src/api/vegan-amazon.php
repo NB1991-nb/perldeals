@@ -83,7 +83,12 @@ function va_tierisch(string $x): bool {
     $x = preg_replace('/(kunst|pu-?|öko)\s?-?leder\w*|(veganes|synthetisches|künstliches)\s+leder|leder-?(imitat|optik|look|ersatz|ähnlich)\w*|(pu|faux|vegan|synthetic|artificial)[ -]leather|(ohne|kein|keine|frei von)\s+(echtes\s+|echte\s+|tierische\w*\s+)?(leder|wolle|daunen|federn|pelz|fell|seide)|(baum|stahl|stein|glas|mineral|holz)woll\w*|kunst(fell|pelz|seide)|filz(stift|gleiter)\w*|(web|teddy)pelz|\bwollen\b|seiden(matt|glanz|glänzend)\w*|feder(leicht|stahl|ung|kraft|mechanismus|scharnier)\w*|(spiral|stahl|druck|zug|sprung|blatt|schrauben)federn?/iu', ' ', $x);
     return (bool)preg_match('/leder|leather|nubuk|velours(?!stoff)|(?<!\p{L})woll|wolle(?!\p{L})|(?<!\p{L})wool|merino|filz|(?<!trommel)fell(?!\p{L})|pelz|(?<!\p{L})fur(?!\p{L})|daune|federn(?!\p{L})|(?<!zahn)seide|(?<!\p{L})(silk|horn|bone|knochen)(?!\p{L})|büffel|hirsch|geweih|perlmutt|elfenbein|rosshaar|ziegenhaar|dachshaar|pferdehaar|borsten vom schwein|schweineborst|naturborst|kaschmir|cashmere|angora|mohair|alpaka|bienenwachs|beeswax|lanolin|gelatine|schellack|kasein|kollagen/iu', $x);
 }
-const VA_MAT = ['Nylon' => 'nylon', 'Polyester' => 'polyester', 'Kunstleder' => 'kunstleder|pu-?leder|veganes leder|lederimitat', 'Silikon' => 'silikon', 'Kork' => 'kork', 'Baumwolle' => 'baumwolle|cotton', 'Canvas' => 'canvas|segeltuch', 'Mikrofaser' => 'mikrofaser', 'Leinen' => 'leinen', 'Gummi' => 'gummi|neopren', 'Kunststoff' => 'kunststoff|polypropylen|polyethylen|plastik|abs\b|tpu\b|kydex|polyamid', 'Edelstahl' => 'edelstahl', 'Aluminium' => 'aluminium', 'Stahl' => 'stahl|metall', 'Holz' => 'holz|bambus', 'Glas' => 'glas', 'Keramik' => 'keramik|porzellan'];
+/* Bei einem einzelnen Suchwort zählt der Titelanfang: „Nagellack … ohne UV-Lampe“ ist keine Lampe, „Gurt für Gitarre“ keine Gitarre. */
+function va_haupt(string $title, array $words): bool {
+    if (count($words) !== 1) return true;
+    return va_passt(preg_replace('/(?<!\p{L})(ohne|für|fürs|unter|passend zu)\s+(\p{L}+\s+)?[\p{L}-]+/iu', ' ', mb_substr($title, 0, 75)), $words) > 0;
+}
+const VA_MAT = ['Nylon' => 'nylon', 'Polyester' => 'polyester', 'Kunstleder' => 'kunstleder|pu-?leder|veganes leder|lederimitat', 'Silikon' => 'silikon', 'Kork' => 'kork(?!en)', 'Baumwolle' => 'baumwolle|cotton', 'Canvas' => 'canvas|segeltuch', 'Mikrofaser' => 'mikrofaser', 'Leinen' => 'leinen', 'Gummi' => 'gummi|neopren', 'Kunststoff' => 'kunststoff|polypropylen|polyethylen|plastik|abs\b|tpu\b|kydex|polyamid', 'Edelstahl' => 'edelstahl', 'Aluminium' => 'aluminium', 'Stahl' => 'stahl|metall', 'Holz' => '(?:aus|echt|massiv)[ -]?(?:\p{L}+[ -])?holz|holz(?:griff|stiel|rahmen|gestell|fuß|füße)|massivholz|bambus|hickory|\p{L}+holz(?=griff|stiel)', 'Glas' => 'glas(?!faser)', 'Keramik' => 'keramik|porzellan'];
 function va_material(string $title, string $feat): string {
     foreach ([$title, $feat] as $x) { $m = []; foreach (VA_MAT as $n => $re) if (preg_match("/(?<!\\p{L})(?:$re)/iu", $x)) $m[] = $n; if ($m) return implode(', ', array_slice($m, 0, 2)); }
     return '';
@@ -120,7 +125,7 @@ function va_pick(array $items, array $words, array $bad, array &$seen, bool $all
         $img = $it['images']['primary']['large']['url'] ?? $it['images']['primary']['medium']['url'] ?? '';
         if (!is_string($img) || !str_starts_with($img, 'https://m.media-amazon.com/')) $img = '';
         $p = $l['price']['money']['amount'] ?? $l['price']['amount'] ?? null;
-        $hit = va_passt($title . ' ' . $brand, $words); if ($v0 && !$hit) continue;
+        $hit = va_passt($title . ' ' . $brand, $words); if ($v0 && !$hit) continue; if ($hit === 2 && !va_haupt($title, $words)) $hit = 1;
         $seen[$a] = true;
         $out[] = ['a' => $a, 't' => $title, 'b' => $brand, 'im' => $img, 'p' => is_numeric($p) ? (float)$p : null, 'v' => $inT ? 2 : ($inF ? 1 : 0), 'm' => $v0 ? va_material($title, $feat) : '', 'h' => $hit];
     }
@@ -139,7 +144,7 @@ try {
     $term = implode(' ', $words); if (mb_strlen($term) < 3 || mb_strlen($term) > 60) pd_fail(400, 'invalid');
     $deep = !empty($b['tief']); $lock = !empty($b['locker']); $nur = !empty($b['nur']);
     if (!pd_rate('vegan-a|' . pd_ip_key(), 20, 60) || !pd_rate('vegan-a-h|' . pd_ip_key(), 150, 3600) || ($deep && !pd_rate('vegan-a-t|' . pd_ip_key(), 10, 3600))) pd_fail(429, 'rate');
-    $f = va_dir() . '/a-' . pd_hmac('va|3|' . ($deep ? 't|' : '') . ($lock ? 'l|' : '') . ($nur ? 'n|' : '') . $term) . '.json';
+    $f = va_dir() . '/a-' . pd_hmac('va|4|' . ($deep ? 't|' : '') . ($lock ? 'l|' : '') . ($nur ? 'n|' : '') . $term) . '.json';
     if (is_file($f) && filemtime($f) > time() - 3300 && is_array($c = json_decode((string)file_get_contents($f), true))) pd_json($c);
     $bad = json_decode((string)@file_get_contents(pd_webroot() . '/data/vegan-marken-nein.json'), true) ?: [];
     $seen = []; $L = []; $ok = false;

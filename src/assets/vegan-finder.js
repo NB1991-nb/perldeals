@@ -68,7 +68,7 @@
   function amzCard(p, care) {
     var li = el("li", "vf-card"); put(li, p.im);
     if (p.v) li.appendChild(badge(p.v === 2, p.v === 2 ? "Vegan laut Anbieter" : "Bitte prüfen"));
-    else li.appendChild(el("span", "vf-b " + (p.m ? "vf-ne" : "vf-un"), p.m ? "Material: " + p.m : "Material nicht genannt"));
+    else li.appendChild(el("span", "vf-b " + (p.m ? "vf-ne" : "vf-un"), p.m ? "Genanntes Material: " + p.m : "Material nicht genannt"));
     var t = el("strong", "", p.t.length > 95 ? p.t.slice(0, 95).replace(/\s+\S*$/, "") + " …" : p.t); t.title = p.t; li.appendChild(t);
     li.appendChild(el("span", "vf-m", [p.b, p.p ? euro(p.p) : ""].filter(Boolean).join(" · ")));
     if (p.v === 0) li.appendChild(el("p", "vf-note", p.m ? "Der Anbieter nennt kein tierisches Material, aber auch keine Vegan-Angabe." : "Keine Vegan-Angabe. Frag vor dem Kauf nach dem Material."));
