@@ -3,6 +3,44 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "babyliss-haartrockner-pro-power-leistungsstarker-2300w-foehn-s-k36h",
+      "asin": "B0D6YPK36H",
+      "brand": "BaByliss",
+      "cat": "beauty",
+      "now": 49.9,
+      "was": 99.9,
+      "title": {
+        "de": "BaByliss Haartrockner Pro Power – Leistungsstarker 2300W Föhn, Schwarz | Professioneller haarföhn mit Salon-AC-Motor, Anti-Frizz Ionen …",
+        "en": "BaByliss Haartrockner Pro Power – Leistungsstarker 2300W Föhn, Schwarz | Professioneller haarföhn mit Salon-AC-Motor, Anti-Frizz Ionen …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 27.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 27.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-27T15:22:00+01:00",
+      "checked": "2026-12-27T15:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
+      "id": "cecotec-kaffeevollautomat-cremmaet-stretta-steam-19-bar-1500-w-4jsf",
+      "asin": "B0HHNS4JSF",
+      "brand": "Cecotec",
+      "cat": "kitchen",
+      "now": 169.99,
+      "was": 248.9,
+      "title": {
+        "de": "Cecotec Kaffeevollautomat Cremmaet Stretta Steam, 19 bar, 1500 W, 1,1 L | Integrierter Milchaufschäumer, 150-g-Bohnenbehälter, 7 bis 12 …",
+        "en": "Cecotec Kaffeevollautomat Cremmaet Stretta Steam, 19 bar, 1500 W, 1,1 L | Integrierter Milchaufschäumer, 150-g-Bohnenbehälter, 7 bis 12 …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 27.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 27.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-27T15:22:00+01:00",
+      "checked": "2026-12-27T15:22:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
       "id": "bluetooth-kopfhoerer-mit-adaptive-hybride-aktive-geraeuschunte-5nf1",
       "asin": "B0HQ3H5NF1",
       "brand": "xinwld",
