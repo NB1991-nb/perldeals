@@ -3,6 +3,82 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "hyperx-pulsefire-core-rgb-gaming-maus-fjj2",
+      "asin": "B07H3GFJJ2",
+      "brand": "HyperX",
+      "cat": "computer",
+      "now": 17.99,
+      "was": 39.99,
+      "title": {
+        "de": "HyperX Pulsefire Core – RGB Gaming Maus",
+        "en": "HyperX Pulsefire Core – RGB Gaming Maus"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 27.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 27.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-27T13:22:00+01:00",
+      "checked": "2026-12-27T13:22:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "uninell-home-akku-staubsauger-kabellos-60kpa-650w-75min-mit-se-9sqr",
+      "asin": "B0GY979SQR",
+      "brand": "UNINELL HOME",
+      "cat": "home",
+      "now": 89.99,
+      "was": 169.99,
+      "title": {
+        "de": "UNINELL HOME Akku Staubsauger Kabellos 60KPa/650W/75Min mit Selbststehend | AkkuStaubsauger mit LED Touchscreen/Anti-Tangle-Bürste …",
+        "en": "UNINELL HOME Akku Staubsauger Kabellos 60KPa/650W/75Min mit Selbststehend | AkkuStaubsauger mit LED Touchscreen/Anti-Tangle-Bürste …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 27.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Eastglow Global (Marketplace).",
+        "en": "Amazon price via Amazon API on 27.12.2026; reference = list price (RRP) per Amazon. Sold by Eastglow Global (marketplace)."
+      },
+      "added": "2026-12-27T13:22:00+01:00",
+      "checked": "2026-12-27T13:22:00+01:00",
+      "validUntil": "2027-01-07"
+    },
+    {
+      "id": "mlikero-sammelalbum-karten-360-seitentaschen-gross-sammelkarte-kzr2",
+      "asin": "B0D2L8KZR2",
+      "brand": "Mlikero",
+      "cat": "toys",
+      "now": 8.99,
+      "was": 12.99,
+      "title": {
+        "de": "Mlikero Sammelalbum Karten, 360 Seitentaschen groß Sammelkarten Album, Sammelheft Sammelkarten Ordner Geschenk für Karten Sammler und …",
+        "en": "Mlikero Sammelalbum Karten, 360 Seitentaschen groß Sammelkarten Album, Sammelheft Sammelkarten Ordner Geschenk für Karten Sammler und …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 27.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch qingjstore (Marketplace).",
+        "en": "Amazon price via Amazon API on 27.12.2026; reference = list price (RRP) per Amazon. Sold by qingjstore (marketplace)."
+      },
+      "added": "2026-12-27T13:22:00+01:00",
+      "checked": "2026-12-27T13:22:00+01:00",
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "kivy-trinkflasche-1l-aus-tritan-kohlensaeure-geeignet-auslaufs-8n9p",
+      "asin": "B0DDRF8N9P",
+      "brand": "KIVY",
+      "cat": "sport",
+      "now": 19.99,
+      "was": 26.9,
+      "title": {
+        "de": "KIVY Trinkflasche 1l aus Tritan - Kohlensäure geeignet & Auslaufsicher | Für Sport, Schule & Büro - Sport Trinkflasche Gym …",
+        "en": "KIVY Trinkflasche 1l aus Tritan - Kohlensäure geeignet & Auslaufsicher | Für Sport, Schule & Büro - Sport Trinkflasche Gym …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 27.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch KIVY (Marketplace).",
+        "en": "Amazon price via Amazon API on 27.12.2026; reference = list price (RRP) per Amazon. Sold by KIVY (marketplace)."
+      },
+      "added": "2026-12-27T13:22:00+01:00",
+      "checked": "2026-12-27T13:22:00+01:00",
+      "validUntil": "2027-01-01"
+    },
+    {
       "id": "haartrockner-1800w-kompakter-ionen-foehn-mit-klappbarem-griff-1z4p",
       "asin": "B0HMLC1Z4P",
       "brand": "Kryvoth",
