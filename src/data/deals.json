@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "bluetooth-kopfhoerer-mit-adaptive-hybride-aktive-geraeuschunte-5nf1",
+      "asin": "B0HQ3H5NF1",
+      "brand": "xinwld",
+      "cat": "headphones",
+      "now": 25.99,
+      "was": 39.99,
+      "title": {
+        "de": "Bluetooth Kopfhörer mit Adaptive Hybride Aktive Geräuschunterdrückung,50Std | 45dB ANC,Bluetooth 5.4 Kopfhörer mit 8 EQ-Modu,In Ear …",
+        "en": "Bluetooth Kopfhörer mit Adaptive Hybride Aktive Geräuschunterdrückung,50Std | 45dB ANC,Bluetooth 5.4 Kopfhörer mit 8 EQ-Modu,In Ear …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 27.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch xinwld Shop (Marketplace).",
+        "en": "Amazon price via Amazon API on 27.12.2026; reference = list price (RRP) per Amazon. Sold by xinwld Shop (marketplace)."
+      },
+      "added": "2026-12-27T14:22:00+01:00",
+      "checked": "2026-12-27T14:22:00+01:00",
+      "validUntil": "2027-01-05"
+    },
+    {
       "id": "hyperx-pulsefire-core-rgb-gaming-maus-fjj2",
       "asin": "B07H3GFJJ2",
       "brand": "HyperX",
