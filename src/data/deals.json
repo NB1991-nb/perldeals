@@ -3,6 +3,82 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "haartrockner-1800w-kompakter-ionen-foehn-mit-klappbarem-griff-1z4p",
+      "asin": "B0HMLC1Z4P",
+      "brand": "Kryvoth",
+      "cat": "beauty",
+      "now": 23.99,
+      "was": 95.99,
+      "title": {
+        "de": "Haartrockner 1800W, kompakter Ionen-Föhn mit klappbarem Griff, 3 Temperaturstufen, schnelles Trocknen & Anti-Frizz, Magnetfilter, inkl. …",
+        "en": "Haartrockner 1800W, kompakter Ionen-Föhn mit klappbarem Griff, 3 Temperaturstufen, schnelles Trocknen & Anti-Frizz, Magnetfilter, inkl. …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 27.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch JIUYI-DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 27.12.2026; reference = list price (RRP) per Amazon. Sold by JIUYI-DE (marketplace)."
+      },
+      "added": "2026-12-27T12:22:00+01:00",
+      "checked": "2026-12-27T12:22:00+01:00",
+      "validUntil": "2027-01-08"
+    },
+    {
+      "id": "profi-foehn-2000w-haartrockner-ionen-leise-kraftvoll-3-tempera-1fvn",
+      "asin": "B0HT3X1FVN",
+      "brand": "Kryvoth",
+      "cat": "beauty",
+      "now": 31.99,
+      "was": 89.99,
+      "title": {
+        "de": "Profi Föhn 2000W Haartrockner Ionen – Leise & Kraftvoll, 3 Temperaturstufen mit Kaltluft & Überhitzungsschutz, Klappbarer Reiseföhn mit …",
+        "en": "Profi Föhn 2000W Haartrockner Ionen – Leise & Kraftvoll, 3 Temperaturstufen mit Kaltluft & Überhitzungsschutz, Klappbarer Reiseföhn mit …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 27.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Luantian-DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 27.12.2026; reference = list price (RRP) per Amazon. Sold by Luantian-DE (marketplace)."
+      },
+      "added": "2026-12-27T12:22:00+01:00",
+      "checked": "2026-12-27T12:22:00+01:00",
+      "validUntil": "2027-01-08"
+    },
+    {
+      "id": "star-wars-outlaws-standard-edition-playstation-5-std8",
+      "asin": "B0CZS3STD8",
+      "brand": "Ubisoft",
+      "cat": "computer",
+      "now": 12.99,
+      "was": 29.99,
+      "title": {
+        "de": "Star Wars Outlaws - Standard Edition - [PlayStation 5]",
+        "en": "Star Wars Outlaws - Standard Edition - [PlayStation 5]"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 27.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 27.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-27T12:22:00+01:00",
+      "checked": "2026-12-27T12:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "lego-speed-champions-ferrari-sf-24-f1-rennauto-77242-spielzeug-bv6r",
+      "asin": "B0DHSBBV6R",
+      "brand": "LEGO",
+      "cat": "toys",
+      "now": 16.99,
+      "was": 26.99,
+      "title": {
+        "de": "LEGO Speed Champions Ferrari SF-24 F1 Rennauto 77242 | Spielzeug ab 10 Jahren, Jungen & Mädchen, Modellauto mit Fahrer Minifigur …",
+        "en": "LEGO Speed Champions Ferrari SF-24 F1 Rennauto 77242 | Spielzeug ab 10 Jahren, Jungen & Mädchen, Modellauto mit Fahrer Minifigur …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 27.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 27.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-27T12:22:00+01:00",
+      "checked": "2026-12-27T12:22:00+01:00",
+      "validUntil": "2027-01-01"
+    },
+    {
       "id": "sandisk-ultra-android-microsdxc-uhs-i-speicherkarte-256-gb-ada-73pj",
       "asin": "B0B7NV73PJ",
       "brand": "SANDISK",
