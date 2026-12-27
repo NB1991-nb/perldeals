@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "brita-filterkartuschen-classic-3er-pack-geeignet-fuer-aeltere-4g2z",
+      "asin": "B000094G2Z",
+      "brand": "BRITA",
+      "cat": "kitchen",
+      "now": 9.09,
+      "was": 15.65,
+      "title": {
+        "de": "BRITA Filterkartuschen Classic 3er Pack | Geeignet für ältere BRITA Wasserfilter, reduziert Chlor und geschmacksstörende Stoffe im …",
+        "en": "BRITA Filterkartuschen Classic 3er Pack | Geeignet für ältere BRITA Wasserfilter, reduziert Chlor und geschmacksstörende Stoffe im …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 27.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 27.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-27T16:22:00+01:00",
+      "checked": "2026-12-27T16:22:00+01:00",
+      "validUntil": "2027-01-01"
+    },
+    {
       "id": "babyliss-haartrockner-pro-power-leistungsstarker-2300w-foehn-s-k36h",
       "asin": "B0D6YPK36H",
       "brand": "BaByliss",
