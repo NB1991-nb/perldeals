@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "sandisk-ultra-android-microsdxc-uhs-i-speicherkarte-256-gb-ada-73pj",
+      "asin": "B0B7NV73PJ",
+      "brand": "SANDISK",
+      "cat": "computer",
+      "now": 23.95,
+      "was": 52.99,
+      "title": {
+        "de": "SanDisk Ultra Android microSDXC UHS-I Speicherkarte 256 GB + Adapter (Für Smartphones und Tablets, A1, Class 10, U1, Full HD-Videos …",
+        "en": "SanDisk Ultra Android microSDXC UHS-I Speicherkarte 256 GB + Adapter (Für Smartphones und Tablets, A1, Class 10, U1, Full HD-Videos …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 27.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Quality Value Supplies (Marketplace).",
+        "en": "Amazon price via Amazon API on 27.12.2026; reference = list price (RRP) per Amazon. Sold by Quality Value Supplies (marketplace)."
+      },
+      "added": "2026-12-27T09:22:00+01:00",
+      "checked": "2026-12-27T09:22:00+01:00",
+      "validUntil": "2027-01-01"
+    },
+    {
       "id": "colourcoco-11-teiliges-topfset-induktions-antihaftbeschichtete-h75x",
       "asin": "B0HBWWH75X",
       "brand": "Colourcoco",
