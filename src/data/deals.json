@@ -3,6 +3,63 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "ninja-dual-zone-digitale-heissluftfritteuse-9-5-l-6-in-1-metal-wh9m",
+      "asin": "B0F4KHWH9M",
+      "brand": "Ninja",
+      "cat": "kitchen",
+      "now": 149.99,
+      "was": 229.99,
+      "title": {
+        "de": "Ninja Dual Zone digitale Heißluftfritteuse, 9,5 L, 6-in-1, Metallic Grau | 2 Schubladen, Heißluft-Frittieren, Max Crisp, Rösten …",
+        "en": "Ninja Dual Zone digitale Heißluftfritteuse, 9,5 L, 6-in-1, Metallic Grau | 2 Schubladen, Heißluft-Frittieren, Max Crisp, Rösten …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 27.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Elektro Enzinger GmbH (Marketplace).",
+        "en": "Amazon price via Amazon API on 27.12.2026; reference = list price (RRP) per Amazon. Sold by Elektro Enzinger GmbH (marketplace)."
+      },
+      "added": "2026-12-27T17:22:00+01:00",
+      "checked": "2026-12-27T17:22:00+01:00",
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "arethone-wasserfilter-fuer-philips-aquaclean-ca6903-10-ca6903-r477",
+      "asin": "B0D3CWR477",
+      "brand": "ARETHONE",
+      "cat": "kitchen",
+      "now": 28.82,
+      "was": 39.99,
+      "title": {
+        "de": "ARETHONE Wasserfilter für Philips AquaClean CA6903/10 CA6903/22, 10 Stück | Ersatzfilter für Philips Aqua Clean CA6707 Saeco Latte Go …",
+        "en": "ARETHONE Wasserfilter für Philips AquaClean CA6903/10 CA6903/22, 10 Stück | Ersatzfilter für Philips Aqua Clean CA6707 Saeco Latte Go …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 27.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch ARETHONE (Marketplace).",
+        "en": "Amazon price via Amazon API on 27.12.2026; reference = list price (RRP) per Amazon. Sold by ARETHONE (marketplace)."
+      },
+      "added": "2026-12-27T17:22:00+01:00",
+      "checked": "2026-12-27T17:22:00+01:00",
+      "validUntil": "2026-12-27"
+    },
+    {
+      "id": "jummico-automatische-katzentoilette-xxl-offene-intelligente-se-zl6p",
+      "asin": "B0HN29ZL6P",
+      "brand": "JUMMICO",
+      "cat": "home",
+      "now": 139.79,
+      "was": 187.99,
+      "title": {
+        "de": "JUMMICO Automatische Katzentoilette, XXL Offene intelligente selbstreinigende Katzentoilette, APP-Steuerung, 6 Sicherheitsfunktionen …",
+        "en": "JUMMICO Automatische Katzentoilette, XXL Offene intelligente selbstreinigende Katzentoilette, APP-Steuerung, 6 Sicherheitsfunktionen …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 27.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 27.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-27T17:22:00+01:00",
+      "checked": "2026-12-27T17:22:00+01:00",
+      "validUntil": "2027-01-07"
+    },
+    {
       "id": "brita-filterkartuschen-classic-3er-pack-geeignet-fuer-aeltere-4g2z",
       "asin": "B000094G2Z",
       "brand": "BRITA",
