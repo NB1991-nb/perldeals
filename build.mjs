@@ -401,7 +401,13 @@ function buildShopIndex(lang){
   layout({lang, pathFor: l => l === "en" ? "/en/shop/" : "/shop/", title: de ? `Alle Shops A–Z: Angebote und Gutscheine ${MONTH_DE} · perldeals` : `All shops A–Z: deals and coupons · perldeals`, description: de ? `Alle ${ks.length} Shops bei perldeals von A bis Z: aktuelle Angebote mit Preisverlauf und Gutscheine je Shop, täglich geprüft.` : `All ${ks.length} shops on perldeals from A to Z: current deals with price history and coupons per shop, checked daily.`, body, ld: [{"@context": "https://schema.org", ...cr.ld}]});
 }
 
+/* 27.12. (Nico: „Mach beides ja“ – weniger, dafür stärkere Seiten bei Google): nur für Google noindex und nicht in der Sitemap, Bing/ChatGPT dürfen weiter.
+   Grundlage Search Console 3 Monate: einzelne Karten-Preisseiten 0 Einblendungen, englische Deal-Seiten ohne Kaufberatung 2 Klicks.
+   Rückgängig: GOOGLE_DUENN immer false liefern. Shop-/EN-Gutscheinseiten ohne Inhalt: idx direkt an der jeweiligen Seite. */
+const GOOGLE_DUENN = (lang, path) => /^\/reseller\/pokemon-preisindex\/[^/]+\/[^/]+\/$/.test(path)
+  || (lang === "en" && /^\/en\/deals\/[^/]+\/$/.test(path) && !GUIDES[path.split("/")[3]]);
 function layout({lang, pathFor, title, description, body, ld = [], bodyClass = "", type = "website", noindex = false, idx = "", scripts = [], image = "", single = false, lastmod = "", esPath = ""}){
+  if (!noindex && !idx) { try { if (GOOGLE_DUENN(lang, pathFor(lang) || "")) idx = "google"; } catch (e) {} }
   // 13.11.: Seiten ohne eigenes Bild bekommen eine Text-Teilen-Karte (scripts/og-pages.mjs rendert sie nach dem Build)
   let img = image;
   if (!img && !noindex) { try { const pth = pathFor(lang) || "/"; const slug = (pth.replace(/^\/|\/$/g, "").replace(/[^a-z0-9]+/gi, "-") || "start").slice(0, 120); img = `/assets/og/page/${slug}.jpg${/^\/(geld\/(ratgeber|anbieter)|vegan-|shop-check)/.test(pth) ? "?v=2" : ""}`; /* v=2: Facebook merkt sich alte Bilder je Adresse */ OG_PAGES.set(slug, {t: title.replace(/ · perldeals$/, ""), p: pth}); } catch (e) {} }
@@ -834,7 +840,7 @@ function buildShop(lang, k){
   const ld = [{"@context":"https://schema.org","@type":"CollectionPage","name":h,"description":desc,"url":BASE+R.shop[lang](k)},
     {"@context":"https://schema.org","@type":"FAQPage","mainEntity":faq.map(f=>({"@type":"Question","name":f[0],"acceptedAnswer":{"@type":"Answer","text":f[1]}}))},
     {"@context":"https://schema.org", ...cr.ld}];
-  layout({lang, single: de, noindex: !de, pathFor:l=>R.shop[l](k), title:`${h} ${de?"heute":"today"} · perldeals`, description:desc, body, ld});
+  layout({lang, single: de, noindex: !de, idx: DATA.deals.filter(x => x.shop === k || (k === "amazon" && !x.shop)).length < 3 ? "google" : "", pathFor:l=>R.shop[l](k), title:`${h} ${de?"heute":"today"} · perldeals`, description:desc, body, ld});
 }
 
 function travelPartners(lang){
@@ -1535,7 +1541,7 @@ function buildCoupon(lang, k, name){
     ${de ? exploreBox("Weiter stöbern", ["/gutscheine/amazon/"].filter(() => k === "amazon")) : ""}
   </div>`;
   const ld = [faqLd(faq), {"@context":"https://schema.org", ...cr.ld}, {"@context":"https://schema.org","@type":"WebPage","name":h1,"inLanguage":lang,"dateModified":DATA.updated,"url":BASE+R.coupon[lang](k)}];
-  layout({lang, pathFor:l=>R.coupon[l](k), title:`${h1} · perldeals`, description: de ? `${name} Gutschein ${month}: ${codes.length + aw.length} geprüfte Codes und Aktionen${deals.length?`, ${deals.length} Angebote mit bis zu ${best} % Rabatt`:""}. Mit Bedingungen und Prüfdatum.` : `${name} voucher ${month}: ${codes.length} checked codes and offers${deals.length?`, ${deals.length} deals with up to ${best}% off`:""}. With conditions and check date.`, body, ld});
+  layout({lang, idx: !de && !codes.length && deals.length < 3 ? "google" : "", pathFor:l=>R.coupon[l](k), title:`${h1} · perldeals`, description: de ? `${name} Gutschein ${month}: ${codes.length + aw.length} geprüfte Codes und Aktionen${deals.length?`, ${deals.length} Angebote mit bis zu ${best} % Rabatt`:""}. Mit Bedingungen und Prüfdatum.` : `${name} voucher ${month}: ${codes.length} checked codes and offers${deals.length?`, ${deals.length} deals with up to ${best}% off`:""}. With conditions and check date.`, body, ld});
 }
 
 /* Geld & Versicherung (Nico 16.12.): Vergleiche aus der financeAds-Produktdaten-API (scripts/financeads.mjs).

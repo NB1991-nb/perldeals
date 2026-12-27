@@ -140,7 +140,7 @@ for (const d of ES) {
     </div>
     ${rel.length ? `<section class="section"><h2>Ofertas parecidas</h2>${grid(rel)}</section>` : ""}
   </div>`;
-  const gno = isAuto(d); // wie DEAL_IDX in build.mjs
+  const gno = true; // 27.12.: spanische Deal-Seiten nur für Google noindex (0 Einblendungen); vorher isAuto(d), wie DEAL_IDX in build.mjs
   const ld = [{ "@context": "https://schema.org", "@type": "Product", name: t, brand: d.brand ? { "@type": "Brand", name: d.brand } : undefined, sku: d.asin, ...(d.img && d.img.src ? { image: d.img.src } : {}) }];
   write(path, page({ path, title: `${t.length > 52 ? t.slice(0, 50).replace(/\s+\S*$/, "") + " …" : t} −${p} % · perldeals`, desc: `${t}: último descuento registrado −${p} % (${fmtShort(d.checked || d.added)}). Comprueba el precio actual en Amazon.es.`, body, ld, alts, image: d.img && d.img.src ? d.img.src : undefined, gno }));
   built.push({ path, alts, gno });
