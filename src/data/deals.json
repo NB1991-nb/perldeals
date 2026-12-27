@@ -3,6 +3,44 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "cecotec-heissluftfritteuse-cecofry-advance-9000-window-total-9-ybtb",
+      "asin": "B0G7HYYBTB",
+      "brand": "Cecotec",
+      "cat": "kitchen",
+      "now": 69.9,
+      "was": 124.64,
+      "title": {
+        "de": "Cecotec Heißluftfritteuse Cecofry Advance 9000 Window Total, 9 l, 2200 Watt | herausnehmbare Trennwand für 2 Garkörbe, duale …",
+        "en": "Cecotec Heißluftfritteuse Cecofry Advance 9000 Window Total, 9 l, 2200 Watt | herausnehmbare Trennwand für 2 Garkörbe, duale …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 27.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 27.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-27T18:22:00+01:00",
+      "checked": "2026-12-27T18:22:00+01:00",
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "pidan-tofu-katzenstreu-mit-bentonit-4-8-kg-2-beutel-klumpstreu-yxl1",
+      "asin": "B0GZSDYXL1",
+      "brand": "pidan",
+      "cat": "pets",
+      "now": 21.59,
+      "was": 26.99,
+      "title": {
+        "de": "pidan Tofu Katzenstreu mit Bentonit 4,8 kg (2 Beutel) | Klumpstreu mit 70% pflanzlichen Rohstoffen, staubarm, Starke Geruchsbindung …",
+        "en": "pidan Tofu Katzenstreu mit Bentonit 4,8 kg (2 Beutel) | Klumpstreu mit 70% pflanzlichen Rohstoffen, staubarm, Starke Geruchsbindung …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 27.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch pidan Store (Marketplace).",
+        "en": "Amazon price via Amazon API on 27.12.2026; reference = list price (RRP) per Amazon. Sold by pidan Store (marketplace)."
+      },
+      "added": "2026-12-27T18:22:00+01:00",
+      "checked": "2026-12-27T18:22:00+01:00",
+      "validUntil": "2027-01-01"
+    },
+    {
       "id": "ninja-dual-zone-digitale-heissluftfritteuse-9-5-l-6-in-1-metal-wh9m",
       "asin": "B0F4KHWH9M",
       "brand": "Ninja",
