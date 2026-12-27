@@ -3,6 +3,63 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "soundcore-by-anker-sport-x20-kabellose-workout-kopfhoerer-flex-hq82",
+      "asin": "B0CRT6HQ82",
+      "brand": "Soundcore",
+      "cat": "headphones",
+      "now": 66,
+      "was": 99.99,
+      "title": {
+        "de": "Soundcore by Anker Sport X20, kabellose Workout Kopfhörer Flexible Passform | drehbare und ausziehbare Ohrhaken, tiefer Bass, IP68, 48h …",
+        "en": "Soundcore by Anker Sport X20, kabellose Workout Kopfhörer Flexible Passform | drehbare und ausziehbare Ohrhaken, tiefer Bass, IP68, 48h …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 27.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch AnkerDirect DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 27.12.2026; reference = list price (RRP) per Amazon. Sold by AnkerDirect DE (marketplace)."
+      },
+      "added": "2026-12-27T07:22:00+01:00",
+      "checked": "2026-12-27T07:22:00+01:00",
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "meister-schlauch-kreuzgewebe-12-7-mm-1-2-zoll-20-m-laenge-inkl-tb21",
+      "asin": "B0H6BJTB21",
+      "brand": "Meister",
+      "cat": "garden",
+      "now": 13.4,
+      "was": 19.99,
+      "title": {
+        "de": "Meister Schlauch Kreuzgewebe, 12,7 mm (1/2 Zoll) – 20 m Länge | Inkl. Armaturen – Zur Bewässerung kleiner Flächen – Trittfest und …",
+        "en": "Meister Schlauch Kreuzgewebe, 12,7 mm (1/2 Zoll) – 20 m Länge | Inkl. Armaturen – Zur Bewässerung kleiner Flächen – Trittfest und …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 27.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 27.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-27T07:22:00+01:00",
+      "checked": "2026-12-27T07:22:00+01:00",
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "vansuny-micro-sd-karte-64gb-bis-zu-90-mb-s-lesegeschwindigkeit-jlb1",
+      "asin": "B0CRHFJLB1",
+      "brand": "Vansuny",
+      "cat": "computer",
+      "now": 15.99,
+      "was": 19.99,
+      "title": {
+        "de": "Vansuny Micro SD Karte 64GB Bis zu 90 MB/s Lesegeschwindigkeit | Speicherkarte Micro SD 64GB mit SD Adapter (UHS-I, U3, A1, V30, C10 …",
+        "en": "Vansuny Micro SD Karte 64GB Bis zu 90 MB/s Lesegeschwindigkeit | Speicherkarte Micro SD 64GB mit SD Adapter (UHS-I, U3, A1, V30, C10 …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 27.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch RAOYI GOOD USB (Marketplace).",
+        "en": "Amazon price via Amazon API on 27.12.2026; reference = list price (RRP) per Amazon. Sold by RAOYI GOOD USB (marketplace)."
+      },
+      "added": "2026-12-27T07:22:00+01:00",
+      "checked": "2026-12-27T07:22:00+01:00",
+      "validUntil": "2027-01-01"
+    },
+    {
       "id": "amazon-echo-dot-5-gen-tiefseeblau-packung-mit-2-smarter-wlan-u-8223",
       "asin": "B0CQTJ8223",
       "brand": "Amazon",
