@@ -123,12 +123,26 @@ final class PdMailer
 
 function pd_e(string $s): string { return htmlspecialchars($s, ENT_QUOTES | ENT_HTML5, 'UTF-8'); }
 
+/* Dezenter Hinweis auf Kanal und Gruppe am Mailende. Nie in Bestätigungs- und Login-Mails (die müssen werbefrei sein). */
+const PD_WA_CHANNEL = 'https://whatsapp.com/channel/0029VbDtsloHgZWfmyoCPe2q';
+const PD_FB_GROUP = 'https://www.facebook.com/groups/1669386688151424';
+function pd_community_text(string $lang): string
+{
+    return $lang === 'en'
+        ? "\n\nYou can also find us here (in German):\nWhatsApp channel: " . PD_WA_CHANNEL . "\nFacebook group: " . PD_FB_GROUP
+        : "\n\nDu findest uns auch hier:\nWhatsApp-Kanal: " . PD_WA_CHANNEL . "\nFacebook-Gruppe: " . PD_FB_GROUP;
+}
+
 function pd_mail_layout(string $lang, string $title, string $innerHtml, array $footerLinks): string
 {
     $foot = implode(' · ', array_map(fn($l) => '<a href="' . pd_e($l[1]) . '" style="color:#55645F">' . pd_e($l[0]) . '</a>', $footerLinks));
     $legal = $lang === 'en'
         ? 'perldeals · Nico Bökenkröger · Iburger Straße 20 · 49170 Hagen a.T.W. · Germany. Links marked “Ad” earn us a commission; your price stays the same.'
         : 'perldeals · Nico Bökenkröger · Iburger Straße 20 · 49170 Hagen a.T.W. Mit „Anzeige“ markierte Links bringen uns eine Provision; dein Preis ändert sich nicht.';
+    $isInfoMail = count($footerLinks) > 1 && !str_contains($innerHtml, PD_WA_CHANNEL); // nur Mails mit Abmeldelink
+    $comm = !$isInfoMail ? '' : ($lang === 'en' ? 'You can also find us here (in German): ' : 'Du findest uns auch hier: ')
+        . '<a href="' . PD_WA_CHANNEL . '" style="color:#0B776B;font-weight:600">' . ($lang === 'en' ? 'WhatsApp channel' : 'WhatsApp-Kanal') . '</a> · '
+        . '<a href="' . PD_FB_GROUP . '" style="color:#0B776B;font-weight:600">' . ($lang === 'en' ? 'Facebook group' : 'Facebook-Gruppe') . '</a><br><br>';
     return '<!doctype html><html lang="' . $lang . '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>' . pd_e($title) . '</title></head>'
         . '<body style="margin:0;background:#F1F4F2;font-family:Helvetica,Arial,sans-serif;color:#0E1C1B">'
         . '<table role="presentation" width="100%" cellspacing="0" cellpadding="0"><tr><td align="center" style="padding:24px 12px">'
@@ -136,7 +150,7 @@ function pd_mail_layout(string $lang, string $title, string $innerHtml, array $f
         . '<tr><td style="padding:22px 24px 8px;font-size:20px;font-weight:800;letter-spacing:-.02em">perldeals</td></tr>'
         . '<tr><td style="padding:8px 24px 20px;font-size:15px;line-height:1.55">' . $innerHtml . '</td></tr></table>'
         . '<table role="presentation" width="100%" style="max-width:560px" cellspacing="0" cellpadding="0"><tr><td style="padding:16px 8px;font-size:12px;line-height:1.6;color:#55645F">'
-        . $foot . '<br>' . pd_e($legal) . '</td></tr></table>'
+        . $comm . $foot . '<br>' . pd_e($legal) . '</td></tr></table>'
         . '</td></tr></table></body></html>';
 }
 

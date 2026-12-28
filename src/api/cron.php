@@ -99,7 +99,7 @@ function pd_send_user_mail(array $u, string $type, string $subject, string $intr
     $links = $lang === 'en'
         ? [['Unsubscribe', $unsubUrl], ['Email settings', pd_account_url($lang)]]
         : [['Abbestellen', $unsubUrl], ['E-Mail-Einstellungen', pd_account_url($lang)]];
-    $text = $introText . "\n" . $rowsText . "\n$stamp\n\n" . ($lang === 'en' ? 'Unsubscribe: ' : 'Abbestellen: ') . $unsubUrl . "\n" . ($lang === 'en' ? 'Email settings: ' : 'E-Mail-Einstellungen: ') . pd_account_url($lang) . "\n";
+    $text = $introText . "\n" . $rowsText . "\n$stamp\n\n" . ($lang === 'en' ? 'Unsubscribe: ' : 'Abbestellen: ') . $unsubUrl . "\n" . ($lang === 'en' ? 'Email settings: ' : 'E-Mail-Einstellungen: ') . pd_account_url($lang) . pd_community_text($lang) . "\n";
     try {
         pd_mailer()->send($u['email'], $subject, $text, pd_mail_layout($lang, $subject, $inner, $links), [
             'List-Unsubscribe' => '<' . $unsubUrl . '>, <mailto:' . PD_FROM . '?subject=unsubscribe>',
@@ -239,7 +239,7 @@ if ($rsItems && $sent < PD_MAX_MAILS_PER_RUN) {
         $unsubUrl = PD_SITE . '/api/unsubscribe.php?t=' . pd_unsub_token((int)$s['user_id'], 'reseller');
         $intro = $n === 1 ? 'Zu deinem Reseller-Deal-Alarm gibt es einen neuen Treffer:' : "Zu deinem Reseller-Deal-Alarm gibt es $n neue Treffer:";
         $html = '<p>' . pd_e($intro) . '</p><table role="presentation" width="100%" cellspacing="0" cellpadding="0">' . $rowsH . '</table>' . pd_btn(PD_SITE . '/reseller/', 'Alle Reseller-Deals') . '<p style="color:#55645F;font-size:12px">' . pd_e($note) . '</p>';
-        $text = $intro . "\n\n" . $rowsT . "\n" . $note . "\n\nAbmelden: " . $unsubUrl . "\n";
+        $text = $intro . "\n\n" . $rowsT . "\n" . $note . "\n\nAbmelden: " . $unsubUrl . pd_community_text('de') . "\n";
         try {
             pd_mailer()->send($s['email'], $subject, $text, pd_mail_layout('de', $subject, $html, [['Reseller-Alarm abbestellen', $unsubUrl], ['perldeals.com/reseller', PD_SITE . '/reseller/']]), [
                 'List-Unsubscribe' => '<' . $unsubUrl . '>, <mailto:' . PD_FROM . '?subject=unsubscribe>',
@@ -293,7 +293,7 @@ if (is_array($codesLive) && !empty($codesLive['codes']) && $sent < PD_MAX_MAILS_
         $intro = $de ? ($n === 1 ? 'Für deine Shops gibt es einen neuen Gutschein:' : "Für deine Shops gibt es $n neue Gutscheine und Aktionen:") : "There are $n new vouchers for your shops:";
         $note = $de ? 'Bedingungen (Mindestbestellwert, Neukunden, Ausschlüsse) bitte im Shop prüfen. Anzeige: Links sind Partnerlinks, für dich gleicher Preis.' : 'Please check the conditions in the shop. Ad: affiliate links, same price for you.';
         $html = '<p>' . pd_e($intro) . '</p><table role="presentation" width="100%" cellspacing="0" cellpadding="0">' . $rowsH . '</table>' . pd_btn(PD_SITE . '/rabatte/', $de ? 'Alle Gutscheine' : 'All vouchers') . '<p style="color:#55645F;font-size:12px">' . pd_e($note) . '</p>';
-        $text = $intro . "\n\n" . $rowsT . "\n" . $note . "\n\n" . ($de ? 'Abmelden: ' : 'Unsubscribe: ') . $unsubUrl . "\n";
+        $text = $intro . "\n\n" . $rowsT . "\n" . $note . "\n\n" . ($de ? 'Abmelden: ' : 'Unsubscribe: ') . $unsubUrl . pd_community_text($de ? 'de' : 'en') . "\n";
         try {
             pd_mailer()->send($s['email'], $subject, $text, pd_mail_layout($de ? 'de' : 'en', $subject, $html, [[$de ? 'Gutschein-Alarm abbestellen' : 'Unsubscribe', $unsubUrl], [$de ? 'Shops ändern' : 'Change shops', PD_SITE . '/gutschein-alarm/']]), [
                 'List-Unsubscribe' => '<' . $unsubUrl . '>, <mailto:' . PD_FROM . '?subject=unsubscribe>',
@@ -416,7 +416,7 @@ if ((int)$berlin->format('N') === 7 && (int)$berlin->format('G') >= 10 && $sent 
             $unsubUrl = PD_SITE . '/api/unsubscribe.php?t=' . pd_unsub_token((int)$s['user_id'], 'reseller');
             $html = '<p>' . pd_e($intro) . '</p><table role="presentation" width="100%" cellspacing="0" cellpadding="0">' . $rowsH . '</table>' . pd_btn(PD_SITE . '/reseller/', 'Alle Reseller-Deals') . '<p style="color:#55645F;font-size:12px">' . pd_e($note) . '</p>';
             try {
-                pd_mailer()->send($u['email'], $subject, $intro . "\n\n" . $rowsT . "\n" . $note . "\n\nAbmelden: " . $unsubUrl . "\n", pd_mail_layout('de', $subject, $html, [['Reseller-Alarm abbestellen', $unsubUrl], ['perldeals.com/reseller', PD_SITE . '/reseller/']]), [
+                pd_mailer()->send($u['email'], $subject, $intro . "\n\n" . $rowsT . "\n" . $note . "\n\nAbmelden: " . $unsubUrl . pd_community_text('de') . "\n", pd_mail_layout('de', $subject, $html, [['Reseller-Alarm abbestellen', $unsubUrl], ['perldeals.com/reseller', PD_SITE . '/reseller/']]), [
                     'List-Unsubscribe' => '<' . $unsubUrl . '>, <mailto:' . PD_FROM . '?subject=unsubscribe>',
                     'List-Unsubscribe-Post' => 'List-Unsubscribe=One-Click',
                 ]);
