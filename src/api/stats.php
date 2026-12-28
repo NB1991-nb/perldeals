@@ -42,5 +42,7 @@ try {
     // 25.12.: Tageswerte fürs Dashboard (Shop-Klicks je Tag und Shop)
     $shopDays = [];
     try { $s6 = $db->prepare("SELECT day, shop, SUM(hits) AS clicks FROM outs_shop_daily WHERE day >= (CURRENT_DATE() - INTERVAL ? DAY) GROUP BY day, shop ORDER BY day"); $s6->execute([$days]); $shopDays = $s6->fetchAll(); } catch (Throwable $e) {}
-    pd_json(['shop_days' => $shopDays, 'srv' => $srv, 'pages' => $pages, 'out_pages' => $outPages, 'shops' => $shops, 'shop_pages' => $shopPages, 'campaigns' => $camp, 'subscriptions' => $subs, 'days' => $days, 'total' => array_sum($bySource), 'by_source' => $bySource, 'rows' => $rows]);
+    $rundmail = []; // nur Zähler je Rundmail, keine Adressen
+    try { $rundmail = db()->query("SELECT campaign_id, COUNT(*) AS n, MAX(sent_at) AS zuletzt_utc FROM campaign_sends GROUP BY campaign_id ORDER BY zuletzt_utc DESC LIMIT 20")->fetchAll(PDO::FETCH_ASSOC); } catch (Throwable $e) {}
+    pd_json(['rundmails' => $rundmail, 'shop_days' => $shopDays, 'srv' => $srv, 'pages' => $pages, 'out_pages' => $outPages, 'shops' => $shops, 'shop_pages' => $shopPages, 'campaigns' => $camp, 'subscriptions' => $subs, 'days' => $days, 'total' => array_sum($bySource), 'by_source' => $bySource, 'rows' => $rows]);
 } catch (Throwable $e) { pd_fail(500, 'db'); }
