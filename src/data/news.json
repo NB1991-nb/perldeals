@@ -1,0 +1,221 @@
+{
+ "items": [
+  {
+   "slug": "spar-news-jahreswechsel-2027",
+   "art": "privat",
+   "datum": "2026-12-28",
+   "kw": "KW 53",
+   "title": "Spar-News zum Jahreswechsel: Das wird ab 1. Januar 2027 teurer und günstiger",
+   "desc": "Mindestlohn 14,60 €, Deutschlandticket 66,80 €, Briefporto 1,15 €, Strom günstiger, Tanken teurer: die wichtigsten Änderungen ab 1. Januar 2027 und was du bis Silvester noch erledigen kannst.",
+   "lead": "Zum 1. Januar 2027 steigen Mindestlohn und Minijob-Grenze, die Stromsteuer sinkt. Teurer werden Tanken, Deutschlandticket, Briefporto und Medikamente. Einiges kannst du noch bis Silvester erledigen.",
+   "cols": [
+    "Was",
+    "Bisher",
+    "Ab 1. Januar 2027"
+   ],
+   "rows": [
+    [
+     "Mindestlohn je Stunde",
+     "13,90 €",
+     "14,60 €"
+    ],
+    [
+     "Minijob-Grenze im Monat",
+     "603 €",
+     "633 €"
+    ],
+    [
+     "Stromsteuer je kWh",
+     "2,05 Cent",
+     "0,1 Cent (nur 2027)"
+    ],
+    [
+     "Deutschlandticket im Monat",
+     "63 €",
+     "66,80 €"
+    ],
+    [
+     "Standardbrief und Postkarte",
+     "0,95 €",
+     "1,15 €"
+    ],
+    [
+     "Zuzahlung je Medikament",
+     "5 bis 10 €",
+     "7,50 bis 15 €"
+    ],
+    [
+     "Krankenhaus je Tag (höchstens 28 Tage)",
+     "10 €",
+     "15 €"
+    ]
+   ],
+   "tun": [
+    "Volltanken: Der Tankrabatt von rund 17 Cent je Liter endet am 31. Dezember.",
+    "Briefe und Warensendungen noch bis 31. Dezember zum alten Porto abschicken.",
+    "Deutschlandticket über die Bahn: prüfen, ob du dem neuen Preis zugestimmt hast. Sonst endet das Abo.",
+    "Einkaufen: In fünf Bundesländern schließen die Läden Silvester um 14 Uhr."
+   ],
+   "punkte": [
+    {
+     "h": "Strom: So viel kannst du sparen",
+     "t": "Bei 3.500 kWh im Jahr macht die niedrigere Stromsteuer rund 80 € inklusive Mehrwertsteuer aus (eigene Rechnung). Das gilt nur, wenn dein Anbieter die Senkung weitergibt. Vergleiche deshalb im Januar deinen neuen Abschlag mit dem alten."
+    },
+    {
+     "h": "Krankenkasse: bis 31. Januar wechseln",
+     "t": "Erhöht deine Kasse zum 1. Januar den Zusatzbeitrag, kannst du bis zum 31. Januar 2027 kündigen, auch wenn du noch keine zwölf Monate dabei bist. Viele Kassen schreiben dich dazu nicht mehr an, du musst selbst nachsehen.",
+     "link": [
+      "/geld/ratgeber/krankenkasse-wechseln-2027-zusatzbeitrag/",
+      "Liste der Kassen, die erhöhen"
+     ]
+    },
+    {
+     "h": "Führerschein: Frist am 19. Januar",
+     "t": "Wurde dein Kartenführerschein 2002, 2003 oder 2004 ausgestellt, musst du ihn bis zum 19. Januar 2027 umtauschen. Kümmere dich jetzt um einen Termin.",
+     "link": [
+      "/wissen/fuehrerschein-umtauschen-frist-19-januar-2027/",
+      "Alle Fristen und Kosten"
+     ]
+    },
+    {
+     "h": "Porto: Auch Pakete werden teurer",
+     "t": "Der Großbrief kostet künftig 2,35 €, darf dafür bis 1 kg wiegen. Mit der Online-Marke zahlst du bei Paketen weniger als in der Filiale.",
+     "link": [
+      "/wissen/porto-2027-brief-paket-preise/",
+      "Alle Preise ab Januar"
+     ]
+    },
+    {
+     "h": "Mindestlohn: So viel ist das im Monat",
+     "t": "Bei 40 Stunden pro Woche sind es rund 2.531 € brutto im Monat.",
+     "link": [
+      "/wissen/mindestlohn-2027-hoehe-monatslohn/",
+      "Tabelle nach Stunden"
+     ]
+    },
+    {
+     "h": "Noch offen: Spritpreisdeckel",
+     "t": "Ab dem 6. Januar 2027 soll ein Höchstpreis für Benzin und Diesel gelten. Bei Redaktionsschluss war noch unklar, wie hoch er ausfällt."
+    }
+   ],
+   "faq": [
+    [
+     "Was wird ab 1. Januar 2027 teurer?",
+     "Unter anderem das Deutschlandticket (66,80 €), das Briefporto (1,15 € für den Standardbrief), die Zuzahlung bei Medikamenten (mindestens 7,50 €) und das Tanken, weil der Tankrabatt endet."
+    ],
+    [
+     "Was wird 2027 günstiger?",
+     "Strom, wenn dein Anbieter die gesenkte Stromsteuer weitergibt. Sie fällt für private Haushalte von 2,05 auf 0,1 Cent je Kilowattstunde und ist bis Ende 2027 befristet."
+    ]
+   ],
+   "sources": [
+    [
+     "Verbraucherzentrale NRW: Das ändert sich 2027",
+     "https://www.verbraucherzentrale.nrw/aenderungen2027"
+    ],
+    [
+     "Biallo: Das ändert sich ab Januar 2027",
+     "https://www.biallo.de/verbraucherschutz/news/das-aendert-sich-ab-januar-2027-alle-geld-neuerungen-im-ueberblick/"
+    ]
+   ]
+  },
+  {
+   "slug": "reseller-news-kw-53-2026",
+   "art": "reseller",
+   "datum": "2026-12-28",
+   "kw": "KW 53",
+   "title": "Reseller-News: LEGO-Auslauf am 31. Dezember, Pokémon-Termine und neues Porto",
+   "desc": "Was Reseller zum Jahreswechsel wissen müssen: LEGO-Sets laufen Ende 2026 aus, Pokémon Flinke Fäuste erscheint am 6. Februar 2027, Versand wird ab 1. Januar teurer.",
+   "lead": "Viele LEGO-Sets gehen Ende Dezember aus dem Sortiment, das nächste große Pokémon-Set kommt am 6. Februar 2027, und ab dem 1. Januar kostet der Versand mehr. Das sind die drei Punkte, die jetzt zählen.",
+   "cols": [
+    "Termin",
+    "Was passiert"
+   ],
+   "rows": [
+    [
+     "31.12.2026",
+     "Viele LEGO-Sets laufen voraussichtlich aus"
+    ],
+    [
+     "01.01.2027",
+     "Neue Preise für Briefe, Warensendungen und Pakete"
+    ],
+    [
+     "23.01.2027",
+     "Vorab-Turniere zu Pokémon Flinke Fäuste beginnen"
+    ],
+    [
+     "29.01.2027",
+     "Pokémon Mini-Tin-Box Wonderful Waters"
+    ],
+    [
+     "06.02.2027",
+     "Pokémon Flinke Fäuste erscheint, erstmals an einem Samstag"
+    ]
+   ],
+   "tun": [
+    "Versandkosten in allen Angeboten anpassen, bevor am 1. Januar das neue Porto gilt.",
+    "LEGO-Sets vom Einkaufszettel jetzt vergleichen: Nach dem Auslauf gibt es nur noch Restbestände.",
+    "Bei Vorbestellungen zu Flinke Fäuste auf den Ladenpreis achten und keine Mondpreise zahlen."
+   ],
+   "punkte": [
+    {
+     "h": "LEGO: Diese Sets laufen aus",
+     "t": "Unsere Liste zeigt 33 Sets, die voraussichtlich Ende 2026 verschwinden, mit aktuellem Tiefstpreis. Ein Auslauf ist keine Garantie für steigende Preise. Rechne Lagerplatz, Gebühren und Versand immer mit ein.",
+     "link": [
+      "/reseller/lego-eol/",
+      "Zur LEGO-Liste"
+     ]
+    },
+    {
+     "h": "Pokémon: Flinke Fäuste am 6. Februar",
+     "t": "Das Set mit Mega-Lucario-Z-ex umfasst laut Ankündigung über 110 Karten. Ab dem 23. Januar gibt es Vorab-Turniere in Läden.",
+     "link": [
+      "/reseller/release-kalender/",
+      "Alle Termine im Kalender"
+     ]
+    },
+    {
+     "h": "Pokémon-Preise: Das kosten Karten gerade",
+     "t": "In unserem Preisindex kosten 519 deutsche Karten mehr als 100 €. Teuerste Karte im neuesten Set Delta-Herrschaft ist Mega-Rayquaza-ex mit rund 235 € (Cardmarket-Preistrend vom 27.12.2026).",
+     "link": [
+      "/reseller/pokemon-preisindex/",
+      "Preisindex öffnen"
+     ]
+    },
+    {
+     "h": "Porto: Einzelkarten und kleine Ware",
+     "t": "Der Standardbrief steigt auf 1,15 €, der Großbrief auf 2,35 € (bis 1 kg erlaubt), die Warensendung bis 1 kg auf 3,10 €. Bei günstigen Karten frisst das schnell die Marge.",
+     "link": [
+      "/reseller/rechner/",
+      "Gewinn nach Gebühren berechnen"
+     ]
+    }
+   ],
+   "faq": [
+    [
+     "Wann erscheint das nächste Pokémon-Set auf Deutsch?",
+     "Flinke Fäuste erscheint am 6. Februar 2027. Vorab-Turniere beginnen am 23. Januar 2027."
+    ],
+    [
+     "Steigen LEGO-Sets nach dem Auslauf immer im Wert?",
+     "Nein. Manche Sets werden teurer, andere bleiben lange günstig, weil Händler noch viele Exemplare haben."
+    ]
+   ],
+   "sources": [
+    [
+     "Pokézentrum: Release-Kalender 2027",
+     "https://pokezentrum.de/pokemon-karten-news/pokemon-sammelkartenspiel-release-kalender-2027/"
+    ],
+    [
+     "Gemcards: Pokémon Release-Kalender",
+     "https://gemcards.de/blogs/news/pokemon-release-kalender"
+    ],
+    [
+     "StoneWars: LEGO-Auslaufmodelle Ende 2026",
+     "https://www.stonewars.de/news/letzte-chance-eol-ende-2026/"
+    ]
+   ]
+  }
+ ]
+}

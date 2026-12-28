@@ -363,7 +363,7 @@ function navMenu(lang){
   const bfOn = new Date() <= new Date("2026-12-01T00:00:00+01:00");
   const deals = de ? [[R.home.de, "Alle Deals"], ["/angebote/deals-ueber-50-prozent/", "🔥 Über 50 % Rabatt"], ["/angebote/deals-unter-30-euro/", "Deals unter 30 €"], ["/angebote/", "Nach Thema & Marke"], ["/shop/", "Alle Shops A–Z"], [R.cat.de("vegan"), "🌱 Vegan"], [R.cat.de("travel"), "✈️ Reisen"], ["/abgelaufene-deals/", "Verpasste Deals"], ["/gratis/", "🎁 Gratis-Downloads"]]
     : [[R.home.en, "All deals"], ["/en/offers/deals-over-50-off/", "🔥 Over 50 % off"], ["/en/offers/deals-under-50/", "Deals under €50"], ["/en/offers/", "By topic & brand"], ["/en/shop/", "All shops A–Z"], [R.cat.en("vegan"), "🌱 Vegan"], [R.cat.en("travel"), "✈️ Travel"], ["/en/expired-deals/", "Expired deals"], ["/gratis/", "🎁 Free downloads (German)"]];
-  const guide = de ? [[R.advisor.de, "✨ KI-Berater"], [R.bestIndex.de, "Bestenlisten"], [R.guides.de, "Kaufberatung"], ["/shop-check/", "🔎 Shop-Check"], ["/wissen/", "Wissen & Fragen"], [R.gifts.de, "🎁 Geschenke"], ["/vegan-finder/", "🌱 Vegan-Finder"], ["/vegan-ratgeber/", "Vegan-Ratgeber"]]
+  const guide = de ? [[R.advisor.de, "✨ KI-Berater"], [R.bestIndex.de, "Bestenlisten"], [R.guides.de, "Kaufberatung"], ["/shop-check/", "🔎 Shop-Check"], ["/news/", "📰 News"], ["/wissen/", "Wissen & Fragen"], [R.gifts.de, "🎁 Geschenke"], ["/vegan-finder/", "🌱 Vegan-Finder"], ["/vegan-ratgeber/", "Vegan-Ratgeber"]]
     : [[R.advisor.en, "✨ AI advisor"], [R.bestIndex.en, "Best lists"], [R.guides.en, "Buying guides"], ["/en/knowledge/", "Knowledge"], [R.gifts.en, "🎁 Gifts"]];
   const rs = [["/reseller/", "Übersicht"], ["/reseller/pokemon-haendler/", "⚡ Pokémon"], ["/reseller/lego-eol/", "🧱 LEGO-EOL"], ["/reseller/lego-weglegen/", "📦 LEGO zum Weglegen"], ["/reseller/release-kalender/", "📅 Termine"], ["/reseller/rechner/", "🧮 Rechner"], ["/reseller/karten-ankauf/", "💰 Ankauf"], ["/reseller/ebay-shop/", "🛒 eBay-Shop"]];
   return `${dd(de ? "Deals" : "Deals", deals)}${bfOn ? `<a href="${R.bf[lang]}" class="hot">Black Friday</a>` : ""}<a href="${R.codes[lang]}">🏷️ ${de ? "Gutscheine" : "Coupons"}</a>${dd(de ? "Ratgeber" : "Guides", guide)}${de ? dd("💶 Geld", [["/geld/", "Übersicht"], ["/geld/ratgeber/", "Alle Ratgeber"], ["/geld/altersvorsorgedepot-rechner/", "🧮 Altersvorsorgedepot-Rechner"], ["/geld/ratgeber/altersvorsorgedepot-2027/", "Altersvorsorgedepot 2027"], ["/geld/ratgeber/ezb-zinserhoehung-dezember-2026/", "EZB-Zinsen & Tagesgeld"], ["/geld/ratgeber/neues-kreditrecht-2026/", "Neues Kreditrecht"], ["/geld/ratgeber/privathaftpflicht-worauf-achten/", "Privathaftpflicht"]]) : dd("💶 Money", [["/geld/", "Overview (German)"], ["/geld/ratgeber/", "All money guides (German)"], ["/geld/tagesgeld-vergleich/", "Savings accounts (German)"], ["/geld/girokonto-vergleich/", "Current accounts (German)"], ["/geld/kreditkarten-vergleich/", "Credit cards (German)"]])}${dd("🃏 Reseller", de ? rs : rs.map(([h, t]) => [h, t.replace("Übersicht", "Overview").replace("LEGO zum Weglegen", "LEGO to keep").replace("Termine", "Release dates").replace("Rechner", "Calculator").replace("Ankauf", "We buy") + " (German)"]), "nav-dd-rs")}<a href="${SOCIAL.wa}" target="_blank" rel="noopener" class="wa-nav" aria-label="WhatsApp-Kanal">📲<span class="wa-t"> WhatsApp</span></a>`;
@@ -374,7 +374,7 @@ function footMenu(lang, u){
   const bfOn = new Date() <= new Date("2026-12-01T00:00:00+01:00");
   const cols = de ? [
     col("Deals", [[R.home.de, "Alle Deals"], ...(bfOn ? [[R.bf.de, "Black Friday 2026"]] : []), [R.codes.de, "Gutscheine & Rabatte"], ["/angebote/", "Nach Thema & Marke"], ["/shop/", "Alle Shops A–Z"], ["/abgelaufene-deals/", "Verpasste Deals"], ["/gratis/", "Gratis-Downloads"]]),
-    col("Ratgeber", [[R.bestIndex.de, "Bestenlisten"], [R.guides.de, "Kaufberatung"], ["/shop-check/", "Shop-Check"], ["/wissen/", "Wissen & Fragen"], [R.gifts.de, "Geschenke"], ["/vegan-finder/", "Vegan-Finder"], ["/vegan-ratgeber/", "Vegan-Ratgeber"], ["/wasserdicht/", "Ist das wasserdicht?"]]),
+    col("Ratgeber", [[R.bestIndex.de, "Bestenlisten"], [R.guides.de, "Kaufberatung"], ["/shop-check/", "Shop-Check"], ["/news/", "News"], ["/wissen/", "Wissen & Fragen"], [R.gifts.de, "Geschenke"], ["/vegan-finder/", "Vegan-Finder"], ["/vegan-ratgeber/", "Vegan-Ratgeber"], ["/wasserdicht/", "Ist das wasserdicht?"]]),
     col("Reseller & Sammler", [["/reseller/", "Reseller-Bereich"], ["/reseller/lego-eol/", "LEGO EOL 2026"], ["/reseller/pokemon/", "Pokémon Neuerscheinungen"], ["/reseller/release-kalender/", "Release-Kalender"], ["/reseller/karten-ankauf/", "Karten verkaufen"], ["/reseller/ebay-shop/", "eBay-Shop & Live"]]),
     col("perldeals", [[R.account.de, "Preisalarme & Konto"], [R.money.de, u.footerMoney], ["/karriere/", "Jobs"], [R.imprint.de, u.footerImprint], [R.privacy.de, u.footerPrivacy]])
   ] : [
@@ -2277,6 +2277,27 @@ function buildWissenIndex(){
   const body = `<div class="wrap legal">${cr.html}<h1>Wissen rund ums Sparen</h1><p class="lead">Wie du echte Deals erkennst, Preise im Blick behältst und deine Rechte beim Online-Kauf kennst.</p><ul class="link-list">${WISSEN.items.map(w => `<li><a href="/wissen/${w.slug}/"><strong>${esc(w.title)}</strong></a><br><span>${esc(w.desc)}</span></li>`).join("")}</ul></div>`;
   layout({lang:"de", pathFor:l => l === "en" ? "/en/knowledge/" : "/wissen/", title:"Wissen: Fake-Rabatte, Preisverlauf, Preisalarm · perldeals", description:"Ratgeber rund ums Sparen: Fake-Rabatte erkennen, Amazon-Preisverlauf anzeigen, Preisalarm einrichten, Preisfehler, UVP, Widerrufsrecht und generalüberholte Technik.", body, ld:[{"@context":"https://schema.org", ...cr.ld}]});
 }
+/* ---------------- News (28.12., Nico): wöchentliche Ausgaben für Privatleute und Reseller, nur DE. Quelle src/data/news.json, neueste zuerst. */
+const NEWS = fs.existsSync(`${SRC}/data/news.json`) ? JSON.parse(fs.readFileSync(`${SRC}/data/news.json`, "utf8")).items.slice().sort((a, b) => b.datum.localeCompare(a.datum)) : [];
+const NEWS_ART = {privat: ["Spar-News", "für Privatleute"], reseller: ["Reseller-News", "für Händler und Sammler"]};
+const newsList = l => `<ul class="link-list">${l.map(n => `<li><a href="/news/${n.slug}/"><strong>${esc(n.title)}</strong></a><br><span>${fmtDay(n.datum + "T12:00:00", "de")} · ${esc(n.desc)}</span></li>`).join("")}</ul>`;
+function buildNews(n){
+  const [name, wen] = NEWS_ART[n.art], url = `/news/${n.slug}/`, more = NEWS.filter(x => x.slug !== n.slug).slice(0, 6);
+  const cr = crumbs("de", [["Start", R.home.de], ["News", "/news/"], [n.title.split(":")[0]]]);
+  const body = `<div class="wrap legal wissen">${cr.html}<div class="eyebrow">${name} ${wen} · ${esc(n.kw)} · ${fmtDay(n.datum + "T12:00:00", "de")}</div><h1>${esc(n.title)}</h1><p class="lead">${esc(n.lead)}</p><p class="deal-acts">${waShare(BASE + url, n.title.split(":")[0] + ":", "de")}</p>
+    ${n.rows ? `<h2>Auf einen Blick</h2><div class="specs-wrap cmp-wrap"><table class="cmp" style="min-width:0"><thead><tr>${n.cols.map(c => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${n.rows.map(r => `<tr><th scope="row">${esc(r[0])}</th>${r.slice(1).map(c => `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : ""}
+    ${(n.tun||[]).length ? `<h2>Das solltest du jetzt tun</h2><ul class="tips">${n.tun.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+    ${n.punkte.map(p => `<h2>${esc(p.h)}</h2><p>${esc(p.t)}</p>${p.link ? `<p><a class="more" href="${p.link[0]}">${esc(p.link[1])} →</a></p>` : ""}`).join("")}
+    <section class="section faq"><h2>Häufige Fragen</h2>${n.faq.map(f => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</section>
+    <section class="section"><h2>Quellen</h2>${srcList2(n.sources)}</section>
+    ${more.length ? `<section class="section"><h2>Weitere Ausgaben</h2>${newsList(more)}</section>` : ""}${followBox("de")}</div>`;
+  layout({lang:"de", lastmod:n.datum, single:true, pathFor:() => url, title:`${n.title} · perldeals`, description:n.desc, body, type:"article", ld:[{"@context":"https://schema.org", ...cr.ld}, faqLd(n.faq), {"@context":"https://schema.org","@type":"NewsArticle","headline":n.title,"description":n.desc,"inLanguage":"de","datePublished":n.datum,"dateModified":n.updated||n.datum,"author":{"@type":"Organization","name":"perldeals","url":BASE+"/"},"publisher":{"@id":`${BASE}/#org`},"mainEntityOfPage":BASE+url,"citation":n.sources.map(s => s[1])}]});
+}
+function buildNewsIndex(){
+  const cr = crumbs("de", [["Start", R.home.de], ["News"]]);
+  const body = `<div class="wrap legal">${cr.html}<h1>perldeals-News</h1><p class="lead">Jede Woche kurz zusammengefasst: was teurer oder günstiger wird, welche Fristen anstehen und was Reseller wissen müssen.</p>${Object.entries(NEWS_ART).map(([k, [name, wen]]) => { const l = NEWS.filter(n => n.art === k); return l.length ? `<section class="section"><h2>${name} ${wen}</h2>${newsList(l)}</section>` : ""; }).join("")}${followBox("de")}</div>`;
+  layout({lang:"de", single:true, lastmod:NEWS[0].datum, pathFor:() => "/news/", title:"News: Spar-News und Reseller-News jede Woche · perldeals", description:"Wöchentliche News zum Sparen und für Reseller: neue Regeln, Fristen, Preisänderungen, LEGO- und Pokémon-Termine, kurz und mit Quellen.", body, ld:[{"@context":"https://schema.org", ...cr.ld}]});
+}
 /* ---------------- Reseller- und Sammler-Bereich (nur DE) ----------------
    /reseller/ + Unterseiten aus src/data/reseller.json (Erscheinungstermine, Aktionen, LEGO-EOL)
    und aus den Deals (Themen per rsTopics). Deal-Alarm: kind "reseller" in /api/subscribe.php, Versand in cron.php. */
@@ -3840,7 +3861,7 @@ for (const lang of LANGS){
   buildAccount(lang);
   buildAdvisor(lang);
   if (lang === "en") { TOPICS.forEach(buildTopicEn); buildTopicIndexEn(); buildShopIndex("en"); BRANDS.forEach(buildBrandEn); WISSEN.items.forEach(buildWissenEn); buildWissenIndexEn(); }
-  if (lang === "de") { BF_CATS.forEach(buildBFSub); bfBrandList().forEach(buildBFSub); buildBFShops(); buildWasserdicht(); buildVeganHub(); buildAdvent(); buildKarriere(); buildShare(); buildWhatsapp(); buildGratis(); TOPICS.forEach(buildTopic); buildTopicIndex(); buildShopIndex("de"); BRANDS.forEach(buildBrand); WISSEN.items.forEach(buildWissen); buildWissenIndex(); buildReseller(); buildRsLandings(); buildKonsolen(); buildPokemonSets(); buildPreisindex(); }
+  if (lang === "de") { BF_CATS.forEach(buildBFSub); bfBrandList().forEach(buildBFSub); buildBFShops(); buildWasserdicht(); buildVeganHub(); buildAdvent(); buildKarriere(); buildShare(); buildWhatsapp(); buildGratis(); TOPICS.forEach(buildTopic); buildTopicIndex(); buildShopIndex("de"); BRANDS.forEach(buildBrand); WISSEN.items.forEach(buildWissen); buildWissenIndex(); NEWS.forEach(buildNews); if (NEWS.length) buildNewsIndex(); buildReseller(); buildRsLandings(); buildKonsolen(); buildPokemonSets(); buildPreisindex(); }
   ["imprint","money","privacy"].forEach(k => buildLegal(lang, k));
 }
 
@@ -3973,6 +3994,7 @@ ${(fs.existsSync(`${SRC}/data/pokemon-haendler.json`) ? JSON.parse(fs.readFileSy
 - [Pokémon Release-Kalender](${BASE}/reseller/pokemon/)
 
 ## Wissen / Guides (German)
+${NEWS.slice(0, 12).map(n => `- [${n.title}](${BASE}/news/${n.slug}/): ${n.desc}`).join("\n")}
 ${WISSEN.items.map(w => `- [${w.title}](${BASE}/wissen/${w.slug}/): ${w.desc}`).join("\n")}
 
 ## Themen / Topics (German)
