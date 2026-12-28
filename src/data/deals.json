@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "kosmos-der-herr-der-ringe-gemeinsam-zum-schicksalsberg-koopera-gjtw",
+      "asin": "B09W6QGJTW",
+      "brand": "Kosmos",
+      "cat": "toys",
+      "now": 29.29,
+      "was": 36.99,
+      "title": {
+        "de": "Kosmos Der Herr der Ringe - Gemeinsam zum Schicksalsberg | Kooperatives Familienspiel, für 1-4 Personen, ab 10 Jahre, Abenteuer-Spiel …",
+        "en": "Kosmos Der Herr der Ringe - Gemeinsam zum Schicksalsberg | Kooperatives Familienspiel, für 1-4 Personen, ab 10 Jahre, Abenteuer-Spiel …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Turbohandel24 (Marketplace).",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = list price (RRP) per Amazon. Sold by Turbohandel24 (marketplace)."
+      },
+      "added": "2026-12-28T09:22:00+01:00",
+      "checked": "2026-12-28T09:22:00+01:00",
+      "validUntil": "2027-01-02"
+    },
+    {
       "id": "roborock-qrevo-s-pro-set-saugroboter-mit-wischfunktion-18-500-8ml5",
       "asin": "B0GHMV8ML5",
       "brand": "roborock",
