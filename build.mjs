@@ -1061,6 +1061,11 @@ function buildDeal(lang, d){
   layout({lang, single: !EN_OK(d), idx: DEAL_IDX(d), noindex: lang==="en" && !EN_OK(d), esPath: EN_OK(d) && ES_DEAL(d) ? ES_PATH(d.id) : "", lastmod: String(d.checked || d.added || "").slice(0, 10), pathFor:l=>R.deal[l](d.id), title:`${seoTitle} · perldeals`, description:summary, body, ld:[...(product?[product]:[]), ...(dfaq.length?[faqLd(dfaq)]:[]), {"@context":"https://schema.org", ...cr.ld}], bodyClass:"has-cta", type:"product", image: fs.existsSync(`${SRC}/assets/og/deal/${d.id}.jpg`) ? `/assets/og/deal/${d.id}.jpg` : d.img && d.img.src.startsWith("/assets/products/") ? d.img.src : d.asin && d.img && /^https:\/\/m\.media-amazon\.com\//.test(d.img.src) ? d.img.src : (fs.existsSync(`${SRC}/assets/og/${d.id}.jpg`) ? `/assets/og/${d.id}.jpg` : `/assets/og/cat-${d.cat}.jpg`)});
 }
 
+/* Ausbau bestehender Seiten (28.12.): zusätzliche Abschnitte aus src/data/extra.json, Schlüssel guide:<id> bzw. topic:<slug>. */
+const EXTRA = fs.existsSync(`${SRC}/data/extra.json`) ? JSON.parse(fs.readFileSync(`${SRC}/data/extra.json`, "utf8")) : {};
+const extraHtml = (key, lang) => { const E = EXTRA[key]; if (!E || !E[lang]) return "";
+  return E[lang].map(s => `<section class="section"><h2>${esc(s.h)}</h2>${s.rows ? `${(s.p||[]).map(x => `<p class="prose">${esc(x)}</p>`).join("")}<div class="specs-wrap cmp-wrap"><table class="cmp" style="min-width:0"><thead><tr>${s.cols.map(c => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${s.rows.map(r => `<tr><th scope="row">${esc(r[0])}</th>${r.slice(1).map(c => `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>${s.note ? `<p class="prose stamp">${esc(s.note)}</p>` : ""}` : `${(s.p||[]).map(x => `<p class="prose">${esc(x)}</p>`).join("")}`}${s.list ? `<ul class="tips">${s.list.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}</section>`).join("")
+   + (E.src ? `<p class="prose stamp">${lang === "de" ? "Quellen" : "Sources"}: ${E.src.map(q => `<a href="${esc(q[1])}" target="_blank" rel="noopener">${esc(q[0])}</a>`).join(" · ")}</p>` : ""); };
 function buildGuide(lang, id){
   const G = GUIDES[id], g = G[lang], d = DATA.deals.find(x => x.id === id), u = UI[lang];
   if (!d) return;
@@ -1100,6 +1105,7 @@ function buildGuide(lang, id){
       <div class="pc" style="margin-top:16px"><div><h3>${T.forWho}</h3><p class="prose" style="margin:0">${esc(g.forWho)}</p></div><div><h3>${T.skip}</h3><p class="prose" style="margin:0">${esc(g.skip)}</p></div></div>
     </section>
     <section class="section"><h2>${T.specs}</h2><div class="specs-wrap"><table class="specs">${g.specs.map(s=>`<tr><th scope="row">${esc(s[0])}</th><td>${esc(s[1])}</td></tr>`).join("")}<tr><th scope="row">Amazon ASIN</th><td class="mono">${d.asin}</td></tr></table></div></section>
+    ${extraHtml("guide:"+id, lang)}
     <section class="section"><h2>${T.faq}: ${esc(d.title[lang].split(",")[0])}</h2>${g.faq.map((f,i)=>`<details class="faq"${i===0?" open":""}><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</section>
     ${related.length?`<section class="section"><h2>${T.alt}</h2><p class="prose">${esc(g.altP)}</p><ul class="grid">${related.map(x=>card(x, lang)).join("")}</ul></section>`:""}
     <section class="section"><h2>${T.src}</h2><p class="prose">${T.srcNote}</p>${G.sources.length?`<ul class="prose">${G.sources.map(s=>`<li><a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a></li>`).join("")}</ul>`:""}</section>
@@ -2186,7 +2192,7 @@ function buildTopic(T){
     ${live.length ? grid(live, "de", "h2", `Aktuelle ${T.kw}-Deals`) : ""}
     <div class="wrap">
     ${topicShops(T)}
-    <section class="section"><h2>Darauf solltest du beim Kauf achten</h2><ul class="tips">${T.tips.map(x => `<li>${esc(x)}</li>`).join("")}</ul>${links ? `<ul class="link-list">${links}</ul>` : ""}</section>
+    <section class="section"><h2>Darauf solltest du beim Kauf achten</h2><ul class="tips">${T.tips.map(x => `<li>${esc(x)}</li>`).join("")}</ul>${links ? `<ul class="link-list">${links}</ul>` : ""}</section>${extraHtml("topic:"+T.slug, "de")}
     ${oldList(old, 8)}
     <section class="section faq"><h2>Häufige Fragen</h2>${faq.map(f => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</section>
     ${sib.length ? `<section class="section"><h2>Verwandte Angebote</h2>${topicChips(sib)}</section>` : ""}
@@ -3542,7 +3548,7 @@ function buildTopicEn(T){
     <p class="topic-facts">${live.length ? `<strong>${live.length} ${live.length===1?"deal":"deals"}</strong>${maxPct?` · up to −${maxPct}%`:""}${minPrice?` · from ${eur(minPrice,"en")}`:""}${shops.length?` · at ${esc(shops.join(", "))}`:""} · as of ${STAMP("en")}` : `No checked deal right now. Set a price alert so you don't miss the next one.`}</p></div></div>
     ${live.length ? grid(live, "en", "h2", `Current ${E.kw} deals`) : ""}
     <div class="wrap">
-    <section class="section"><h2>What to look for when buying</h2><ul class="tips">${E.tips.map(x => `<li>${esc(x)}</li>`).join("")}</ul>${T.best && BEST[T.best] ? `<ul class="link-list"><li><a href="${R.best.en(T.best)}">Best list: ${esc(BEST[T.best].en.h1 || BEST[T.best].en.title)}</a></li></ul>` : ""}</section>
+    <section class="section"><h2>What to look for when buying</h2><ul class="tips">${E.tips.map(x => `<li>${esc(x)}</li>`).join("")}</ul>${T.best && BEST[T.best] ? `<ul class="link-list"><li><a href="${R.best.en(T.best)}">Best list: ${esc(BEST[T.best].en.h1 || BEST[T.best].en.title)}</a></li></ul>` : ""}</section>${extraHtml("topic:"+T.slug, "en")}
     ${oldListEn(old, 8)}
     <section class="section faq"><h2>FAQ</h2>${faq.map(f => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</section>
     ${sib.length ? `<section class="section"><h2>Related deals</h2>${topicChipsEn(sib)}</section>` : ""}

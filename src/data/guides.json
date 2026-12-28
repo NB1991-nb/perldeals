@@ -607,11 +607,23 @@
   }
  },
  "samsung-galaxy-a57-5g": {
-  "updated": "2026-10-20",
+  "updated": "2026-12-28",
   "sources": [
    [
     "Notebookcheck: Samsung Galaxy A57 5G Review",
     "https://www.notebookcheck.net/Samsung-Galaxy-A57-5G-Review-The-New-Mid-Range-Favorite.1340192.0.html"
+   ],
+   [
+    "Smartzone: Samsung Galaxy A57 Test",
+    "https://www.smartzone.de/samsung-galaxy-a57-test/"
+   ],
+   [
+    "Futurezone: Samsung Galaxy A57 im Test",
+    "https://futurezone.at/produkte/samsung-galaxy-a57-test-review-erfahrung-preis-kamera-ausstattung-fazit/403150192"
+   ],
+   [
+    "o2 Community: Galaxy A57 5G Testbericht",
+    "https://hilfe.o2online.de/testberichte-reviews-9/samsung-galaxy-a57-5g-testbericht-kris-677715"
    ]
   ],
   "de": {
@@ -626,7 +638,7 @@
     "Schnelles Laden mit 45 W, Wi-Fi 6E und Dual-eSIM"
    ],
    "minus": [
-    "Kaum Fortschritt zum Galaxy A56, Akkulaufzeit im Test sogar schwächer",
+    "Kaum Fortschritt zum Galaxy A56, Tests zur Akkulaufzeit widersprechen sich",
     "Kamera bei wenig Licht schwach, Makrolinse bringt wenig",
     "Kein kabelloses Laden, kein microSD-Slot"
    ],
@@ -700,7 +712,7 @@
     "Fast 45 W charging, Wi-Fi 6E and dual eSIM"
    ],
    "minus": [
-    "Little progress over the Galaxy A56; battery life was even weaker in testing",
+    "Little progress over the Galaxy A56; battery test results conflict",
     "Weak camera in low light, macro lens adds little",
     "No wireless charging, no microSD slot"
    ],

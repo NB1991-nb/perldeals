@@ -87,7 +87,7 @@
   "art": "waschmaschine-trockner-angebote",
   "intro": "Wärmepumpentrockner kosten in der Anschaffung mehr, verbrauchen aber nur einen Bruchteil des Stroms von Ablufttrocknern. Hier findest du die aktuell besten Deals mit Preisverlauf.",
   "tips": [
-   "Energieeffizienzklasse A+++ spart über die Jahre oft mehr, als der Aufpreis kostet.",
+   "Achte auf das neue Energielabel von A bis G. Angaben wie A+++ stammen vom alten Label.",
    "Selbstreinigender Kondensator spart lästiges Filterputzen.",
    "Für Familien: 8 bis 9 kg Fassungsvermögen."
   ]
@@ -124,7 +124,8 @@
   "shops": [
    "coolblue",
    "otto"
-  ]
+  ],
+  "not": "spülmaschinen(fest|geeignet)|Spülmittel|Tabs|Trinkflasche|PLAYMOBIL|Spielzeug|Reiniger"
  },
  {
   "slug": "kochfeld",
@@ -150,7 +151,8 @@
    "Pyrolyse-Selbstreinigung spart viel Putzarbeit, kostet aber Aufpreis.",
    "Teleskopauszüge machen das Arbeiten mit schweren Blechen sicherer.",
    "Herd-Sets lohnen sich, wenn Ofen und Kochfeld zusammen getauscht werden."
-  ]
+  ],
+  "not": "backofenfest|(für|im|und) Backofen|Backfolie|Backpapier|PLAYMOBIL|Spielzeug|Pfanne"
  },
  {
   "slug": "dunstabzugshaube",

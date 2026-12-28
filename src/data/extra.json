@@ -1,0 +1,358 @@
+{
+ "guide:samsung-galaxy-a57-5g": {
+  "de": [
+   {
+    "h": "Galaxy A57 oder A56: Lohnt sich der Aufpreis?",
+    "p": [
+     "Das A57 ist eine Weiterentwicklung, kein neues Handy. Wer vom A56 kommt, merkt im Alltag wenig. Wer neu kauft, bekommt das leichtere Gehäuse und den besseren Wasserschutz."
+    ],
+    "cols": [
+     "Merkmal",
+     "Galaxy A57",
+     "Galaxy A56"
+    ],
+    "rows": [
+     [
+      "Maße",
+      "161,5 × 76,8 × 6,9 mm",
+      "162,2 × 77,5 × 7,4 mm"
+     ],
+     [
+      "Gewicht",
+      "179 g",
+      "198 g"
+     ],
+     [
+      "Prozessor",
+      "Exynos 1680",
+      "Exynos 1580"
+     ],
+     [
+      "Wasserschutz",
+      "IP68",
+      "IP67"
+     ],
+     [
+      "Akku und Laden",
+      "5.000 mAh, 45 W",
+      "5.000 mAh, 45 W"
+     ],
+     [
+      "Ab Werk",
+      "Android 16",
+      "Android 15"
+     ]
+    ]
+   },
+   {
+    "h": "Wie gut ist der Akku wirklich?",
+    "p": [
+     "Die Tests sind sich nicht einig. Notebookcheck maß eine kürzere Laufzeit als beim Vorgänger. Smartzone kam auf 16,6 Stunden und damit auf mehr als beim A56 (13,8 Stunden). Einen Tag schafft das Handy bei normaler Nutzung, auf zwei Tage solltest du dich nicht verlassen.",
+     "Voll geladen ist es laut Smartzone nach rund 70 Minuten, nach 30 Minuten sind etwa 65 % erreicht. Dafür brauchst du ein passendes 45-Watt-Netzteil: In der Packung liegt nur ein USB-C-Kabel."
+    ]
+   },
+   {
+    "h": "Was ist ein guter Preis?",
+    "p": [
+     "Zum Start lag die Preisempfehlung bei 529 € (128 GB). Schon zwei Wochen später war das A57 laut Futurezone für rund 400 € zu haben. Im November 2026 nannte ein Testbericht bei o2 einen Straßenpreis von etwa 330 €.",
+     "Unser Rat: Miss einen Rabatt nicht an der Preisempfehlung, sondern an diesen Straßenpreisen."
+    ]
+   },
+   {
+    "h": "Das wird vor dem Kauf oft übersehen",
+    "list": [
+     "Kein Netzteil in der Packung",
+     "Der USB-C-Anschluss arbeitet nur mit USB 2.0, ein Monitor lässt sich nicht anschließen",
+     "Speicher nicht erweiterbar: Wer viele Fotos macht, nimmt gleich 256 GB"
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h": "Galaxy A57 or A56: is the extra money worth it?",
+    "p": [
+     "The A57 is a refinement, not a new phone. If you own an A56, you will notice little in daily use. If you are buying new, you get the lighter body and better water protection."
+    ],
+    "cols": [
+     "Feature",
+     "Galaxy A57",
+     "Galaxy A56"
+    ],
+    "rows": [
+     [
+      "Dimensions",
+      "161.5 × 76.8 × 6.9 mm",
+      "162.2 × 77.5 × 7.4 mm"
+     ],
+     [
+      "Weight",
+      "179 g",
+      "198 g"
+     ],
+     [
+      "Processor",
+      "Exynos 1680",
+      "Exynos 1580"
+     ],
+     [
+      "Water protection",
+      "IP68",
+      "IP67"
+     ],
+     [
+      "Battery and charging",
+      "5,000 mAh, 45 W",
+      "5,000 mAh, 45 W"
+     ],
+     [
+      "Ships with",
+      "Android 16",
+      "Android 15"
+     ]
+    ]
+   },
+   {
+    "h": "How good is the battery really?",
+    "p": [
+     "Reviews disagree. Notebookcheck measured a shorter runtime than the predecessor. Smartzone got 16.6 hours, more than the A56 (13.8 hours). The phone lasts a day of normal use, but do not count on two.",
+     "According to Smartzone a full charge takes about 70 minutes, with around 65% after 30 minutes. You need a 45-watt charger for that: the box only contains a USB-C cable."
+    ]
+   },
+   {
+    "h": "What is a good price?",
+    "p": [
+     "The recommended price at launch was €529 (128 GB). Two weeks later Futurezone already saw the A57 for around €400. In November 2026 a review at o2 put the street price at about €330.",
+     "Our advice: judge a discount against these street prices, not against the recommended price."
+    ]
+   },
+   {
+    "h": "Often missed before buying",
+    "list": [
+     "No charger in the box",
+     "The USB-C port only runs at USB 2.0 and cannot drive a monitor",
+     "Storage cannot be expanded: if you take many photos, get 256 GB straight away"
+    ]
+   }
+  ]
+ },
+ "topic:geschirrspueler": {
+  "src": [
+   [
+    "Verbraucherzentrale: Spülmaschine kaufen",
+    "https://www.verbraucherzentrale.de/node/5562"
+   ],
+   [
+    "Umweltbundesamt: Geschirrspüler",
+    "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/geschirrspueler"
+   ]
+  ],
+  "de": [
+   {
+    "h": "Welche Energieklasse lohnt sich?",
+    "p": [
+     "Zwischen zwei Klassen liegen laut Verbraucherzentrale rund 10 kWh je 100 Spülgänge. Bei 250 Spülgängen im Jahr sind das nur etwa 9 € Unterschied. Ein deutlich teureres Gerät der Klasse A rechnet sich deshalb oft erst nach vielen Jahren."
+    ],
+    "cols": [
+     "Klasse",
+     "Strom je 100 Spülgänge",
+     "Stromkosten im Jahr*"
+    ],
+    "rows": [
+     [
+      "A",
+      "ca. 55 kWh",
+      "ca. 48 €"
+     ],
+     [
+      "B",
+      "ca. 65 kWh",
+      "ca. 57 €"
+     ],
+     [
+      "C",
+      "ca. 75 kWh",
+      "ca. 66 €"
+     ],
+     [
+      "D",
+      "ca. 85 kWh",
+      "ca. 74 €"
+     ],
+     [
+      "E",
+      "ca. 95 kWh",
+      "ca. 83 €"
+     ]
+    ],
+    "note": "*Eigene Rechnung: 250 Spülgänge im Eco-Programm, 35 Cent je kWh. Die Werte für C bis E sind aus dem Klassenabstand abgeleitet."
+   },
+   {
+    "h": "Daran erkennst du ein gutes Gerät",
+    "list": [
+     "Wasser: unter 10 Liter je Spülgang im Eco-Programm",
+     "Lautstärke: wirklich leise ist eine Maschine erst unter 44 dB",
+     "Größe: 60 cm mit etwa 12 Maßgedecken für Familien, 45 cm für kleine Haushalte",
+     "Eco-Programm nutzen und nur voll beladen starten, Vorspülen ist unnötig"
+    ]
+   },
+   {
+    "h": "Reparieren oder neu kaufen?",
+    "p": [
+     "Das Umweltbundesamt rät, eine Spülmaschine so lange wie möglich zu nutzen. Das ist fast immer besser für das Klima und immer für die Haushaltskasse. Ein Neukauf nur wegen einer besseren Energieklasse lohnt sich also selten."
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h": "Which energy class is worth it?",
+    "p": [
+     "According to the German consumer advice centre, one class makes a difference of about 10 kWh per 100 cycles. At 250 cycles a year that is only about €9. A much more expensive class A model therefore often pays off only after many years."
+    ],
+    "cols": [
+     "Class",
+     "Power per 100 cycles",
+     "Cost per year*"
+    ],
+    "rows": [
+     [
+      "A",
+      "approx. 55 kWh",
+      "approx. €48"
+     ],
+     [
+      "B",
+      "approx. 65 kWh",
+      "approx. €57"
+     ],
+     [
+      "C",
+      "approx. 75 kWh",
+      "approx. €66"
+     ],
+     [
+      "D",
+      "approx. 85 kWh",
+      "approx. €74"
+     ],
+     [
+      "E",
+      "approx. 95 kWh",
+      "approx. €83"
+     ]
+    ],
+    "note": "*Our own calculation: 250 eco cycles, 35 cents per kWh. Values for C to E are derived from the gap between classes."
+   },
+   {
+    "h": "How to spot a good model",
+    "list": [
+     "Water: under 10 litres per eco cycle",
+     "Noise: a machine is only truly quiet below 44 dB",
+     "Size: 60 cm with about 12 place settings for families, 45 cm for small households",
+     "Use the eco programme and only run full loads; pre-rinsing is unnecessary"
+    ]
+   },
+   {
+    "h": "Repair or replace?",
+    "p": [
+     "The German Environment Agency advises using a dishwasher for as long as possible. That is almost always better for the climate and always better for your budget. Replacing it just for a better energy class is rarely worth it."
+    ]
+   }
+  ]
+ },
+ "topic:waermepumpentrockner": {
+  "src": [
+   [
+    "Umweltbundesamt: Wäschetrockner",
+    "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/waeschetrockner"
+   ],
+   [
+    "Verbraucherzentrale: Wäschetrockner",
+    "https://www.verbraucherzentrale.de/node/37984"
+   ],
+   [
+    "Stiftung Warentest: Neues Energielabel",
+    "https://www.test.de/Neue-Energielabel-Das-bringt-der-Etikettenwandel-5675849-0/"
+   ]
+  ],
+  "de": [
+   {
+    "h": "Was spart ein Wärmepumpentrockner?",
+    "p": [
+     "Moderne Geräte mit Wärmepumpe brauchen laut Umweltbundesamt 73 bis 97 kWh für 100 Trockengänge, ältere ohne Wärmepumpe rund 340 kWh."
+    ],
+    "cols": [
+     "Gerät",
+     "Strom je 100 Trockengänge",
+     "Stromkosten im Jahr*"
+    ],
+    "rows": [
+     [
+      "Mit Wärmepumpe",
+      "73 bis 97 kWh",
+      "ca. 41 bis 54 €"
+     ],
+     [
+      "Alt, ohne Wärmepumpe",
+      "rund 340 kWh",
+      "ca. 190 €"
+     ]
+    ],
+    "note": "*Eigene Rechnung: 160 Trockengänge im Jahr, 35 Cent je kWh."
+   },
+   {
+    "h": "Neues Energielabel: A+++ gibt es nicht mehr",
+    "p": [
+     "Seit dem 1. Juli 2025 gilt für Wäschetrockner die Skala von A bis G. Die meisten Geräte landen laut Verbraucherzentrale in Klasse C. Ein C ist also kein schlechtes Zeichen. Steht in einem Angebot noch A+++, stammt die Angabe vom alten Label und lässt sich nicht mit neuen Geräten vergleichen."
+    ]
+   },
+   {
+    "h": "Darauf kommt es beim Kauf noch an",
+    "list": [
+     "Kondensationseffizienz Klasse A: mindestens 94 % der Feuchtigkeit landen im Behälter statt im Raum",
+     "Fassungsvermögen passend zur Waschmaschine wählen",
+     "Verbrauch in kWh je 100 Trockengänge vergleichen, nicht nur die Klasse"
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h": "How much does a heat pump dryer save?",
+    "p": [
+     "According to the German Environment Agency, modern heat pump models use 73 to 97 kWh per 100 cycles, older ones without a heat pump about 340 kWh."
+    ],
+    "cols": [
+     "Dryer",
+     "Power per 100 cycles",
+     "Cost per year*"
+    ],
+    "rows": [
+     [
+      "With heat pump",
+      "73 to 97 kWh",
+      "approx. €41 to €54"
+     ],
+     [
+      "Old, without heat pump",
+      "about 340 kWh",
+      "approx. €190"
+     ]
+    ],
+    "note": "*Our own calculation: 160 cycles a year, 35 cents per kWh."
+   },
+   {
+    "h": "New energy label: A+++ no longer exists",
+    "p": [
+     "Since 1 July 2025 tumble dryers are rated from A to G. According to the German consumer advice centre most models are class C, so a C is not a bad sign. If an offer still says A+++, that comes from the old label and cannot be compared with new models."
+    ]
+   },
+   {
+    "h": "What else matters",
+    "list": [
+     "Condensation efficiency class A: at least 94% of the moisture ends up in the tank, not in the room",
+     "Match the capacity to your washing machine",
+     "Compare kWh per 100 cycles, not just the class"
+    ]
+   }
+  ]
+ }
+}
