@@ -3,6 +3,44 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "bella-slim-3-8-l-heissluftfritteuse-fits-anywhere-evergood-ker-g435",
+      "asin": "B0FRNCG435",
+      "brand": "BELLA",
+      "cat": "kitchen",
+      "now": 49.99,
+      "was": 65.99,
+      "title": {
+        "de": "bella Slim 3,8-L-Heißluftfritteuse, Fits-anywhere™, EverGood™ Keramik-Antihaftbeschichtung, 6 Garprogramme, einstellbare Temperatur …",
+        "en": "bella Slim 3,8-L-Heißluftfritteuse, Fits-anywhere™, EverGood™ Keramik-Antihaftbeschichtung, 6 Garprogramme, einstellbare Temperatur …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-28T13:22:00+01:00",
+      "checked": "2026-12-28T13:22:00+01:00",
+      "validUntil": "2027-01-02"
+    },
+    {
+      "id": "wunderrein-allzweckreiniger-set-5-tuben-fett-schmutzloeser-fue-zj8g",
+      "asin": "B09VZKZJ8G",
+      "brand": "WunderRein",
+      "cat": "home",
+      "now": 19.95,
+      "was": 24.95,
+      "title": {
+        "de": "WunderRein Allzweckreiniger-Set (5 Tuben): Fett- & Schmutzlöser für Bad, Küche & Glas • Vegan & Dermatologisch Geprüft • Öko & Made in …",
+        "en": "WunderRein Allzweckreiniger-Set (5 Tuben): Fett- & Schmutzlöser für Bad, Küche & Glas • Vegan & Dermatologisch Geprüft • Öko & Made in …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch THS Store (Marketplace).",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = was-price per Amazon. Sold by THS Store (marketplace)."
+      },
+      "added": "2026-12-28T13:22:00+01:00",
+      "checked": "2026-12-28T13:22:00+01:00",
+      "validUntil": "2027-01-02"
+    },
+    {
       "id": "genkent-aufsteckbuersten-kompatibel-mit-oral-b-braun-cross-cle-yj4r",
       "asin": "B0B6DNYJ4R",
       "brand": "genkent",
