@@ -3,6 +3,63 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "osram-smart-outdoor-wandleuchte-mit-kamera-e27-sockel-smart-gl-mfmz",
+      "asin": "B0FGD5MFMZ",
+      "brand": "OSRAM",
+      "cat": "home",
+      "now": 114.99,
+      "was": 199.95,
+      "title": {
+        "de": "OSRAM SMART+ Outdoor-Wandleuchte mit Kamera, E27-Sockel | SMART+ Globe Camera, Outdoor Lighting Accesories, Schwarz, , 1-Pack",
+        "en": "OSRAM SMART+ Outdoor-Wandleuchte mit Kamera, E27-Sockel | SMART+ Globe Camera, Outdoor Lighting Accesories, Schwarz, , 1-Pack"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-28T14:22:00+01:00",
+      "checked": "2026-12-28T14:22:00+01:00",
+      "validUntil": "2027-01-02"
+    },
+    {
+      "id": "procase-huelle-fuer-11-lenovo-idea-tab-2025-schutzhuelle-case-h75g",
+      "asin": "B0FKMBH75G",
+      "brand": "ProCase",
+      "cat": "computer",
+      "now": 9.99,
+      "was": 12.99,
+      "title": {
+        "de": "ProCase Hülle für 11'' Lenovo Idea Tab 2025, Schutzhülle Case Smart Cover- Lila",
+        "en": "ProCase Hülle für 11'' Lenovo Idea Tab 2025, Schutzhülle Case Smart Cover- Lila"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Zibo Store (Marketplace).",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = was-price per Amazon. Sold by Zibo Store (marketplace)."
+      },
+      "added": "2026-12-28T14:22:00+01:00",
+      "checked": "2026-12-28T14:22:00+01:00",
+      "validUntil": "2027-01-06"
+    },
+    {
+      "id": "kitchen-in-the-box-5l-kuechenmaschine-1300w-knetmaschine-ruehr-3x1f",
+      "asin": "B0GL6X3X1F",
+      "brand": "Kitchen in the box",
+      "cat": "kitchen",
+      "now": 79.99,
+      "was": 99.99,
+      "title": {
+        "de": "Kitchen in the box 5L Küchenmaschine, 1300W Knetmaschine & Rührmaschine, 10 Geschwindigkeiten Teigmaschine mit Knethaken, Rührhaken & …",
+        "en": "Kitchen in the box 5L Küchenmaschine, 1300W Knetmaschine & Rührmaschine, 10 Geschwindigkeiten Teigmaschine mit Knethaken, Rührhaken & …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Woke-kitchenin (Marketplace).",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = list price (RRP) per Amazon. Sold by Woke-kitchenin (marketplace)."
+      },
+      "added": "2026-12-28T14:22:00+01:00",
+      "checked": "2026-12-28T14:22:00+01:00",
+      "validUntil": "2027-01-02"
+    },
+    {
       "id": "bella-slim-3-8-l-heissluftfritteuse-fits-anywhere-evergood-ker-g435",
       "asin": "B0FRNCG435",
       "brand": "BELLA",
