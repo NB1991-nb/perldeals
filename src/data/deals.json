@@ -3,6 +3,44 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "feierdun-vibrationsplatte-testsieger-fuer-frauen-ruettelplatte-ttzb",
+      "asin": "B0H1RCTTZB",
+      "brand": "FEIERDUN",
+      "cat": "sport",
+      "now": 49.99,
+      "was": 89.99,
+      "title": {
+        "de": "FEIERDUN Vibrationsplatte, Rüttelplatte für Fitness zu Hause",
+        "en": "FEIERDUN Vibrationsplatte Testsieger für Frauen, Rüttelplatte Fitness | Vibration Plate für Zuhause, Fettverbrennung & Muskelaufbau …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Feierdun Fitness-EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = was-price per Amazon. Sold by Feierdun Fitness-EU (marketplace)."
+      },
+      "added": "2026-12-28T19:22:00+01:00",
+      "checked": "2026-12-28T19:22:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "cat-s-best-original-katzenstreu-100-pflanzliche-katzen-klumpst-wr76",
+      "asin": "B001MZWR76",
+      "brand": "Cat's Best",
+      "cat": "pets",
+      "now": 19,
+      "was": 26.99,
+      "title": {
+        "de": "Cat's Best Original Katzenstreu, 100 % pflanzliche Katzen Klumpstreu mit maximaler Saugkraft – bekämpft Gerüche natürlich aktiv, 17,2 …",
+        "en": "Cat's Best Original Katzenstreu, 100 % pflanzliche Katzen Klumpstreu mit maximaler Saugkraft – bekämpft Gerüche natürlich aktiv, 17,2 …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Classies Webshop (Marketplace).",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = was-price per Amazon. Sold by Classies Webshop (marketplace)."
+      },
+      "added": "2026-12-28T19:22:00+01:00",
+      "checked": "2026-12-28T19:22:00+01:00",
+      "validUntil": "2027-01-02"
+    },
+    {
       "id": "amazon-echo-show-8-neueste-gen-weiss-ring-intercom-video-gebae-fbgn",
       "asin": "B0GBYMFBGN",
       "brand": "Amazon",
