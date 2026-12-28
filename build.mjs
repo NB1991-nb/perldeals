@@ -507,7 +507,10 @@ ${AKSHOW && !body.includes("ak-banner") && !/vf-page|sc-page/.test(bodyClass || 
   write(self, html);
 }
 
+/* financeAds-Links über /go/fa/<code> (28.12.2026): Bots folgten den Links direkt (1.447 gezählte Klicks, davon 2 echte). Ziel steht in .htaccess, robots.txt sperrt /go/. */
+const GO_FA = html => html.replace(/href="https:\/\/www\.financeads\.net\/tc\.php\?t=(90757C\d+[A-Z])(?:(?:&amp;|&)product=(\d+))?"/g, (m, t, p) => `href="/go/fa/${t}${p ? "/" + p : ""}"`);
 function write(urlPath, html){
+  html = GO_FA(html);
   const file = urlPath.endsWith("/") ? path.join(OUT, urlPath, "index.html") : path.join(OUT, urlPath);
   fs.mkdirSync(path.dirname(file), {recursive:true});
   fs.writeFileSync(file, html);
@@ -3881,26 +3884,36 @@ Allow: /
 Disallow: /api/
 Disallow: /konto/
 Disallow: /en/account/
+Disallow: /go/
 
 # AI assistants and answer engines are welcome to read and cite perldeals
 User-agent: GPTBot
 Allow: /
+Disallow: /go/
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /go/
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /go/
 User-agent: ClaudeBot
 Allow: /
+Disallow: /go/
 User-agent: Claude-SearchBot
 Allow: /
+Disallow: /go/
 User-agent: Claude-User
 Allow: /
+Disallow: /go/
 User-agent: PerplexityBot
 Allow: /
+Disallow: /go/
 User-agent: Google-Extended
 Allow: /
+Disallow: /go/
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /go/
 
 Sitemap: ${BASE}/sitemap.xml
 `);
@@ -4030,6 +4043,13 @@ RewriteRule ^wissen/silvester-feuerwerk-kaufen-2026-ab-wann/?$ /wissen/silvester
 # 25.12.2026: abgelaufene spanische Deal-Seiten auf die Übersicht leiten statt Fehlerseite
 RewriteCond %{DOCUMENT_ROOT}/es/ofertas/$1/index.html !-f
 RewriteRule ^es/ofertas/([^/]+)/?$ /es/ [L,R=302]
+# Partner-Weiterleitung financeAds: nur für echte Besucher, Bots bekommen keinen Partnerklick
+RewriteCond %{HTTP_USER_AGENT} !cubot [NC]
+RewriteCond %{HTTP_USER_AGENT} ^$ [OR]
+RewriteCond %{HTTP_USER_AGENT} (bot|crawl|spider|slurp|scrap|preview|externalhit|facebookcatalog|headless|lighthouse|monitor|curl|wget|python|okhttp|go-http|java/|libwww|httpclient|axios|node-fetch|chatgpt-user|claude-user|perplexity|bytespider|semrush|ahrefs) [NC]
+RewriteRule ^go/ - [F]
+RewriteRule ^go/fa/(90757C[0-9]+[A-Z])/([0-9]+)/?$ https://www.financeads.net/tc.php?t=$1&product=$2 [R=302,L,NE]
+RewriteRule ^go/fa/(90757C[0-9]+[A-Z])/?$ https://www.financeads.net/tc.php?t=$1 [R=302,L,NE]
 # API internals are never reachable over the web
 RewriteRule ^(api/lib/|private(/|$)) - [F]
 # Never serve dotfiles
