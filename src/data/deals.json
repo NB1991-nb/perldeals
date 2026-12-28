@@ -3,6 +3,82 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "amazon-echo-show-8-neueste-gen-weiss-ring-intercom-video-gebae-fbgn",
+      "asin": "B0GBYMFBGN",
+      "brand": "Amazon",
+      "cat": "smarthome",
+      "now": 137.99,
+      "was": 319.98,
+      "title": {
+        "de": "Amazon Echo Show 8 (neueste Gen.), Weiß + Ring Intercom Video, Gebäudeeingang auf dem Echo Show sehen, Alexa+ Early Access",
+        "en": "Amazon Echo Show 8 (neueste Gen.), Weiß + Ring Intercom Video, Gebäudeeingang auf dem Echo Show sehen, Alexa+ Early Access"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-28T18:22:00+01:00",
+      "checked": "2026-12-28T18:22:00+01:00",
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "ohayo-kabellos-bluetooth-kopfhoerer-40h-open-ear-kopfhoerer-oh-2jgf",
+      "asin": "B0HRZ92JGF",
+      "brand": "OHAYO",
+      "cat": "headphones",
+      "now": 24.99,
+      "was": 49.99,
+      "title": {
+        "de": "OHAYO Kabellos Bluetooth Kopfhörer, 40H Open-Ear-Kopfhörer, Ohrclip mit Beeindruckender Klang, Bluetooth 6.0, 40H IPX6, iOS & Android",
+        "en": "OHAYO Kabellos Bluetooth Kopfhörer, 40H Open-Ear-Kopfhörer, Ohrclip mit Beeindruckender Klang, Bluetooth 6.0, 40H IPX6, iOS & Android"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Best_shipping (Marketplace).",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = list price (RRP) per Amazon. Sold by Best_shipping (marketplace)."
+      },
+      "added": "2026-12-28T18:22:00+01:00",
+      "checked": "2026-12-28T18:22:00+01:00",
+      "validUntil": "2027-01-05"
+    },
+    {
+      "id": "puma-unisex-53518-erwachsene-tr-bottle-sportstyle-wasserflasch-h4wp",
+      "asin": "B07MF9H4WP",
+      "brand": "PUMA",
+      "cat": "sport",
+      "now": 8.99,
+      "was": 14.95,
+      "title": {
+        "de": "PUMA Unisex – 53518 Erwachsene TR Bottle Sportstyle Wasserflasche, Black, OSFA",
+        "en": "PUMA Unisex – 53518 Erwachsene TR Bottle Sportstyle Wasserflasche, Black, OSFA"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-28T18:22:00+01:00",
+      "checked": "2026-12-28T18:22:00+01:00",
+      "validUntil": "2027-01-02"
+    },
+    {
+      "id": "mercusys-mb113-4g-lte-wlan-router-mobiler-4g-router-tragbarer-9bd2",
+      "asin": "B0GLQL9BD2",
+      "brand": "MERCUSYS",
+      "cat": "computer",
+      "now": 33.9,
+      "was": 49.99,
+      "title": {
+        "de": "Mercusys MB113-4G LTE WLAN Router, mobiler 4G Router Tragbarer mit SIM-Karte, Cat 4 bis zu 150 Mbit/s, 2× 100 Mbps Ports, OpenVPN, Plug …",
+        "en": "Mercusys MB113-4G LTE WLAN Router, mobiler 4G Router Tragbarer mit SIM-Karte, Cat 4 bis zu 150 Mbit/s, 2× 100 Mbps Ports, OpenVPN, Plug …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-28T18:22:00+01:00",
+      "checked": "2026-12-28T18:22:00+01:00",
+      "validUntil": "2027-01-07"
+    },
+    {
       "id": "osram-smart-outdoor-wandleuchte-mit-kamera-e27-sockel-smart-gl-mfmz",
       "asin": "B0FGD5MFMZ",
       "brand": "OSRAM",
