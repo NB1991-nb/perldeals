@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "genkent-aufsteckbuersten-kompatibel-mit-oral-b-braun-cross-cle-yj4r",
+      "asin": "B0B6DNYJ4R",
+      "brand": "genkent",
+      "cat": "beauty",
+      "now": 9.81,
+      "was": 13.81,
+      "title": {
+        "de": "GENKENT Aufsteckbürsten Kompatibel mit Oral B Braun Cross Clean, Professionelle Elektrische Zahnbürstenköpfe für Oral-B Aufsteckbürsten …",
+        "en": "GENKENT Aufsteckbürsten Kompatibel mit Oral B Braun Cross Clean, Professionelle Elektrische Zahnbürstenköpfe für Oral-B Aufsteckbürsten …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch HOODASA (Marketplace).",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = list price (RRP) per Amazon. Sold by HOODASA (marketplace)."
+      },
+      "added": "2026-12-28T12:22:00+01:00",
+      "checked": "2026-12-28T12:22:00+01:00",
+      "validUntil": "2027-01-02"
+    },
+    {
       "id": "ulefone-armor-note-23-smartphone-ohne-vertrag-android-16-smart-kb1s",
       "asin": "B0H8PZKB1S",
       "brand": "Ulefone Armor",
