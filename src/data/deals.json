@@ -3,6 +3,367 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "roborock-qrevo-s-pro-set-saugroboter-mit-wischfunktion-18-500-8ml5",
+      "asin": "B0GHMV8ML5",
+      "brand": "roborock",
+      "cat": "home",
+      "now": 329.99,
+      "was": 599.99,
+      "title": {
+        "de": "roborock Qrevo S Pro Set Saugroboter mit Wischfunktion, 18.500 Pa Saugkraft | verbessert von QV 35A, 75 °C Heißwasser-Moppreinigung …",
+        "en": "roborock Qrevo S Pro Set Saugroboter mit Wischfunktion, 18.500 Pa Saugkraft | verbessert von QV 35A, 75 °C Heißwasser-Moppreinigung …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Roborock Official EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = list price (RRP) per Amazon. Sold by Roborock Official EU (marketplace)."
+      },
+      "added": "2026-12-28T08:22:00+01:00",
+      "checked": "2026-12-28T08:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "philips-sonicare-c1-proresults-buerstenkoepfe-fuer-elektrische-63zs",
+      "asin": "B0BGXN63ZS",
+      "brand": "PHILIPS",
+      "cat": "beauty",
+      "now": 29.99,
+      "was": 49.99,
+      "title": {
+        "de": "Philips Sonicare C1 ProResults-Bürstenköpfe für elektrische Schallzahnbürsten, 10 Stück (Modell HX6010/32)",
+        "en": "Philips Sonicare C1 ProResults-Bürstenköpfe für elektrische Schallzahnbürsten, 10 Stück (Modell HX6010/32)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-28T08:22:00+01:00",
+      "checked": "2026-12-28T08:22:00+01:00",
+      "validUntil": "2027-01-07"
+    },
+    {
+      "id": "playmobil-promo-pack-postkutschenueberfall-spielzeug-ab-4-jahr-sy7t",
+      "asin": "B0DVZXSY7T",
+      "brand": "PLAYMOBIL",
+      "cat": "toys",
+      "now": 15.3,
+      "was": 24.99,
+      "title": {
+        "de": "PLAYMOBIL | Promo Pack | Postkutschenüberfall | Spielzeug ab 4 Jahren | Geschenk für Kinder | Fördert Kreativität & Rollenspiel …",
+        "en": "PLAYMOBIL | Promo Pack | Postkutschenüberfall | Spielzeug ab 4 Jahren | Geschenk für Kinder | Fördert Kreativität & Rollenspiel …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-28T08:22:00+01:00",
+      "checked": "2026-12-28T08:22:00+01:00",
+      "validUntil": "2026-12-29"
+    },
+    {
+      "id": "hoylludll-120w-soundbar-fuer-tv-geraete-mit-subwoofer-2-1ch-su-1tq6",
+      "asin": "B0HDXZ1TQ6",
+      "brand": "HoYLluDLL",
+      "cat": "speaker",
+      "now": 79.98,
+      "was": 129.99,
+      "title": {
+        "de": "HoYLluDLL 120W Soundbar für TV Geräte mit Subwoofer, 2.1CH Surround Sound | 2026 Neu 2-in-1 Split Lautsprecher für Fernseher, 3 EQ Modi …",
+        "en": "HoYLluDLL 120W Soundbar für TV Geräte mit Subwoofer, 2.1CH Surround Sound | 2026 Neu 2-in-1 Split Lautsprecher für Fernseher, 3 EQ Modi …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch DLLYL (Marketplace).",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = list price (RRP) per Amazon. Sold by DLLYL (marketplace)."
+      },
+      "added": "2026-12-28T08:22:00+01:00",
+      "checked": "2026-12-28T08:22:00+01:00",
+      "validUntil": "2027-01-10"
+    },
+    {
+      "id": "sandisk-optimus-gx-pro-8100-pcie-gen-5-nvme-ssd-4-tb-bis-zu-se-wb4f",
+      "asin": "B0GHY9WB4F",
+      "brand": "SANDISK",
+      "cat": "computer",
+      "now": 753.03,
+      "was": 1195.99,
+      "title": {
+        "de": "SANDISK Optimus GX PRO 8100 PCIe Gen 5 NVMe SSD 4 TB (bis zu sequenzielle Lese-/Schreibgeschwindigkeiten von bis zu 14.900/14.000 MB/s …",
+        "en": "SANDISK Optimus GX PRO 8100 PCIe Gen 5 NVMe SSD 4 TB (bis zu sequenzielle Lese-/Schreibgeschwindigkeiten von bis zu 14.900/14.000 MB/s …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-28T08:22:00+01:00",
+      "checked": "2026-12-28T08:22:00+01:00",
+      "validUntil": "2027-01-09"
+    },
+    {
+      "id": "rii-tastatur-kabelgebunden-pc-tastatur-usb-fuer-computer-lapto-p4c9",
+      "asin": "B07VK1P4C9",
+      "brand": "Rii",
+      "cat": "computer",
+      "now": 6.99,
+      "was": 10.8,
+      "title": {
+        "de": "Rii Tastatur Kabelgebunden, PC Tastatur USB für Computer, Laptop, Mac, Windows, macOS, QWERTZ Deutsches Layout– Schwarz",
+        "en": "Rii Tastatur Kabelgebunden, PC Tastatur USB für Computer, Laptop, Mac, Windows, macOS, QWERTZ Deutsches Layout– Schwarz"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch greetek (Marketplace).",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = was-price per Amazon. Sold by greetek (marketplace)."
+      },
+      "added": "2026-12-28T08:22:00+01:00",
+      "checked": "2026-12-28T08:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "pokemon-inferno-x-m2-4-booster-inkl-steelducks-versandschutz-fmdy",
+      "asin": "B0HVVPFMDY",
+      "brand": "steelduck",
+      "cat": "toys",
+      "now": 9.9,
+      "was": 14.9,
+      "title": {
+        "de": "Pokémon Inferno X M2 – 4 Booster inkl. steelducks Versandschutz",
+        "en": "Pokémon Inferno X M2 – 4 Booster inkl. steelducks Versandschutz"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch steelduck TCG & Games (Marketplace).",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = list price (RRP) per Amazon. Sold by steelduck TCG & Games (marketplace)."
+      },
+      "added": "2026-12-28T08:22:00+01:00",
+      "checked": "2026-12-28T08:22:00+01:00",
+      "validUntil": "2027-01-02"
+    },
+    {
+      "id": "luftreiniger-allergiker-luftfilter-hepa-air-purifier-cadr-305m-8b48",
+      "asin": "B0G1LR8B48",
+      "brand": "Chuboor",
+      "cat": "home",
+      "now": 59.96,
+      "was": 89.99,
+      "title": {
+        "de": "Luftreiniger Allergiker Luftfilter HEPA Air Purifier CADR 305m³/h bis100㎡ | gegen Schimmel, Staub und Tierhaare bis zu 0,3 µm …",
+        "en": "Luftreiniger Allergiker Luftfilter HEPA Air Purifier CADR 305m³/h bis100㎡ | gegen Schimmel, Staub und Tierhaare bis zu 0,3 µm …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Chuboor EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = list price (RRP) per Amazon. Sold by Chuboor EU (marketplace)."
+      },
+      "added": "2026-12-28T08:22:00+01:00",
+      "checked": "2026-12-28T08:22:00+01:00",
+      "validUntil": "2027-01-10"
+    },
+    {
+      "id": "lego-speed-champions-ferrari-sf90-xx-stradale-sportwagen-77254-52k8",
+      "asin": "B0FPXK52K8",
+      "brand": "LEGO",
+      "cat": "toys",
+      "now": 19.3,
+      "was": 27.99,
+      "title": {
+        "de": "LEGO Speed Champions Ferrari SF90 XX Stradale Sportwagen 77254 | Spielzeug ab 9 Jahren, Jungen & Mädchen, Modellbau mit Fahrer …",
+        "en": "LEGO Speed Champions Ferrari SF90 XX Stradale Sportwagen 77254 | Spielzeug ab 9 Jahren, Jungen & Mädchen, Modellbau mit Fahrer …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-28T08:22:00+01:00",
+      "checked": "2026-12-28T08:22:00+01:00",
+      "validUntil": "2027-01-02"
+    },
+    {
+      "id": "smileyworld-taschentuecher-zylinderbox-100-bambus-3-lagig-nach-3snx",
+      "asin": "B0GPQN3SNX",
+      "brand": "O'life Natural",
+      "cat": "home",
+      "now": 34.99,
+      "was": 49.99,
+      "title": {
+        "de": "SmileyWorld Taschentücher – Zylinderbox – 100% Bambus, 3-lagig – Nachhaltige Taschentücher - Kompakte Größe für Auto, Schule …",
+        "en": "SmileyWorld Taschentücher – Zylinderbox – 100% Bambus, 3-lagig – Nachhaltige Taschentücher - Kompakte Größe für Auto, Schule …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Sanobel (Marketplace).",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = was-price per Amazon. Sold by Sanobel (marketplace)."
+      },
+      "added": "2026-12-28T08:22:00+01:00",
+      "checked": "2026-12-28T08:22:00+01:00",
+      "validUntil": "2027-01-02"
+    },
+    {
+      "id": "botlife-p25-saugroboter-ohne-wischfunktion-staubsauger-roboter-2qmw",
+      "asin": "B0H8NP2QMW",
+      "brand": "BOTLIFE",
+      "cat": "home",
+      "now": 99.98,
+      "was": 139.99,
+      "title": {
+        "de": "BOTLIFE P25 Saugroboter ohne Wischfunktion, Staubsauger Roboter mit 4000 Pa | Saugroboter für Teppich Tierhaare Hartböden …",
+        "en": "BOTLIFE P25 Saugroboter ohne Wischfunktion, Staubsauger Roboter mit 4000 Pa | Saugroboter für Teppich Tierhaare Hartböden …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Yby Offical store (Marketplace).",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = list price (RRP) per Amazon. Sold by Yby Offical store (marketplace)."
+      },
+      "added": "2026-12-28T08:22:00+01:00",
+      "checked": "2026-12-28T08:22:00+01:00",
+      "validUntil": "2027-01-10"
+    },
+    {
+      "id": "ruikasi-bettwaesche-135x200-4teilig-mikrofaser-anthrazit-grau-9h8q",
+      "asin": "B0DQCH9H8Q",
+      "brand": "RUIKASI",
+      "cat": "home",
+      "now": 16.14,
+      "was": 21.97,
+      "title": {
+        "de": "RUIKASI Bettwäsche 135x200 4teilig Mikrofaser, Anthrazit Grau | Wendebettwäsche 2 Bettbezuge + 2 Kissenbezuge 80x80 cm mit …",
+        "en": "RUIKASI Bettwäsche 135x200 4teilig Mikrofaser, Anthrazit Grau | Wendebettwäsche 2 Bettbezuge + 2 Kissenbezuge 80x80 cm mit …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch RUIKASI (Marketplace).",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = list price (RRP) per Amazon. Sold by RUIKASI (marketplace)."
+      },
+      "added": "2026-12-28T08:22:00+01:00",
+      "checked": "2026-12-28T08:22:00+01:00",
+      "validUntil": "2027-01-10"
+    },
+    {
+      "id": "bonsenkitchen-vakuumrollen-2-rollen-28x600cm-vakuumierfolie-pr-mr9s",
+      "asin": "B07JCNMR9S",
+      "brand": "Bonsenkitchen",
+      "cat": "kitchen",
+      "now": 7.99,
+      "was": 10.99,
+      "title": {
+        "de": "Bonsenkitchen Vakuumrollen 2 Rollen 28x600cm Vakuumierfolie | Profi Vakuumbeutel für Vakuumierer & Lebensmittel Vakuumiergerät …",
+        "en": "Bonsenkitchen Vakuumrollen 2 Rollen 28x600cm Vakuumierfolie | Profi Vakuumbeutel für Vakuumierer & Lebensmittel Vakuumiergerät …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Mrbon EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = list price (RRP) per Amazon. Sold by Mrbon EU (marketplace)."
+      },
+      "added": "2026-12-28T08:22:00+01:00",
+      "checked": "2026-12-28T08:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "playmobil-my-life-fussball-arena-spielfeld-mit-schussmechanik-7hzk",
+      "asin": "B0G7LG7HZK",
+      "brand": "PLAYMOBIL",
+      "cat": "toys",
+      "now": 29.5,
+      "was": 39.99,
+      "title": {
+        "de": "PLAYMOBIL | My Life | Fussball-Arena | Spielfeld mit Schussmechanik und 2 Toren | Fussball Spielzeug ab 4 Jahren | 72056",
+        "en": "PLAYMOBIL | My Life | Fussball-Arena | Spielfeld mit Schussmechanik und 2 Toren | Fussball Spielzeug ab 4 Jahren | 72056"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-28T08:22:00+01:00",
+      "checked": "2026-12-28T08:22:00+01:00",
+      "validUntil": "2027-01-02"
+    },
+    {
+      "id": "botslab-dashcam-auto-vorne-hinten-4k-2k-mit-5-8ghz-wifi-gps-wd-l2w9",
+      "asin": "B0DSZRL2W9",
+      "brand": "BOTSLAB",
+      "cat": "tools",
+      "now": 132.98,
+      "was": 179.99,
+      "title": {
+        "de": "BOTSLAB Dashcam Auto Vorne Hinten 4K+2K mit 5,8GHz WiFi GPS, WDR Nachtsicht | Dual Auto Kamera mit Hardwire-Kit, Kostenlose 64GB-Karte …",
+        "en": "BOTSLAB Dashcam Auto Vorne Hinten 4K+2K mit 5,8GHz WiFi GPS, WDR Nachtsicht | Dual Auto Kamera mit Hardwire-Kit, Kostenlose 64GB-Karte …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch BOTSLAB Direct EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = list price (RRP) per Amazon. Sold by BOTSLAB Direct EU (marketplace)."
+      },
+      "added": "2026-12-28T08:22:00+01:00",
+      "checked": "2026-12-28T08:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "botslab-dashcam-auto-vorne-hinten-4k-2k-mit-starvis-5-8ghz-wif-gnwp",
+      "asin": "B0CVXDGNWP",
+      "brand": "BOTSLAB",
+      "cat": "tools",
+      "now": 113.99,
+      "was": 149.99,
+      "title": {
+        "de": "BOTSLAB Dashcam Auto Vorne Hinten 4K+2K mit STARVIS, 5,8GHz WiFi Autokamera | 64GB Karte,G-Sensor,ADAS,WDR Nachtsicht, 2,45\" IPS,GPS …",
+        "en": "BOTSLAB Dashcam Auto Vorne Hinten 4K+2K mit STARVIS, 5,8GHz WiFi Autokamera | 64GB Karte,G-Sensor,ADAS,WDR Nachtsicht, 2,45\" IPS,GPS …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch BOTSLAB Direct EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = list price (RRP) per Amazon. Sold by BOTSLAB Direct EU (marketplace)."
+      },
+      "added": "2026-12-28T08:22:00+01:00",
+      "checked": "2026-12-28T08:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "stift-fuer-ipad-pro-air-mini-2018-2026-2x-schnellladung-handun-b473",
+      "asin": "B0DC44B473",
+      "brand": "MYSTILUCK",
+      "cat": "computer",
+      "now": 7.19,
+      "was": 8.99,
+      "title": {
+        "de": "Stift für iPad Pro Air Mini 2018-2026, 2X Schnellladung, Handunterdrückung | Kompatibel mit iPad 6–11. Gen (A16), iPad mini 5–7, iPad …",
+        "en": "Stift für iPad Pro Air Mini 2018-2026, 2X Schnellladung, Handunterdrückung | Kompatibel mit iPad 6–11. Gen (A16), iPad mini 5–7, iPad …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch GENESIS SHORE (Marketplace).",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = was-price per Amazon. Sold by GENESIS SHORE (marketplace)."
+      },
+      "added": "2026-12-28T08:22:00+01:00",
+      "checked": "2026-12-28T08:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "iris-ohyama-katzenklo-mit-schaufel-bis-7-kg-blau-offen-ohne-de-9tky",
+      "asin": "B0BHL59TKY",
+      "brand": "IRIS",
+      "cat": "home",
+      "now": 15.99,
+      "was": 19.99,
+      "title": {
+        "de": "Iris Ohyama Katzenklo mit Schaufel, bis 7 kg, Blau, offen, ohne Deckel, Katzentoilette, hoher Abnehmbarer Rand, Für große Katzen …",
+        "en": "Iris Ohyama Katzenklo mit Schaufel, bis 7 kg, Blau, offen, ohne Deckel, Katzentoilette, hoher Abnehmbarer Rand, Für große Katzen …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-28T08:22:00+01:00",
+      "checked": "2026-12-28T08:22:00+01:00",
+      "validUntil": "2027-01-10"
+    },
+    {
+      "id": "levias-windeleimer-baby-muelleimer-geruchsdicht-windelmuelleim-36qs",
+      "asin": "B0CJ2T36QS",
+      "brand": "Levias",
+      "cat": "toys",
+      "now": 38.9,
+      "was": 48.9,
+      "title": {
+        "de": "Levias® Windeleimer Baby Mülleimer Geruchsdicht | Windelmülleimer Geruchsdichter Wickeleimer ohne teure Nachfüllkassetten 10L Volumen",
+        "en": "Levias® Windeleimer Baby Mülleimer Geruchsdicht | Windelmülleimer Geruchsdichter Wickeleimer ohne teure Nachfüllkassetten 10L Volumen"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch DeinTopDeal (Marketplace).",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = list price (RRP) per Amazon. Sold by DeinTopDeal (marketplace)."
+      },
+      "added": "2026-12-28T08:22:00+01:00",
+      "checked": "2026-12-28T08:22:00+01:00",
+      "validUntil": "2027-01-02"
+    },
+    {
       "id": "cecotec-heissluftfritteuse-cecofry-advance-9000-window-total-9-ybtb",
       "asin": "B0G7HYYBTB",
       "brand": "Cecotec",
