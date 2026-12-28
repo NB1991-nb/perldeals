@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "ulefone-armor-note-23-smartphone-ohne-vertrag-android-16-smart-kb1s",
+      "asin": "B0H8PZKB1S",
+      "brand": "Ulefone Armor",
+      "cat": "phone",
+      "now": 119.99,
+      "was": 149.99,
+      "title": {
+        "de": "Ulefone Armor Note 23 Smartphone Ohne Vertrag, Android 16 Smartphones 20GB+32GB/2TB, 6.56\" Handy Günstig, 5000mAh Simlockfreie Handys …",
+        "en": "Ulefone Armor Note 23 Smartphone Ohne Vertrag, Android 16 Smartphones 20GB+32GB/2TB, 6.56\" Handy Günstig, 5000mAh Simlockfreie Handys …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 28.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Pinmosaic Industries Kft. (Marketplace).",
+        "en": "Amazon price via Amazon API on 28.12.2026; reference = list price (RRP) per Amazon. Sold by Pinmosaic Industries Kft. (marketplace)."
+      },
+      "added": "2026-12-28T10:22:00+01:00",
+      "checked": "2026-12-28T10:22:00+01:00",
+      "validUntil": "2027-01-02"
+    },
+    {
       "id": "kosmos-der-herr-der-ringe-gemeinsam-zum-schicksalsberg-koopera-gjtw",
       "asin": "B09W6QGJTW",
       "brand": "Kosmos",
