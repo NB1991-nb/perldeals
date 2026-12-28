@@ -4885,6 +4885,137 @@
     "kaufpreisaufteilung-vermietete-immobilie-2027"
    ],
    "updated": "2026-12-26"
+  },
+  {
+   "slug": "unitplus-altersvorsorgedepot",
+   "provKey": "unitplus",
+   "name": "UnitPlus",
+   "kat": "Altersvorsorge",
+   "vergleich": [
+    "retirementbrokerageaccounts",
+    "roboadvisor"
+   ],
+   "title": "UnitPlus Altersvorsorgedepot: Kosten, Varianten und Haken",
+   "desc": "UnitPlus startet am 1. Januar 2027 mit zwei geförderten Altersvorsorgedepots. Was Comfort und ZukunftPlus kosten und wann andere günstiger sind.",
+   "lead": "UnitPlus bietet ab dem 1. Januar 2027 zwei geförderte Altersvorsorgedepots in seiner App an. Du musst keine Fonds aussuchen, zahlst dafür aber rund 0,5 % im Jahr. Bei vielen anderen Anbietern kostet das Standarddepot weniger.",
+   "facts": [
+    [
+     "Start",
+     "1. Januar 2027 in der App, vorher Warteliste"
+    ],
+    [
+     "Comfort (Standarddepot)",
+     "0,49 bis 0,55 % im Jahr"
+    ],
+    [
+     "ZukunftPlus (100 % Aktien)",
+     "0,53 % im Jahr"
+    ],
+    [
+     "Davon für UnitPlus",
+     "0,30 % im Jahr"
+    ],
+    [
+     "Order- und Depotgebühren",
+     "keine zusätzlichen"
+    ],
+    [
+     "Sparen",
+     "ab 1 €, Förderung ab 120 € im Jahr"
+    ],
+    [
+     "Wechsel zu einem anderen Anbieter",
+     "150 € in den ersten 5 Jahren, danach kostenlos"
+    ],
+    [
+     "Zertifikate",
+     "Comfort 006868, ZukunftPlus 006869"
+    ],
+    [
+     "Lizenzpartner",
+     "Finax"
+    ]
+   ],
+   "pros": [
+    "Du musst keine Fonds auswählen",
+    "Aktienanteil bei Comfort frei wählbar, von 0 bis 100 %",
+    "Kleine Beträge ab 1 € und Einmalzahlungen möglich",
+    "UnitPlus kümmert sich um die Übertragung eines Riester-Vertrags"
+   ],
+   "cons": [
+    "Teurer als viele andere Standarddepots, einige liegen bei etwa 0,1 % im Jahr",
+    "Keine Garantie, Verluste sind möglich",
+    "Ein früher Wechsel kostet 150 €",
+    "Aktive ETFs können schlechter laufen als der Markt"
+   ],
+   "sections": [
+    [
+     "Comfort oder ZukunftPlus?",
+     [
+      "Comfort mischt einen weltweiten Aktien-ETF mit einem ETF auf Euro-Unternehmensanleihen. Vor der Rente wird Schritt für Schritt in Anleihen umgeschichtet, damit ein Börsencrash kurz vorher weniger schadet.",
+      "ZukunftPlus steckt alles in fünf Aktien-ETFs von J.P. Morgan. Das schwankt stärker und passt eher, wenn du noch lange Zeit bis zur Rente hast."
+     ]
+    ],
+    [
+     "Was machen 0,4 Prozentpunkte aus?",
+     [
+      "Bei 10.000 € im Depot zahlst du bei 0,5 % Kosten rund 50 € im Jahr, bei 0,1 % rund 10 €. Mit wachsendem Guthaben wächst auch der Unterschied: Bei 50.000 € sind es 250 € gegen 50 €.",
+      "Lohnt sich das für dich? Nur, wenn dir die fertige Mischung und die App den Aufpreis wert sind. Wer selbst einen günstigen Welt-ETF bespart, kommt meist billiger weg."
+     ]
+    ],
+    [
+     "Das solltest du vorher prüfen",
+     [
+      "1. Förderung ausrechnen: /geld/altersvorsorgedepot-rechner/",
+      "2. Kosten mit mindestens zwei anderen Anbietern vergleichen.",
+      "3. Riester-Vertrag nicht selbst kündigen, sonst verlierst du Zulagen. Lass ihn übertragen und frag den alten Anbieter nach Wechselkosten."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Wann kann ich das Depot eröffnen?",
+     "Laut UnitPlus ab dem 1. Januar 2027 in der App. Bis dahin gibt es eine Warteliste."
+    ],
+    [
+     "Ist mein Geld sicher?",
+     "Die ETFs sind Sondervermögen und bei einer Pleite von UnitPlus geschützt. Gegen fallende Kurse schützt das nicht."
+    ],
+    [
+     "Wann komme ich an das Geld?",
+     "Frühestens mit 65. Bis zu 30 % kannst du dir zu Beginn auf einmal auszahlen lassen, der Rest kommt monatlich, mindestens bis du 85 bist."
+    ],
+    [
+     "Kann ich meinen Riester-Vertrag mitnehmen?",
+     "Ja, ab dem 1. Januar 2027 und ohne die Förderung zu verlieren. Dein bisheriger Anbieter kann dafür Gebühren verlangen."
+    ]
+   ],
+   "ctas": [
+    [
+     "Zum UnitPlus Altersvorsorgedepot",
+     "https://www.financeads.net/tc.php?t=90757C4514139611T"
+    ]
+   ],
+   "sources": [
+    [
+     "UnitPlus: Altersvorsorgedepot, Kosten und Fragen (Abruf 28.12.2026)",
+     "https://unitplus.eu/en/altersvorsorgedepot"
+    ],
+    [
+     "finanzfacts.de: Altersvorsorgedepots im Kostenvergleich (Stand 19.12.2026)",
+     "https://finanzfacts.de/vergleich/altersvorsorgedepot/"
+    ],
+    [
+     "DAS INVESTMENT: UnitPlus und J.P. Morgan Asset Management kooperieren",
+     "https://www.dasinvestment.com/altersvorsorgedepot-jp-morgan-asset-management-unitplus-kooperation/"
+    ]
+   ],
+   "ratgeber": [
+    "altersvorsorgedepot-2027",
+    "riester-ins-altersvorsorgedepot-uebertragen",
+    "altersvorsorgedepot-familien-kinderzulage"
+   ],
+   "updated": "2026-12-28"
   }
  ]
 }
