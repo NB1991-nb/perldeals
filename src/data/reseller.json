@@ -239,17 +239,33 @@
     {
       "id": "rel-pokemon-flowing-fists",
       "game": "pokemon",
-      "name": "Mega Evolution – Flowing Fists (dt. Name noch nicht bekannt)",
+      "name": "Mega-Entwicklung – Flinke Fäuste (EN: Flowing Fists)",
       "code": null,
-      "date": "2027-02-05",
+      "date": "2027-02-06",
       "confirmed": true,
-      "products": [],
+      "products": [
+        {
+          "type": "Booster-Display",
+          "price": null
+        },
+        {
+          "type": "Top-Trainer-Box (9 Booster, Riolu-Promo)",
+          "price": null
+        },
+        {
+          "type": "Boosterbundle",
+          "price": null
+        },
+        {
+          "type": "3er- und Checklane-Blister",
+          "price": null
+        }
+      ],
       "retailers": [],
-      "note": "EN-Datum 05.02.2027 offiziell angekündigt (Wargamer, PokeZentrum 21.10.2026). Deutsches Datum und Name offiziell noch nicht bestätigt (Slabhit führt 05.02.2027 auch für DE). Fokus Mega-Lucario Z-ex; JP-Vorlage 'Aura Seeker' 27.11.2026. Keine Produkte/Preise angekündigt.",
+      "note": "Offiziell: 06.02.2027, Deutsch und Englisch gleichzeitig. Über 110 Karten mit Mega-Lucario Z-ex. Prerelease vom 23. bis 31. Januar.",
       "sources": [
-        "https://www.wargamer.com/pokemon-trading-card-game/flowing-fists",
-        "https://pokezentrum.de/pokemon-karten-news/englisches-pokemon-set-flowing-fists-erscheint-im-februar-2027/",
-        "https://slabhit.de/magazin/pokemon-release-kalender-2026"
+        "https://tcgtrading.de/releases/",
+        "https://tcg-24.de/pokemon-release-kalender-2027/"
       ],
       "added": "2026-10-27T15:00:00+01:00"
     },
@@ -414,6 +430,69 @@
         "https://en.onepiece-cardgame.com/products/"
       ],
       "added": "2026-10-27T15:00:00+01:00"
+    },
+    {
+      "id": "rel-pokemon-day-2027",
+      "game": "pokemon",
+      "name": "Pokémon Day 2027 Kollektion",
+      "code": "",
+      "date": "2027-01-29",
+      "confirmed": true,
+      "products": [
+        {
+          "type": "Kollektion (Pikachu-Promo, Münze, 3 Booster)",
+          "price": null
+        }
+      ],
+      "retailers": [],
+      "note": "Angekündigt für den 29.01.2027.",
+      "sources": [
+        "https://tcgtrading.de/releases/",
+        "https://tcg-24.de/pokemon-release-kalender-2027/"
+      ],
+      "added": "2026-12-29T17:30:00+01:00"
+    },
+    {
+      "id": "rel-pokemon-valentinstag-2027",
+      "game": "pokemon",
+      "name": "Valentinstags-Kollektion (EN: Valentine's Box)",
+      "code": "",
+      "date": "2027-01-15",
+      "confirmed": false,
+      "products": [
+        {
+          "type": "Box mit 20 Mini-Boostern und Stickern",
+          "price": null
+        }
+      ],
+      "retailers": [],
+      "note": "Termin laut Händlern, für Deutschland noch nicht offiziell bestätigt.",
+      "sources": [
+        "https://tcgtrading.de/releases/",
+        "https://tcg-24.de/pokemon-release-kalender-2027/"
+      ],
+      "added": "2026-12-29T17:30:00+01:00"
+    },
+    {
+      "id": "rel-pokemon-rayquaza-turnier-2027",
+      "game": "pokemon",
+      "name": "Premium-Turnierkollektion: Mega-Rayquaza-ex",
+      "code": "",
+      "date": "2027-02-12",
+      "confirmed": false,
+      "products": [
+        {
+          "type": "Kollektion mit Promokarte, Deckbox und Boostern",
+          "price": null
+        }
+      ],
+      "retailers": [],
+      "note": "Termin laut Händlern, noch nicht offiziell bestätigt.",
+      "sources": [
+        "https://tcgtrading.de/releases/",
+        "https://tcg-24.de/pokemon-release-kalender-2027/"
+      ],
+      "added": "2026-12-29T17:30:00+01:00"
     }
   ],
   "promos": [

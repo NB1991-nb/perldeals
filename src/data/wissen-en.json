@@ -712,5 +712,91 @@
     "It marks vegetarian or vegan products. Only the version with the word vegan is free of milk and egg."
    ]
   ]
+ },
+ "retoure-ohne-drucker": {
+  "enSlug": "return-parcel-germany-without-printer",
+  "updated": "2026-12-29",
+  "title": "How to Return a Parcel in Germany Without a Printer",
+  "desc": "No printer for your return label? Use a QR code at DHL, Hermes, DPD or GLS in Germany. Step-by-step guide for post offices and Packstation lockers.",
+  "lead": "Ask the shop for a QR code instead of a PDF label. Show it on your phone at a DHL branch or parcel shop and staff print the label for you. With DHL you can also use a Packstation locker, even one without a printer.",
+  "table": {
+   "h": "Which carrier prints the label?",
+   "cols": [
+    "Carrier",
+    "Without printer?",
+    "How it works"
+   ],
+   "rows": [
+    [
+     "DHL",
+     "Yes",
+     "Branch, parcel shop, Packstation or the delivery driver."
+    ],
+    [
+     "Hermes",
+     "Yes",
+     "At a PaketShop, if the seller offers a mobile label."
+    ],
+    [
+     "DPD",
+     "Yes",
+     "With the DPD app at a Pickup parcel shop."
+    ],
+    [
+     "GLS",
+     "Yes",
+     "The PaketShop prints the label."
+    ],
+    [
+     "UPS",
+     "Sometimes",
+     "Depends on the Access Point, so ask first."
+    ]
+   ]
+  },
+  "sections": [
+   [
+    "Step by step",
+    [
+     "1. Register the return in your customer account and choose QR-Code or mobiler Retourenschein.",
+     "2. Pack the item and remove old labels from the box.",
+     "3. Show the QR code at the counter. You can say: Ich möchte eine Retoure abgeben, hier ist der QR-Code.",
+     "4. Keep the receipt until you have your money back."
+    ]
+   ],
+   [
+    "Using a DHL Packstation",
+    [
+     "With a printer: scan the code, stick on the label and put the parcel in the locker.",
+     "Without a printer: scan the code and put the parcel in without a label. The driver prints it later.",
+     "Lockers without a screen work with the Post & DHL app. Enter the return number there.",
+     "A DHL QR code is valid for up to 30 days."
+    ]
+   ],
+   [
+    "Your right to return online orders",
+    [
+     "For most online purchases you have 14 days to withdraw without giving a reason. More on this: /en/knowledge/right-of-withdrawal-online/"
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Can DHL print my return label in Germany?",
+    "Yes, if the seller gives you a QR code. Branches, parcel shops and many Packstations can print it."
+   ],
+   [
+    "Is printing the label free?",
+    "Yes, it is part of the return."
+   ],
+   [
+    "How long is a DHL return QR code valid?",
+    "Up to 30 days."
+   ],
+   [
+    "Can a DHL driver take my return?",
+    "Yes, if a driver comes to you anyway. It is free but not guaranteed. A booked pickup costs 3 euros (as of November 2026)."
+   ]
+  ]
  }
 }

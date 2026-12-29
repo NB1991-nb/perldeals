@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "20v-kordlose-borstenlose-akku-schlagbohrschrauber-3-8-zoll-24-b4lp",
+      "asin": "B0GCH5B4LP",
+      "brand": "Scstartx",
+      "cat": "tools",
+      "now": 29.99,
+      "was": 39.99,
+      "title": {
+        "de": "Akku-Schlagbohrschrauber 20 V, bürstenlos, 24-teiliges Set",
+        "en": "20V Kordlose Borstenlose Akku Schlagbohrschrauber (3/8 Zoll) - 24-Teiliges Kompakt-Set, 70Nm Hohes Drehmoment, 2.0Ah Li-Ion-Akku für …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch hangluokeji (Marketplace).",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = list price (RRP) per Amazon. Sold by hangluokeji (marketplace)."
+      },
+      "added": "2026-12-29T17:22:00+01:00",
+      "checked": "2026-12-29T17:22:00+01:00",
+      "validUntil": "2027-01-09"
+    },
+    {
       "id": "ohayo-bluetooth-lautsprecher-24w-portable-bluetooth-5-3-box-mi-mdtl",
       "asin": "B0D2GPMDTL",
       "brand": "OHAYO",
