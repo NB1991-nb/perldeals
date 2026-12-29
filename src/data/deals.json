@@ -3,6 +3,120 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "logitech-g-pro-x-superlight-2-kabellose-gaming-maus-60g-pro-gr-nyxv",
+      "asin": "B07W6JNYXV",
+      "brand": "Logitech G",
+      "cat": "computer",
+      "now": 84.99,
+      "was": 159.99,
+      "title": {
+        "de": "Logitech G PRO X SUPERLIGHT 2 kabellose Gaming-Maus, 60 g",
+        "en": "Logitech G PRO X SUPERLIGHT 2 kabellose Gaming-Maus | 60g Pro-Grade-Maus, 5 programmierbare Tasten, 44K-DPI-Sensor, 8.000 Hz …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-29T08:22:00+01:00",
+      "checked": "2026-12-29T08:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "hisense-65u7dse-fernseher-65-zoll-4k-uhd-hi-qled-mini-led-smar-xl3h",
+      "asin": "B0GTVYXL3H",
+      "brand": "Hisense",
+      "cat": "tv",
+      "now": 799,
+      "was": 1399,
+      "title": {
+        "de": "Hisense 65U7DSE Mini-LED-Fernseher, 65 Zoll, 144 Hz",
+        "en": "Hisense 65U7DSE Fernseher 65 Zoll, 4K UHD, Hi-QLED Mini LED, Smart TV, 144Hz, Hi-View AI Engine, IMAX Enhanced, AI Lichtsensor, Dolby …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-29T08:22:00+01:00",
+      "checked": "2026-12-29T08:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "mattel-games-uno-show-em-no-mercy-kartenspiel-7-2-6-spieler-mi-2ml6",
+      "asin": "B0CBNR2ML6",
+      "brand": "Mattel Games",
+      "cat": "toys",
+      "now": 8.99,
+      "was": 14.99,
+      "title": {
+        "de": "Mattel UNO Show 'Em No Mercy, Kartenspiel für 2–6 Spieler",
+        "en": "Mattel Games UNO Show ‘Em No Mercy Kartenspiel, 7+, 2-6 Spieler | Mit Extra-Karten, Spezialregeln & härteren Strafen für Kinder, Teens …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-29T08:22:00+01:00",
+      "checked": "2026-12-29T08:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "waterdrop-wasserfilter-ersatz-fuer-siemens-eq-series-eq6-plus-k693",
+      "asin": "B07M5GK693",
+      "brand": "Waterdrop",
+      "cat": "kitchen",
+      "now": 12.78,
+      "was": 19.99,
+      "title": {
+        "de": "Waterdrop Wasserfilter für Siemens-EQ-Kaffeevollautomaten, 4 Stück",
+        "en": "Waterdrop Wasserfilter Ersatz für Siemens® EQ Series, EQ6 Plus, 4 Stück | Ersatz für EQ5, EQ6, EQ7, EQ9, EQ500, S700, Brita® Intenza® …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Waterdrop direct (Marketplace).",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = list price (RRP) per Amazon. Sold by Waterdrop direct (marketplace)."
+      },
+      "added": "2026-12-29T08:22:00+01:00",
+      "checked": "2026-12-29T08:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "oyib-bluetooth-kopfhoerer-mit-45db-adaptive-anc-noise-cancelli-cyjh",
+      "asin": "B0HGM4CYJH",
+      "brand": "OYIB",
+      "cat": "headphones",
+      "now": 27.99,
+      "was": 39.99,
+      "title": {
+        "de": "OYIB In-Ear-Kopfhörer mit ANC, Bluetooth 6.0",
+        "en": "OYIB Bluetooth Kopfhörer mit 45dB Adaptive ANC Noise Cancelling in Echtzeit | Kopfhörer Kabellos Bluetooth 6.0, 40Std Spielzeit Ohrhöre …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch CHEN1994SHEN (Marketplace).",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = was-price per Amazon. Sold by CHEN1994SHEN (marketplace)."
+      },
+      "added": "2026-12-29T08:22:00+01:00",
+      "checked": "2026-12-29T08:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "biohy-allzweckreiniger-konzentrat-bodenreiniger-universal-1-l-79r8",
+      "asin": "B085YB79R8",
+      "brand": "BIOHY",
+      "cat": "home",
+      "now": 15.24,
+      "was": 21.66,
+      "title": {
+        "de": "BiOHY Allzweckreiniger-Konzentrat 1 l mit Dosierer",
+        "en": "BiOHY Allzweckreiniger Konzentrat, Bodenreiniger Universal, 1 l + Dosierer | Haushaltsreiniger für Fliesen, Glas, Kunststoff & …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch bioreiniger24com (Marketplace).",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = list price (RRP) per Amazon. Sold by bioreiniger24com (marketplace)."
+      },
+      "added": "2026-12-29T08:22:00+01:00",
+      "checked": "2026-12-29T08:22:00+01:00",
+      "validUntil": "2027-01-11"
+    },
+    {
       "id": "redchef-edelstahl-bratpfannenset-3-teilig-induktionsgeeignetes-kbxc",
       "asin": "B0H4YNKBXC",
       "brand": "Redchef",
