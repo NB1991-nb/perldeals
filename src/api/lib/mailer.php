@@ -137,8 +137,8 @@ function pd_mail_layout(string $lang, string $title, string $innerHtml, array $f
 {
     $foot = implode(' · ', array_map(fn($l) => '<a href="' . pd_e($l[1]) . '" style="color:#55645F">' . pd_e($l[0]) . '</a>', $footerLinks));
     $legal = $lang === 'en'
-        ? 'perldeals · Nico Bökenkröger · Iburger Straße 20 · 49170 Hagen a.T.W. · Germany. Links marked “Ad” earn us a commission; your price stays the same.'
-        : 'perldeals · Nico Bökenkröger · Iburger Straße 20 · 49170 Hagen a.T.W. Mit „Anzeige“ markierte Links bringen uns eine Provision; dein Preis ändert sich nicht.';
+        ? 'perldeals · Nico Bökenkröger · Rehheide 17 · 49124 Georgsmarienhütte · Germany. Links marked “Ad” earn us a commission; your price stays the same.'
+        : 'perldeals · Nico Bökenkröger · Rehheide 17 · 49124 Georgsmarienhütte. Mit „Anzeige“ markierte Links bringen uns eine Provision; dein Preis ändert sich nicht.';
     $isInfoMail = count($footerLinks) > 1 && !str_contains($innerHtml, PD_WA_CHANNEL); // nur Mails mit Abmeldelink
     $comm = !$isInfoMail ? '' : ($lang === 'en' ? 'You can also find us here (in German): ' : 'Du findest uns auch hier: ')
         . '<a href="' . PD_WA_CHANNEL . '" style="color:#0B776B;font-weight:600">' . ($lang === 'en' ? 'WhatsApp channel' : 'WhatsApp-Kanal') . '</a> · '

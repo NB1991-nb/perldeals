@@ -43,7 +43,7 @@ if (($_POST['agb'] ?? '') !== '1' || ($_POST['eigentum'] ?? '') !== '1') $fail('
 $nr = 'PD-' . gmdate('ymd') . '-' . strtoupper(substr(bin2hex(random_bytes(3)), 0, 5));
 $when = (new DateTime('now', new DateTimeZone('Europe/Berlin')))->format('d.m.Y H:i');
 
-$ship = "perldeals Ankauf\nNico Bökenkröger\nIburger Straße 20\n49170 Hagen am Teutoburger Wald";
+$ship = "perldeals Ankauf\nNico Bökenkröger\nRehheide 17\n49124 Georgsmarienhütte";
 $slip = implode("\n", [
     "BEGLEITZETTEL – bitte ins Paket legen",
     "Auftragsnummer: $nr",
