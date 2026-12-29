@@ -822,6 +822,24 @@ const SHOPS = {
 const shopKey = d => d.shop || "amazon";
 const AWIN_PROMOS = fs.existsSync(`${SRC}/data/awin-promotions.json`) ? JSON.parse(fs.readFileSync(`${SRC}/data/awin-promotions.json`, "utf8")).promotions || [] : [];
 const promoActive = p => !p.end || new Date(p.end) > new Date();
+// Laufende Sale-Aktionen der Partner (Winter-Sale, Neujahr …): neu gestartet, endet bald, je Shop höchstens 2
+const saleTitle = p => { let t = p.title.replace(/^(NBB )?notebooksbilliger\.de\s*[-–]?\s*/i, "").replace(/^(Asgoodasnew|EURONICS):\s*/i, "").replace(/\s+/g, " ").trim(); return /^Frohes neues Jahr!?$/i.test(t) ? "Neujahrs-Aktion" : t; };
+function salePromos(){
+  const now = Date.now(), D = 864e5, n = {};
+  const big = p => /sale|bis zu|mindestens|auf alles|neujahr|new year|winter/i.test(p.title) ? 0 : 1;
+  return AWIN_PROMOS.filter(p => { const k = Object.keys(AWIN_MID).find(x => AWIN_MID[x] == p.mid);
+      return k && SHOPS[k] && promoActive(p) && p.end && p.start && new Date(p.start) > now - 40*D && new Date(p.start) < now + D && new Date(p.end) < now + 45*D
+        && !/black.?friday|11\.11|singles|xmas|weihnacht|christmas|gewinnspiel|autumn|herbst|cyber|holiday|feiertag|frühbucher|geschenkgutschein|finanzier/i.test(`${p.title} ${p.description || ""}`)
+        && !/\b(off|save|code:|bundle|pack)\b/i.test(p.title); })
+    .sort((a,b) => big(a) - big(b) || new Date(b.start) - new Date(a.start))
+    .filter(p => (n[p.mid] = (n[p.mid] || 0) + 1) <= 2)
+    .map(p => ({...p, k: Object.keys(AWIN_MID).find(x => AWIN_MID[x] == p.mid)})).slice(0, 24);
+}
+function salePromoSection(){
+  const L = salePromos(); if (L.length < 3) return "";
+  const li = p => `<li><span class="code-shop">${esc(SHOPS[p.k].name)}</span><h3>${esc(saleTitle(p))}</h3>${p.code ? `<p>Code: <code>${esc(p.code)}</code></p>` : ""}<p><small>bis ${new Date(p.end).toLocaleDateString("de-DE", {day:"2-digit", month:"2-digit", year:"numeric", timeZone:"Europe/Berlin"})}</small></p><a class="btn btn-ghost" href="${awinLink(p.mid, p.url || SHOPS[p.k].home).replace("perldeals-rabatte","perldeals-sale")}" ${AFF}>Zur Aktion</a></li>`;
+  return `<section class="section" id="shop-aktionen"><h2>Diese Shops haben gerade Sale</h2><ul class="rs-promos">${L.slice(0,9).map(li).join("")}</ul>${L.length > 9 ? `<details class="rs-more"><summary>${L.length-9} weitere Aktionen zeigen</summary><ul class="rs-promos">${L.slice(9).map(li).join("")}</ul></details>` : ""}<p><small>Angaben der Shops laut Partnerprogramm (Awin), automatisch aktualisiert. Prozentwerte beziehen sich meist auf die UVP, die Bedingungen (auch zu *) stehen im Shop. Anzeige. <a href="${R.codes.de}">Alle Rabattcodes</a></small></p></section>`;
+}
 function shopPromos(lang, k){
   const mid = AWIN_MID[k]; if (!mid) return "";
   const list = AWIN_PROMOS.filter(p => p.mid === mid && promoActive(p)).slice(0, 8);
@@ -1446,6 +1464,7 @@ function buildSeason(lang, key){
       <div class="answer"><h2>${de?"Kurze Antwort":"Short answer"}</h2><p>${esc(H.answer)}</p></div></div>
     ${de && key === "adventskalender-angebote" && ADV ? `<section class="section"><h2>Adventskalender 2026 nach Thema</h2><nav class="chips">${ADV.cats.map(c => `<a class="chip" href="/adventskalender-angebote/${c.slug}/">${esc(c.h1.split(":")[0].replace(/ Adventskalender 2026| 2026/g, ""))} <span class="n">${c.items.length}</span></a>`).join("")}</nav></section>` : ""}
     <section class="section"><h2>${de?"Checkliste":"Checklist"}</h2><ul class="checklist">${H.checklist.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></section>
+    ${de && /winterschlussverkauf|nach-weihnachten/.test(S.path.de) ? salePromoSection() : ""}
     <section class="section"><h2>${de?"Die stärksten Deals schon jetzt":"The strongest deals right now"}</h2><ul class="grid">${top.map(d=>card(d, lang)).join("")}</ul></section>
     <section class="section prose-block">${H.sections.map(x=>`<h2>${esc(x[0])}</h2><p class="prose">${esc(x[1])}</p>`).join("")}</section>
     ${followBox(lang)}

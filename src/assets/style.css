@@ -507,6 +507,7 @@ img,svg,video,iframe,table,pre{max-width:100%}
 .rs-promos{list-style:none;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
 .rs-promos li{border:1px solid var(--line,#D3DCD8);border-radius:14px;padding:14px 16px}
 .rs-promos h3{font-size:16px;margin:6px 0}
+.rs-more>summary{cursor:pointer;font-weight:600;padding:12px 0}
 .rs-promos p{font-size:14px;margin:0 0 6px}
 .rs-promo-head{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--muted,#55645F)}
 .rs-promo-head strong{color:var(--ink,#0E1C1B)}
