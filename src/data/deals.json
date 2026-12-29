@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "2-schnellwechsel-batterien-und-ladestation-akku-fuer-video-doo-vjvw",
+      "asin": "B0C712VJVW",
+      "brand": "Loqdivr",
+      "cat": "smarthome",
+      "now": 26.55,
+      "was": 33.99,
+      "title": {
+        "de": "2 Ersatzakkus mit Ladestation für Ring Video Doorbell",
+        "en": "2 Schnellwechsel Batterien Und Ladestation | Akku für Video Doorbell 2/3/3+/4,Spotlight Cam Battery,Stick Up Cam/Pro(2/3Gen),Spotlight …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Loqdivr-DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = was-price per Amazon. Sold by Loqdivr-DE (marketplace)."
+      },
+      "added": "2026-12-29T14:22:00+01:00",
+      "checked": "2026-12-29T14:22:00+01:00",
+      "validUntil": "2027-01-11"
+    },
+    {
       "id": "varta-batterien-aa-10-stueck-longlife-max-power-alkaline-migno-26pk",
       "asin": "B0DJD626PK",
       "brand": "VARTA",
