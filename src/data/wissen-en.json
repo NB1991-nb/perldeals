@@ -889,5 +889,333 @@
     "It means to cancel a contract or subscription."
    ]
   ]
+ },
+ "rundfunkbeitrag-2027-hoehe-befreiung": {
+  "enSlug": "german-tv-licence-fee-rundfunkbeitrag-2027",
+  "updated": "2026-12-29",
+  "title": "Rundfunkbeitrag 2027: Germany's TV Licence Fee Explained",
+  "desc": "How much is the German broadcasting fee in 2027, who has to pay and who is exempt? Rules for shared flats, students and people without a TV, in simple English.",
+  "lead": "The Rundfunkbeitrag is 18.36 euros per month, and one payment covers the whole flat. You have to pay even if you own no TV. An increase to 18.64 euros has been recommended for 2027, but the federal states have not approved it (as of 23 December 2026).",
+  "table": {
+   "h": "Who pays what?",
+   "cols": [
+    "Situation",
+    "Per month",
+    "Good to know"
+   ],
+   "rows": [
+    [
+     "One household",
+     "18.36 €",
+     "Usually paid every three months: 55.08 €."
+    ],
+    [
+     "Shared flat (WG)",
+     "18.36 € in total",
+     "One person pays for everyone. Split it between you."
+    ],
+    [
+     "Exempt after application",
+     "0 €",
+     "For example with basic income support, social assistance or certain BAföG."
+    ],
+    [
+     "Disability card with mark RF",
+     "6.12 €",
+     "Reduced to one third, on application."
+    ]
+   ]
+  },
+  "sections": [
+   [
+    "Why did I get a letter?",
+    [
+     "When you register your address in Germany, the Beitragsservice of ARD, ZDF and Deutschlandradio is informed. It then writes to you. The letter is real, so do not ignore it: unpaid fees add up and can be collected by force.",
+     "Reply with your details. If someone in your flat already pays, enter that person's contribution number (Beitragsnummer)."
+    ]
+   ],
+   [
+    "How to get an exemption",
+    [
+     "It is never automatic. Fill in the application of the Beitragsservice and attach a copy of your official notice (Bescheid).",
+     "When that notice runs out, send in the new one. Otherwise the full fee is due again."
+    ]
+   ],
+   [
+    "Save even more if you are exempt",
+    [
+     "People with an exemption also pay half price for Amazon Prime in Germany: 4.49 euros per month."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Do I have to pay the Rundfunkbeitrag if I have no TV?",
+    "Yes. The fee applies per home, not per device."
+   ],
+   [
+    "Does everyone in a shared flat have to pay?",
+    "No, only one person per flat."
+   ],
+   [
+    "Is the Rundfunkbeitrag going up in 2027?",
+    "An increase to 18.64 euros is recommended but not decided. In January 2027 you still pay 18.36 euros."
+   ],
+   [
+    "Are students exempt?",
+    "Only with certain BAföG payments and if they do not live with their parents. An application is needed."
+   ]
+  ]
+ },
+ "deutschlandticket-2027-preis-kuendigen": {
+  "enSlug": "deutschlandticket-2027-price-cancel",
+  "updated": "2026-12-29",
+  "title": "Deutschlandticket 2027: New Price, Where It Is Valid and How to Cancel",
+  "desc": "The Deutschlandticket costs 66.80 euros per month from January 2027. See where it is valid, how to cancel on time and what Deutsche Bahn customers must check by 31 December.",
+  "lead": "The Deutschlandticket costs 66.80 euros per month from 1 January 2027, up from 63 euros. If your subscription is with Deutsche Bahn and you did not agree to the new price, it ends on 31 December 2026. Until then you can reactivate it in the DB Navigator app.",
+  "table": {
+   "h": "Deutschlandticket at a glance",
+   "cols": [
+    "Question",
+    "Answer",
+    "Details"
+   ],
+   "rows": [
+    [
+     "Price in 2027",
+     "66.80 € per month",
+     "The same with every provider."
+    ],
+    [
+     "Cancel by",
+     "10th of the month",
+     "The ticket then ends on the last day of that month."
+    ],
+    [
+     "Job ticket",
+     "63.46 €",
+     "Your employer must also contribute at least 25 % of the ticket price."
+    ],
+    [
+     "Valid on",
+     "local and regional transport",
+     "Buses, trams, U-Bahn, S-Bahn, RB and RE trains in all of Germany."
+    ],
+    [
+     "Not valid on",
+     "long-distance trains",
+     "ICE, IC, EC and FlixTrain."
+    ]
+   ]
+  },
+  "sections": [
+   [
+    "Deutsche Bahn customers: check your subscription now",
+    [
+     "Deutsche Bahn asked customers to agree to the new price by 30 November 2026.",
+     "If the app shows Kündigung eingeleitet (cancellation started), tap Abo reaktivieren by 31 December 2026. After that you need to order a new subscription.",
+     "Did you order your ticket on or after 15 October 2026? Then you do not have to agree separately."
+    ]
+   ],
+   [
+    "How to cancel",
+    [
+     "Cancel in the app or customer account where you bought the ticket. Do it by the 10th if you want it to end this month.",
+     "Going on holiday for a month? Cancel and order again later."
+    ]
+   ],
+   [
+    "Is it worth it?",
+    [
+     "Divide 66.80 euros by the price of a single trip. At 3.50 euros per trip it pays off from 20 trips a month, which is about 10 days there and back.",
+     "For short distances, compare it with the monthly pass of your local transport company."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "How much is the Deutschlandticket in 2027?",
+    "66.80 euros per month."
+   ],
+   [
+    "Can I use the Deutschlandticket on ICE trains?",
+    "No. It is valid on local and regional trains only."
+   ],
+   [
+    "Can tourists buy it?",
+    "Yes, but it is a monthly subscription, so remember to cancel by the 10th."
+   ],
+   [
+    "Is it cheaper anywhere?",
+    "The normal price is the same everywhere. A job ticket through your employer is cheaper."
+   ]
+  ]
+ },
+ "guenstigster-paketdienst-2026": {
+  "enSlug": "cheapest-way-to-send-parcel-germany-2027",
+  "updated": "2026-12-29",
+  "title": "Cheapest Way to Send a Parcel in Germany in 2027",
+  "desc": "DHL, Hermes, DPD or GLS? Compare parcel prices within Germany for small, medium and large boxes, with new DHL prices for 2027 and simple tips to pay less.",
+  "lead": "GLS is the cheapest choice for small and medium parcels within Germany, from 3.29 euros. Hermes wins for large and heavy boxes at 9.90 euros. DHL costs more, but its price includes delivery to the door.",
+  "table": {
+   "h": "Three boxes, four carriers",
+   "cols": [
+    "Carrier",
+    "Small, 1 kg",
+    "Medium and large"
+   ],
+   "rows": [
+    [
+     "GLS",
+     "3.29 €",
+     "Medium 5.59 €. Large is much more expensive."
+    ],
+    [
+     "DPD",
+     "3.59 €",
+     "Medium 5.78 €. Large is much more expensive."
+    ],
+    [
+     "Hermes",
+     "3.99 €",
+     "Medium 5.90 €. Large 9.90 €, the best price."
+    ],
+    [
+     "DHL from 2027",
+     "5.19 €",
+     "Medium 7.69 €. Large 19.99 €."
+    ]
+   ]
+  },
+  "sections": [
+   [
+    "How we compared",
+    [
+     "Small: 25 × 17 × 10 cm, 1 kg. Medium: 40 × 30 × 20 cm, 5 kg. Large: 60 × 40 × 40 cm, 15 kg.",
+     "These are online prices. With GLS, DPD and Hermes the receiver collects the parcel at a parcel shop. DHL delivers to the door."
+    ]
+   ],
+   [
+    "How to measure your box",
+    [
+     "Hermes, DPD and GLS go by size. Add the longest and the shortest side. A box of 40 × 30 × 20 cm makes 60 cm.",
+     "DHL goes by weight. A smaller box does not make a DHL parcel cheaper, a lighter one does."
+    ]
+   ],
+   [
+    "Four ways to pay less",
+    [
+     "1. Buy the label online. At the counter you usually pay more.",
+     "2. Choose delivery to a parcel shop.",
+     "3. Send flat goods as a Warensendung: 3.10 euros up to 1 kg from January 2027.",
+     "4. No printer? Many shops print the label from a QR code on your phone."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "What is the cheapest parcel service in Germany?",
+    "GLS for small and medium parcels, Hermes for large and heavy ones."
+   ],
+   [
+    "How much does DHL charge for a 5 kg parcel in 2027?",
+    "7.69 euros online and 8.29 euros at the counter."
+   ],
+   [
+    "Can I send a parcel without a printer?",
+    "Yes, with a QR code that is scanned at the drop-off point."
+   ]
+  ]
+ },
+ "porto-2027-brief-paket-preise": {
+  "enSlug": "german-postage-2027-letter-parcel-prices",
+  "updated": "2026-12-29",
+  "title": "German Postage 2027: New Prices for Letters and DHL Parcels",
+  "desc": "A standard letter in Germany costs 1.15 euros from January 2027. See all new prices for letters, postcards and DHL parcels, plus what to do with old stamps.",
+  "lead": "From 1 January 2027 a standard letter or postcard within Germany costs 1.15 euros instead of 0.95 euros. A large letter costs 2.35 euros. DHL parcels also become more expensive, mainly at the counter. Until 31 December 2026 the old prices apply.",
+  "table": {
+   "h": "New prices at a glance",
+   "cols": [
+    "Product",
+    "From 2027",
+    "Before and details"
+   ],
+   "rows": [
+    [
+     "Postcard",
+     "1.15 €",
+     "0.95 €"
+    ],
+    [
+     "Standardbrief (up to 20 g)",
+     "1.15 €",
+     "0.95 €"
+    ],
+    [
+     "Kompaktbrief (up to 50 g)",
+     "1.25 €",
+     "1.10 €"
+    ],
+    [
+     "Großbrief (large letter)",
+     "2.35 €",
+     "1.80 €. Now up to 1,000 g."
+    ],
+    [
+     "Maxibrief",
+     "5.00 €",
+     "2.90 €. Up to 2,000 g, but only 3 cm thick."
+    ],
+    [
+     "DHL parcel up to 2 kg",
+     "6.19 € online",
+     "6.79 € at the counter."
+    ],
+    [
+     "DHL parcel up to 5 kg",
+     "7.69 € online",
+     "8.29 € at the counter."
+    ],
+    [
+     "DHL parcel up to 10 kg",
+     "11.49 € online",
+     "12.49 € at the counter."
+    ]
+   ]
+  },
+  "sections": [
+   [
+    "Can I still use old stamps?",
+    [
+     "Yes. Just add the difference. For a standard letter with a 0.95 euro stamp you need another 0.20 euros."
+    ]
+   ],
+   [
+    "No stamps at home?",
+    [
+     "Buy a mobile stamp in the Post & DHL app and write the code on the envelope by hand. You do not need a printer."
+    ]
+   ],
+   [
+    "Are these prices final?",
+    [
+     "The regulator Bundesnetzagentur approved them provisionally on 18 December 2026, so they apply from 1 January 2027. The final decision is expected in spring 2027."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "How much is a stamp in Germany in 2027?",
+    "1.15 euros for a standard letter up to 20 g."
+   ],
+   [
+    "How much is a postcard within Germany?",
+    "1.15 euros."
+   ],
+   [
+    "Are 0.95 euro stamps still valid?",
+    "Yes, together with an extra 0.20 euros."
+   ]
+  ]
  }
 }

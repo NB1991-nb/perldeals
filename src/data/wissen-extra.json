@@ -4722,6 +4722,7 @@
     ]
    ],
    "links": [
+    "/wissen/klarna-ratenzahlung-zinsen/",
     "/wissen/paypal-ratenzahlung-kosten/",
     "/wissen/ebay-vs-paypal-kaeuferschutz/",
     "/wissen/kleinanzeigen-betrug-erkennen/",
@@ -4986,6 +4987,7 @@
     ]
    ],
    "links": [
+    "/wissen/klarna-ratenzahlung-zinsen/",
     "/wissen/klarna-rechnung-zahlungsziel/",
     "/wissen/spaeter-bezahlen-klarna-risiken/"
    ],
@@ -5030,6 +5032,7 @@
     ]
    ],
    "links": [
+    "/wissen/klarna-ratenzahlung-zinsen/",
     "/wissen/paypal-ratenzahlung-kosten/",
     "/wissen/klarna-retoure-melden/",
     "/wissen/spaeter-bezahlen-klarna-risiken/"
@@ -16948,6 +16951,7 @@
     ]
    ],
    "links": [
+    "/wissen/klarna-ratenzahlung-zinsen/",
     "/wissen/spaeter-bezahlen-klarna-risiken/",
     "/wissen/paypal-kaeuferschutz/",
     "/wissen/klarna-rechnung-zahlungsziel/",
@@ -17419,6 +17423,127 @@
     "/wissen/vegan-proteinquellen-proteinpulver/",
     "/wissen/vegan-guenstig-einkaufen/",
     "/wissen/veganuary-2027/"
+   ]
+  },
+  {
+   "slug": "klarna-ratenzahlung-zinsen",
+   "updated": "2026-12-29",
+   "title": "Klarna Ratenzahlung: Zinsen, Kosten und Vergleich mit PayPal",
+   "desc": "Was kostet Klarna in Raten? 13,27 % effektiver Jahreszins, Rechenbeispiele für 500 bis 3.000 Euro, Mahngebühren und SCHUFA. Dazu Pay in 3 und der Vergleich mit PayPal.",
+   "lead": "Die Klarna Ratenzahlung kostet im Beispiel des Anbieters 13,27 Prozent effektiven Jahreszins. Für 1.200 Euro in 12 Raten zahlst du rund 83 Euro Zinsen. Kostenlos sind „In 30 Tagen bezahlen“ und „Pay in 3“, aber nur bei pünktlicher Zahlung.",
+   "table": {
+    "h": "So teuer wird der Ratenkauf bei Klarna",
+    "cols": [
+     "Kaufbetrag und Laufzeit",
+     "Zinsen",
+     "Monatsrate und Gesamtpreis"
+    ],
+    "rows": [
+     [
+      "500 €, 12 Monate",
+      "rund 35 €",
+      "44,55 € im Monat, zusammen 534,56 €."
+     ],
+     [
+      "1.200 €, 6 Monate",
+      "rund 44 €",
+      "207,37 € im Monat, zusammen 1.244,22 €."
+     ],
+     [
+      "1.200 €, 12 Monate",
+      "rund 83 €",
+      "106,91 € im Monat, zusammen 1.282,97 €."
+     ],
+     [
+      "1.200 €, 24 Monate",
+      "rund 163 €",
+      "56,78 € im Monat, zusammen 1.362,81 €."
+     ],
+     [
+      "3.000 €, 36 Monate",
+      "rund 614 €",
+      "100,40 € im Monat, zusammen 3.614,28 €."
+     ]
+    ]
+   },
+   "sections": [
+    [
+     "Welche Klarna-Variante kostet was?",
+     [
+      "In bis zu 30 Tagen bezahlen: keine Zinsen, wenn du pünktlich zahlst.",
+      "Pay in 3: drei gleiche Teile, zinsfrei bei pünktlicher Zahlung.",
+      "Ratenzahlung: 6 bis 36 Monate, mit Zinsen. Einzelne Shops bieten Aktionen mit 0 Prozent an. Dein persönlicher Zins steht an der Kasse."
+     ]
+    ],
+    [
+     "Klarna oder PayPal: Was ist günstiger?",
+     [
+      "PayPal ist beim Ratenkauf etwas billiger: Dort werden rund 11,5 bis 12,5 Prozent genannt. Bei 1.000 Euro über 12 Monate macht das meist weniger als 10 Euro Unterschied.",
+      "Ein Ratenkredit der Bank lag zuletzt im Schnitt bei etwa 8,4 Prozent. Bei größeren Summen lohnt der Vergleich also. Die Details zu PayPal stehen unter /wissen/paypal-ratenzahlung-kosten/."
+     ]
+    ],
+    [
+     "Wenn du nicht pünktlich zahlst",
+     [
+      "Bei der Ratenzahlung nennt Klarna bis zu 7 Euro Mahngebühr, bei „In 30 Tagen bezahlen“ bis zu 0,95 Euro je Mahnung und bis zu 4 Euro für eine geplatzte Lastschrift. Richtig teuer wird es, wenn ein Inkassobüro übernimmt.",
+      "Merkst du, dass es eng wird, verlängere die Frist in der App oder schreib Klarna, bevor sie abläuft."
+     ]
+    ],
+    [
+     "SCHUFA und neue Regeln",
+     [
+      "Klarna kann Kredite und Zahlungsverzug an Auskunfteien melden. Ein einzelner Ratenkauf fällt meist kaum ins Gewicht, mehrere gleichzeitig oder verpasste Zahlungen schon.",
+      "Seit dem 20. November 2026 gelten auch kostenlose Zahlungspausen als Verbraucherkredit. Klarna muss deine Kreditwürdigkeit immer prüfen, und du kannst 14 Tage lang widerrufen. Mehr dazu unter /wissen/spaeter-bezahlen-klarna-risiken/."
+     ]
+    ],
+    [
+     "Früher zurückzahlen spart Geld",
+     [
+      "Du darfst einen Ratenkauf jederzeit vorzeitig ablösen. Hast du also Weihnachtsgeld oder eine Steuererstattung übrig, tilge zuerst die Raten."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Wie hoch sind die Zinsen bei Klarna Ratenzahlung?",
+     "Im Beispiel des Anbieters 13,27 Prozent effektiver Jahreszins (Stand Dezember 2026)."
+    ],
+    [
+     "Ist Klarna Pay in 3 kostenlos?",
+     "Ja, wenn du alle drei Teile pünktlich zahlst."
+    ],
+    [
+     "Meldet Klarna an die SCHUFA?",
+     "Klarna kann Kredite und Zahlungsverzug an Auskunfteien melden."
+    ],
+    [
+     "Kann ich Klarna-Raten vorzeitig abbezahlen?",
+     "Ja, jederzeit."
+    ],
+    [
+     "Was ist günstiger, Klarna oder PayPal in Raten?",
+     "Meist PayPal, der Unterschied ist bei kleinen Summen aber gering."
+    ]
+   ],
+   "sources": [
+    [
+     "neuebanken.de: Buy now, pay later nach den neuen Regeln",
+     "https://www.neuebanken.de/buy-now-pay-later-neue-regeln/"
+    ],
+    [
+     "Finanzfacts: Klarna-Ratenkauf-Rechner",
+     "https://finanzfacts.de/rechner/klarna-ratenkauf-zinsen/"
+    ],
+    [
+     "Biallo: Neue Regeln für Klarna und PayPal",
+     "https://www.biallo.de/verbraucherschutz/news/ratenkauf-klarna-paypal-kleinkredite-neue-regeln/"
+    ]
+   ],
+   "links": [
+    "/wissen/paypal-ratenzahlung-kosten/",
+    "/wissen/spaeter-bezahlen-klarna-risiken/",
+    "/wissen/klarna-rechnung-zahlungsziel/",
+    "/wissen/klarna-retoure-melden/"
    ]
   }
  ]
