@@ -2,6 +2,180 @@
  "updated": "2026-12-25",
  "items": [
   {
+   "slug": "altersvorsorgedepot-anbieter-2027",
+   "kat": "Altersvorsorge",
+   "updated": "2026-12-29",
+   "published": "2026-12-29",
+   "vergleich": [
+    "retirementbrokerageaccounts",
+    "brokerageaccounts",
+    "roboadvisor"
+   ],
+   "title": "Altersvorsorgedepot-Anbieter 2027: ING, DKB, Trade Republic und Co. im Kostenvergleich",
+   "desc": "13 Anbieter für das Altersvorsorgedepot ab 1. Januar 2027 im Vergleich: Kosten im Standarddepot, wie lange Rabatte gelten, freie ETF-Auswahl und Startprämien. Stand 29.12.2026.",
+   "lead": "Kurze Antwort: Zum Start am 1. Januar 2027 liegen die angekündigten Kosten im Standarddepot zwischen 0 und rund 0,8 Prozent im Jahr. Direktbanken wie DKB und ING nennen etwa 0,2 Prozent, mehrere Neobroker übernehmen die Fondskosten ganz, teils nur für einige Jahre. Die staatliche Zulage ist überall gleich.",
+   "table": {
+    "h": "Anbieter und Kosten im Standarddepot (Stand 29.12.2026)",
+    "cols": [
+     "Anbieter",
+     "Kosten im Jahr",
+     "Das solltest du wissen"
+    ],
+    "rows": [
+     [
+      "Trade Republic",
+      "0 € laut Anbieter",
+      "Fondskosten bei über 50 ausgewählten ETFs erstattet, ein Enddatum ist nicht genannt."
+     ],
+     [
+      "quirion",
+      "0 € laut Anbieter",
+      "Erstattet die Fondskosten von 0,07 bis 0,08 % laut eigener Angabe dauerhaft. Keine freie ETF-Auswahl."
+     ],
+     [
+      "flatex Core",
+      "0 € für 5 Jahre",
+      "Danach höchstens 0,07 %. Zusätzlich gibt es ein freies Depot."
+     ],
+     [
+      "Scalable Capital",
+      "0 € mit Bonus",
+      "Gilt nur mit laufendem Sparplan."
+     ],
+     [
+      "Consorsbank",
+      "0 € bis 2030",
+      "Danach je nach ETF etwa 0,1 bis 0,22 %."
+     ],
+     [
+      "N26",
+      "0 € bis Ende 2028",
+      "Danach rund 0,09 %. Freies Depot mit über 300 ETFs."
+     ],
+     [
+      "Smartbroker+",
+      "0 € für 3 Jahre",
+      "Erstattung bis 25.000 €. Sehr große freie Auswahl."
+     ],
+     [
+      "Sparkasse / Deka",
+      "0,1 %",
+      "Beratung in der Filiale möglich, aktiv gemanagte Depots kosten deutlich mehr."
+     ],
+     [
+      "comdirect",
+      "effektiv 0,1 %",
+      "Nur mit Werbeeinwilligung, sonst 0,25 bis 0,4 %."
+     ],
+     [
+      "Deutsche Bank (DWS)",
+      "0,1 % für 2 Jahre",
+      "Danach 0,28 %."
+     ],
+     [
+      "DKB",
+      "0,19 %",
+      "Zwei ETFs. Ein DKB-Girokonto ist nicht nötig, die Übernahme von Riester soll kostenlos sein."
+     ],
+     [
+      "ING",
+      "0,2 %",
+      "Standarddepot „Relax“ mit zwei ETFs, ab 10 € im Monat. Freies Depot mit über 1.000 ETFs und Fonds."
+     ],
+     [
+      "Commerzbank",
+      "effektiv 0,8 %",
+      "Aktiv gemanagt, Beratung inklusive."
+     ]
+    ]
+   },
+   "sections": [
+    [
+     "Was der Kostenunterschied ausmacht",
+     [
+      "Bei 10.000 Euro im Depot kosten 0,2 Prozent 20 Euro im Jahr und 0,8 Prozent 80 Euro. Mit wachsendem Vermögen wächst auch der Abstand: Bei 100.000 Euro sind es 200 gegenüber 800 Euro.",
+      "Im Standarddepot darf kein Anbieter mehr als 1 Prozent im Jahr verlangen. Im freien Depot gilt dieser Deckel nicht."
+     ]
+    ],
+    [
+     "Achte auf das Ende der Rabatte",
+     [
+      "Viele Angebote kosten nur am Anfang nichts. Der Vertrag läuft aber oft 20 oder 30 Jahre. Schau deshalb, was nach zwei, drei oder fünf Jahren gilt, und nicht nur auf die Null zum Start.",
+      "Ein Wechsel ist möglich. Frag vorher, was der alte und der neue Anbieter dafür berechnen."
+     ]
+    ],
+    [
+     "Standarddepot oder freies Depot?",
+     [
+      "Im Standarddepot ist die Aufteilung vorgegeben, meist mit einem Aktien-ETF und einem Anleihen-ETF. Das ist bequem und günstig. Im freien Depot wählst du selbst aus der erlaubten Liste, trägst aber auch die Entscheidung.",
+      "Beide Varianten haben keine Garantie. Der Wert kann fallen, auch kurz vor der Rente."
+     ]
+    ],
+    [
+     "So viel Zulage bekommst du überall",
+     [
+      "Auf die ersten 360 Euro im Jahr legt der Staat 50 Prozent drauf, auf weitere Beiträge bis 1.800 Euro 25 Prozent. Das sind höchstens 540 Euro. Pro Kind kommen bis zu 300 Euro dazu, wer unter 25 ist, erhält einmalig 200 Euro.",
+      "Mindestens 120 Euro im Jahr musst du selbst einzahlen. Deinen Betrag rechnest du mit dem Rechner unter /geld/altersvorsorgedepot-rechner/ aus."
+     ]
+    ],
+    [
+     "Checkliste vor der Eröffnung",
+     [
+      "Gesamtkosten nach Ablauf aller Rabatte vergleichen. Mindestrate prüfen. Klären, ob Beitragspausen kostenlos sind. Riester-Vertrag vorhanden? Dann erst die Kosten für den Wechsel erfragen, siehe /geld/ratgeber/riester-ins-altersvorsorgedepot-uebertragen/.",
+      "Verbindlich ist immer das Produktinformationsblatt des Anbieters, nicht die Werbung. Wir aktualisieren die Tabelle nach dem Start."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Ab wann kann ich ein Altersvorsorgedepot eröffnen?",
+     "Ab dem 1. Januar 2027. Einige Anbieter starten ein paar Tage oder Wochen später."
+    ],
+    [
+     "Welche Bank bietet das günstigste Altersvorsorgedepot?",
+     "Nach den Ankündigungen verlangen mehrere Neobroker zum Start keine laufenden Kosten, darunter Trade Republic, quirion und flatex. Entscheidend ist, was nach Ablauf der Rabatte gilt."
+    ],
+    [
+     "Was kostet das Altersvorsorgedepot bei der ING?",
+     "Angekündigt sind 0,2 Prozent Fondskosten im Jahr im Standarddepot, ohne Depot- und Ordergebühren, ab 10 Euro im Monat."
+    ],
+    [
+     "Was kostet das Altersvorsorgedepot bei der DKB?",
+     "Angekündigt sind 0,19 Prozent laufende Kosten mit zwei ETFs, ohne weitere Gebühren."
+    ],
+    [
+     "Bekomme ich bei einer Bank mehr Zulage als bei einer anderen?",
+     "Nein, die staatliche Förderung ist überall gleich. Unterschiede gibt es nur bei Kosten, Auswahl und Startprämien."
+    ],
+    [
+     "Kann ich den Anbieter später wechseln?",
+     "Ja. Erkundige dich vorher nach Wechselkosten und danach, wie lange die Übertragung dauert."
+    ]
+   ],
+   "sources": [
+    [
+     "reisetopia: Altersvorsorgedepot Vergleich (Stand Dezember 2026)",
+     "https://reisetopia.de/geldanlage/depot/altersvorsorgedepot-vergleich/"
+    ],
+    [
+     "staat-modern.de: Angebote der Banken",
+     "https://www.staat-modern.de/altersvorsorgedepot/anbieter/"
+    ],
+    [
+     "biallo: Anbieter und Kosten 2027",
+     "https://www.biallo.de/altersvorsorge/ratgeber/altersvorsorgedepot-anbieter-uebersicht/"
+    ],
+    [
+     "finanzwissen.de: Wer 2027 startet",
+     "https://finanzwissen.de/vergleich/depot/altersvorsorge/"
+    ],
+    [
+     "aktiencheck: Kosten von 0 bis 0,8 Prozent",
+     "https://aktiencheck.de/artikel/beste-anbieter-altersvorsorgedepot-2027-vergleich-kosten-trade-republic-scalable"
+    ]
+   ]
+  },
+  {
    "slug": "altersvorsorgedepot-2027",
    "kat": "Altersvorsorge",
    "title": "Altersvorsorgedepot ab 2027: Zulagen, Regeln und für wen es sich lohnt",
