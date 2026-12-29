@@ -3,6 +3,44 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "lenovo-legion-34w-2c-34-wqhd-curved-gaming-monitor-240-hz-0-5m-m4td",
+      "asin": "B0H4HRM4TD",
+      "brand": "Lenovo",
+      "cat": "computer",
+      "now": 229,
+      "was": 329,
+      "title": {
+        "de": "Lenovo Legion 34W-2c Curved Gaming-Monitor, 34 Zoll WQHD, 240 Hz",
+        "en": "Lenovo Legion 34W-2c | 34 WQHD Curved Gaming Monitor | 240 Hz | 0.5ms | Gaming | 3440×1440 | 2K Auflösung | HDMI 2.1 | DisplayPort …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-29T18:22:00+01:00",
+      "checked": "2026-12-29T18:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "utopia-bedding-bettwaesche-135x200-4teilig-2kissenbezuege-80x8-5gjx",
+      "asin": "B0BTPP5GJX",
+      "brand": "Utopia Bedding",
+      "cat": "home",
+      "now": 19.37,
+      "was": 24.99,
+      "title": {
+        "de": "Utopia Bedding Bettwäsche 135x200, 4-teilig, schwarz",
+        "en": "Utopia Bedding Bettwäsche 135x200 4teilig + 2Kissenbezüge 80x80cm, Schwarz | 2 Bettbezug Mikrofaser + 2 Kissenbezüge mit …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Utopia Brands (Marketplace).",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = list price (RRP) per Amazon. Sold by Utopia Brands (marketplace)."
+      },
+      "added": "2026-12-29T18:22:00+01:00",
+      "checked": "2026-12-29T18:22:00+01:00",
+      "validUntil": "2027-01-11"
+    },
+    {
       "id": "20v-kordlose-borstenlose-akku-schlagbohrschrauber-3-8-zoll-24-b4lp",
       "asin": "B0GCH5B4LP",
       "brand": "Scstartx",
