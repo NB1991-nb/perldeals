@@ -3,6 +3,272 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "redchef-edelstahl-bratpfannenset-3-teilig-induktionsgeeignetes-kbxc",
+      "asin": "B0H4YNKBXC",
+      "brand": "Redchef",
+      "cat": "kitchen",
+      "now": 67.99,
+      "was": 119.99,
+      "title": {
+        "de": "Redchef Edelstahl-Bratpfannen, 3er-Set, unbeschichtet, für Induktion",
+        "en": "Redchef Edelstahl Bratpfannenset 3-teilig | Induktionsgeeignetes Kochgeschirr | Ungiftige unbeschichtete Pfannen zum Anbraten & Kochen …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch RedchefDirect (Marketplace).",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = list price (RRP) per Amazon. Sold by RedchefDirect (marketplace)."
+      },
+      "added": "2026-12-29T07:22:00+01:00",
+      "checked": "2026-12-29T07:22:00+01:00",
+      "validUntil": "2027-01-08"
+    },
+    {
+      "id": "utopia-bedding-spannbettlaken-180x200cm-schwarz-100-polyester-mrpp",
+      "asin": "B08CH8MRPP",
+      "brand": "Utopia Bedding",
+      "cat": "home",
+      "now": 10.49,
+      "was": 16.99,
+      "title": {
+        "de": "Utopia Bedding Spannbettlaken 180 x 200 cm, schwarz, Mikrofaser",
+        "en": "Utopia Bedding Spannbettlaken 180x200cm - Schwarz | 100% Polyester Mikrofaser Spannbetttuch - Boxspringbett - Oeko-Tex Zertifiziertes …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Utopia Brands (Marketplace).",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = list price (RRP) per Amazon. Sold by Utopia Brands (marketplace)."
+      },
+      "added": "2026-12-29T07:22:00+01:00",
+      "checked": "2026-12-29T07:22:00+01:00",
+      "validUntil": "2027-01-11"
+    },
+    {
+      "id": "das-chamaeleon-enttarne-den-verraeter-preisgekroentes-brettspi-r7jp",
+      "asin": "B0FDBPR7JP",
+      "brand": "Big Potato",
+      "cat": "toys",
+      "now": 13.99,
+      "was": 21.99,
+      "title": {
+        "de": "Das Chamäleon: Enttarne den Verräter, Partyspiel für 3–8 Spieler",
+        "en": "Das Chamäleon: Enttarne den Verräter, Preisgekröntes Brettspiel für Familien und Freunde für 3-8 Spieler"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Big Potato (Marketplace).",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = was-price per Amazon. Sold by Big Potato (marketplace)."
+      },
+      "added": "2026-12-29T07:22:00+01:00",
+      "checked": "2026-12-29T07:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "ivtivfu-fliegender-ball-spielzeug-blau-verbessert-led-hover-or-f8rk",
+      "asin": "B0DWMDF8RK",
+      "brand": "Ivtivfu",
+      "cat": "toys",
+      "now": 19.58,
+      "was": 25.99,
+      "title": {
+        "de": "Ivtivfu fliegender LED-Ball, blau",
+        "en": "Ivtivfu Fliegender Ball Spielzeug (Blau, Verbessert), LED Hover Orb | Boomerang Ball, Flying Toys für Mädchen und Junge, Geschenk für …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch CHANGJIE-EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = list price (RRP) per Amazon. Sold by CHANGJIE-EU (marketplace)."
+      },
+      "added": "2026-12-29T07:22:00+01:00",
+      "checked": "2026-12-29T07:22:00+01:00",
+      "validUntil": "2027-01-11"
+    },
+    {
+      "id": "akku-staubsauger-kabellos-50kpa-500w-50min-fuer-tierhaare-tepp-7b38",
+      "asin": "B0HHK57B38",
+      "brand": "Proscenic",
+      "cat": "home",
+      "now": 89.97,
+      "was": 119.99,
+      "title": {
+        "de": "Proscenic Akku-Staubsauger mit Display, bis 50 Min. Laufzeit",
+        "en": "Akku Staubsauger Kabellos 50KPa/500W/50Min für Tierhaare/Teppiche/Hartböden | Proscenic Akku Staubsauger Kabellos mit Display,Leichter …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-29T07:22:00+01:00",
+      "checked": "2026-12-29T07:22:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "xiaomi-redmi-17c-5g-smartphone-4-128-gb-schwarz-6000-mah-akku-wl31",
+      "asin": "B0H6QLWL31",
+      "brand": "Xiaomi",
+      "cat": "phone",
+      "now": 168,
+      "was": 219.9,
+      "title": {
+        "de": "Xiaomi REDMI 17C 5G, 4 + 128 GB, schwarz",
+        "en": "Xiaomi REDMI 17C 5G, Smartphone 4+128 GB, Schwarz, 6000 mAh Akku, 33W Laden | Immersives 6,9\"-LCD-Display mit 120 Hz, 50MP …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-29T07:22:00+01:00",
+      "checked": "2026-12-29T07:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "oivo-ps5-ps5-slim-ps5-pro-staender-mit-3-stufig-luefter-und-li-hhr9",
+      "asin": "B08T1KHHR9",
+      "brand": "OIVO",
+      "cat": "computer",
+      "now": 29.06,
+      "was": 37.99,
+      "title": {
+        "de": "OIVO Ständer für PS5, PS5 Slim und PS5 Pro mit Lüfter und Ladestation",
+        "en": "OIVO PS5/PS5 Slim/PS5 Pro Ständer mit 3 stufig Lüfter und Licht, PS5 Standfuß mit 4 USB Ports/Controller Ladestation/Headset …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch ZHANYANG (Marketplace).",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = was-price per Amazon. Sold by ZHANYANG (marketplace)."
+      },
+      "added": "2026-12-29T07:22:00+01:00",
+      "checked": "2026-12-29T07:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
+      "id": "utopia-bedding-bettwaesche-140x200-cm-1-kissenbezug-65x65-cm-g-fhgk",
+      "asin": "B09V5MFHGK",
+      "brand": "Utopia Bedding",
+      "cat": "home",
+      "now": 12.21,
+      "was": 15.99,
+      "title": {
+        "de": "Utopia Bedding Bettwäsche 140 x 200 cm mit Kissenbezug 65 x 65 cm, grau",
+        "en": "Utopia Bedding Bettwäsche 140x200 cm + 1 Kissenbezug 65x65 cm, Grau | Bettbezug Mikrofaser mit Reißverschluss, Oeko-TEX Zertifiziert …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Utopia Brands (Marketplace).",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = was-price per Amazon. Sold by Utopia Brands (marketplace)."
+      },
+      "added": "2026-12-29T07:22:00+01:00",
+      "checked": "2026-12-29T07:22:00+01:00",
+      "validUntil": "2027-01-11"
+    },
+    {
+      "id": "emme-musselin-bettwaesche-100-baumwolle-135x200-80x80cm-gruen-577j",
+      "asin": "B0F2S5577J",
+      "brand": "EMME",
+      "cat": "home",
+      "now": 28.88,
+      "was": 37.99,
+      "title": {
+        "de": "EMME Musselin-Bettwäsche, 100 % Baumwolle, 135 x 200 + 80 x 80 cm, grün",
+        "en": "EMME Musselin Bettwäsche - 100% Baumwolle, 135x200+80x80cm Grün | ÖKO-TEX, Doppelte Extra Weiches und Atmungsaktiv 4-Jahreszeiten Set …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch EMME Home (Marketplace).",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = was-price per Amazon. Sold by EMME Home (marketplace)."
+      },
+      "added": "2026-12-29T07:22:00+01:00",
+      "checked": "2026-12-29T07:22:00+01:00",
+      "validUntil": "2027-01-11"
+    },
+    {
+      "id": "fanttik-s2-pro-3-7v-elektroschrauber-akku-schrauberset-7-drehm-4wt9",
+      "asin": "B0F3X74WT9",
+      "brand": "Fanttik",
+      "cat": "tools",
+      "now": 53.5,
+      "was": 69.99,
+      "title": {
+        "de": "Fanttik S2 Pro Elektroschrauber mit 20 magnetischen Bits",
+        "en": "Fanttik S2 Pro 3,7V Elektroschrauber, Akku-Schrauberset, 7 Drehmoment (0,5 bis 6 Nm), 20 magnetische Bits, 1/4-Zoll-Sechskant-Aufnahme …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Fanttik Innovation Germany (Marketplace).",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = list price (RRP) per Amazon. Sold by Fanttik Innovation Germany (marketplace)."
+      },
+      "added": "2026-12-29T07:22:00+01:00",
+      "checked": "2026-12-29T07:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
+      "id": "aoprel-trinkflasche-1l-tritan-bpa-frei-wasserflasche-mit-filte-419t",
+      "asin": "B0CQR5419T",
+      "brand": "AOPREL",
+      "cat": "sport",
+      "now": 12.87,
+      "was": 16.99,
+      "title": {
+        "de": "AOPREL Trinkflasche 1 l aus Tritan mit Filter und Bürste",
+        "en": "AOPREL Trinkflasche 1L Tritan BPA-Frei Wasserflasche Mit Filter | Auslaufsicher Trinkflasche Sport mit Bürste Auslaufsicher …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch AOPREL (Marketplace).",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = list price (RRP) per Amazon. Sold by AOPREL (marketplace)."
+      },
+      "added": "2026-12-29T07:22:00+01:00",
+      "checked": "2026-12-29T07:22:00+01:00",
+      "validUntil": "2027-01-11"
+    },
+    {
+      "id": "sunpow-wand-schlauchbox-rollup-15m-schlauchtrommel-wandmontage-5zwg",
+      "asin": "B0D89Y5ZWG",
+      "brand": "SUNPOW",
+      "cat": "garden",
+      "now": 69.95,
+      "was": 89.99,
+      "title": {
+        "de": "SUNPOW Wand-Schlauchbox 15 m mit automatischem Einzug",
+        "en": "SUNPOW Wand Schlauchbox RollUp 15m- Schlauchtrommel Wandmontage Mit 10 Funktion Sprayer Düse - Jede Länge Schloss & Auto Rewind System …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Hangmao EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = list price (RRP) per Amazon. Sold by Hangmao EU (marketplace)."
+      },
+      "added": "2026-12-29T07:22:00+01:00",
+      "checked": "2026-12-29T07:22:00+01:00",
+      "validUntil": "2027-01-11"
+    },
+    {
+      "id": "smartwatch-herren-damen-1-85-smart-watch-mit-telefonfunktion-w-jjjj",
+      "asin": "B0GKFPJJJJ",
+      "brand": "aeac",
+      "cat": "watch",
+      "now": 47.94,
+      "was": 59.94,
+      "title": {
+        "de": "Smartwatch 1,85 Zoll mit Telefonfunktion und Fitness-Tracker",
+        "en": "Smartwatch Herren Damen, 1.85\" Smart Watch mit Telefonfunktion/Whatsapp, Fitnessuhr Herren mit Herzfrequenz/Schlafmonitor, 10 Tage …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch AeacDirect-EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = list price (RRP) per Amazon. Sold by AeacDirect-EU (marketplace)."
+      },
+      "added": "2026-12-29T07:22:00+01:00",
+      "checked": "2026-12-29T07:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "akkuschrauber-mit-2-akkus-4ah-akku-bohrschrauber-20-v-2-gang-4-lk5t",
+      "asin": "B0DJQQLK5T",
+      "brand": "FAHEFANA",
+      "cat": "tools",
+      "now": 31.99,
+      "was": 39.99,
+      "title": {
+        "de": "Akku-Bohrschrauber 20 V mit 2 Akkus (4 Ah), 2-Gang",
+        "en": "Akkuschrauber mit 2 Akkus 4Ah, Akku-Bohrschrauber 20 V, 2-Gang, 42 NM Max | kompatibel mit Makita Akku, Akkubohrer und Schrauber mit …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch JJTech-official (Marketplace).",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = list price (RRP) per Amazon. Sold by JJTech-official (marketplace)."
+      },
+      "added": "2026-12-29T07:22:00+01:00",
+      "checked": "2026-12-29T07:22:00+01:00",
+      "validUntil": "2027-01-11"
+    },
+    {
       "id": "feierdun-vibrationsplatte-testsieger-fuer-frauen-ruettelplatte-ttzb",
       "asin": "B0H1RCTTZB",
       "brand": "FEIERDUN",
