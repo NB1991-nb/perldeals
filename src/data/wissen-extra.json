@@ -5490,60 +5490,115 @@
   },
   {
    "slug": "hermes-paketpreise-2026",
-   "title": "Hermes Paketpreise 2026: Päckchen ab 3,99 €",
-   "desc": "Hermes rechnet nach Größe, nicht Gewicht: Päckchen 3,99 €, S 4,89 €, M 5,90 €, L 9,90 € (PaketShop-zu-PaketShop). Haustür-Zustellung online ab 5,19 €. Bis 25 kg.",
-   "lead": "Kurze Antwort: Hermes berechnet den Preis nach der Summe aus längster und kürzester Seite – nicht nach Gewicht (bis 25 kg). Am günstigsten ist die Zustellung in einen PaketShop: Päckchen 3,99 €, S 4,89 €, M 5,90 €, L 9,90 €. Bis zur Haustür kostet es online 5,19 € (Päckchen), 5,79 € (S), 6,99 € (M) und 10,99 € (L). XL und XXL gibt es nur mit Abholung für 28,99 € bzw. 33,99 €.",
+   "title": "Hermes Paketpreise 2027: Alle Größen und Preise ab 3,99 Euro",
+   "desc": "Was kostet ein Hermes-Paket? Päckchen 3,99 €, S 4,89 €, M 5,90 €, L 9,90 €. Tabelle mit Maßen, Preis zur Haustür, Abholung und Vergleich mit DHL, DPD und GLS.",
+   "lead": "Ein Hermes-Päckchen kostet 3,99 Euro, ein S-Paket 4,89 Euro, M 5,90 Euro und L 9,90 Euro, wenn der Empfänger im PaketShop abholt. Entscheidend ist die Größe, nicht das Gewicht. Für 2027 ist bisher keine Preiserhöhung bekannt.",
    "sections": [
     [
-     "Größen",
+     "Größe richtig messen",
      [
-      "Päckchen: bis 37 cm (längste + kürzeste Seite), Haftung bis 50 €.",
-      "S: bis 50 cm · M: bis 80 cm · L: bis 120 cm – je bis 25 kg, Haftung bis 500 €.",
-      "XL: bis 150 cm, 31,5 kg · XXL: bis 200 cm."
+      "Addiere die längste und die kürzeste Seite. Ein Karton mit 60 × 40 × 40 cm ergibt 100 cm und ist damit Größe L.",
+      "Päckchen bis L dürfen 25 kg wiegen, XL und XXL 31,5 kg."
      ]
     ],
     [
-     "Preise",
+     "Abholung und Zuschläge",
      [
-      "PaketShop-Zustellung: Päckchen 3,99 €, S 4,89 €, M 5,90 €, L 9,90 €.",
-      "Haustür, online gekauft: 5,19 € / 5,79 € / 6,99 € / 10,99 €.",
-      "Haustür, im PaketShop gekauft: 5,25 € / 6,79 € / 7,95 € / 11,95 €.",
-      "Abholung an der Haustür: S 10,79 €, M 11,99 €, L 15,99 €, XL 28,99 €, XXL 33,99 €."
+      "Holt Hermes das Paket bei dir ab, kostet S 10,79 €, M 11,99 € und L 15,99 €.",
+      "Für Sperrgut, das nicht quaderförmig ist, kommen 19,95 € dazu."
      ]
     ],
     [
-     "Zuschläge",
+     "Haftung und Abholfrist",
      [
-      "Sperrgut (nicht quaderförmig): +19,95 €.",
-      "Empfänger hat bei PaketShop-Zustellung 7 Werktage Zeit."
+      "Päckchen sind bis 50 € versichert, Pakete bis 500 €.",
+      "Im PaketShop liegt die Sendung 7 Werktage für den Empfänger bereit."
+     ]
+    ],
+    [
+     "Wann ist Hermes die beste Wahl?",
+     [
+      "Vor allem bei großen und schweren Paketen. Ein Karton mit 60 × 40 × 40 cm und 15 kg kostet 9,90 €, bei DHL sind es ab Januar 19,99 €.",
+      "Bei kleinen Paketen sind GLS und DPD etwas günstiger. Den ganzen Vergleich findest du unter /wissen/guenstigster-paketdienst-2026/."
      ]
     ]
    ],
    "faq": [
     [
      "Was kostet ein Hermes-Päckchen?",
-     "3,99 € in den PaketShop, 5,19 € online bis zur Haustür."
+     "3,99 € in den PaketShop und online 5,19 € bis zur Haustür."
     ],
     [
      "Wonach richtet sich der Hermes-Preis?",
-     "Nach den Maßen (längste + kürzeste Seite), nicht nach dem Gewicht."
+     "Nach längster plus kürzester Seite, nicht nach dem Gewicht."
     ],
     [
      "Wie schwer darf ein Hermes-Paket sein?",
-     "Bis 25 kg, XL/XXL bis 31,5 kg."
+     "Bis 25 kg, XL und XXL bis 31,5 kg."
+    ],
+    [
+     "Werden Hermes-Pakete 2027 teurer?",
+     "Bisher ist keine Preisänderung bekannt."
     ]
    ],
    "sources": [
     [
      "Hermes: Päckchen- und Paketpreise",
      "https://www.myhermes.de/preise/paeckchen-paket"
+    ],
+    [
+     "Bähr Verpackung: Paketgrößen und Preise 2027",
+     "https://www.baehr-verpackung.de/packwissen/paketgroessen-nach-versandunternehmen/"
     ]
    ],
    "links": [
-    "/wissen/dhl-paketpreise-2026/",
-    "/wissen/dhl-vs-hermes-paket/"
+    "/wissen/guenstigster-paketdienst-2026/",
+    "/wissen/gls-paketpreise-2027/",
+    "/wissen/dhl-vs-hermes-paket/",
+    "/wissen/porto-2027-brief-paket-preise/"
    ],
-   "figures": []
+   "figures": [],
+   "updated": "2026-12-29",
+   "table": {
+    "h": "Hermes-Preise nach Größe",
+    "cols": [
+     "Größe",
+     "Zum PaketShop",
+     "Maße und Preis zur Haustür"
+    ],
+    "rows": [
+     [
+      "Päckchen",
+      "3,99 €",
+      "Bis 37 cm. Online 5,19 €, im Shop gekauft 5,25 €."
+     ],
+     [
+      "S",
+      "4,89 €",
+      "Bis 50 cm. Online 5,79 €, im Shop gekauft 6,79 €."
+     ],
+     [
+      "M",
+      "5,90 €",
+      "Bis 80 cm. Online 6,99 €, im Shop gekauft 7,95 €."
+     ],
+     [
+      "L",
+      "9,90 €",
+      "Bis 120 cm. Online 10,99 €, im Shop gekauft 11,95 €."
+     ],
+     [
+      "XL",
+      "nicht möglich",
+      "Bis 150 cm, nur mit Abholung: 28,99 €."
+     ],
+     [
+      "XXL",
+      "nicht möglich",
+      "Bis 200 cm, nur mit Abholung: 33,99 €."
+     ]
+    ]
+   }
   },
   {
    "slug": "dhl-vs-hermes-paket",
@@ -5595,6 +5650,7 @@
     ]
    ],
    "links": [
+    "/wissen/gls-paketpreise-2027/",
     "/wissen/dhl-paketpreise-2026/",
     "/wissen/hermes-paketpreise-2026/",
     "/wissen/sammelkarten-versenden/"
@@ -6868,6 +6924,7 @@
     ]
    ],
    "links": [
+    "/wissen/lieferando-gutschein-einloesen/",
     "/wissen/eventim-gutschein-einloesen/",
     "/wissen/geschenkkarte-einloesen-roblox-steam-disney-plus/",
     "/wissen/dm-geschenkkarte-guthaben/",
@@ -7026,6 +7083,7 @@
     ]
    ],
    "links": [
+    "/wissen/gls-paketpreise-2027/",
     "/wissen/guenstigster-paketdienst-2026/",
     "/wissen/dhl-paketpreise-2026/",
     "/wissen/hermes-paketpreise-2026/"
@@ -7034,71 +7092,112 @@
   },
   {
    "slug": "guenstigster-paketdienst-2026",
-   "title": "Günstigster Paketdienst 2026: DHL, Hermes oder DPD?",
-   "desc": "Kleine Sendungen: DPD Shop2Shop XS für 3,59 € gewinnt vor Hermes (3,99 €) und DHL (4,19 €). Große, schwere Pakete: Hermes L für 9,90 €. DHL ist bei Paketen am teuersten.",
-   "lead": "Kurze Antwort: Für kleine Sendungen ist DPD Shop2Shop am günstigsten (XS bis 35 cm: 3,59 €), knapp vor dem Hermes-Päckchen (3,99 €) und dem DHL-Päckchen S (4,19 €, ohne Tracking). Für große und schwere Pakete gewinnt Hermes: Größe L bis 120 cm und 25 kg kostet 9,90 € (PaketShop) – bei DHL zahlst du für 20 kg 18,99 €. Zur Haustür sind Hermes (ab 5,19 € online) und DPD Classic (ab 5,15 €) gleichauf.",
+   "title": "Günstigster Paketdienst 2027: DHL, Hermes, DPD und GLS im Vergleich",
+   "desc": "Wer verschickt Pakete 2027 am günstigsten? Klein: GLS ab 3,29 €. Mittel: GLS 5,59 €. Groß und schwer: Hermes 9,90 €. Mit Tabelle, neuen DHL-Preisen und Spartipps.",
+   "lead": "Kleine und mittlere Pakete verschickst du mit GLS am günstigsten (ab 3,29 Euro), große und schwere mit Hermes (9,90 Euro). DHL ist bei fast jeder Größe teurer und erhöht zum 1. Januar 2027 weiter, bringt das Paket dafür bis zur Haustür.",
    "sections": [
     [
-     "Klein (Päckchen)",
+     "So haben wir gerechnet",
      [
-      "DPD Shop2Shop XS: 3,59 €.",
-      "Hermes Päckchen (PaketShop): 3,99 €.",
-      "DHL Päckchen S: 4,19 € (ohne Tracking)."
+      "Klein: 25 × 17 × 10 cm, 1 kg. Mittel: 40 × 30 × 20 cm, 5 kg. Groß: 60 × 40 × 40 cm, 15 kg.",
+      "Es sind Online-Preise. Bei GLS, DPD und Hermes holt der Empfänger das Paket im Paketshop ab, DHL liefert an die Haustür."
      ]
     ],
     [
-     "Mittel",
+     "Bis zur Haustür",
      [
-      "DPD Shop2Shop M (bis 70 cm): 5,78 €.",
-      "Hermes M (bis 80 cm, PaketShop): 5,90 €.",
-      "DHL Paket 5 kg: 7,69 €."
+      "Klein: GLS 4,59 €, DPD 5,15 €, Hermes 5,19 €, DHL 5,19 €.",
+      "Mittel: GLS 6,89 €, DPD 6,95 €, Hermes 6,99 €, DHL 7,69 €.",
+      "Groß: Hermes 10,99 €, DHL 19,99 €."
      ]
     ],
     [
-     "Groß und schwer",
+     "Was sich 2027 bei DHL ändert",
      [
-      "Hermes L (bis 120 cm, 25 kg): 9,90 € / 10,99 € Haustür.",
-      "DPD Shop2Shop L (bis 90 cm, 20 kg): 10,79 €.",
-      "DHL 20 kg: 18,99 € · 31,5 kg: 23,99 €."
+      "Das Päckchen S kostet online 4,49 statt 4,19 Euro und darf nur noch 5 cm hoch und 1 kg schwer sein. Pakete ab 10 kg werden online einen Euro teurer.",
+      "Am Schalter zahlst du immer mehr als online. Alle Preise stehen unter /wissen/porto-2027-brief-paket-preise/."
      ]
     ],
     [
-     "Sieger",
+     "Spartipps",
      [
-      "Klein: DPD. Groß/schwer: Hermes."
+      "1. Marke immer online kaufen.",
+      "2. Kleineren Karton nehmen: Bei GLS, DPD und Hermes entscheidet die Größe, nicht das Gewicht.",
+      "3. Flache Waren als Warensendung verschicken, bis 1 kg für 3,10 Euro ab Januar.",
+      "4. DHL-Pakete an eine Packstation adressieren, das spart 20 Cent."
      ]
     ]
    ],
    "faq": [
     [
-     "Welcher Paketdienst ist am günstigsten?",
-     "Klein DPD Shop2Shop (3,59 €), groß Hermes L (9,90 €)."
+     "Welcher Paketdienst ist 2027 am günstigsten?",
+     "Für kleine und mittlere Pakete GLS, für große und schwere Hermes."
     ],
     [
      "Ist DHL teurer als Hermes?",
-     "Ja, vor allem bei schweren Paketen."
+     "Ja, vor allem bei schweren Paketen: 19,99 Euro statt 9,90 Euro bei 15 kg."
+    ],
+    [
+     "Erhöht Hermes 2027 die Preise?",
+     "Bisher ist keine Änderung bekannt."
     ]
    ],
    "sources": [
     [
-     "DPD: Päckchen-Preise & Versandkosten Pakete",
-     "https://www.dpd.com/de/de/versenden/preise/"
+     "Bähr Verpackung: Paketgrößen und Preise 2027",
+     "https://www.baehr-verpackung.de/packwissen/paketgroessen-nach-versandunternehmen/"
+    ],
+    [
+     "DHL: Preise national",
+     "https://www.dhl.de/de/privatkunden/pakete-versenden/deutschlandweit-versenden/preise-national.html"
     ],
     [
      "Hermes: Päckchen- und Paketpreise",
      "https://www.myhermes.de/preise/paeckchen-paket"
     ],
     [
-     "DHL: Preise national",
-     "https://www.dhl.de/de/privatkunden/pakete-versenden/deutschlandweit-versenden/preise-national.html"
+     "DPD: Preise",
+     "https://www.dpd.com/de/de/versenden/preise/"
     ]
    ],
    "links": [
+    "/wissen/gls-paketpreise-2027/",
+    "/wissen/hermes-paketpreise-2026/",
     "/wissen/dpd-paketpreise-2026/",
-    "/wissen/dhl-vs-hermes-paket/",
-    "/wissen/hermes-paketpreise-2026/"
+    "/wissen/porto-2027-brief-paket-preise/"
    ],
-   "figures": []
+   "figures": [],
+   "updated": "2026-12-29",
+   "table": {
+    "h": "Drei Kartons, vier Dienste",
+    "cols": [
+     "Dienst",
+     "Klein, 1 kg",
+     "Mittel und groß"
+    ],
+    "rows": [
+     [
+      "GLS",
+      "3,29 €",
+      "Mittel 5,59 €. Groß deutlich teurer."
+     ],
+     [
+      "DPD",
+      "3,59 €",
+      "Mittel 5,78 €. Groß deutlich teurer."
+     ],
+     [
+      "Hermes",
+      "3,99 €",
+      "Mittel 5,90 €. Groß 9,90 €, das ist der beste Preis."
+     ],
+     [
+      "DHL ab 2027",
+      "5,19 €",
+      "Mittel 7,69 €. Groß 19,99 €."
+     ]
+    ]
+   }
   },
   {
    "slug": "mediamarkt-versandkosten",
@@ -13993,6 +14092,7 @@
     ]
    ],
    "links": [
+    "/wissen/gls-paketpreise-2027/",
     "/wissen/guenstigster-paketdienst-2026/",
     "/wissen/dhl-paketpreise-2026/",
     "/wissen/sammelkarten-versenden/"
@@ -15214,6 +15314,7 @@
     ]
    ],
    "links": [
+    "/wissen/lieferando-gutschein-einloesen/",
     "/wissen/gutschein-gueltigkeit-wie-lange/",
     "/wissen/gutscheincode-einloesen/",
     "/rabatte/"
@@ -15727,6 +15828,7 @@
     ]
    ],
    "links": [
+    "/wissen/vegane-suessigkeiten-liste/",
     "/wissen/ist-das-vegan-liste/",
     "/wissen/veganuary-2027/",
     "/wissen/vegan-werden/",
@@ -16101,6 +16203,381 @@
     "/wissen/sale-kalender-2027/",
     "/wissen/oeffnungszeiten-silvester-2026-neujahr-2027/",
     "/wissen/widerrufsrecht-online-kauf/"
+   ]
+  },
+  {
+   "slug": "vegane-suessigkeiten-liste",
+   "updated": "2026-12-29",
+   "title": "Vegane Süßigkeiten: Liste für Supermarkt und Discounter (Haribo, Oreo, Milka und mehr)",
+   "desc": "Welche Süßigkeiten sind vegan? Fruchtgummi, Schokolade, Kekse, Riegel und Eis im Check: Haribo, Katjes, Oreo, Lotus, Milka, Lindt und Ritter Sport, mit Zutaten zum Meiden.",
+   "lead": "Mehr als du denkst: Oreo, Lotus Biscoff, viele Katjes-Sorten, Ritter Sport Marzipan und einige Haribo-Sorten kommen ohne tierische Zutaten aus. Nicht vegan sind Haribo Goldbären, die meisten Milka-Produkte und Butterkekse.",
+   "table": {
+    "h": "Bekannte Süßigkeiten im Schnellcheck",
+    "cols": [
+     "Produkt",
+     "Vegan?",
+     "Gut zu wissen"
+    ],
+    "rows": [
+     [
+      "Haribo Goldbären",
+      "Nein",
+      "Enthalten Gelatine, genauso wie Colorado."
+     ],
+     [
+      "Haribo Pico-Balla sauer",
+      "Ja",
+      "Weitere Sorten ohne tierische Zutaten: Pasta Frutta, Pasta Basta sauer, Rainbow, Super Wummis, Super Gurken, saure Bärenzungen und Jelly Beans."
+     ],
+     [
+      "Katjes Fruchtgummi",
+      "Meist ja",
+      "Zum Beispiel Grün-Ohr-Bärchen, Tropen-Früchte und Salzige Heringe."
+     ],
+     [
+      "nimm2 soft",
+      "Ja",
+      "Auch die nimm2 Lollys."
+     ],
+     [
+      "Skittles",
+      "Ja, nach Zutaten",
+      "Gilt für die in Deutschland verkaufte Ware."
+     ],
+     [
+      "Oreo",
+      "Ja, nach Zutaten",
+      "Die Standardsorten. Milchspuren sind möglich."
+     ],
+     [
+      "Lotus Biscoff",
+      "Ja",
+      "Die klassischen Karamellkekse."
+     ],
+     [
+      "Manner Schnitten Original",
+      "Ja",
+      "Andere Sorten einzeln prüfen."
+     ],
+     [
+      "Milka",
+      "Meist nein",
+      "Fast alle Sorten enthalten Milch."
+     ],
+     [
+      "Ritter Sport Marzipan",
+      "Ja",
+      "Auch Halbbitter und die vegane Linie."
+     ],
+     [
+      "Lindt Excellence 70, 85, 90 %",
+      "Ja",
+      "Sorten mit Vollmilch natürlich nicht."
+     ],
+     [
+      "Mon Chéri",
+      "Ja, nach Zutaten",
+      "Enthält Alkohol, also nichts für Kinder."
+     ],
+     [
+      "Leibniz Butterkeks",
+      "Nein",
+      "Enthält Butter. Auch Prinzenrolle ist nicht vegan."
+     ],
+     [
+      "Mr. Tom",
+      "Ja",
+      "Erdnussriegel mit Karamell."
+     ],
+     [
+      "Snickers",
+      "Nein",
+      "Enthält Milch."
+     ],
+     [
+      "Pringles",
+      "Je nach Sorte",
+      "Käse- und Sour-Cream-Sorten enthalten Milch."
+     ]
+    ]
+   },
+   "sections": [
+    [
+     "Diese Zutaten verraten tierische Herkunft",
+     [
+      "Gelatine steckt in Gummibärchen, Marshmallows und Kaubonbons. Milchpulver, Molke, Milchzucker und Butterreinfett findest du in Schokolade und Keksen.",
+      "Weniger bekannt sind Karmin (E 120), Schellack (E 904) und Bienenwachs (E 901). Sie färben oder überziehen Bonbons und Dragees.",
+      "„Kann Spuren von Milch enthalten“ ist ein Hinweis für Allergiker. Das Rezept selbst kommt dann trotzdem ohne Milch aus."
+     ]
+    ],
+    [
+     "Welche Schokolade ist vegan?",
+     [
+      "Zartbitter ist oft vegan, aber nicht immer: Günstige Tafeln enthalten manchmal Milchzucker oder Butterreinfett. Bei Rewe Bio, Aldi Choceur und Edeka Bio gibt es Zartbitter ohne Milch.",
+      "Wer es cremig mag, greift zu Schokolade mit Hafer, Mandel oder Reis, zum Beispiel von Veganz, Vivani, iChoc oder Katjes Chocjes."
+     ]
+    ],
+    [
+     "Veganes Eis und Knabberzeug",
+     [
+      "Magnum, Cornetto, Ben & Jerry's und Häagen-Dazs bieten eigene milchfreie Sorten an. Sorbet und Fruchteis am Stiel sind meist vegan.",
+      "Salzstangen, Erdnussflips und gesalzene Chips sind es in der Regel auch. Vorsicht bei Käse, Sour Cream und manchen Paprikasorten mit Milchpulver."
+     ]
+    ],
+    [
+     "Vegan heißt nicht automatisch tierversuchsfrei",
+     [
+      "Diese Liste bewertet nur die Zutaten. Wie ein Konzern mit Tierversuchen umgeht, steht auf einem anderen Blatt. Rezepte ändern sich außerdem, also vor dem Kauf kurz auf die Packung schauen."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Sind Oreos vegan?",
+     "Nach den Zutaten ja, das gilt für die Standardsorten. Milchspuren sind möglich."
+    ],
+    [
+     "Ist Haribo vegan?",
+     "Nur einige Sorten, zum Beispiel Pico-Balla sauer, Pasta Frutta und Jelly Beans. Goldbären enthalten Gelatine."
+    ],
+    [
+     "Ist Milka vegan?",
+     "Die meisten Sorten nicht, sie enthalten Milch."
+    ],
+    [
+     "Sind Skittles vegan?",
+     "In Deutschland nach den Zutaten ja."
+    ],
+    [
+     "Ist Zartbitterschokolade immer vegan?",
+     "Nein. Achte auf Milchzucker und Butterreinfett in der Zutatenliste."
+    ]
+   ],
+   "sources": [
+    [
+     "veganerezepte.de: Vegane Süßigkeiten (Stand Dezember 2026)",
+     "https://veganerezepte.de/vegane-suessigkeiten/"
+    ],
+    [
+     "Deutschland is(s)t vegan: Süßigkeiten im Supermarkt",
+     "https://www.deutschlandistvegan.de/vegane-sussigkeiten-aus-dem-supermarkt/"
+    ],
+    [
+     "This is Vegan: Ist X vegan?",
+     "https://this-is-vegan.com/ist-x-vegan-ultimative-liste/"
+    ]
+   ],
+   "links": [
+    "/wissen/ist-das-vegan-liste/",
+    "/wissen/vegan-fast-food-burger-king-mcdonalds/",
+    "/wissen/vegan-guenstig-einkaufen/",
+    "/kategorie/vegan/"
+   ]
+  },
+  {
+   "slug": "lieferando-gutschein-einloesen",
+   "updated": "2026-12-29",
+   "title": "Lieferando-Gutschein einlösen: So geht es und das sind die Regeln",
+   "desc": "Lieferando-Gutschein oder Geschenkkarte einlösen: Anleitung für App und Browser, Unterschied zwischen Rabattcode und Guthaben, Gültigkeit und Lösungen bei Fehlern.",
+   "lead": "Den Code gibst du im Warenkorb unter „Einen Gutschein hinzufügen“ ein, bevor du auf „Bestellen und Bezahlen“ klickst. Geschenkkarten sind Guthaben und drei Jahre gültig, Rabattcodes laufen dagegen oft nach wenigen Tagen ab und verlangen einen Mindestbestellwert.",
+   "table": {
+    "h": "Welchen Gutschein hast du?",
+    "cols": [
+     "Art",
+     "Gültig",
+     "Was gilt"
+    ],
+    "rows": [
+     [
+      "Geschenkkarte",
+      "3 Jahre",
+      "Guthaben wie Geld. Übliche Werte sind 20 bis 100 Euro."
+     ],
+     [
+      "Rabattcode per Mail oder App",
+      "oft nur Tage",
+      "Meist ab 15 oder 20 Euro Bestellwert, häufig an dein Konto gebunden."
+     ],
+     [
+      "Neukunden-Gutschein",
+      "je nach Aktion",
+      "Nur für die erste Bestellung und nur einmal."
+     ],
+     [
+      "Stempelkarte",
+      "steht in der Mail",
+      "Nach fünf Bestellungen beim selben Restaurant gibt es Rabatt, einlösbar nur dort."
+     ]
+    ]
+   },
+   "sections": [
+    [
+     "Schritt für Schritt einlösen",
+     [
+      "1. Restaurant auswählen und Essen in den Warenkorb legen.",
+      "2. Zur Kasse gehen und „Einen Gutschein hinzufügen“ öffnen.",
+      "3. Code eingeben und bestätigen. In der App findest du das Feld auch bei den Zahlungsmethoden.",
+      "4. Prüfen, ob der Betrag wirklich abgezogen wurde, und erst dann bestellen.",
+      "Bar bezahlen kannst du mit einem Gutschein nicht, einen Restbetrag zahlst du online."
+     ]
+    ],
+    [
+     "Der Code funktioniert nicht? Daran liegt es meistens",
+     [
+      "Der Mindestbestellwert ist nicht erreicht. Liefergebühr zählt oft nicht mit.",
+      "Der Code gehört zu einem anderen Konto oder wurde schon benutzt.",
+      "Die Aktion ist auf eine Höchstzahl an Einlösungen begrenzt und bereits ausgeschöpft.",
+      "Du hast den Code schon einmal eingefügt und die Bestellung abgebrochen. Bei manchen Aktionen ist er dann 24 Stunden gesperrt."
+     ]
+    ],
+    [
+     "So sparst du ohne Code",
+     [
+      "Vergleiche den Preis mit der eigenen Website des Restaurants, dort ist das gleiche Gericht manchmal günstiger. Selbst abholen spart die Liefergebühr.",
+      "Bist du Prime-Mitglied, kannst du dein Amazon-Konto verknüpfen. Dann entfällt laut t-online ab 15 Euro Bestellwert die Liefergebühr. Mehr dazu unter /wissen/amazon-prime-kosten/."
+     ]
+    ],
+    [
+     "Vorsicht bei Codes von Fremden",
+     [
+      "Kaufe Geschenkkarten nur bei Lieferando selbst, im Supermarkt oder bei bekannten Händlern. Bei privaten Angeboten weißt du nie, ob der Code schon verbraucht ist."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Wie lange ist eine Lieferando-Geschenkkarte gültig?",
+     "Drei Jahre ab Kauf."
+    ],
+    [
+     "Wo gebe ich den Lieferando-Gutschein ein?",
+     "Im Warenkorb oder an der Kasse unter „Einen Gutschein hinzufügen“."
+    ],
+    [
+     "Kann ich mit Gutschein bar bezahlen?",
+     "Nein, bei Bestellungen mit Gutschein ist Barzahlung nicht möglich."
+    ],
+    [
+     "Warum ist mein Lieferando-Code ungültig?",
+     "Meist fehlt der Mindestbestellwert, die Aktion ist vorbei oder der Code gehört zu einem anderen Konto."
+    ]
+   ],
+   "sources": [
+    [
+     "t-online: So funktionieren Lieferando-Gutscheine",
+     "https://www.t-online.de/ratgeber/leben-und-freizeit/geschenkideen/id_100551966/-lieferando-gutscheine-so-funktionieren-sie-.html"
+    ],
+    [
+     "Startselect: Lieferando-Gutschein einlösen",
+     "https://startselect.com/at-de/gutscheine/lieferando-gutscheincodes"
+    ],
+    [
+     "dundle: Essensgutscheine und Gültigkeit",
+     "https://dundle.com/de/kategorie/giftcards/essensgutschein"
+    ]
+   ],
+   "links": [
+    "/wissen/gutscheincode-einloesen/",
+    "/wissen/gutschein-gueltigkeit-wie-lange/",
+    "/wissen/geschenkkarten-vergleich/",
+    "/rabatte/"
+   ]
+  },
+  {
+   "slug": "gls-paketpreise-2027",
+   "updated": "2026-12-29",
+   "title": "GLS Paketpreise 2027: Pakete ab 3,29 Euro im Vergleich",
+   "desc": "GLS-Preise für Privatkunden: XS ab 3,29 €, S ab 3,89 €, M ab 5,59 €. Alle Größen mit Maßen, Preis zur Haustür und Vergleich mit DHL, Hermes und DPD.",
+   "lead": "Mit GLS verschickst du kleine Pakete derzeit am günstigsten: XS kostet 3,29 Euro, S 3,89 Euro und M 5,59 Euro, wenn der Empfänger im Paketshop abholt. Bis zur Haustür zahlst du je nach Größe rund 1 bis 1,60 Euro mehr.",
+   "table": {
+    "h": "GLS-Preise auf einen Blick",
+    "cols": [
+     "Größe",
+     "Preis zum Paketshop",
+     "Maße und Preis zur Haustür"
+    ],
+    "rows": [
+     [
+      "XS",
+      "3,29 €",
+      "Bis 35 cm. Zur Haustür 4,59 €."
+     ],
+     [
+      "S",
+      "3,89 €",
+      "Bis 50 cm. Zur Haustür 5,49 €."
+     ],
+     [
+      "M",
+      "5,59 €",
+      "Bis 70 cm. Zur Haustür 6,89 €."
+     ],
+     [
+      "L",
+      "10,00 €",
+      "Bis 90 cm. Zur Haustür 10,99 €."
+     ],
+     [
+      "XL",
+      "25,99 €",
+      "Gurtmaß bis 3 m. Zur Haustür ebenfalls 25,99 €."
+     ]
+    ]
+   },
+   "sections": [
+    [
+     "So misst du dein Paket",
+     [
+      "Bei GLS zählt die Größe: Miss die längste und die kürzeste Seite und addiere beide. Ein Karton mit 40 × 30 × 20 cm kommt auf 60 cm und ist damit Größe M.",
+      "Das Gewicht darf bis 40 kg betragen. Auf Inseln kommt ein Zuschlag von 13,95 Euro dazu."
+     ]
+    ],
+    [
+     "GLS, DPD, Hermes oder DHL?",
+     [
+      "Klein (25 × 17 × 10 cm, 1 kg): GLS 3,29 €, DPD 3,59 €, Hermes 3,99 €, DHL Päckchen M 5,19 €.",
+      "Mittel (40 × 30 × 20 cm, 5 kg): GLS 5,59 €, DPD 5,78 €, Hermes 5,90 €, DHL 7,69 €.",
+      "Groß und schwer (60 × 40 × 40 cm, 15 kg): Hermes 9,90 €. DHL kostet ab Januar 19,99 €.",
+      "Die Preise gelten online, bei GLS, DPD und Hermes mit Abholung im Paketshop, bei DHL bis zur Haustür."
+     ]
+    ],
+    [
+     "Darauf achten",
+     [
+      "Prüfe vorher, ob ein GLS-Paketshop bei dir und beim Empfänger in der Nähe ist. Sonst spart der günstige Preis wenig.",
+      "Verkaufst du bei eBay oder Kleinanzeigen, frag den Käufer, ob er sein Paket im Shop abholen möchte. Für wertvolle Ware lies vorher die Haftungsgrenze nach."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Was kostet ein GLS-Paket 2027?",
+     "Ab 3,29 Euro in Größe XS zum Paketshop und ab 4,59 Euro bis zur Haustür."
+    ],
+    [
+     "Ist GLS günstiger als DHL?",
+     "Bei kleinen und mittleren Paketen ja. Mittelgroß kostet GLS 5,59 Euro, DHL 7,69 Euro."
+    ],
+    [
+     "Wie schwer darf ein GLS-Paket sein?",
+     "Bis 40 Kilogramm."
+    ],
+    [
+     "Wie messe ich die Paketgröße?",
+     "Längste plus kürzeste Seite zusammenrechnen."
+    ]
+   ],
+   "sources": [
+    [
+     "Bähr Verpackung: Paketgrößen und Preise 2027",
+     "https://www.baehr-verpackung.de/packwissen/paketgroessen-nach-versandunternehmen/"
+    ]
+   ],
+   "links": [
+    "/wissen/guenstigster-paketdienst-2026/",
+    "/wissen/hermes-paketpreise-2026/",
+    "/wissen/dpd-paketpreise-2026/",
+    "/wissen/porto-2027-brief-paket-preise/"
    ]
   }
  ]

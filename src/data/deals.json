@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "ohayo-bluetooth-lautsprecher-24w-portable-bluetooth-5-3-box-mi-mdtl",
+      "asin": "B0D2GPMDTL",
+      "brand": "OHAYO",
+      "cat": "speaker",
+      "now": 19.99,
+      "was": 29.99,
+      "title": {
+        "de": "OHAYO Bluetooth-Lautsprecher mit RGB-Licht, 24 Watt",
+        "en": "OHAYO Bluetooth-Lautsprecher 24W Portable - Bluetooth 5.3-Box mit 7 RGB Licht &Bass -Boost, 30h Akku, IPX7 Wasserdicht, Freisprechen …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Best_shipping (Marketplace).",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = was-price per Amazon. Sold by Best_shipping (marketplace)."
+      },
+      "added": "2026-12-29T16:22:00+01:00",
+      "checked": "2026-12-29T16:22:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
       "id": "doqaus-kopfhoerer-kabellos-bluetooth-6-0-mit-app-steuerung-sch-bdfr",
       "asin": "B0BF8RBDFR",
       "brand": "DOQAUS",

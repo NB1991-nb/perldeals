@@ -595,5 +595,122 @@
     "Bavaria. The city of Augsburg has one more of its own, the Peace Festival on 8 August."
    ]
   ]
+ },
+ "vegane-suessigkeiten-liste": {
+  "enSlug": "vegan-sweets-germany-supermarket",
+  "updated": "2026-12-29",
+  "title": "Vegan Sweets in Germany: Haribo, Oreo, Katjes, Milka and More Checked",
+  "desc": "Which German supermarket sweets are vegan? A quick list of gummies, chocolate, biscuits and ice cream, plus the German words for gelatine, milk and other ingredients to avoid.",
+  "lead": "Haribo Goldbears are not vegan, but several other Haribo varieties are. Many Katjes gummies, Oreo, Lotus Biscoff and Ritter Sport Marzipan contain no animal ingredients. Most Milka chocolate contains milk.",
+  "table": {
+   "h": "Popular sweets at a glance",
+   "cols": [
+    "Product",
+    "Vegan?",
+    "Good to know"
+   ],
+   "rows": [
+    [
+     "Haribo Goldbären",
+     "No",
+     "Contain gelatine."
+    ],
+    [
+     "Haribo Pico-Balla sour",
+     "Yes",
+     "Also free of animal ingredients: Pasta Frutta, Rainbow, Super Wummis and Jelly Beans."
+    ],
+    [
+     "Katjes gummies",
+     "Mostly yes",
+     "For example Grün-Ohr-Bärchen, Tropen-Früchte and Salzige Heringe."
+    ],
+    [
+     "Skittles",
+     "Yes, by ingredients",
+     "Applies to the version sold in Germany."
+    ],
+    [
+     "Oreo",
+     "Yes, by ingredients",
+     "Standard varieties. May contain traces of milk."
+    ],
+    [
+     "Lotus Biscoff",
+     "Yes",
+     "The classic caramelised biscuits."
+    ],
+    [
+     "Manner Original wafers",
+     "Yes",
+     "Check other flavours."
+    ],
+    [
+     "Milka",
+     "Mostly no",
+     "Nearly all varieties contain milk."
+    ],
+    [
+     "Ritter Sport Marzipan",
+     "Yes",
+     "Dark chocolate and the vegan range as well."
+    ],
+    [
+     "Lindt Excellence 70, 85, 90 %",
+     "Yes",
+     "Milk chocolate versions are not."
+    ],
+    [
+     "Leibniz Butterkeks",
+     "No",
+     "Contains butter."
+    ],
+    [
+     "Mr. Tom peanut bar",
+     "Yes",
+     "Easy to find in supermarkets."
+    ]
+   ]
+  },
+  "sections": [
+   [
+    "German words to look for on the label",
+    [
+     "Gelatine means gelatine. Milch, Vollmilchpulver, Molke, Milchzucker, Butter and Butterreinfett are all dairy. Ei is egg and Honig is honey.",
+     "E 120 (Karmin), E 901 (Bienenwachs) and E 904 (Schellack) come from insects.",
+     "Kann Spuren von Milch enthalten means may contain traces of milk. It is an allergy warning, the recipe itself has no milk."
+    ]
+   ],
+   [
+    "Where to buy vegan sweets",
+    [
+     "Rewe, Edeka, Aldi, Lidl and the drugstore dm all sell vegan sweets, including their own brands. Look for the V-Label with the word vegan."
+    ]
+   ],
+   [
+    "Vegan ice cream",
+    [
+     "Magnum, Cornetto, Ben & Jerry's and Häagen-Dazs offer dairy-free versions. Sorbets and fruit ice lollies are usually vegan too."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Are Haribo Goldbears vegan?",
+    "No, they contain gelatine. Try Pico-Balla sour or Pasta Frutta instead."
+   ],
+   [
+    "Are Oreos vegan in Germany?",
+    "By ingredients yes, but they may contain traces of milk."
+   ],
+   [
+    "Is Milka vegan?",
+    "Most varieties are not, because they contain milk."
+   ],
+   [
+    "What does the V-Label mean?",
+    "It marks vegetarian or vegan products. Only the version with the word vegan is free of milk and egg."
+   ]
+  ]
  }
 }
