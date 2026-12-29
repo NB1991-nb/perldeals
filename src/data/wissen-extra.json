@@ -1149,6 +1149,7 @@
     ]
    ],
    "links": [
+    "/wissen/amazon-rueckruf-seite/",
     "/wissen/retoure-ohne-drucker/",
     "/wissen/amazon-rueckgabefrist/",
     "/wissen/widerrufsrecht-online-kauf/",
@@ -17544,6 +17545,113 @@
     "/wissen/spaeter-bezahlen-klarna-risiken/",
     "/wissen/klarna-rechnung-zahlungsziel/",
     "/wissen/klarna-retoure-melden/"
+   ]
+  },
+  {
+   "slug": "amazon-rueckruf-seite",
+   "updated": "2026-12-29",
+   "title": "Amazon-Rückrufe prüfen: Ist eines deiner Produkte betroffen?",
+   "desc": "Amazon zeigt auf einer eigenen Seite alle Rückrufe zu deinen Bestellungen. So findest du sie in App und Browser, das steht dir zu und so erkennst du falsche Rückruf-Mails.",
+   "lead": "In deinem Amazon-Konto gibt es die Seite „Rückrufe und Warnmeldungen zur Produktsicherheit“. Sie zeigt, ob etwas aus deinen Bestellungen zurückgerufen wurde. Du findest sie in der App unter Mein Konto und Kontoeinstellungen oder im Browser unter amazon.de/your-product-safety-alerts.",
+   "table": {
+    "h": "Wo du welche Rückrufe findest",
+    "cols": [
+     "Produkt",
+     "Beste Quelle",
+     "Was du dort siehst"
+    ],
+    "rows": [
+     [
+      "Bei Amazon gekauft",
+      "Amazon-Konto",
+      "Nur Warnungen zu deinen eigenen Bestellungen."
+     ],
+     [
+      "Lebensmittel",
+      "lebensmittelwarnung.de",
+      "Alle Rückrufe in Deutschland, auch als App."
+     ],
+     [
+      "Technik, Spielzeug, Kleidung",
+      "EU Safety Gate",
+      "Gefährliche Produkte aus der ganzen EU."
+     ],
+     [
+      "Auto",
+      "Kraftfahrt-Bundesamt",
+      "Halter werden bei Sicherheitsmängeln informiert."
+     ]
+    ]
+   },
+   "sections": [
+    [
+     "So öffnest du die Seite",
+     [
+      "In der App: Profil-Symbol antippen, dann „Mein Konto“, „Kontoeinstellungen“ und „Rückrufe und Warnmeldungen zur Produktsicherheit“.",
+      "Im Browser: bei Amazon anmelden und amazon.de/your-product-safety-alerts eintippen. Am besten speicherst du die Seite als Lesezeichen."
+     ]
+    ],
+    [
+     "Dein Produkt ist betroffen: Was jetzt?",
+     [
+      "1. Nicht mehr benutzen und Geräte vom Strom trennen.",
+      "2. Modell und Seriennummer mit der Warnung vergleichen.",
+      "3. Den Anweisungen im Rückruf folgen. Das normale Zurückschicken ist nicht immer erlaubt, vor allem bei Akkus.",
+      "4. Hast du das Produkt verschenkt oder verkauft, gib der Person Bescheid."
+     ]
+    ],
+    [
+     "Das steht dir zu",
+     [
+      "Bei einem Rückruf wegen Sicherheitsmängeln muss dir der Anbieter eine Lösung anbieten: Reparatur, Ersatz oder Geld zurück. Die Erstattung muss mindestens so hoch sein wie der Preis, den du bezahlt hast.",
+      "Anders als bei der Gewährleistung gibt es dafür laut Verbraucherzentrale keine zeitliche Grenze. Ein altes Gerät zu melden lohnt sich also."
+     ]
+    ],
+    [
+     "Echte oder falsche Rückruf-Mail?",
+     [
+      "Betrüger verschicken Mails im Namen von Amazon. Klicke deshalb nicht auf den Link, sondern öffne die App selbst. Steht der Rückruf auch dort, ist er echt.",
+      "Niemand braucht für eine Erstattung dein Passwort oder eine TAN. Verdächtige Shops kannst du mit unserem Shop-Check unter https://perldeals.com/shop-check/ prüfen."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Wo finde ich Rückrufe bei Amazon?",
+     "Im Konto unter „Rückrufe und Warnmeldungen zur Produktsicherheit“."
+    ],
+    [
+     "Bekomme ich mein Geld zurück?",
+     "Bei einem Rückruf wegen Sicherheitsmängeln stehen dir Reparatur, Ersatz oder Erstattung zu."
+    ],
+    [
+     "Informiert mich Amazon automatisch?",
+     "Ja, betroffene Käufer bekommen normalerweise eine E-Mail. Sie geht aber leicht unter, deshalb lohnt der Blick ins Konto."
+    ],
+    [
+     "Brauche ich eine Rechnung?",
+     "Bei Amazon steht der Kauf in deiner Bestellübersicht. Im Laden klappt die Rückgabe zurückgerufener Lebensmittel meist auch ohne Kassenbon."
+    ]
+   ],
+   "sources": [
+    [
+     "TECHBOOK: Die Rückruf-Seite von Amazon",
+     "https://www.techbook.de/shop-pay/shops-marktplaetze/amazon-rueckruf-seite"
+    ],
+    [
+     "Verbraucherzentrale: Rückrufaktionen wegen Sicherheitsmängeln",
+     "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/rueckrufaktionen-wegen-sicherheitsmaengeln-10370"
+    ],
+    [
+     "Onlinemarktplatz.de: Amazon Produktrückruf",
+     "https://onlinemarktplatz.de/237145/rueckrufe-und-produktsicherheit/"
+    ]
+   ],
+   "links": [
+    "/wissen/amazon-rueckgabefrist/",
+    "/wissen/garantie-gewaehrleistung/",
+    "/wissen/fake-shop-erkennen/",
+    "/wissen/elektrogeraete-entsorgen/"
    ]
   }
  ]

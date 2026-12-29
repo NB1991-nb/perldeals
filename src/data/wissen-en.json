@@ -1217,5 +1217,175 @@
     "Yes, together with an extra 0.20 euros."
    ]
   ]
+ },
+ "oeffnungszeiten-silvester-2026-neujahr-2027": {
+  "enSlug": "shop-opening-hours-new-years-eve-2026-germany",
+  "updated": "2026-12-29",
+  "title": "New Year's Eve 2026 in Germany: Supermarket Opening Hours",
+  "desc": "When do supermarkets close in Germany on 31 December 2026? Closing times by state and for Aldi, Rewe, Penny and Kaufland, plus what is open on New Year's Day 2027.",
+  "lead": "New Year's Eve 2026 is a Thursday and a normal working day in Germany, but shops close early. In Bremen, Hesse, Lower Saxony, Saxony and Thuringia they must close at 2 pm. Elsewhere most supermarkets close between 2 pm and 6 pm. All shops are shut on 1 January 2027.",
+  "table": {
+   "h": "When supermarkets close on 31 December",
+   "cols": [
+    "Chain",
+    "Usually open until",
+    "Good to know"
+   ],
+   "rows": [
+    [
+     "Aldi Süd",
+     "4 pm",
+     "2 pm in Hesse and Saarland."
+    ],
+    [
+     "Aldi Nord",
+     "at least 2 pm",
+     "Check your branch."
+    ],
+    [
+     "Penny",
+     "5 pm",
+     "In most branches."
+    ],
+    [
+     "Rewe",
+     "2 to 6 pm",
+     "Depends on the store."
+    ],
+    [
+     "Kaufland",
+     "2 to 6 pm",
+     "Depends on the store."
+    ],
+    [
+     "Netto",
+     "at least 2 pm",
+     "Some branches until 6 pm."
+    ],
+    [
+     "Edeka",
+     "differs",
+     "Each store decides."
+    ]
+   ]
+  },
+  "sections": [
+   [
+    "The 2 pm rule",
+    [
+     "In Bremen, Hesse, Lower Saxony, Saxony and Thuringia the law says 2 pm for every chain. The times in the table apply to the other states."
+    ]
+   ],
+   [
+    "What is open after that?",
+    [
+     "Petrol stations and shops in large train stations and airports. In Bremen, Saxony and Thuringia station and airport shops close at 5 pm.",
+     "For medicine, look for the Notdienst-Apotheke (emergency pharmacy) near you."
+    ]
+   ],
+   [
+    "New Year's Day and the weekend",
+    [
+     "Friday, 1 January 2027, is a public holiday everywhere in Germany. On Saturday, 2 January, shops are open as usual. Sunday, 3 January, they are closed again.",
+     "So buy enough food for two days on the 31st, or go shopping on the 30th when it is quieter."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Are supermarkets open on New Year's Eve in Germany?",
+    "Yes, but only until the afternoon. In five states they close at 2 pm."
+   ],
+   [
+    "Are shops open on 1 January 2027 in Germany?",
+    "No, except in some train stations, airports and petrol stations."
+   ],
+   [
+    "When do shops open again after New Year?",
+    "On Saturday, 2 January 2027."
+   ],
+   [
+    "Is 31 December a public holiday in Germany?",
+    "No, it is a normal working day."
+   ]
+  ]
+ },
+ "vignette-oesterreich-2027-preis-digital": {
+  "enSlug": "austria-vignette-2027-price-digital",
+  "updated": "2026-12-29",
+  "title": "Austria Vignette 2027: Prices, Digital Sticker and the 18-Day Rule",
+  "desc": "Driving to Austria in 2027? The 10-day car vignette costs 13.00 euros, the annual one 108.90 euros. It is now digital only. Learn about the 18-day rule and how to avoid fines.",
+  "lead": "You need a vignette for motorways in Austria. From 1 January 2027 it costs 9.80 euros for one day, 13.00 euros for ten days and 108.90 euros for a year (cars). It is now only sold as a digital vignette linked to your number plate.",
+  "table": {
+   "h": "Prices for cars in 2027",
+   "cols": [
+    "Vignette",
+    "Price",
+    "Valid when bought online"
+   ],
+   "rows": [
+    [
+     "1 day",
+     "9.80 €",
+     "Immediately."
+    ],
+    [
+     "10 days",
+     "13.00 €",
+     "Immediately."
+    ],
+    [
+     "2 months",
+     "32.60 €",
+     "From the 18th day after purchase."
+    ],
+    [
+     "1 year",
+     "108.90 €",
+     "From the 18th day after purchase. 106.80 € until 31 December 2026."
+    ]
+   ]
+  },
+  "sections": [
+   [
+    "The 18-day rule",
+    [
+     "If you buy a 2-month or annual vignette online as a private person, it only starts on the 18th day after purchase. The reason is the legal right to withdraw from online purchases.",
+     "Need it right away? Buy it at a sales point such as a petrol station near the border. There is no waiting period there."
+    ]
+   ],
+   [
+    "Which one for a ski trip?",
+    [
+     "The 10-day vignette is enough if you drive there and back within ten days. It is cheaper than two 1-day vignettes, which cost 19.60 euros together.",
+     "Some routes cost extra toll, for example the Brenner motorway (A13) and the Tauern motorway (A10)."
+    ]
+   ],
+   [
+    "Fines and fake shops",
+    [
+     "Driving without a vignette costs 200 euros. If you do not pay at once, the fine starts at 300 euros.",
+     "Buy only from the operator ASFINAG or at known sales points. Many websites that look official add a fee. Type your number plate carefully, because the vignette is linked to it."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "How much is the Austrian vignette in 2027?",
+    "For cars 9.80 euros for a day, 13.00 euros for ten days, 32.60 euros for two months and 108.90 euros for a year."
+   ],
+   [
+    "Is there still a sticker?",
+    "No. Since 1 December 2026 only the digital vignette is sold."
+   ],
+   [
+    "Can I buy the vignette on the day of travel?",
+    "Yes, the 1-day and 10-day vignettes are valid immediately, also online."
+   ],
+   [
+    "Is the 2026 sticker still valid in January 2027?",
+    "Yes, the annual sticker for 2026 is valid until 31 January 2027."
+   ]
+  ]
  }
 }
