@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-05",
+ "updated": "2026-12-29",
  "hub": {
   "title": "Vegan leben: Ratgeber für Einstieg, Ernährung und Einkauf",
   "desc": "Vegan werden, Nährstoffe nach DGE, Proteinquellen, günstig einkaufen, Siegel lesen, vegane Schuhe, Kosmetik, Backen und Geschenke: alltagsnahe Ratgeber mit Quellen und passenden Deals.",
@@ -11,6 +11,214 @@
   ]
  },
  "items": [
+  {
+   "slug": "ist-das-vegan-liste",
+   "updated": "2026-12-29",
+   "title": "Ist das vegan? Die Liste: Feigen, Berliner, Wein, Spekulatius und mehr",
+   "desc": "Sind Feigen vegan? Sind Berliner vegan? Warum ist Wein nicht immer vegan? 19 Lebensmittel mit kurzer Antwort, Grund und Einkaufstipp, geprüft an Quellen.",
+   "lead": "Berliner sind meist nicht vegan, Wein nur manchmal und bei Feigen streiten sich sogar Veganer. Hier stehen 19 Lebensmittel, nach denen oft gefragt wird, mit Antwort und Grund auf einen Blick.",
+   "table": {
+    "h": "Die Liste: vegan oder nicht?",
+    "cols": [
+     "Lebensmittel",
+     "Vegan?",
+     "Warum"
+    ],
+    "rows": [
+     [
+      "Feigen",
+      "Streitfall",
+      "Viele Essfeigen brauchen die Feigenwespe, die in der Blüte stirbt. Es gibt aber Sorten, die ohne Wespe reifen. Manche Hersteller nennen ihre Feigen vegan, andere Veganer verzichten."
+     ],
+     [
+      "Berliner, Krapfen",
+      "Meist nein",
+      "Im Teig stecken oft Milch, Butter und Ei, manche werden in Schmalz gebacken. Vegane Sorten sind extra ausgezeichnet."
+     ],
+     [
+      "Wein und Sekt",
+      "Nicht immer",
+      "Zum Klären sind Gelatine, Hühnereiweiß oder Fischblase erlaubt. Auf dem Etikett muss das nicht stehen."
+     ],
+     [
+      "Glühwein",
+      "Nicht immer",
+      "Es gilt dasselbe wie beim Wein. Achte auf ein Vegan-Siegel."
+     ],
+     [
+      "Bier",
+      "In Deutschland meist ja",
+      "Bier nach dem Reinheitsgebot gilt laut Brauerbund als vegan. Bei ausländischen Bieren nachfragen."
+     ],
+     [
+      "Apfelsaft (klar)",
+      "Nicht immer",
+      "Gelatine kann beim Klären helfen und muss nicht angegeben werden. Naturtrüb ist die einfachere Wahl."
+     ],
+     [
+      "Spekulatius",
+      "Oft ja",
+      "Gewürzspekulatius ist häufig vegan, Butterspekulatius nie."
+     ],
+     [
+      "Zimtsterne",
+      "Meist nein",
+      "Der Guss besteht klassisch aus Eiweiß, manchmal ist Honig oder Gelatine dabei."
+     ],
+     [
+      "Lebkuchen",
+      "Meist nein",
+      "Häufig mit Ei, Honig oder Milch. Es gibt vegane Elisen-Lebkuchen."
+     ],
+     [
+      "Marzipan",
+      "Meist ja",
+      "Die Rohmasse besteht aus Mandeln und Zucker. Ausnahme: Marzipan mit Honig."
+     ],
+     [
+      "Brot und Brötchen",
+      "Nicht immer",
+      "Industriell gefertigtes Brot kann L-Cystein (E 920) aus Federn oder Borsten enthalten. In Bio-Backwaren ist es verboten."
+     ],
+     [
+      "Nudeln",
+      "Meist ja",
+      "Hartweizennudeln aus Grieß und Wasser sind vegan, Eiernudeln nicht."
+     ],
+     [
+      "Gummibärchen",
+      "Meist nein",
+      "Klassisch mit Gelatine. Viele Marken bieten Sorten mit Pektin oder Stärke an."
+     ],
+     [
+      "Marshmallows",
+      "Meist nein",
+      "Enthalten Gelatine, teils auch Eischnee."
+     ],
+     [
+      "Müsli",
+      "Nicht immer",
+      "Honig, Milchpulver oder Gelatine am Zuckerüberzug sind möglich."
+     ],
+     [
+      "Äpfel und Zitrusfrüchte",
+      "Nicht immer",
+      "Glänzendes Obst kann mit Bienenwachs (E 901) oder Schellack (E 904) überzogen sein. Dann steht „gewachst“ dabei."
+     ],
+     [
+      "Bananen",
+      "Fast immer",
+      "Einige werden mit Chitosan aus Garnelenschalen behandelt. Bio-Bananen nicht."
+     ],
+     [
+      "Rote Marmelade",
+      "Meist ja",
+      "Ausnahme: Der Farbstoff Karmin (E 120) stammt aus Schildläusen."
+     ],
+     [
+      "Honig",
+      "Nein",
+      "Honig ist ein tierisches Produkt. Alternativen sind Agavendicksaft oder Zuckerrübensirup."
+     ]
+    ]
+   },
+   "sections": [
+    [
+     "Sind Feigen vegan?",
+     [
+      "Streng genommen oft nicht. Viele Essfeigen reifen nur, wenn eine Feigenwespe in die Blüte kriecht. Sie bestäubt die Frucht und stirbt darin.",
+      "Es gibt aber auch Sorten, die ganz ohne Wespe Früchte tragen. Im Laden steht die Sorte selten dabei. Swissveg, die Schweizer Interessenvertretung für vegan und vegetarisch lebende Menschen, nennt die Reste eine unvermeidbare und sehr geringe Verunreinigung. Wer sicher sein will, fragt nach der Sorte oder lässt Feigen weg."
+     ]
+    ],
+    [
+     "Sind Berliner vegan?",
+     [
+      "In der Regel nicht. Klassische Rezepte enthalten Milch, Butter und Eier, und manche Bäckereien backen in Schweineschmalz aus. Frag also nach Teig und Fett, nicht nur nach der Füllung.",
+      "Vegane Berliner gelingen auch zu Hause: Pflanzendrink statt Milch, Margarine oder Öl statt Butter, ausgebacken in Pflanzenfett. Mehr Ideen stehen in /wissen/vegan-backen-ersatzprodukte/."
+     ]
+    ],
+    [
+     "Warum ist Wein nicht immer vegan?",
+     [
+      "Junger Wein ist trüb. Damit er klar wird, binden Winzer die Schwebstoffe, zum Beispiel mit Gelatine, Hühnereiweiß, Milcheiweiß oder der Schwimmblase von Fischen. Das Mittel wird danach wieder entfernt und muss deshalb nicht auf dem Etikett stehen.",
+      "Vegan wird Wein, wenn er sich von selbst klären darf oder mineralische oder pflanzliche Mittel zum Einsatz kommen, etwa Bentonit. Am sichersten erkennst du ihn am Vegan-Siegel."
+     ]
+    ],
+    [
+     "So prüfst du jedes andere Produkt",
+     [
+      "Such zuerst nach dem V-Label mit dem Zusatz „vegan“ oder der Veganblume. Fehlt beides, lies die Zutaten auf Milch, Ei, Honig, Gelatine, E 120, E 901, E 904 und E 920.",
+      "Bei Aromen, Vitaminzusätzen und Klärmitteln hilft die Zutatenliste nicht weiter, denn die tierische Herkunft muss dort nicht stehen. Dann bleibt nur die Frage an den Hersteller. Vegane Alternativen zu vielen Produkten zeigt dir der Vegan-Finder unter https://perldeals.com/vegan-finder/."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Sind Feigen vegan?",
+     "Streng genommen oft nicht, weil viele Sorten von einer Wespe bestäubt werden, die in der Frucht stirbt. Es gibt aber Sorten, die ohne Wespe reifen."
+    ],
+    [
+     "Sind Berliner vegan?",
+     "Meist nicht. Der Teig enthält in der Regel Milch, Butter und Ei, und manche Berliner werden in Schmalz gebacken. Vegane Berliner sind extra gekennzeichnet."
+    ],
+    [
+     "Ist Sekt vegan?",
+     "Nicht immer. Wie beim Wein können tierische Mittel zum Klären verwendet werden, ohne dass es auf der Flasche steht. Ein Vegan-Siegel schafft Klarheit."
+    ],
+    [
+     "Ist Glühwein vegan?",
+     "Das hängt vom Wein ab, aus dem er gemacht ist. Achte auf ein Vegan-Siegel und darauf, dass kein Honig zugesetzt ist."
+    ],
+    [
+     "Sind Spekulatius vegan?",
+     "Gewürzspekulatius oft ja, Butterspekulatius nicht. Ein Blick auf Butter, Milch, Ei und Honig in der Zutatenliste genügt."
+    ],
+    [
+     "Ist deutsches Bier vegan?",
+     "Bier nach dem Reinheitsgebot gilt laut Brauerbund als vegan. Nicht jede Brauerei hält sich daran, bei ausländischen Sorten lohnt die Nachfrage."
+    ]
+   ],
+   "sources": [
+    [
+     "Verbraucherzentrale: Vegetarische und vegane Lebensmittel erkennen",
+     "https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/so-erkennen-sie-vegetarische-und-vegane-lebensmittel-68457"
+    ],
+    [
+     "ÖKO-TEST: Diese 8 Lebensmittel sind nicht immer vegan",
+     "https://www.oekotest.de/essen-trinken/Versteckte-tierische-Zutaten-Diese-8-Lebensmittel-sind-nicht-immer-vegan_13539_1.html"
+    ],
+    [
+     "Utopia: Feigen sind nicht immer vegan",
+     "https://utopia.de/ratgeber/feigen-sind-nicht-immer-vegan-das-solltest-du-wissen_230062/"
+    ],
+    [
+     "Blick: Warum für Feigen Wespen sterben (mit Stimme von Swissveg)",
+     "https://www.blick.ch/life/natur/wir-essen-sie-mit-warum-fuer-diese-frucht-wespen-sterben-muessen-id18999703.html"
+    ],
+    [
+     "familie.de: Sind Berliner vegan?",
+     "https://www.familie.de/artikel/sind-berliner-vegan-so-findest-du-es-heraus--gjgm986f95"
+    ],
+    [
+     "Utopia: Veganer Wein",
+     "https://utopia.de/ratgeber/veganer-wein-was-macht-ihn-aus_59094/"
+    ],
+    [
+     "Utopia: Zimtsterne sind nicht immer vegetarisch",
+     "https://utopia.de/ratgeber/vorsicht-zimtsterne-sind-nicht-immer-vegetarisch_433453"
+    ],
+    [
+     "familie.de: Ist Spekulatius vegan?",
+     "https://www.familie.de/artikel/ist-spekulatius-vegan-hier-erfaehrst-du-es--835r5qvfg5"
+    ]
+   ],
+   "links": [
+    "/wissen/vegan-ist-das-vegan-siegel/",
+    "/wissen/vegan-backen-ersatzprodukte/",
+    "/wissen/vegan-werden/",
+    "/kategorie/vegan/"
+   ]
+  },
   {
    "slug": "vegan-werden",
    "title": "Vegan werden: Der Einstieg Schritt für Schritt, ohne Stress",
@@ -118,6 +326,7 @@
     ]
    ],
    "links": [
+    "/wissen/ist-das-vegan-liste/",
     "/kategorie/vegan/",
     "/wissen/vegan-naehrstoffe-b12/",
     "/wissen/vegan-guenstig-einkaufen/",
@@ -604,6 +813,7 @@
     ]
    ],
    "links": [
+    "/wissen/ist-das-vegan-liste/",
     "/kategorie/vegan/",
     "/wissen/vegan-schuhe-leder-alternativen/",
     "/wissen/vegan-kosmetik-erkennen/",
@@ -971,6 +1181,7 @@
     ]
    ],
    "links": [
+    "/wissen/ist-das-vegan-liste/",
     "/kategorie/vegan/",
     "/angebote/nussbutter/",
     "/wissen/vegan-ist-das-vegan-siegel/",

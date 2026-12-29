@@ -1021,3 +1021,5 @@ a.hs-geld,a.hs-geld:hover{text-decoration:none}
 
 .vf-deep{margin-top:26px}.vf-deep .btn:disabled{opacity:1;cursor:progress}
 .vf-out .vf-sec{scroll-margin-top:210px}
+
+@media(max-width:640px){.wtab thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.wtab,.wtab tbody{display:block;width:100%}.wtab tr{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:12px 0;border-bottom:1px solid var(--line)}.wtab th,.wtab td{display:block;padding:0;border:0;width:auto;min-width:0}.wtab td:nth-child(2){font-weight:600;text-align:right}.wtab td:nth-child(3){grid-column:1/-1}}
