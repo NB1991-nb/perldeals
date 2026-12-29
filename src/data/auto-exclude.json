@@ -44,6 +44,10 @@
   {
    "match": "Ersatzakku für Makita",
    "reason": "No-Name-Nachbau mit Makita-Teilenummern (29.12.2026)"
+  },
+  {
+   "match": "F1-re TV",
+   "reason": "No-Name-Nachbau mit verschleiertem Markennamen (29.12.2026)"
   }
  ]
 }

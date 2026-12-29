@@ -3,6 +3,158 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "varta-batterien-aa-10-stueck-longlife-max-power-alkaline-migno-26pk",
+      "asin": "B0DJD626PK",
+      "brand": "VARTA",
+      "cat": "home",
+      "now": 6.78,
+      "was": 11.99,
+      "title": {
+        "de": "VARTA Longlife Max Power AA-Batterien, 10 Stück",
+        "en": "VARTA Batterien AA, 10 Stück, Longlife Max Power, Alkaline Mignon-Batterie | LR6 mit 1,5 V, Made in Germany, bis 10 Jahre lagerfähig …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-29T13:22:00+01:00",
+      "checked": "2026-12-29T13:22:00+01:00",
+      "validUntil": "2027-01-09"
+    },
+    {
+      "id": "mimyth-akku-hochdruckreiniger-mit-2-21-v-akkus-fuer-auto-und-t-8ywm",
+      "asin": "B0HPJM8YWM",
+      "brand": "MIMYTH",
+      "cat": "garden",
+      "now": 69.99,
+      "was": 109.99,
+      "title": {
+        "de": "MIMYTH Akku-Hochdruckreiniger mit 2 Akkus und 6-in-1-Düse",
+        "en": "MIMYTH Akku-Hochdruckreiniger mit 2 × 21-V-Akkus für Auto und Terrasse | 102 bar (1480 PSI), 12,5 l/min (3,3 GPM), 6-in-1-Düse mit …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Mingbo Innovations (Marketplace).",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = list price (RRP) per Amazon. Sold by Mingbo Innovations (marketplace)."
+      },
+      "added": "2026-12-29T13:22:00+01:00",
+      "checked": "2026-12-29T13:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "wolfbox-4000a-starthilfe-mit-160psi-kompressor-bis-zu-10l-benz-jwkg",
+      "asin": "B0DWRYJWKG",
+      "brand": "WOLFBOX",
+      "cat": "tools",
+      "now": 119.98,
+      "was": 169.99,
+      "title": {
+        "de": "WOLFBOX 4000A Starthilfe mit Kompressor, bis 10 l Benzin oder 6 l Diesel",
+        "en": "WOLFBOX 4000A Starthilfe mit 160PSI Kompressor bis zu 10L Benzin/6L Diesel | 12V Batterie-Booster, 88.8Wh/24000mAh, 65W Schnellladung …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch TANLINK-EUR (Marketplace).",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = list price (RRP) per Amazon. Sold by TANLINK-EUR (marketplace)."
+      },
+      "added": "2026-12-29T13:22:00+01:00",
+      "checked": "2026-12-29T13:22:00+01:00",
+      "validUntil": "2027-01-10"
+    },
+    {
+      "id": "arethone-wasserfilter-fuer-philips-aquaclean-ca6903-ca6707-fil-rpy4",
+      "asin": "B0CPSSRPY4",
+      "brand": "ARETHONE",
+      "cat": "kitchen",
+      "now": 14.97,
+      "was": 20.99,
+      "title": {
+        "de": "ARETHONE Wasserfilter für Philips AquaClean, 4 Stück",
+        "en": "ARETHONE Wasserfilter für Philips AquaClean CA6903 CA6707 Filter, 4 Stück | Kompatibel mit Aqua Clean Filter Philips Saeco Latte Go …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch ARETHONE (Marketplace).",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = list price (RRP) per Amazon. Sold by ARETHONE (marketplace)."
+      },
+      "added": "2026-12-29T13:22:00+01:00",
+      "checked": "2026-12-29T13:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "gourmetmaxx-heissluftfritteuse-2-3l-airfryer-mit-60-minuten-ti-b98z",
+      "asin": "B0C7L4B98Z",
+      "brand": "GOURMETmaxx",
+      "cat": "kitchen",
+      "now": 33.99,
+      "was": 44.99,
+      "title": {
+        "de": "GOURMETmaxx Heißluftfritteuse 2,3 l mit 9 Funktionen",
+        "en": "GOURMETmaxx Heißluftfritteuse 2,3L | Airfryer mit 60 Minuten Timer und 9 Funktionen inkl. Vorheizen & Warmhalten | energiesparend & …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch DS e-Sales GmbH (Marketplace).",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = list price (RRP) per Amazon. Sold by DS e-Sales GmbH (marketplace)."
+      },
+      "added": "2026-12-29T13:22:00+01:00",
+      "checked": "2026-12-29T13:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "fanxiang-s101q-240gb-sata-iii-ssd-2-5-zoll-interne-festplatte-4h9s",
+      "asin": "B0FZSW4H9S",
+      "brand": "fanxiang",
+      "cat": "computer",
+      "now": 30.99,
+      "was": 38.99,
+      "title": {
+        "de": "fanxiang S101Q interne SATA-SSD, 240 GB, 2,5 Zoll",
+        "en": "fanxiang S101Q 240GB SATA III SSD 2,5 Zoll Interne Festplatte für PC Laptop | Bis zu 520 MB/s Lesegeschwindigkeit, Interne SSD …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch LDCEMS (Marketplace).",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = list price (RRP) per Amazon. Sold by LDCEMS (marketplace)."
+      },
+      "added": "2026-12-29T13:22:00+01:00",
+      "checked": "2026-12-29T13:22:00+01:00",
+      "validUntil": "2027-01-10"
+    },
+    {
+      "id": "toshiba-43qf2663daz-qled-fernseher-43-zoll-smart-tv-4k-uhd-ama-ks76",
+      "asin": "B0HKWWKS76",
+      "brand": "TOSHIBA",
+      "cat": "tv",
+      "now": 279.99,
+      "was": 349.99,
+      "title": {
+        "de": "Toshiba 43QF2663DAZ QLED-Fernseher mit Fire TV, 43 Zoll",
+        "en": "Toshiba 43QF2663DAZ QLED Fernseher 43 Zoll Smart TV 4K UHD Amazon Fire TV | Dolby Vision HDR | MEMC & WCG | Alexa Sprachsteuerung …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-29T13:22:00+01:00",
+      "checked": "2026-12-29T13:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "iris-ohyama-katzenklo-mit-schaufel-bis-7-kg-grau-offen-ohne-de-rgbf",
+      "asin": "B07BP1RGBF",
+      "brand": "IRIS",
+      "cat": "home",
+      "now": 15.99,
+      "was": 19.99,
+      "title": {
+        "de": "Iris Ohyama Katzenklo mit Schaufel, offen, grau",
+        "en": "Iris Ohyama Katzenklo mit Schaufel, bis 7 kg, Grau, offen, ohne Deckel, Katzentoilette, hoher Abnehmbarer Rand, Für große Katzen …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-29T13:22:00+01:00",
+      "checked": "2026-12-29T13:22:00+01:00",
+      "validUntil": "2027-01-10"
+    },
+    {
       "id": "logitech-g-pro-x-superlight-2-kabellose-gaming-maus-60g-pro-gr-nyxv",
       "asin": "B07W6JNYXV",
       "brand": "Logitech G",
