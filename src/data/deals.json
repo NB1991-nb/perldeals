@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "doqaus-kopfhoerer-kabellos-bluetooth-6-0-mit-app-steuerung-sch-bdfr",
+      "asin": "B0BF8RBDFR",
+      "brand": "DOQAUS",
+      "cat": "headphones",
+      "now": 13.99,
+      "was": 19.99,
+      "title": {
+        "de": "DOQAUS Bluetooth-Kopfhörer mit App, 90 Stunden Akku, schwarz",
+        "en": "DOQAUS Kopfhörer Kabellos Bluetooth 6.0,mit APP-Steuerung,Schwarz | 90 Std.Akku,Kopfhörer Over Ear mit 9 EQ-Modi,Individueller Klang …"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch aisuoduo (Marketplace).",
+        "en": "Amazon price via Amazon API on 29.12.2026; reference = list price (RRP) per Amazon. Sold by aisuoduo (marketplace)."
+      },
+      "added": "2026-12-29T15:22:00+01:00",
+      "checked": "2026-12-29T15:22:00+01:00",
+      "validUntil": "2027-01-10"
+    },
+    {
       "id": "2-schnellwechsel-batterien-und-ladestation-akku-fuer-video-doo-vjvw",
       "asin": "B0C712VJVW",
       "brand": "Loqdivr",

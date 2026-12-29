@@ -453,5 +453,147 @@
     "No, almost all shops are closed. Exceptions are bakeries, petrol stations, shops in large train stations and a few special Sunday openings."
    ]
   ]
+ },
+ "feiertage-2027-geschaefte-geschlossen": {
+  "enSlug": "public-holidays-germany-2027-shops-closed",
+  "updated": "2026-12-29",
+  "title": "Public Holidays in Germany 2027: When Are Shops Closed?",
+  "desc": "All public holidays in Germany in 2027 with dates and states. See when supermarkets are closed, where you can still buy food and how holidays affect online deliveries.",
+  "lead": "Shops in Germany close on all public holidays and on almost every Sunday. In 2027 there are nine nationwide holidays. The longest closure is around Easter: shops are shut on Friday 26 March, Sunday 28 March and Monday 29 March.",
+  "table": {
+   "h": "Holiday calendar 2027",
+   "cols": [
+    "Holiday",
+    "Date",
+    "Where are shops closed?"
+   ],
+   "rows": [
+    [
+     "New Year's Day",
+     "Fri, 1 January",
+     "nationwide"
+    ],
+    [
+     "Epiphany",
+     "Wed, 6 January",
+     "Baden-Württemberg, Bavaria, Saxony-Anhalt"
+    ],
+    [
+     "Women's Day",
+     "Mon, 8 March",
+     "Berlin, Mecklenburg-Western Pomerania"
+    ],
+    [
+     "Good Friday",
+     "Fri, 26 March",
+     "nationwide"
+    ],
+    [
+     "Easter Monday",
+     "Mon, 29 March",
+     "nationwide"
+    ],
+    [
+     "Labour Day",
+     "Sat, 1 May",
+     "nationwide"
+    ],
+    [
+     "Ascension Day",
+     "Thu, 6 May",
+     "nationwide"
+    ],
+    [
+     "Whit Monday",
+     "Mon, 17 May",
+     "nationwide"
+    ],
+    [
+     "Corpus Christi",
+     "Thu, 27 May",
+     "Baden-Württemberg, Bavaria, Hesse, North Rhine-Westphalia, Rhineland-Palatinate, Saarland, a few places in Saxony and Thuringia"
+    ],
+    [
+     "Assumption Day",
+     "Sun, 15 August",
+     "Saarland, parts of Bavaria"
+    ],
+    [
+     "World Children's Day",
+     "Mon, 20 September",
+     "Thuringia"
+    ],
+    [
+     "German Unity Day",
+     "Sun, 3 October",
+     "nationwide"
+    ],
+    [
+     "Reformation Day",
+     "Sun, 31 October",
+     "Brandenburg, Bremen, Hamburg, Mecklenburg-Western Pomerania, Lower Saxony, Saxony, Saxony-Anhalt, Schleswig-Holstein, Thuringia"
+    ],
+    [
+     "All Saints' Day",
+     "Mon, 1 November",
+     "Baden-Württemberg, Bavaria, North Rhine-Westphalia, Rhineland-Palatinate, Saarland"
+    ],
+    [
+     "Day of Repentance",
+     "Wed, 17 November",
+     "Saxony"
+    ],
+    [
+     "Christmas Day",
+     "Sat, 25 December",
+     "nationwide"
+    ],
+    [
+     "Second day of Christmas",
+     "Sun, 26 December",
+     "nationwide"
+    ]
+   ]
+  },
+  "sections": [
+   [
+    "Where can you still buy food on a public holiday?",
+    [
+     "Shops in large train stations and airports, petrol stations and many bakeries in the morning are open. Restaurants and delivery services usually work as well. One pharmacy in every area is on emergency duty.",
+     "Regional holidays only apply in that state. If you live near a border between states, the supermarket on the other side may be open."
+    ]
+   ],
+   [
+    "What about Christmas Eve and New Year's Eve?",
+    [
+     "Neither is a public holiday. Most shops close at 2 pm at the latest on 24 December and in the early afternoon on 31 December. Do your shopping in the morning and expect queues."
+    ]
+   ],
+   [
+    "Online orders around holidays",
+    [
+     "You can order at any time, but parcels are normally not delivered on Sundays and public holidays. Allow one or two extra days around Easter and Whitsun.",
+     "If the 14-day withdrawal period for an online purchase ends on a Sunday or public holiday, it runs until the next working day."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Are supermarkets open on Sundays in Germany?",
+    "No, nearly all are closed. Exceptions are shops in large train stations and airports and a few special Sunday openings each year."
+   ],
+   [
+    "Are shops open on 1 May 2027 in Germany?",
+    "No. Labour Day falls on a Saturday and is a nationwide public holiday."
+   ],
+   [
+    "When is Easter 2027 in Germany?",
+    "Good Friday is 26 March, Easter Sunday is 28 March and Easter Monday is 29 March 2027."
+   ],
+   [
+    "Which German state has the most holidays?",
+    "Bavaria. The city of Augsburg has one more of its own, the Peace Festival on 8 August."
+   ]
+  ]
  }
 }
