@@ -798,5 +798,96 @@
     "Yes, if a driver comes to you anyway. It is free but not guaranteed. A booked pickup costs 3 euros (as of November 2026)."
    ]
   ]
+ },
+ "amazon-prime-kuendigen": {
+  "enSlug": "cancel-amazon-prime-germany",
+  "updated": "2026-12-29",
+  "title": "How to Cancel Amazon Prime in Germany (Amazon.de)",
+  "desc": "Cancel Amazon Prime on Amazon.de in a few steps, with the German button names. Learn when your membership ends, when you get a refund and how to switch the site to English.",
+  "lead": "Sign in on amazon.de, open Mein Konto, choose Meine Prime-Mitgliedschaft, then Aktualisieren und kündigen and confirm with Mitgliedschaft beenden. Prime keeps working until the end of the period you have paid for. Your Amazon account stays open.",
+  "table": {
+   "h": "German buttons and what they mean",
+   "cols": [
+    "Button",
+    "Where",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "Mein Konto",
+     "top right",
+     "My account"
+    ],
+    [
+     "Meine Prime-Mitgliedschaft",
+     "account page",
+     "My Prime membership"
+    ],
+    [
+     "Aktualisieren und kündigen",
+     "Prime page",
+     "Update and cancel"
+    ],
+    [
+     "Mitgliedschaft beenden",
+     "next page",
+     "End membership"
+    ],
+    [
+     "Mit Kündigung fortfahren",
+     "last pages",
+     "Continue to cancel"
+    ]
+   ]
+  },
+  "sections": [
+   [
+    "Step by step on a computer",
+    [
+     "1. Go to amazon.de, sign in and open Mein Konto.",
+     "2. Open Meine Prime-Mitgliedschaft.",
+     "3. Click Aktualisieren und kündigen, then Mitgliedschaft beenden.",
+     "4. Click Mit Kündigung fortfahren until you see the final confirmation. It shows the date your Prime ends."
+    ]
+   ],
+   [
+    "In the Amazon app",
+    [
+     "Tap the profile icon, open your account, choose Prime and then Mitgliedschaft verwalten (manage membership). Follow the steps to the end date."
+    ]
+   ],
+   [
+    "Switch Amazon.de to English",
+    [
+     "Click the globe or flag symbol next to the search bar and choose English. The menus then show English names, and the steps stay the same."
+    ]
+   ],
+   [
+    "Refunds and free trials",
+    [
+     "According to the German tech site GIGA, Amazon refunds the fee only if you have not used any Prime benefit in the current period. There is no partial refund for unused months.",
+     "On the 30-day free trial, turn off automatic renewal. You can keep using Prime until the trial ends.",
+     "Did you book Prime through a phone or internet provider? Then you usually have to cancel it there."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Can I cancel Amazon Prime in Germany at any time?",
+    "Yes, online at any time. It ends when the paid period is over."
+   ],
+   [
+    "Do I get my money back?",
+    "Only if you have not used Prime benefits in the current period."
+   ],
+   [
+    "Will my Amazon account be deleted?",
+    "No. Only the Prime membership ends."
+   ],
+   [
+    "What does kündigen mean?",
+    "It means to cancel a contract or subscription."
+   ]
+  ]
  }
 }
