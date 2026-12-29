@@ -2179,7 +2179,7 @@ function buildTopic(T){
   const h1 = `${T.h} ${MONTH_DE}`;
   const cr = crumbs("de", [["Start", R.home.de], ["Angebote nach Thema", "/angebote/"], [T.h]]);
   const faq = [
-    [`Wann gibt es ${T.kw} am günstigsten?`, `Viele Preise fallen rund um Aktionstage wie den Black Friday (27. November 2026), die Cyber Week und den Prime Day sowie wenn ein Nachfolgemodell erscheint. Mit dem Preisalarm von perldeals bekommst du Bescheid, sobald ein Preis fällt.`],
+    [`Wann gibt es ${T.kw} am günstigsten?`, `Viele Preise fallen rund um Aktionstage wie den Black Friday (nächster: 26. November 2027), die Cyber Week und den Prime Day sowie wenn ein Nachfolgemodell erscheint. Mit dem Preisalarm von perldeals bekommst du Bescheid, sobald ein Preis fällt.`],
     [`Wie viele ${T.kw}-Deals gibt es gerade?`, live.length ? `Aktuell listen wir ${live.length} geprüfte Angebote${maxPct?`, mit bis zu ${maxPct} % Rabatt`:""}${minPrice?` und ab ${eur(minPrice,"de")}`:""}. Stand: ${STAMP("de")} Uhr.` : `Gerade gibt es keinen geprüften Deal. Wir suchen mehrmals täglich nach neuen Angeboten.`],
     [`Wie prüft perldeals die Angebote?`, `Wir vergleichen den aktuellen Preis mit dem Preisverlauf und mit anderen Shops. Deals mit Fake-Rabatten (künstlich hoher Streichpreis) nehmen wir nicht auf. Die Links sind Affiliate-Links, für dich ändert sich der Preis nicht.`]
   ];
@@ -2222,7 +2222,7 @@ function buildBrand(b){
   const tps = TOPICS.filter(T => !T.price && topicIndexed(T) && live.some(d => topicMatch(T, d))).slice(0, 10);
   const faq = [
     [`Wo gibt es ${b.name}-Produkte gerade günstig?`, live.length ? `Aktuell haben wir ${live.length} geprüfte ${b.name}-Angebote bei ${[...new Set(live.map(shopName))].join(", ")}${maxPct?`, mit bis zu ${maxPct} % Rabatt`:""}.` : `Gerade gibt es keinen geprüften ${b.name}-Deal. Bisher hatten wir Angebote bei ${shops.join(", ")}.`],
-    [`Wann ist ${b.name} am günstigsten?`, `Rund um Black Friday (27. November 2026), Cyber Monday und Prime Day sowie beim Erscheinen neuer Modelle sinken die Preise oft deutlich. Der Preisverlauf auf jeder Deal-Seite zeigt dir, ob der Preis wirklich gut ist.`]
+    [`Wann ist ${b.name} am günstigsten?`, `Rund um Black Friday (nächster: 26. November 2027), Cyber Monday und Prime Day sowie beim Erscheinen neuer Modelle sinken die Preise oft deutlich. Der Preisverlauf auf jeder Deal-Seite zeigt dir, ob der Preis wirklich gut ist.`]
   ];
   const body = `<div class="wrap">${cr.html}<div class="feed-head" style="display:block"><div class="eyebrow">Marke · ${esc(MONTH_DE)}</div><h1>${esc(b.name)} Angebote ${esc(MONTH_DE)}</h1>
     <p class="lead">Alle geprüften ${esc(b.name)}-Deals auf einen Blick${cats.length?`: ${esc(cats.join(", "))}`:""}. Wir vergleichen jeden Preis mit dem Preisverlauf, Fake-Rabatte fliegen raus.</p>
@@ -2620,7 +2620,7 @@ function buildReseller(){
     lead:"Geprüfte Angebote für Spielkonsolen und Handhelds. Neue Konsolen-Deals bekommst du mit dem Deal-Alarm sofort per E-Mail.",
     title:`Konsolen-Angebote ${MONTH_DE}: PS5, Switch 2, Xbox · perldeals`, desc:"Spielkonsolen im Angebot: PlayStation 5, Nintendo Switch 2, Xbox und Handhelds, geprüft mit Preisverlauf. Mit Deal-Alarm für Reseller und Sammler.",
     body: `<div class="wrap">${rsAlarmBox("reseller-konsolen", ["konsolen"])}</div>` + (kons.length ? grid(kons, "de", "h2", "Aktuelle Konsolen-Deals") + rsMetricTable(kons) : rsSec("Aktuelle Konsolen-Deals", `<p>Gerade gibt es keinen Konsolen-Deal, der unsere Prüfung besteht. Aktiviere den Alarm, dann bekommst du den nächsten sofort.</p>`)) + rsSec("Aktionen", rsPromoList("top")),
-    faq:[["Wann gibt es Konsolen am günstigsten?", "Häufig rund um Black Friday (27. November 2026), Cyber Monday, den Prime Day und in Bundles mit Spielen. Neue Konsolen werden zum Start selten günstiger."]]});
+    faq:[["Wann gibt es Konsolen am günstigsten?", "Häufig rund um Black Friday (nächster: 26. November 2027), Cyber Monday, den Prime Day und in Bundles mit Spielen. Neue Konsolen werden zum Start selten günstiger."]]});
   rsPage({path:"/reseller/aktionen/", active:"aktionen", crumb:"Aktionen", eyebrow:"Rabattaktionen · " + MONTH_DE, h1:"Rabattaktionen für Sammler: LEGO, Sammelkarten, Spielwaren",
     lead:"Aktuelle Aktionen bei Müller, Smyths, Kaufland, Aldi, Lidl, Netto und Amazon, zum Beispiel Rabatt auf LEGO, Abverkäufe und Sammelkarten im Discounter.",
     title:`Rabattaktionen ${MONTH_DE}: Müller LEGO, Kaufland, Aldi Pokémon · perldeals`, desc:"Laufende Rabattaktionen für Sammler und Reseller: Müller −20 % auf Spielwaren und LEGO, Smyths LEGO-Rabatt, Kaufland-LEGO-Angebote, Aldi Pokémon-Booster und mehr, mit Zeitraum und Quelle.",
@@ -3561,7 +3561,7 @@ function buildTopicEn(T){
   const priced = live.filter(d => !NP(d)), maxPct = priced.length ? Math.max(...priced.map(pct)) : 0, minPrice = priced.length ? Math.min(...priced.map(d=>d.now)) : 0;
   const cr = crumbs("en", [["Home", R.home.en], ["Deals by topic", "/en/offers/"], [E.h]]);
   const faq = [
-    [`When are ${E.kw} deals cheapest in Germany?`, `Prices often drop around shopping events such as Black Friday (27 November 2026), Cyber Week and Prime Day, and when a successor model comes out. With a perldeals price alert you get an email as soon as a price falls.`],
+    [`When are ${E.kw} deals cheapest in Germany?`, `Prices often drop around shopping events such as Black Friday (next: 26 November 2027), Cyber Week and Prime Day, and when a successor model comes out. With a perldeals price alert you get an email as soon as a price falls.`],
     [`How many ${E.kw} deals are there right now?`, live.length ? `We currently list ${live.length} checked offers${maxPct?`, with up to ${maxPct}% off`:""}${minPrice?` and from ${eur(minPrice,"en")}`:""}. As of ${STAMP("en")}.` : `There is no checked deal right now. We look for new offers several times a day.`],
     [`How does perldeals check deals?`, `We compare the current price with the price history and other shops. Deals with fake discounts (an inflated strike-through price) are left out. Links are affiliate links; your price stays the same.`]
   ];
@@ -3598,7 +3598,7 @@ function buildBrandEn(b){
   const cr = crumbs("en", [["Home", R.home.en], ["Deals by topic", "/en/offers/"], [`${b.name} deals`]]);
   const faq = [
     [`Where are ${b.name} products cheap in Germany right now?`, live.length ? `We currently have ${live.length} checked ${b.name} deals at ${[...new Set(live.map(shopName))].join(", ")}${maxPct?`, with up to ${maxPct}% off`:""}.` : `There is no checked ${b.name} deal right now. So far we had offers at ${shops.join(", ")}.`],
-    [`When is ${b.name} cheapest?`, `Around Black Friday (27 November 2026), Cyber Monday and Prime Day, and when new models launch, prices often drop noticeably. The price history on every deal page shows whether a price is really good.`]
+    [`When is ${b.name} cheapest?`, `Around Black Friday (next: 26 November 2027), Cyber Monday and Prime Day, and when new models launch, prices often drop noticeably. The price history on every deal page shows whether a price is really good.`]
   ];
   const body = `<div class="wrap">${cr.html}<div class="feed-head" style="display:block"><div class="eyebrow">Brand · ${esc(MONTH_EN)}</div><h1>${esc(b.name)} deals in Germany ${esc(MONTH_EN)}</h1>
     <p class="lead">All checked ${esc(b.name)} deals at a glance${cats.length?`: ${esc(cats.join(", "))}`:""}. We compare every price with its price history, fake discounts are left out.</p>

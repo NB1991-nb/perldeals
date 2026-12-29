@@ -354,5 +354,391 @@
     ]
    }
   ]
+ },
+ "topic:waschtrockner": {
+  "src": [
+   [
+    "Verbraucherzentrale: Waschtrockner (Stand 24.08.2026)",
+    "https://www.verbraucherzentrale.de/wissen/energie/strom-sparen/waschtrockner-kombigeraete-sind-platzsparende-stromfresser-37060"
+   ],
+   [
+    "Stiftung Warentest: Waschtrockner im Test",
+    "https://www.test.de/Waschtrockner-im-Test-Waschen-und-trocknen-in-einem-6047701-0/"
+   ]
+  ],
+  "de": [
+   {
+    "h": "Waschtrockner oder zwei Einzelgeräte?",
+    "p": [
+     "Hast du Platz für beides, nimm lieber Waschmaschine und Wärmepumpentrockner. Das Kombigerät lohnt sich vor allem in kleinen Wohnungen, in denen weder ein zweites Gerät noch ein Wäscheständer Platz hat."
+    ],
+    "cols": [
+     "Frage",
+     "Waschtrockner",
+     "Zwei Einzelgeräte"
+    ],
+    "rows": [
+     [
+      "Stellfläche",
+      "ein Gerät",
+      "zwei Geräte nebeneinander oder gestapelt"
+     ],
+     [
+      "Kaufpreis",
+      "oft niedriger",
+      "oft höher"
+     ],
+     [
+      "Strom und Wasser",
+      "meist mehr",
+      "meist weniger"
+     ],
+     [
+      "Volle Trommel trocknen",
+      "nein, nur etwa die Hälfte",
+      "ja, bei passendem Trockner"
+     ],
+     [
+      "Nächste Ladung waschen, während die erste trocknet",
+      "nein",
+      "ja"
+     ]
+    ]
+   },
+   {
+    "h": "Rechne mit der Trockenmenge, nicht mit der Waschmenge",
+    "p": [
+     "Groß auf dem Gerät steht die Waschmenge, zum Beispiel 9 kg. Trocknen kann es davon meist nur 4 bis 6 kg. Wer ohne Pause waschen und trocknen will, darf die Trommel also nur mit der kleineren Menge füllen. Sonst musst du nach dem Waschen einen Teil herausnehmen."
+    ]
+   },
+   {
+    "h": "So liest du das Energielabel",
+    "p": [
+     "Waschtrockner haben zwei Klassen auf einem Label: links für Waschen und Trocknen zusammen, rechts nur für das Waschen. Beide Stromwerte gelten für 100 Durchläufe. Sparsame Geräte liegen laut Verbraucherzentrale derzeit meist in Klasse D. Ein D ist hier also kein schlechtes Zeichen."
+    ]
+   },
+   {
+    "h": "Das wird vor dem Kauf oft übersehen",
+    "list": [
+     "Dauer: Ein kompletter Durchgang kann viele Stunden laufen. Stiftung Warentest fand ein Programm mit über neun Stunden",
+     "Wasser: Viele Geräte ohne Wärmepumpe kühlen beim Trocknen mit Leitungswasser",
+     "Schleudern: 1.400 bis 1.600 Umdrehungen sparen Strom beim Trocknen",
+     "Lautstärke: In der Wohnküche besser höchstens 65 dB",
+     "Flusensieb: regelmäßig reinigen, sonst besteht Brandgefahr"
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h": "Washer dryer or two separate machines?",
+    "p": [
+     "If you have room for both, a washing machine plus a heat pump dryer is the better choice. A combined machine mainly makes sense in small flats with no space for a second appliance or a drying rack."
+    ],
+    "cols": [
+     "Question",
+     "Washer dryer",
+     "Two machines"
+    ],
+    "rows": [
+     [
+      "Floor space",
+      "one machine",
+      "two, side by side or stacked"
+     ],
+     [
+      "Purchase price",
+      "often lower",
+      "often higher"
+     ],
+     [
+      "Power and water",
+      "usually more",
+      "usually less"
+     ],
+     [
+      "Dry a full drum",
+      "no, only about half",
+      "yes, with a matching dryer"
+     ],
+     [
+      "Wash the next load while the first one dries",
+      "no",
+      "yes"
+     ]
+    ]
+   },
+   {
+    "h": "Plan with the drying load, not the washing load",
+    "p": [
+     "The large number on the machine is the washing load, for example 9 kg. It can usually dry only 4 to 6 kg of that. To wash and dry in one go, fill the drum with the smaller amount. Otherwise you have to take some laundry out after washing."
+    ]
+   },
+   {
+    "h": "How to read the energy label",
+    "p": [
+     "Washer dryers have two classes on one label: washing plus drying on the left, washing only on the right. Both power figures are for 100 cycles. According to the German consumer advice centre, most efficient models are currently class D, so a D is not a bad sign."
+    ]
+   },
+   {
+    "h": "Often overlooked",
+    "list": [
+     "Time: a full cycle can take many hours. Stiftung Warentest found one programme that ran for more than nine",
+     "Water: many models without a heat pump use tap water for cooling while drying",
+     "Spin speed: 1,400 to 1,600 rpm saves power when drying",
+     "Noise: ideally no more than 65 dB in an open kitchen",
+     "Lint filter: clean it regularly, otherwise there is a fire risk"
+    ]
+   }
+  ]
+ },
+ "topic:backofen": {
+  "src": [
+   [
+    "Verbraucherzentrale: Backofen (Stand 13.08.2025)",
+    "https://www.verbraucherzentrale.de/wissen/energie/strom-sparen/backofen-darauf-sollten-sie-bei-kauf-und-nutzung-achten-46197"
+   ],
+   [
+    "ÖKO-TEST: Pyrolyse beim Backofen",
+    "https://www.oekotest.de/freizeit-technik/pyrolyse-beim-backofen-warum-sie-auf-die-selbstreinigungsfunktion-verzichten-sollten_13560_1.html"
+   ]
+  ],
+  "de": [
+   {
+    "h": "Lohnt sich Pyrolyse?",
+    "p": [
+     "Pyrolyse heizt den Ofen auf rund 500 Grad und verbrennt Fettreste zu Asche. Das ist bequem, aber nicht nötig: Wer selten brät, spart sich den Aufpreis."
+    ],
+    "cols": [
+     "Punkt",
+     "Pyrolyse"
+    ],
+    "rows": [
+     [
+      "Dauer",
+      "etwa 30 Minuten bis 3 Stunden"
+     ],
+     [
+      "Strom je Reinigung",
+      "2,5 bis 5 kWh bei neueren Öfen"
+     ],
+     [
+      "Kosten je Reinigung*",
+      "ca. 0,90 bis 1,75 €"
+     ],
+     [
+      "Danach",
+      "Asche auswischen, oft auch nachwischen"
+     ]
+    ],
+    "note": "*Eigene Rechnung mit 35 Cent je kWh."
+   },
+   {
+    "h": "Vögel vorher aus dem Raum bringen",
+    "p": [
+     "Bei der Pyrolyse entstehen Dämpfe. Vögel reagieren darauf sehr empfindlich, auch Reptilien sind gefährdet. Bring die Tiere vorher in einen gut gelüfteten Bereich und lüfte die Küche während und nach der Reinigung. Halte Kinder und Haustiere vom heißen Gerät fern."
+    ]
+   },
+   {
+    "h": "Energielabel: Beim Backofen gilt noch die alte Skala",
+    "p": [
+     "Backöfen tragen weiter Klassen mit Pluszeichen. Im Handel findest du vor allem A und A+. Ein Gerät der Klasse A kann bis zu 30 % mehr Strom brauchen als eines mit A+. Vergleiche deshalb die Kilowattstunden je Backvorgang: Sparsame Öfen mit 45 bis 65 Litern liegen unter 0,9 kWh.",
+     "Das Label gilt nur für den Backofen. Beim Herd-Set sagt es nichts über das Kochfeld aus."
+    ]
+   },
+   {
+    "h": "So sparst du beim Backen Strom",
+    "list": [
+     "Umluft nehmen und die Temperatur 20 bis 30 Grad niedriger einstellen",
+     "Nicht vorheizen: spart bis zu 20 %. Ausnahmen sind Biskuit, Blätterteig und Soufflé",
+     "Einige Minuten vor Schluss ausschalten und die Restwärme nutzen"
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h": "Is pyrolytic cleaning worth it?",
+    "p": [
+     "Pyrolysis heats the oven to around 500 °C and burns grease to ash. That is convenient but not essential: if you rarely roast, you can save the extra cost."
+    ],
+    "cols": [
+     "Point",
+     "Pyrolysis"
+    ],
+    "rows": [
+     [
+      "Duration",
+      "about 30 minutes to 3 hours"
+     ],
+     [
+      "Power per clean",
+      "2.5 to 5 kWh for newer ovens"
+     ],
+     [
+      "Cost per clean*",
+      "approx. €0.90 to €1.75"
+     ],
+     [
+      "Afterwards",
+      "wipe out the ash, often a second wipe"
+     ]
+    ],
+    "note": "*Our own calculation at 35 cents per kWh."
+   },
+   {
+    "h": "Move birds out of the room first",
+    "p": [
+     "Pyrolysis releases fumes. Birds are very sensitive to them, and reptiles are at risk too. Move the animals to a well-ventilated area beforehand and air the kitchen during and after cleaning. Keep children and pets away from the hot oven."
+    ]
+   },
+   {
+    "h": "Energy label: ovens still use the old scale",
+    "p": [
+     "Ovens still carry classes with plus signs. Shops mainly sell A and A+. A class A oven can use up to 30% more power than an A+ model, so compare the kWh per baking cycle: efficient ovens with 45 to 65 litres stay below 0.9 kWh.",
+     "The label covers the oven only. For an oven and hob set it says nothing about the hob."
+    ]
+   },
+   {
+    "h": "How to save power when baking",
+    "list": [
+     "Use the fan setting and lower the temperature by 20 to 30 °C",
+     "Skip preheating: saves up to 20%. Exceptions are sponge, puff pastry and soufflés",
+     "Switch off a few minutes early and use the remaining heat"
+    ]
+   }
+  ]
+ },
+ "guide:bose-quietcomfort-sc": {
+  "src": [
+   [
+    "HIFI.DE: QuietComfort Headphones (2. Gen.) im Test",
+    "https://hifi.de/test/bose-quietcomfort-headphones-2-gen-im-test-allrounder-mit-starkem-anc-285700"
+   ],
+   [
+    "HIFI.DE: QuietComfort und Ultra im Vergleich",
+    "https://hifi.de/vergleich/bose-quietcomfort-vs-quietcomfort-ultra-premium-kopfhoerer-oder-guenstige-variante-236933"
+   ],
+   [
+    "digitec: QuietComfort 2. Gen. und Ultra 2",
+    "https://www.digitec.ch/en/page/bose-quietcomfort-headphones-2nd-gen-vs-quietcomfort-ultra-2-what-are-the-differences-43745"
+   ]
+  ],
+  "de": [
+   {
+    "h": "QC SC oder die neue 2. Generation?",
+    "p": [
+     "Seit Herbst 2026 gibt es die QuietComfort Headphones in zweiter Generation. Der QC SC gehört technisch zur ersten. Noise Cancelling und Akkulaufzeit reichen bei beiden für lange Fahrten. Die neue Version lohnt sich vor allem, wenn du Raumklang oder Ton über USB-C möchtest."
+    ],
+    "cols": [
+     "Merkmal",
+     "QC SC",
+     "QuietComfort 2. Gen."
+    ],
+    "rows": [
+     [
+      "Akku mit ANC",
+      "bis 24 Std.",
+      "bis 24 Std."
+     ],
+     [
+      "15 Min. Laden",
+      "ca. 4 Std.",
+      "ca. 2,5 Std."
+     ],
+     [
+      "Bluetooth",
+      "5.1",
+      "5.4"
+     ],
+     [
+      "Codecs",
+      "SBC, AAC",
+      "SBC, AAC"
+     ],
+     [
+      "Raumklang",
+      "nein",
+      "ja"
+     ],
+     [
+      "Kabel",
+      "Klinke",
+      "USB-C, Adapterkabel auf Klinke liegt bei"
+     ]
+    ]
+   },
+   {
+    "h": "Was ist ein guter Preis?",
+    "p": [
+     "Das baugleiche Modell ohne SC hat eine Preisempfehlung von 399,95 €, wird laut HIFI.DE aber für rund 180 € verkauft. Ein hoher Rabatt auf die Preisempfehlung sagt deshalb wenig aus. Gut ist ein Preis klar unter 180 €."
+    ]
+   },
+   {
+    "h": "Wann lohnt sich der teurere Ultra?",
+    "list": [
+     "Du willst mehr Akku: Die Ultra Headphones der 2. Generation schaffen etwa 30 Stunden",
+     "Dein Handy kann aptX Adaptive: Das unterstützt nur der Ultra",
+     "Für Bahn, Büro und Flug zum kleinen Preis reicht der QC SC"
+    ]
+   }
+  ],
+  "en": [
+   {
+    "h": "QC SC or the new 2nd generation?",
+    "p": [
+     "The second-generation QuietComfort Headphones came out in autumn 2026. Technically the QC SC belongs to the first. Noise cancelling and battery life are fine for long trips on both. The new version is mainly worth it if you want spatial audio or sound over USB-C."
+    ],
+    "cols": [
+     "Feature",
+     "QC SC",
+     "QuietComfort 2nd gen"
+    ],
+    "rows": [
+     [
+      "Battery with ANC",
+      "up to 24 h",
+      "up to 24 h"
+     ],
+     [
+      "15 min charge",
+      "approx. 4 h",
+      "approx. 2.5 h"
+     ],
+     [
+      "Bluetooth",
+      "5.1",
+      "5.4"
+     ],
+     [
+      "Codecs",
+      "SBC, AAC",
+      "SBC, AAC"
+     ],
+     [
+      "Spatial audio",
+      "no",
+      "yes"
+     ],
+     [
+      "Cable",
+      "3.5 mm",
+      "USB-C, 3.5 mm adapter cable included"
+     ]
+    ]
+   },
+   {
+    "h": "What is a good price?",
+    "p": [
+     "The identical model without SC has a list price of €399.95 but sells for around €180 according to HIFI.DE. A large discount off the list price therefore says little. A good price is clearly below €180."
+    ]
+   },
+   {
+    "h": "When is the pricier Ultra worth it?",
+    "list": [
+     "You want more battery: the 2nd-generation Ultra Headphones last about 30 hours",
+     "Your phone supports aptX Adaptive: only the Ultra does too",
+     "For trains, the office and flights on a budget, the QC SC is enough"
+    ]
+   }
+  ]
  }
 }
