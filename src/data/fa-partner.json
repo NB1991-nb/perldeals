@@ -5016,6 +5016,330 @@
     "altersvorsorgedepot-familien-kinderzulage"
    ],
    "updated": "2026-12-28"
+  },
+  {
+   "slug": "tide-geschaeftskonto",
+   "provKey": "tide",
+   "name": "Tide Geschäftskonto",
+   "kat": "Geschäftskonto",
+   "vergleich": [
+    "businessaccounts"
+   ],
+   "title": "Tide Geschäftskonto: Kosten, Pläne und Haken für Selbstständige",
+   "desc": "Tide Geschäftskonto im Check: Lite für 0 €, aber nur 5 Überweisungen im Monat frei. Kosten von Smart und Pro, Einlagensicherung und für wen es passt. Stand Dezember 2026.",
+   "lead": "Tide ist ein Geschäftskonto per App für Selbstständige, Freiberufler und kleine Firmen in Deutschland. Der Plan Lite kostet nichts, enthält aber nur 5 freie Überweisungen im Monat. Wer mehr bucht, zahlt je Überweisung oder nimmt einen Plan mit Monatsgebühr.",
+   "facts": [
+    [
+     "Grundgebühr Lite",
+     "0 € im Monat"
+    ],
+    [
+     "Freie Überweisungen (Lite)",
+     "5 im Monat (ein- und ausgehend), danach 0,20 € je Buchung"
+    ],
+    [
+     "Smart",
+     "9,99 € im Monat oder 72 € im Jahr, 75 Überweisungen frei"
+    ],
+    [
+     "Pro",
+     "19,99 € im Monat oder 168 € im Jahr, Überweisungen ohne Limit"
+    ],
+    [
+     "Karte",
+     "1 Mastercard kostenlos, Kartenzahlung in Euro im EWR kostenlos"
+    ],
+    [
+     "Bargeld abheben",
+     "2 € je Abhebung"
+    ],
+    [
+     "Fremdwährung",
+     "1 % bei Lite, bei Smart und Pro kostenlos"
+    ],
+    [
+     "Tagesgeld",
+     "1,25 % p. a. bei Lite, 1,75 % bei Smart (variabel)"
+    ],
+    [
+     "Einlagensicherung",
+     "bis 100.000 € über das niederländische System der Adyen N.V."
+    ],
+    [
+     "Schufa",
+     "laut Tide keine Schufa-Abfrage"
+    ]
+   ],
+   "pros": [
+    "Dauerhaft kostenloser Plan",
+    "Deutsche IBAN, Eröffnung per App und Videoanruf",
+    "DATEV-Schnittstelle und Belegfoto in allen Plänen",
+    "Auch für UG und GmbH"
+   ],
+   "cons": [
+    "Nur 5 freie Buchungen im Monat, auch Geldeingänge zählen mit",
+    "Bargeld abheben kostet in jedem Plan 2 €",
+    "Telefonischer Kundendienst erst ab Smart",
+    "Tide selbst ist keine Bank, das Konto führt Adyen in den Niederlanden"
+   ],
+   "sections": [
+    [
+     "Ab wann lohnt sich ein bezahlter Plan?",
+     [
+      "Bei Lite kostet jede Buchung über 5 im Monat 0,20 €. Smart kostet im Jahrespreis umgerechnet 6 € im Monat. Rein über die Buchungen lohnt sich Smart also ab etwa 35 Buchungen im Monat (eigene Rechnung: 30 zusätzliche Buchungen × 0,20 € = 6 €).",
+      "Wer oft in Fremdwährung zahlt oder telefonische Hilfe möchte, kann schon früher wechseln."
+     ]
+    ],
+    [
+     "Für wen passt Tide?",
+     [
+      "Gut passt es für Gründer und Freiberufler mit wenigen Buchungen, die ihre Belege gleich im Konto sammeln wollen. Weniger gut passt es, wenn du oft Bargeld brauchst oder viele kleine Zahlungen bekommst, etwa aus einem Onlineshop."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Ist das Tide Geschäftskonto wirklich kostenlos?",
+     "Der Plan Lite hat keine Grundgebühr. Kosten entstehen ab der 6. Buchung im Monat (0,20 €), beim Abheben (2 €) und bei Zahlungen in Fremdwährung (1 %)."
+    ],
+    [
+     "Ist mein Geld bei Tide sicher?",
+     "Tide ist keine Bank. Das Konto führt die Adyen N.V., eine Bank mit niederländischer Lizenz. Guthaben ist über die niederländische Einlagensicherung bis 100.000 € geschützt."
+    ],
+    [
+     "Wer kann ein Konto eröffnen?",
+     "Selbstständige, Freiberufler, Einzelunternehmen sowie UG und GmbH mit Sitz in Deutschland. Du brauchst Ausweis, Adressnachweis und Steuernummer, Einzelunternehmer auch den Gewerbeschein."
+    ]
+   ],
+   "ctas": [
+    [
+     "Tide Geschäftskonto ansehen",
+     "https://www.financeads.net/tc.php?t=90757C5122122780T"
+    ]
+   ],
+   "sources": [
+    [
+     "Tide: Preise und Pläne (abgerufen 29.12.2026)",
+     "https://www.tide.co/de-DE/pricing/"
+    ],
+    [
+     "Tide: Geschäftskonto für Freiberufler",
+     "https://www.tide.co/de-DE/business-current-account/freelancer-bank-account/"
+    ]
+   ],
+   "ratgeber": [
+    "kreditkarte-oder-debitkarte"
+   ],
+   "updated": "2026-12-29"
+  },
+  {
+   "slug": "auxilia-rechtsschutzversicherung",
+   "provKey": "auxilia",
+   "name": "KS/AUXILIA Rechtsschutz",
+   "kat": "Rechtsschutz",
+   "vergleich": [
+    "legalprotectioninsurances"
+   ],
+   "title": "KS/AUXILIA Rechtsschutzversicherung: Leistungen, Kosten und Testnoten",
+   "desc": "KS/AUXILIA JURPRIVAT im Check: Stiftung Warentest „Gut“ (2,4), Wartezeiten, Selbstbeteiligung und Beispielbeiträge. Für wen sich der Rechtsschutz lohnt. Stand Dezember 2026.",
+   "lead": "Die AUXILIA bietet nur Rechtsschutz an. Ihr Tarif JURPRIVAT bündelt Privat, Beruf, Verkehr und Wohnen in einem Vertrag. Zum Vertrag gehört die Mitgliedschaft im Automobilclub KS, die laut Anbieter im Beitrag enthalten ist.",
+   "facts": [
+    [
+     "Bereiche",
+     "Privat, Beruf, Verkehr und Wohnen"
+    ],
+    [
+     "Versicherungssumme",
+     "unbegrenzt, Strafkaution bis 1.000.000 €"
+    ],
+    [
+     "Wartezeit Arbeitsrecht",
+     "in der Regel 6 Monate"
+    ],
+    [
+     "Wartezeit Wohnen",
+     "bis zu 3 Monate"
+    ],
+    [
+     "Selbstbeteiligung",
+     "fest, fallend (100 € weniger je schadenfreiem Jahr) oder flexibel 300/150 €"
+    ],
+    [
+     "Erstberatung",
+     "ohne Selbstbeteiligung, wenn der Fall damit erledigt ist"
+    ],
+    [
+     "Stiftung Warentest (07/2026)",
+     "Gut (2,4)"
+    ],
+    [
+     "Automobilclub KS",
+     "Mitgliedschaft im Beitrag enthalten"
+    ]
+   ],
+   "pros": [
+    "Bei Stiftung Warentest im Juli 2026 „Gut“ (2,4)",
+    "Unbegrenzte Versicherungssumme",
+    "Fallende Selbstbeteiligung belohnt schadenfreie Jahre",
+    "Pannen- oder Abschlepphilfe bis 200 € über den Club"
+   ],
+   "cons": [
+    "6 Monate Wartezeit im Arbeitsrecht: Für einen Streit, der schon läuft, kommt der Schutz zu spät",
+    "Beratung im Familien- und Erbrecht nur bis 1.500 €",
+    "Clubmitgliedschaft gehört fest zum Vertrag"
+   ],
+   "sections": [
+    [
+     "Was kostet der Rechtsschutz?",
+     [
+      "Focus Money nennt für eine Familie mit zwei Kindern 322 € im Jahr im Tarif BASIS und 367 € im Premium-Tarif, jeweils für Privat, Beruf und Verkehr mit 150 € Selbstbeteiligung (Heft 03/2026). Mit fallender Selbstbeteiligung ab 400 € sind es im Tarif BASIS 236 €.",
+      "Dein Beitrag hängt von Alter, Familie und Selbstbeteiligung ab. Der Rechner des Anbieters zeigt den genauen Preis."
+     ]
+    ],
+    [
+     "Wann ist Rechtsschutz sinnvoll?",
+     [
+      "Vor dem Arbeitsgericht zahlt in der ersten Instanz jede Seite ihren Anwalt selbst, auch wenn sie gewinnt. Dafür ist der Baustein Beruf nützlich. Wichtiger als Rechtsschutz bleibt aber eine Privathaftpflicht: Wer noch keine hat, sollte dort anfangen."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Zahlt die AUXILIA bei einem Streit, der schon läuft?",
+     "Nein, Rechtsschutz gilt grundsätzlich nur für Fälle, die nach Vertragsbeginn und nach der Wartezeit entstehen."
+    ],
+    [
+     "Muss ich Mitglied im Automobilclub KS werden?",
+     "Ja, der Vertrag baut auf der Mitgliedschaft auf. Sie ist laut Anbieter im Beitrag enthalten."
+    ],
+    [
+     "Welche Selbstbeteiligung ist sinnvoll?",
+     "Eine Selbstbeteiligung von 150 bis 300 € senkt den Beitrag spürbar. Kleine Streitigkeiten zahlst du dann selbst."
+    ]
+   ],
+   "ctas": [
+    [
+     "Beitrag bei KS/AUXILIA berechnen",
+     "https://www.financeads.net/tc.php?t=90757C5050118278T"
+    ]
+   ],
+   "sources": [
+    [
+     "transparent-beraten.de: KS/Auxilia im Test (Stand 20.10.2026)",
+     "https://www.transparent-beraten.de/rechtsschutzversicherung/anbieter/auxilia/"
+    ],
+    [
+     "Stiftung Warentest: Rechtsschutzversicherungen im Vergleich",
+     "https://www.test.de/thema/rechtsschutzversicherung/"
+    ]
+   ],
+   "ratgeber": [
+    "rechtsschutzversicherung-sinnvoll"
+   ],
+   "updated": "2026-12-29"
+  },
+  {
+   "slug": "hepster-fahrradversicherung",
+   "provKey": "hepster",
+   "name": "hepster Fahrradversicherung",
+   "kat": "Fahrradversicherung",
+   "vergleich": [],
+   "title": "hepster Fahrrad- und E-Bike-Versicherung: Leistungen, Kosten und Haken",
+   "desc": "hepster Fahrrad- und E-Bike-Versicherung im Check: Diebstahl, Reparatur und Pannenhilfe einzeln wählbar, Beispielpreis und Vergleich mit der Hausrat. Stand Dezember 2026.",
+   "lead": "Bei hepster versicherst du Fahrrad oder E-Bike online gegen Diebstahl, Schäden oder beides. Der Schutz lohnt sich vor allem für teure Räder, die oft draußen stehen. Für ein günstiges Rad kann die Hausratversicherung mit Fahrradklausel genügen.",
+   "facts": [
+    [
+     "Bausteine",
+     "Diebstahl, Reparatur sowie Pannen- und Unfallhilfe"
+    ],
+    [
+     "Einzeln wählbar",
+     "ja, nur Diebstahl oder nur Reparatur ist möglich"
+    ],
+    [
+     "Akku",
+     "in den Diebstahltarifen mitversichert"
+    ],
+    [
+     "Elektronik beim E-Bike",
+     "Feuchtigkeit und Bedienfehler im Reparaturschutz enthalten"
+    ],
+    [
+     "Beispielpreis",
+     "ab 7,01 € im Monat für ein E-Bike zu 3.200 € in Berlin (CHECK24, 09/2026)"
+    ],
+    [
+     "Widerruf",
+     "14 Tage ohne Angabe von Gründen"
+    ],
+    [
+     "S-Pedelecs (bis 45 km/h)",
+     "nicht versicherbar, sie brauchen ein eigenes Versicherungskennzeichen"
+    ]
+   ],
+   "pros": [
+    "Diebstahl und Reparatur getrennt wählbar",
+    "Akku-Diebstahl eingeschlossen",
+    "Abschluss komplett online"
+   ],
+   "cons": [
+    "Beitrag steigt mit dem Kaufpreis des Rads",
+    "Bedingungen zu Schloss und Alter des Rads vor dem Abschluss im Antrag prüfen",
+    "Reicht dir reiner Diebstahlschutz, kann die Hausratversicherung mit Fahrradklausel genügen"
+   ],
+   "sections": [
+    [
+     "Hausrat oder eigene Fahrradversicherung?",
+     [
+      "Die Hausratversicherung zahlt, wenn das Rad aus dem abgeschlossenen Keller gestohlen wird. Unterwegs gilt sie nur mit einer Fahrradklausel und oft nur bis zu einer festen Summe. Stürze, Defekte und Verschleiß deckt sie nicht ab.",
+      "Schau zuerst in deinen Vertrag: Liegt die Grenze über dem Wert deines Rads und reicht dir der Diebstahlschutz, brauchst du keine zweite Versicherung."
+     ]
+    ],
+    [
+     "Das solltest du vor dem Abschluss prüfen",
+     [
+      "Welches Schloss wird verlangt, und musst du das Rad an einen festen Gegenstand anschließen?",
+      "Wie alt darf das Rad sein, und zahlt die Versicherung den Neupreis oder den Zeitwert?",
+      "Hebe die Rechnungen für Rad und Schloss auf und notiere die Rahmennummer. Ohne diese Angaben wird es im Schadenfall schwierig."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Ist der Akku beim E-Bike mitversichert?",
+     "Ja, die Tarife mit Diebstahlschutz schließen laut CHECK24 den Diebstahl des Akkus ein."
+    ],
+    [
+     "Kann ich nur den Diebstahl versichern?",
+     "Ja, Diebstahl- und Reparaturschutz lassen sich einzeln abschließen."
+    ],
+    [
+     "Kann ich ein S-Pedelec versichern?",
+     "Nein. Räder, die schneller als 25 km/h unterstützen, sind zulassungspflichtig und brauchen eine eigene Haftpflicht mit Kennzeichen."
+    ]
+   ],
+   "ctas": [
+    [
+     "Fahrrad bei hepster versichern",
+     "https://www.financeads.net/tc.php?t=90757C245545071T"
+    ],
+    [
+     "E-Bike bei hepster versichern",
+     "https://www.financeads.net/tc.php?t=90757C245545072T"
+    ]
+   ],
+   "sources": [
+    [
+     "CHECK24: hepster Fahrradversicherung (abgerufen 29.12.2026)",
+     "https://www.check24.de/fahrradversicherung/hepster/"
+    ],
+    [
+     "TOUR: E-Bike-Versicherung, welche Leistungen sind sinnvoll? (08.11.2026)",
+     "https://www.tour-magazin.de/kaufberatung/ratgeber/e-bike-versicherung-schutz-diebstahl-akku/"
+    ]
+   ],
+   "ratgeber": [],
+   "updated": "2026-12-29"
   }
  ]
 }
