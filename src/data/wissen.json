@@ -2534,9 +2534,9 @@
   },
   {
    "slug": "amazon-prime-kosten",
-   "title": "Was kostet Amazon Prime 2026 pro Monat und pro Jahr?",
-   "desc": "Amazon Prime kostet 2026 in Deutschland 8,99 Euro im Monat oder 89,90 Euro im Jahr. Alle Preise für Studierende, ermäßigte Mitgliedschaft und Kündigung.",
-   "lead": "Kurze Antwort: Amazon Prime kostet in Deutschland 8,99 Euro pro Monat oder 89,90 Euro pro Jahr (Handelsblatt, Stand Februar 2026). Wer jährlich zahlt, spart gegenüber zwölf Monatsbeiträgen 17,98 Euro. Studierende, Azubis und 18- bis 24-Jährige sowie Menschen mit Befreiung vom Rundfunkbeitrag oder Sozialpass zahlen 4,49 Euro im Monat. Kündigen kannst du jederzeit.",
+   "title": "Amazon Prime Kosten 2027: Was kostet Prime im Monat und Jahr?",
+   "desc": "Amazon Prime kostet 2027 in Deutschland 8,99 Euro im Monat oder 89,90 Euro im Jahr. Alle Preise für Studierende, ermäßigte Mitgliedschaft und Kündigung.",
+   "lead": "Amazon Prime kostet in Deutschland 8,99 € im Monat oder 89,90 € im Jahr (Stand 30.12.2026). Mit dem Jahresabo sparst du 17,98 €. Studierende, Azubis und alle von 18 bis 24 Jahren zahlen 4,49 € im Monat. Das gilt auch, wenn du vom Rundfunkbeitrag befreit bist.",
    "sections": [
     [
      "Die regulären Preise",
@@ -2592,6 +2592,10 @@
    "figures": [],
    "sources": [
     [
+     "WirtschaftsWoche: Amazon Prime 2027",
+     "https://www.wiwo.de/unternehmen/dienstleister/amazon-prime-2027-wie-teuer-ist-ein-abo-aktuell/28929636.html"
+    ],
+    [
      "Handelsblatt: Amazon Prime-Kosten 2026 (09.02.2026)",
      "https://www.handelsblatt.com/unternehmen/it-medien/amazon-prime-kosten-2026-das-kostet-ein-abo-aktuell/28935554.html"
     ],
@@ -2613,7 +2617,38 @@
      "Prime 30 Tage gratis testen",
      "https://www.amazon.de/amazonprime?primeCampaignId=prime_assoc_ft"
     ]
-   ]
+   ],
+   "updated": "2026-12-30",
+   "table": {
+    "h": "Amazon Prime: alle Preise",
+    "cols": [
+     "Abo",
+     "Im Monat",
+     "Im Jahr und Hinweise"
+    ],
+    "rows": [
+     [
+      "Prime",
+      "8,99 €",
+      "Jahresabo 89,90 €"
+     ],
+     [
+      "Prime für 18 bis 24 Jahre, Studierende, Azubis",
+      "4,49 €",
+      "Jahresabo 44,90 €"
+     ],
+     [
+      "Prime ermäßigt mit Nachweis",
+      "4,49 €",
+      "nur monatlich, zum Beispiel bei Befreiung vom Rundfunkbeitrag"
+     ],
+     [
+      "Prime Video ohne Werbung",
+      "2,99 € extra",
+      "zusätzlich zu Prime"
+     ]
+    ]
+   }
   },
   {
    "slug": "amazon-black-friday-termine",
