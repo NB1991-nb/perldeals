@@ -1405,32 +1405,32 @@
     [
      "Aldi Süd",
      "90 days with receipt",
-     "any time, no receipt"
+     "Food: any time, no receipt"
     ],
     [
      "Aldi Nord",
      "90 days with receipt",
-     "any time, no receipt"
+     "Food: any time, no receipt"
     ],
     [
      "Lidl",
      "30 days with receipt",
-     "any time, no receipt"
+     "Food: any time, no receipt"
     ],
     [
      "Action",
      "8 days with receipt",
-     "8 days with receipt, unopened"
+     "Food: 8 days with receipt, unopened"
     ],
     [
      "Netto",
      "no official limit",
-     "ask in the shop"
+     "Food: ask in the shop"
     ],
     [
      "Penny",
      "no official limit",
-     "ask in the shop"
+     "Food: ask in the shop"
     ]
    ]
   },
