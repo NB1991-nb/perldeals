@@ -2067,6 +2067,7 @@
     ]
    ],
    "links": [
+    "/wissen/aldi-umtausch/",
     "/wissen/amazon-rueckgabe-weihnachten-2026/",
     "/wissen/otto-ruecksendung/",
     "/wissen/ikea-rueckgabe/"
@@ -2399,19 +2400,9 @@
   {
    "slug": "rueckgabefrist-vergleich-shops",
    "title": "Rückgabefristen im Vergleich: Wo hast du am längsten Zeit?",
-   "desc": "Klarer Sieger: IKEA mit 365 Tagen. Danach folgen Zalando, Decathlon und Coolblue mit 30 Tagen; bei Amazon gelten in vielen Kategorien nur noch 14 Tage.",
-   "lead": "Kurze Antwort: Die längste Rückgabefrist hat IKEA mit 365 Tagen – klarer Sieger. Zalando, Decathlon und Coolblue geben 30 Tage. Bei Amazon gilt in vielen Kategorien inzwischen nur das gesetzliche Widerrufsrecht von 14 Tagen, Kleidung und Schuhe bleiben bei 30 Tagen. Zur Weihnachtszeit verlängern Amazon und OTTO bis 31.01.2027.",
+   "desc": "IKEA gibt dir 365 Tage, Aldi 90 Tage, Zalando, Decathlon, Coolblue, Lidl und OTTO 30 Tage. Bei Amazon sind es oft nur 14. Alle Fristen in einer Tabelle.",
+   "lead": "Am längsten Zeit hast du bei IKEA mit 365 Tagen, danach kommt Aldi mit 90 Tagen in der Filiale. Zalando, Decathlon, Coolblue, Lidl und OTTO geben 30 Tage. Bei Amazon gelten in vielen Kategorien nur 14 Tage, für Kleidung und Schuhe 30. Zur Weihnachtszeit verlängern Amazon und OTTO bis 31.01.2027.",
    "sections": [
-    [
-     "Ranking (normale Frist)",
-     [
-      "1. IKEA: 365 Tage ab Kauf, unbenutzt, mit Kaufbeleg.",
-      "2. Zalando: 30 Tage ab Erhalt, kostenlos mit Zalando-Label.",
-      "2. Decathlon: 30 Tage ab Kaufdatum, kostenlos per DHL/Hermes oder Filiale.",
-      "2. Coolblue: 30 Tage Anmeldung, danach 14 Tage zum Zurückschicken.",
-      "5. Amazon: in vielen Kategorien 14 Tage, Kleidung/Schuhe 30 Tage."
-     ]
-    ],
     [
      "Weihnachten 2026",
      [
@@ -2430,7 +2421,7 @@
    "faq": [
     [
      "Welcher Shop hat die längste Rückgabefrist?",
-     "IKEA mit 365 Tagen."
+     "IKEA mit 365 Tagen. In der Filiale folgt Aldi mit 90 Tagen."
     ],
     [
      "Wie lange ist die Rückgabefrist bei Zalando?",
@@ -2465,9 +2456,18 @@
     [
      "OTTO: Rücksendung",
      "https://www.otto.de/service/ruecksendung/"
+    ],
+    [
+     "ALDI Nord: Umtausch und Garantie",
+     "https://www.aldi-nord.de/hilfe-kontakt/garantie.html"
+    ],
+    [
+     "discounterchecker.de: Action Umtausch",
+     "https://discounterchecker.de/action-umtausch/"
     ]
    ],
    "links": [
+    "/wissen/aldi-umtausch/",
     "/wissen/ikea-rueckgabe/",
     "/wissen/zalando-ruecksendung/",
     "/wissen/decathlon-rueckgabe/",
@@ -2475,7 +2475,63 @@
     "/wissen/amazon-rueckgabefrist/",
     "/wissen/otto-ruecksendung/"
    ],
-   "figures": []
+   "figures": [],
+   "updated": "2026-12-30",
+   "table": {
+    "h": "Rückgabefristen der Shops",
+    "cols": [
+     "Shop",
+     "Frist",
+     "Wichtig"
+    ],
+    "rows": [
+     [
+      "IKEA",
+      "365 Tage",
+      "unbenutzt, mit Kaufbeleg"
+     ],
+     [
+      "Aldi (Filiale)",
+      "90 Tage",
+      "mit Kassenbon"
+     ],
+     [
+      "Zalando",
+      "30 Tage",
+      "kostenlos mit Zalando-Etikett"
+     ],
+     [
+      "Decathlon",
+      "30 Tage",
+      "per Paket oder Filiale"
+     ],
+     [
+      "Coolblue",
+      "30 Tage",
+      "anmelden, dann 14 Tage zum Senden"
+     ],
+     [
+      "Lidl",
+      "30 Tage",
+      "online und Filiale"
+     ],
+     [
+      "OTTO",
+      "30 Tage",
+      "Weihnachten bis 31.01.2027"
+     ],
+     [
+      "Amazon",
+      "14 bis 30 Tage",
+      "Weihnachten bis 31.01.2027"
+     ],
+     [
+      "Action (Filiale)",
+      "8 Tage",
+      "mit Kassenbon, unbenutzt"
+     ]
+    ]
+   }
   },
   {
    "slug": "versandkostenfrei-ab-vergleich",
@@ -4185,6 +4241,7 @@
     ]
    ],
    "links": [
+    "/wissen/aldi-umtausch/",
     "/wissen/lidl-versandkosten/",
     "/wissen/rueckgabe-ohne-kassenbon/",
     "/wissen/rueckgabefrist-vergleich-shops/"
@@ -4391,6 +4448,7 @@
      "Shops im Überblick",
      [
       "Lidl: Lebensmittel ohne Bon unbegrenzt; Non-Food 30 Tage mit Bon.",
+      "Aldi Nord und Aldi Süd: Lebensmittel ohne Bon jederzeit; alles andere 90 Tage mit Bon.",
       "dm: mit Bon auch angebrochene Ware; ohne Bon Kulanz des Marktes.",
       "MediaMarkt/Saturn: Kaufnachweis (Lieferschein oder Rechnung) nötig.",
       "Rossmann: Kassenbon als Kaufnachweis aufbewahren."
@@ -4433,9 +4491,14 @@
     [
      "ROSSMANN: Rücknahmegarantie",
      "https://www.rossmann.de/de/service-und-hilfe/ruecknahmegarantie"
+    ],
+    [
+     "ALDI Nord: Umtausch und Garantie",
+     "https://www.aldi-nord.de/hilfe-kontakt/garantie.html"
     ]
    ],
    "links": [
+    "/wissen/aldi-umtausch/",
     "/wissen/lidl-ruecksendung/",
     "/wissen/dm-ruecksendung/",
     "/wissen/geschenke-umtauschen-rechte/"
@@ -17652,6 +17715,140 @@
     "/wissen/garantie-gewaehrleistung/",
     "/wissen/fake-shop-erkennen/",
     "/wissen/elektrogeraete-entsorgen/"
+   ]
+  },
+  {
+   "slug": "aldi-umtausch",
+   "updated": "2026-12-30",
+   "title": "Aldi Umtausch 2027: 90 Tage Zeit, Lebensmittel ohne Bon",
+   "desc": "Aldi Nord und Aldi Süd nehmen Aktionsware 90 Tage lang mit Kassenbon zurück, Lebensmittel sogar ohne Bon. Dazu der Vergleich mit Lidl, Netto, Penny und Action.",
+   "lead": "Bei Aldi Nord und Aldi Süd kannst du Technik, Kleidung und andere Aktionsware 90 Tage lang zurückgeben, wenn du den Kassenbon hast. Lebensmittel gehen jederzeit und ohne Bon zurück. Du musst nicht in die Filiale, in der du gekauft hast. Jede Filiale derselben Aldi-Gesellschaft reicht.",
+   "table": {
+    "h": "Umtausch bei den Discountern im Vergleich",
+    "cols": [
+     "Markt",
+     "Aktionsware",
+     "Lebensmittel"
+    ],
+    "rows": [
+     [
+      "Aldi Süd",
+      "90 Tage mit Bon",
+      "jederzeit, ohne Bon"
+     ],
+     [
+      "Aldi Nord",
+      "90 Tage mit Bon",
+      "jederzeit, ohne Bon"
+     ],
+     [
+      "Lidl",
+      "30 Tage mit Bon",
+      "jederzeit, ohne Bon"
+     ],
+     [
+      "Action",
+      "8 Tage mit Bon",
+      "8 Tage mit Bon, ungeöffnet und haltbar"
+     ],
+     [
+      "Netto (Marken-Discount)",
+      "keine offizielle Frist",
+      "im Markt fragen"
+     ],
+     [
+      "Penny",
+      "keine offizielle Frist",
+      "im Markt fragen"
+     ]
+    ]
+   },
+   "sections": [
+    [
+     "So gibst du bei Aldi etwas zurück",
+     [
+      "1. Ware und Kassenbon einpacken, am besten mit der Verpackung.",
+      "2. In eine Filiale gehen und an der Kasse Bescheid sagen.",
+      "3. Du bekommst den Preis zurück, der auf dem Bon steht.",
+      "Ein Beispiel: Was du am 1. Dezember 2026 gekauft hast, kannst du bis zum 1. März 2027 zurückgeben."
+     ]
+    ],
+    [
+     "Ware von Aldi Nord bei Aldi Süd abgeben",
+     [
+      "Das geht. Aldi Süd nimmt Produkte von Aldi Nord ebenfalls 90 Tage lang zurück, wenn du den Bon mitbringst.",
+      "Umgekehrt gibt es keine feste Zusage: Ob Aldi Nord Ware von Aldi Süd annimmt, fragst du besser vorher in der Filiale."
+     ]
+    ],
+    [
+     "Was Aldi nicht zurücknimmt",
+     [
+      "Guthaben- und Prepaid-Bons sind ausgeschlossen, bei Aldi Nord auch Geschenk- und Gutscheinkarten."
+     ]
+    ],
+    [
+     "Kassenbon weg oder Gerät kaputt?",
+     [
+      "Ohne Bon hast du bei Aktionsware keinen Anspruch auf den freiwilligen Umtausch. Ist das Produkt kaputt, sieht es anders aus: Dann gilt zwei Jahre lang die gesetzliche Gewährleistung, und der Kauf lässt sich auch anders belegen, zum Beispiel mit dem Kontoauszug.",
+      "Für Reparaturen und Ersatzteile nach den 90 Tagen hat Aldi Süd ein Garantieportal unter garantie.aldi-sued.de. Mehr zu deinen Rechten: /wissen/garantie-gewaehrleistung/"
+     ]
+    ],
+    [
+     "Netto und Penny",
+     [
+      "Beide nennen keine verbindliche Frist. Im Netz liest man bei Netto oft von 20 Tagen, offiziell bestätigt ist das nicht. Frag deshalb am besten schon beim Kauf nach."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Wie lange kann ich bei Aldi umtauschen?",
+     "90 Tage ab Kauf mit Kassenbon, bei Aldi Nord und Aldi Süd. Für Lebensmittel gibt es keine Frist."
+    ],
+    [
+     "Kann ich bei Aldi ohne Kassenbon umtauschen?",
+     "Lebensmittel ja. Für alles andere verlangt Aldi den Kassenbon."
+    ],
+    [
+     "Kann ich Aldi-Nord-Ware bei Aldi Süd zurückgeben?",
+     "Ja, innerhalb von 90 Tagen und mit Kassenbon."
+    ],
+    [
+     "Kann ich noch etwas aus dem Aldi-Onlineshop zurückschicken?",
+     "Nein. Der Aldi-Onlineshop wurde Ende September 2025 geschlossen. Bei Mängeln an alten Bestellungen gilt weiter die Gewährleistung."
+    ],
+    [
+     "Wie lange kann ich bei Action umtauschen?",
+     "8 Tage nach dem Kauf, mit Kassenbon, unbenutzt und in heiler Verpackung."
+    ]
+   ],
+   "sources": [
+    [
+     "ALDI Nord: Umtausch und Garantie",
+     "https://www.aldi-nord.de/hilfe-kontakt/garantie.html"
+    ],
+    [
+     "ALDI SÜD: Fragen zum Umtausch (Filialseite)",
+     "https://www.aldi-sued.de/filialen/l/bonn-nordstadt"
+    ],
+    [
+     "discounterchecker.de: Aldi Süd Rückgabe",
+     "https://discounterchecker.de/aldi-sued-garantie/"
+    ],
+    [
+     "discounterchecker.de: Action Umtausch",
+     "https://discounterchecker.de/action-umtausch/"
+    ],
+    [
+     "discounterchecker.de: Netto Umtausch",
+     "https://discounterchecker.de/netto-umtausch/"
+    ]
+   ],
+   "links": [
+    "/wissen/lidl-ruecksendung/",
+    "/wissen/rueckgabe-ohne-kassenbon/",
+    "/wissen/rueckgabefrist-vergleich-shops/",
+    "/wissen/geschenke-umtauschen-rechte/"
    ]
   }
  ]

@@ -1387,5 +1387,187 @@
     "Yes, the annual sticker for 2026 is valid until 31 January 2027."
    ]
   ]
+ },
+ "aldi-umtausch": {
+  "enSlug": "return-items-aldi-lidl-germany",
+  "updated": "2026-12-30",
+  "title": "Returning Items to Aldi and Lidl in Germany: Time Limits and Receipts",
+  "desc": "Aldi takes back non-food items for 90 days, Lidl for 30 days, both with a receipt. Food can be returned without one. How refunds work at German discounters.",
+  "lead": "In Germany, Aldi Nord and Aldi Süd take back non-food items for 90 days and Lidl for 30 days, in both cases with the receipt (Kassenbon). Food can be returned at any time without a receipt. You can go to any branch of the same chain.",
+  "table": {
+   "h": "Return rules at German discounters",
+   "cols": [
+    "Shop",
+    "Non-food",
+    "Food"
+   ],
+   "rows": [
+    [
+     "Aldi Süd",
+     "90 days with receipt",
+     "any time, no receipt"
+    ],
+    [
+     "Aldi Nord",
+     "90 days with receipt",
+     "any time, no receipt"
+    ],
+    [
+     "Lidl",
+     "30 days with receipt",
+     "any time, no receipt"
+    ],
+    [
+     "Action",
+     "8 days with receipt",
+     "8 days with receipt, unopened"
+    ],
+    [
+     "Netto",
+     "no official limit",
+     "ask in the shop"
+    ],
+    [
+     "Penny",
+     "no official limit",
+     "ask in the shop"
+    ]
+   ]
+  },
+  "sections": [
+   [
+    "How to return something",
+    [
+     "Take the item and the receipt to the till. A useful sentence is: „Ich möchte das zurückgeben.“ (I would like to return this.)",
+     "You get back the price printed on the receipt."
+    ]
+   ],
+   [
+    "There is no general right to return in shops",
+    [
+     "Many people are surprised by this: if you buy something in a German shop and simply change your mind, the law does not give you a right to return it. The rules above are voluntary offers by the shops.",
+     "It is different online. There you can withdraw within 14 days. Read more: /en/knowledge/right-of-withdrawal-online/"
+    ]
+   ],
+   [
+    "If the item is broken",
+    [
+     "Then you have legal rights for two years, even if you lost the receipt. A bank statement can also prove that you bought it."
+    ]
+   ],
+   [
+    "Good to know",
+    [
+     "Aldi Süd also accepts items from Aldi Nord within 90 days if you bring the receipt.",
+     "Prepaid vouchers and gift cards cannot be returned.",
+     "Items from the Lidl online shop must be sent back. Branches do not take them. The return is free within 30 days."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Can I return something to Aldi in Germany without a receipt?",
+    "Food yes. For everything else you need the receipt."
+   ],
+   [
+    "How long do I have to return items to Lidl in Germany?",
+    "30 days for non-food items. There is no time limit for food."
+   ],
+   [
+    "Can I return Lidl online orders in a shop?",
+    "No, you send them back for free with a return label."
+   ],
+   [
+    "Can I return items to a different branch?",
+    "Yes, any branch of the same chain accepts them."
+   ]
+  ]
+ },
+ "zalando-ruecksendung": {
+  "enSlug": "zalando-returns-germany",
+  "updated": "2026-12-30",
+  "title": "Zalando Returns in Germany: 30 Days, Free, Without a Printer",
+  "desc": "How to return a Zalando order in Germany: 30 days to send it back, free shipping with a QR code or label, and what to do when the refund is late.",
+  "lead": "In Germany you have 30 days after delivery to send Zalando items back, and the return is free with the QR code or label from Zalando. The old 100-day rule ended in January 2025. Try clothes on, but do not wear them and leave the tags on.",
+  "table": {
+   "h": "Zalando returns at a glance",
+   "cols": [
+    "Question",
+    "Answer"
+   ],
+   "rows": [
+    [
+     "Time limit",
+     "30 days after delivery"
+    ],
+    [
+     "Legal minimum",
+     "14 days"
+    ],
+    [
+     "Cost",
+     "free with Zalando's code or label"
+    ],
+    [
+     "Partner items",
+     "also 30 days and free within Germany"
+    ],
+    [
+     "Refund",
+     "within about 14 days"
+    ],
+    [
+     "Christmas extension 2026",
+     "none"
+    ]
+   ]
+  },
+  "sections": [
+   [
+    "Step by step",
+    [
+     "1. Open your orders in the app or on the website and choose the items to return.",
+     "2. Get the QR code or the label.",
+     "3. Hand in the parcel at the parcel service shown there. With a QR code you do not need a printer.",
+     "4. Keep the receipt until your money is back."
+    ]
+   ],
+   [
+    "Items from Zalando partners",
+    [
+     "Some items are sent by partner shops. They go back to the partner, so pack them separately and use the matching label. The 30 days apply here too."
+    ]
+   ],
+   [
+    "Paid by invoice?",
+    [
+     "Register the return before the payment date. Then you only pay for what you keep."
+    ]
+   ],
+   [
+    "No refund after two weeks",
+    [
+     "Check the tracking number on your receipt first. If the parcel has arrived, write to customer service and attach a photo of the receipt."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "How long do I have to return Zalando items in Germany?",
+    "30 days after delivery."
+   ],
+   [
+    "Is the return free?",
+    "Yes, with the QR code or label from Zalando."
+   ],
+   [
+    "Do I need a printer?",
+    "No, the QR code on your phone is enough."
+   ],
+   [
+    "Does Zalando still offer 100 days?",
+    "No, not in general. Since January 2025 it is 30 days."
+   ]
+  ]
  }
 }
