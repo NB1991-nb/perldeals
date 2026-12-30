@@ -382,7 +382,7 @@ function footMenu(lang, u){
     col("Guides", [[R.bestIndex.en, "Best lists"], [R.guides.en, "Buying guides"], ["/en/knowledge/", "Knowledge"], [R.gifts.en, "Gifts"]]),
     col("perldeals", [[R.account.en, u.account], [R.money.en, u.footerMoney], [R.imprint.en, u.footerImprint], [R.privacy.en, u.footerPrivacy]])
   ];
-  const season = typeof HUBS !== "undefined" && HUBS && HUBS.seasons ? `<nav aria-label="${de ? "Aktionstage" : "Shopping events"}" class="foot-shops"><strong>${de ? "Gerade aktuell:" : "Right now:"}</strong> ${Object.keys(HUBS.seasons).map(k => `<a href="${HUBS.seasons[k].path[lang]}">${esc(HUBS.seasons[k][lang].eyebrow)}</a>`).join("")}</nav>` : "";
+  const season = typeof HUBS !== "undefined" && HUBS && HUBS.seasons ? `<nav aria-label="${de ? "Aktionstage" : "Shopping events"}" class="foot-shops"><strong>${de ? "Gerade aktuell:" : "Right now:"}</strong> ${Object.keys(HUBS.seasons).filter(k => !NEBENSAISON || !/^(singles|cyber|weihnachts|black|nikolaus|advent)/.test(k)).map(k => `<a href="${HUBS.seasons[k].path[lang]}">${esc(HUBS.seasons[k][lang].eyebrow)}</a>`).join("")}</nav>` : "";
   return `<div class="foot-cols">${cols.join("")}</div>${season}
     <nav aria-label="${de ? "Folge uns" : "Follow us"}" class="foot-social"><strong>${de ? "Deals aufs Handy:" : "Deals on your phone:"}</strong><a href="${SOCIAL.wa}" target="_blank" rel="noopener">WhatsApp-Kanal</a><a href="${SOCIAL.fb}" target="_blank" rel="noopener">${de ? "Facebook-Gruppe" : "Facebook group"}</a></nav>`;
 }
@@ -404,7 +404,10 @@ function buildShopIndex(lang){
 /* 27.12. (Nico: „Mach beides ja“ – weniger, dafür stärkere Seiten bei Google): nur für Google noindex und nicht in der Sitemap, Bing/ChatGPT dürfen weiter.
    Grundlage Search Console 3 Monate: einzelne Karten-Preisseiten 0 Einblendungen, englische Deal-Seiten ohne Kaufberatung 2 Klicks.
    Rückgängig: GOOGLE_DUENN immer false liefern. Shop-/EN-Gutscheinseiten ohne Inhalt: idx direkt an der jeweiligen Seite. */
-const GOOGLE_DUENN = (lang, path) => /^\/reseller\/pokemon-preisindex\/[^/]+\/[^/]+\/$/.test(path)
+/* 30.12.: Außerhalb der Saison (27.12. bis 31.08.) zusätzlich die Unterseiten von Black Friday und Adventskalender; die Hauptseiten bleiben. Kommt am 01.09. von selbst zurück. */
+const NEBENSAISON = (() => { const [m, t] = new Intl.DateTimeFormat("en-CA", {month:"2-digit", day:"2-digit", timeZone:"Europe/Berlin"}).format(new Date()).split("-").map(Number); return m < 9 || (m === 12 && t >= 27); })();
+const SAISON_SEITE = path => /^\/(black-friday|adventskalender-angebote)\/[^/]+\/$/.test(path);
+const GOOGLE_DUENN = (lang, path) => (NEBENSAISON && SAISON_SEITE(path)) || /^\/reseller\/pokemon-preisindex\/[^/]+\/[^/]+\/$/.test(path)
   || (lang === "en" && /^\/en\/deals\/[^/]+\/$/.test(path) && !GUIDES[path.split("/")[3]]);
 function layout({lang, pathFor, title, description, body, ld = [], bodyClass = "", type = "website", noindex = false, idx = "", scripts = [], image = "", single = false, lastmod = "", esPath = ""}){
   if (!noindex && !idx) { try { if (GOOGLE_DUENN(lang, pathFor(lang) || "")) idx = "google"; } catch (e) {} }
