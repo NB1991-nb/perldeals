@@ -3,6 +3,44 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "bestron-kaffeemaschine-mit-isolierbecher-fuer-gemahlenen-filte-yrdc",
+      "asin": "B0BGNSYRDC",
+      "brand": "Bestron",
+      "cat": "kitchen",
+      "now": 21.99,
+      "was": 27.99,
+      "title": {
+        "de": "Bestron Kaffeemaschine mit Isolierbecher, für 2 große Tassen",
+        "en": "Bestron coffee maker with insulated mug, for 2 large cups"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 30.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 30.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-30T18:22:00+01:00",
+      "checked": "2026-12-30T18:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
+      "id": "pidan-tofu-bentonit-katzenstreu-mit-aktivkohle-5-2-kg-poroese-r2mt",
+      "asin": "B0DYC4R2MT",
+      "brand": "pidan",
+      "cat": "pets",
+      "now": 23.99,
+      "was": 29.99,
+      "title": {
+        "de": "pidan Tofu- und Bentonit-Katzenstreu mit Aktivkohle, 5,2 kg",
+        "en": "pidan tofu and bentonite cat litter with activated charcoal, 5.2 kg"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 30.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch pidan Store (Marketplace).",
+        "en": "Amazon price via Amazon API on 30.12.2026; reference = was-price per Amazon. Sold by pidan Store (marketplace)."
+      },
+      "added": "2026-12-30T18:22:00+01:00",
+      "checked": "2026-12-30T18:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
       "id": "boat-caravan-soft-wc-papier-4-rollen-selbstaufloesendes-campin-pi5a",
       "asin": "B00HNRPI5A",
       "brand": "YACHTICON",
