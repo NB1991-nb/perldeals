@@ -1862,5 +1862,167 @@
    ]
   ],
   "links": []
+ },
+ "einschreiben-einwurf-oder-persoenlich": {
+  "enSlug": "registered-mail-germany-cost-2027",
+  "updated": "2026-12-30",
+  "title": "Registered Mail in Germany 2027: Einschreiben Costs Explained",
+  "desc": "A registered letter in Germany costs €3.50 (Einwurf) or €3.80 with signature from 1 January 2027. Which type to use for a cancellation.",
+  "lead": "A standard letter sent as Einwurf-Einschreiben costs €3.50 from 1 January 2027. With a signature it costs €3.80, and with a return receipt (Rückschein) €6.00. For cancelling a contract, the Einwurf type is usually enough, because it is delivered even if nobody is home.",
+  "table": {
+   "h": "Einschreiben prices (letter up to 20 g)",
+   "cols": [
+    "Type",
+    "From 1 Jan 2027",
+    "How it works"
+   ],
+   "rows": [
+    [
+     "Einwurf",
+     "€3.50",
+     "The postman puts it in the letterbox and records it. €3.30 until 31 Dec 2026."
+    ],
+    [
+     "With signature",
+     "€3.80",
+     "The recipient has to sign. €3.60 until 31 Dec 2026."
+    ],
+    [
+     "With Rückschein",
+     "€6.00",
+     "You get the signature back by post. €5.80 until 31 Dec 2026."
+    ]
+   ]
+  },
+  "sections": [
+   [
+    "Which one do I need?",
+    [
+     "Cancelling a contract or meeting a deadline: Einwurf. A letter that needs a signature can simply be left at the post office.",
+     "You need the signature as proof: Rückschein."
+    ]
+   ],
+   [
+    "How to send it",
+    [
+     "1. Buy the stamp at a post office or online. You pay the normal postage plus the extra fee.",
+     "2. Keep the receipt with the tracking number.",
+     "3. Check the delivery online and save the proof."
+    ]
+   ],
+   [
+    "Words you will see",
+    [
+     "Einschreiben means registered mail. Einwurf means dropped into the letterbox. Rückschein means return receipt. Porto means postage."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "How much is registered mail in Germany?",
+    "From 1 January 2027: €3.50 for Einwurf and €3.80 with signature, for a letter up to 20 g."
+   ],
+   [
+    "Is an email enough to cancel a contract?",
+    "For many contracts yes. Check the contract terms. A registered letter gives you better proof."
+   ]
+  ],
+  "sources": [
+   [
+    "Bähr Verpackung: Briefporto 2027",
+    "https://www.baehr-verpackung.de/packwissen/briefporto/"
+   ],
+   [
+    "briefsenden.com: Einschreiben, Arten und Kosten 2027",
+    "https://www.briefsenden.com/ratgeber/einschreiben"
+   ],
+   [
+    "DHL Group: Briefporto und Produkte zum 1. Januar 2027",
+    "https://group.dhl.com/de/presse/pressemitteilungen/2026/deutsche-post-ag-passt-briefporto-und-produkte-zum-ersten-januar-2027-an.html"
+   ]
+  ],
+  "links": []
+ },
+ "amazon-prime-kosten": {
+  "enSlug": "amazon-prime-cost-germany-2027",
+  "updated": "2026-12-30",
+  "title": "Amazon Prime Cost in Germany 2027: Monthly, Yearly, Discounts",
+  "desc": "Amazon Prime in Germany costs €8.99 a month or €89.90 a year. Students and everyone aged 18 to 24 pay €4.49. All prices and who gets the discount.",
+  "lead": "Amazon Prime costs €8.99 a month or €89.90 a year in Germany (as of 30 December 2026). The yearly plan saves you €17.98. Students, apprentices and everyone aged 18 to 24 pay €4.49 a month.",
+  "table": {
+   "h": "Amazon Prime prices in Germany",
+   "cols": [
+    "Plan",
+    "Per month",
+    "Per year and notes"
+   ],
+   "rows": [
+    [
+     "Prime",
+     "€8.99",
+     "€89.90 if you pay yearly"
+    ],
+    [
+     "Students, apprentices, ages 18 to 24",
+     "€4.49",
+     "€44.90 if you pay yearly"
+    ],
+    [
+     "Reduced Prime with proof",
+     "€4.49",
+     "monthly only, for example if you are exempt from the broadcasting fee"
+    ],
+    [
+     "Prime Video without ads",
+     "€2.99 extra",
+     "on top of Prime"
+    ]
+   ]
+  },
+  "sections": [
+   [
+    "Is the yearly plan worth it?",
+    [
+     "Yes, if you keep Prime for more than ten months. For a shorter time, the monthly plan is cheaper."
+    ]
+   ],
+   [
+    "Reduced price with a low income",
+    [
+     "If you are exempt from the German broadcasting fee (Rundfunkbeitrag) or have a social pass, you pay €4.49 a month. You need to upload proof and renew it after twelve months."
+    ]
+   ],
+   [
+    "Cancelling",
+    [
+     "You can cancel at any time in your account under Prime. How it works step by step: see our page on cancelling Prime."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "How much is Amazon Prime in Germany?",
+    "€8.99 a month or €89.90 a year."
+   ],
+   [
+    "Is there a free trial?",
+    "New customers can usually test Prime for 30 days for free. The offer is shown before you sign up."
+   ],
+   [
+    "Does my Prime from another country work on Amazon.de?",
+    "Prime benefits are tied to the country where you signed up. Check your account before you pay for a second membership."
+   ]
+  ],
+  "sources": [
+   [
+    "WirtschaftsWoche: Amazon Prime 2027",
+    "https://www.wiwo.de/unternehmen/dienstleister/amazon-prime-2027-wie-teuer-ist-ein-abo-aktuell/28929636.html"
+   ],
+   [
+    "Handelsblatt: Amazon Prime-Kosten 2026 (09.02.2026)",
+    "https://www.handelsblatt.com/unternehmen/it-medien/amazon-prime-kosten-2026-das-kostet-ein-abo-aktuell/28935554.html"
+   ]
+  ],
+  "links": []
  }
 }

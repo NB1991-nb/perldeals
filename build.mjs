@@ -3647,6 +3647,10 @@ function buildBrandEn(b){
     <section class="section faq"><h2>FAQ</h2>${faq.map(f => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</section>${followBox("en")}</div>`;
   layout({lang:"en", pathFor:l => l === "de" ? BRAND_PATH(b.key) : BRAND_EN_PATH(b.key), title:`${b.name} deals in Germany ${MONTH_EN} · perldeals`, description: live.length ? `${live.length} checked ${b.name} deals in Germany${maxPct?` with up to ${maxPct}% off`:""}: ${cats.slice(0,4).join(", ")}. With price history and price alerts, updated daily.` : `${b.name} deals in Germany with price history and price alerts. Recently expired deals and prices.`, body, ld:[{"@context":"https://schema.org", ...cr.ld}, faqLd(faq)], noindex: true});
 }
+/* 30.12.: verwandte englische Seiten nach gemeinsamen Wörtern im Titel/Adresse, danach die neuesten */
+const enWort = x => new Set(`${WISSEN_EN[x.slug].enSlug} ${x.slug}`.split(/[^a-z0-9]+/).filter(t => t.length > 3 && !/^(germany|german|2026|2027|price|prices|preise|kosten)$/.test(t)));
+const EN_GRP = [/postage|parcel|registered|return|withdrawal/, /streaming|prime|licence|tv/, /fuel|deutschlandticket|vignette|holidays|opening/, /discount|price-history|alert|rrp|sales|30-day|errors/];
+const enNah = (w, list) => { const W = enWort(w), s0 = WISSEN_EN[w.slug].enSlug; return list.map(x => { const s1 = WISSEN_EN[x.slug].enSlug; let n = 0; enWort(x).forEach(t => { if (W.has(t)) n += 1; }); if (EN_GRP.some(g => g.test(s0) && g.test(s1))) n += 2; return [n, WISSEN_EN[x.slug].updated || "", x]; }).sort((a, b) => b[0] - a[0] || (a[1] < b[1] ? 1 : -1)).slice(0, 6).map(t => t[2]); };
 function buildWissenEn(w){
   const E = WISSEN_EN[w.slug]; if (!E) return;
   const cr = crumbs("en", [["Home", R.home.en], ["Knowledge", "/en/knowledge/"], [E.title.split(":")[0]]]);
@@ -3654,7 +3658,7 @@ function buildWissenEn(w){
   const body = `<div class="wrap legal wissen">${cr.html}<div class="eyebrow">Knowledge · updated ${fmtDay((E.updated || WISSEN.updated) + "T12:00:00", "en")}</div><h1>${esc(E.title)}</h1><p class="lead">${esc(E.lead)}</p>
     ${wTable(E)}${E.sections.map(([h, ps]) => `<h2>${esc(h)}</h2>${ps.map(p => `<p>${esc(p)}</p>`).join("")}`).join("")}
     <section class="section faq"><h2>FAQ</h2>${E.faq.map(f => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</section>
-    <section class="section"><h2>Read more</h2><ul class="link-list"><li><a href="${R.bf.en}">Black Friday 2026 in Germany</a></li><li><a href="/en/offers/">Deals by topic</a></li>${others.slice(0,5).map(x => `<li><a href="${WISSEN_EN_PATH(x.slug)}">${esc(WISSEN_EN[x.slug].title)}</a></li>`).join("")}</ul></section>
+    <section class="section"><h2>Read more</h2><ul class="link-list">${enNah(w, others).map(x => `<li><a href="${WISSEN_EN_PATH(x.slug)}">${esc(WISSEN_EN[x.slug].title)}</a></li>`).join("")}<li><a href="/en/offers/">Deals by topic</a></li></ul></section>
     ${followBox("en")}</div>`;
   const ld = [{"@context":"https://schema.org", ...cr.ld}, faqLd(E.faq), {"@context":"https://schema.org","@type":"Article","headline":E.title,"description":E.desc,"inLanguage":"en","dateModified":E.updated || WISSEN.updated,"datePublished":E.updated || WISSEN.updated,"author":{"@type":"Organization","name":"perldeals","url":BASE+"/"},"publisher":{"@id":`${BASE}/#org`},"mainEntityOfPage":BASE+WISSEN_EN_PATH(w.slug)}];
   layout({lang:"en", pathFor:l => l === "de" ? `/wissen/${w.slug}/` : WISSEN_EN_PATH(w.slug), title:`${E.title} · perldeals`, description:E.desc, body, ld, type:"article"});
