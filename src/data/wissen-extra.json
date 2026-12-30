@@ -18155,6 +18155,128 @@
     "/wissen/disney-plus-preise-2026/",
     "/wissen/amazon-prime-kosten/"
    ]
+  },
+  {
+   "slug": "30-tage-preis-rabatt-regel",
+   "updated": "2026-12-30",
+   "title": "30-Tage-Preis: Wann ist ein Rabatt echt?",
+   "desc": "Wirbt ein Shop mit einem Rabatt, muss er seinen niedrigsten Preis der letzten 30 Tage nennen. So prüfst du das. Ab 2027 drohen bis zu 100.000 € Bußgeld.",
+   "lead": "Wirbt ein Händler mit einem Rabatt, muss er den niedrigsten Preis nennen, den er in den 30 Tagen davor verlangt hat. Der Rabatt muss sich auf diesen Preis beziehen. Ab dem 1. Januar 2027 kann ein Verstoß bis zu 100.000 € Bußgeld kosten, bisher waren es höchstens 25.000 €. Die Regel selbst bleibt gleich.",
+   "table": {
+    "h": "Welcher Vergleichspreis sagt was?",
+    "cols": [
+     "Angabe",
+     "Echter alter Preis?",
+     "Was dahinter steckt"
+    ],
+    "rows": [
+     [
+      "Niedrigster Preis der letzten 30 Tage",
+      "Ja",
+      "So viel hat dieser Händler selbst verlangt."
+     ],
+     [
+      "UVP",
+      "Nein",
+      "Das ist nur die Empfehlung des Herstellers. Oft verlangt sie kein Shop."
+     ],
+     [
+      "„Preis bei anderen Händlern“",
+      "Nein",
+      "Das sagt nichts über den alten Preis in diesem Shop."
+     ],
+     [
+      "Durchgestrichener Preis ohne Erklärung",
+      "Unklar",
+      "Suche nach dem 30-Tage-Preis. Er muss gut lesbar sein."
+     ]
+    ]
+   },
+   "sections": [
+    [
+     "Ein Beispiel",
+     [
+      "Eine Kaffeemaschine kostet drei Wochen lang 189 €. Dann kostet sie zehn Tage nur 169 €, danach wieder 189 €. Zwei Wochen später wirbt der Shop mit 149 €.",
+      "Er muss dann 169 € als alten Preis nennen, denn das war der niedrigste Preis der letzten 30 Tage. Der echte Rabatt ist also 12 % und nicht 21 %."
+     ]
+    ],
+    [
+     "So prüfst du einen Rabatt in einer Minute",
+     [
+      "1. Lies, worauf sich das Minus bezieht. Steht dort UVP, ist es kein Vergleich mit dem alten Preis.",
+      "2. Suche die Zeile mit dem niedrigsten Preis der letzten 30 Tage.",
+      "3. Schau in den Preisverlauf. 30 Tage sind kurz. Vor dem Black Friday kann ein Preis schon im September gestiegen sein.",
+      "4. Vergleiche mit zwei anderen Shops und rechne den Versand dazu.",
+      "Wie du den Verlauf ansiehst: /wissen/amazon-preisverlauf-anzeigen/"
+     ]
+    ],
+    [
+     "Wann gilt die Regel nicht?",
+     [
+      "Bei persönlichen Rabatten, zum Beispiel wenn du den Preis selbst ausgehandelt hast.",
+      "Bei Lebensmitteln, die bald ablaufen, wenn der Grund dransteht.",
+      "Bei einer Aktion, die ohne Pause immer billiger wird. Dann darf der Preis vor dem Start der Aktion stehen bleiben.",
+      "Bei Dienstleistungen. Die Regel gilt nur für Waren."
+     ]
+    ],
+    [
+     "Was tun, wenn der Rabatt nicht stimmt?",
+     [
+      "1. Mach einen Screenshot mit Datum, Preis und Adresse der Seite. Im Laden reicht ein Foto vom Schild.",
+      "2. Frag beim Händler nach.",
+      "3. Melde den Fall der Behörde vor Ort, oft ist das Ordnungsamt zuständig. Auch die Verbraucherzentralen nehmen Hinweise an.",
+      "Das Bußgeld bekommt der Staat, nicht du. Online gekaufte Ware kannst du aber meist 14 Tage lang zurückgeben: /wissen/widerrufsrecht-online-kauf/"
+     ]
+    ],
+    [
+     "Und an der Kasse?",
+     [
+      "Steht am Regal 2,49 € und die Kasse zeigt 2,99 €, sprich es vor dem Bezahlen an. Einen Anspruch auf den Preis am Regal hast du nicht, du kannst die Ware aber liegen lassen. Manche Läden geben dir den günstigeren Preis trotzdem."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Was bedeutet niedrigster Preis der letzten 30 Tage?",
+     "Es ist der günstigste Preis, den dieser Händler in den 30 Tagen vor dem Rabatt verlangt hat."
+    ],
+    [
+     "Darf ein Shop mit der UVP werben?",
+     "Ja, wenn die Angabe stimmt. Sie zeigt aber nicht, was das Produkt vorher gekostet hat. Ob ein Prozentwert neben der UVP unter die 30-Tage-Regel fällt, ist vor Gericht noch nicht endgültig geklärt."
+    ],
+    [
+     "Gilt die Regel auch bei Amazon?",
+     "Ja, sie gilt für Händler, die in Deutschland an Verbraucher verkaufen, im Laden und online."
+    ],
+    [
+     "Was ändert sich 2027?",
+     "Nur die Strafe. Der Höchstbetrag steigt am 1. Januar 2027 von 25.000 € auf 100.000 €."
+    ]
+   ],
+   "sources": [
+    [
+     "Gesetze im Internet: § 11 Preisangabenverordnung",
+     "https://www.gesetze-im-internet.de/pangv_2022/__11.html"
+    ],
+    [
+     "Handelskammer Bremen: Preisauszeichnung und Rabatte",
+     "https://www.ihk.de/bremen-bremerhaven/branchen/handel/preisauszeichnung-rabatte-einzelhandel-6112334"
+    ],
+    [
+     "Netz-Trends: Falsche Preisangaben, Bußgeld ab 2027",
+     "https://www.netz-trends.de/preisangaben-bussgeld-einzelhandel-2027/"
+    ],
+    [
+     "racoonmedia: Streichpreise und 30-Tage-Regel",
+     "https://racoonmedia.de/ratgeber/preisangaben-streichpreise-pangv/"
+    ]
+   ],
+   "links": [
+    "/wissen/fake-rabatte-erkennen/",
+    "/wissen/amazon-preisverlauf-anzeigen/",
+    "/wissen/uvp-bedeutung/",
+    "/wissen/preisalarm-einrichten/"
+   ]
   }
  ]
 }

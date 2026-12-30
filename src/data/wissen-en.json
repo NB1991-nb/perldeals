@@ -1675,5 +1675,97 @@
    ]
   ],
   "links": []
+ },
+ "30-tage-preis-rabatt-regel": {
+  "enSlug": "30-day-price-rule-germany",
+  "updated": "2026-12-30",
+  "title": "Germany's 30-Day Price Rule: Is the Discount Real?",
+  "desc": "Shops in Germany must show their lowest price of the last 30 days when they advertise a discount. How to check it, and why fines rise to €100,000 in 2027.",
+  "lead": "When a shop in Germany advertises a discount, it must state the lowest price it charged in the 30 days before. The discount has to be based on that price. From 1 January 2027, breaking the rule can cost up to €100,000 instead of €25,000. The rule itself stays the same.",
+  "table": {
+   "h": "What the comparison price tells you",
+   "cols": [
+    "Label",
+    "Real old price?",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "Lowest price of the last 30 days",
+     "Yes",
+     "What this shop itself charged."
+    ],
+    [
+     "UVP",
+     "No",
+     "Only the maker's recommended price."
+    ],
+    [
+     "Price at other shops",
+     "No",
+     "Says nothing about this shop's old price."
+    ]
+   ]
+  },
+  "sections": [
+   [
+    "An example",
+    [
+     "A coffee machine costs €189 for three weeks, then €169 for ten days, then €189 again. Two weeks later the shop offers it for €149. The shop must show €169 as the old price. The real discount is 12%, not 21%."
+    ]
+   ],
+   [
+    "Check a discount in one minute",
+    [
+     "1. See what the percentage refers to. UVP is not the old price.",
+     "2. Look for the lowest price of the last 30 days. In German: niedrigster Preis der letzten 30 Tage.",
+     "3. Check the price history. 30 days is short.",
+     "4. Compare two other shops and add the shipping costs."
+    ]
+   ],
+   [
+    "When the rule does not apply",
+    [
+     "Personal discounts you negotiated yourself.",
+     "Food that is about to expire, if the shop says so.",
+     "Services. The rule covers goods only."
+    ]
+   ],
+   [
+    "If the discount is wrong",
+    [
+     "Take a dated screenshot, ask the shop, then report it to the local authority (often the Ordnungsamt) or a consumer advice centre (Verbraucherzentrale). Any fine goes to the state. You can still return most online orders within 14 days."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Does the rule apply to Amazon.de?",
+    "Yes. It applies to traders who sell goods to consumers in Germany, online and in shops."
+   ],
+   [
+    "What changes in 2027?",
+    "Only the maximum fine. It rises from €25,000 to €100,000."
+   ]
+  ],
+  "sources": [
+   [
+    "Gesetze im Internet: § 11 Preisangabenverordnung",
+    "https://www.gesetze-im-internet.de/pangv_2022/__11.html"
+   ],
+   [
+    "Handelskammer Bremen: Preisauszeichnung und Rabatte",
+    "https://www.ihk.de/bremen-bremerhaven/branchen/handel/preisauszeichnung-rabatte-einzelhandel-6112334"
+   ],
+   [
+    "Netz-Trends: Falsche Preisangaben, Bußgeld ab 2027",
+    "https://www.netz-trends.de/preisangaben-bussgeld-einzelhandel-2027/"
+   ],
+   [
+    "racoonmedia: Streichpreise und 30-Tage-Regel",
+    "https://racoonmedia.de/ratgeber/preisangaben-streichpreise-pangv/"
+   ]
+  ],
+  "links": []
  }
 }
