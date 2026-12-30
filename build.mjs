@@ -295,7 +295,8 @@ const R = {
   cat:    {de:k=>`/kategorie/${CATS[k].de[1]}/`, en:k=>`/en/category/${CATS[k].en[1]}/`},
   imprint:{de:"/impressum/", en:"/en/imprint/"},
   privacy:{de:"/datenschutz/", en:"/en/privacy/"},
-  money:  {de:"/so-finanzieren-wir-uns/", en:"/en/how-we-make-money/"}
+  money:  {de:"/so-finanzieren-wir-uns/", en:"/en/how-we-make-money/"},
+  about:  {de:"/ueber-uns/", en:"/en/about/"}
 };
 const icon = (cat, size) => `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${CATS[cat].icon}</svg>`;
 
@@ -376,11 +377,11 @@ function footMenu(lang, u){
     col("Deals", [[R.home.de, "Alle Deals"], ...(bfOn ? [[R.bf.de, "Black Friday 2026"]] : []), [R.codes.de, "Gutscheine & Rabatte"], ["/angebote/", "Nach Thema & Marke"], ["/shop/", "Alle Shops A–Z"], ["/abgelaufene-deals/", "Verpasste Deals"], ["/gratis/", "Gratis-Downloads"]]),
     col("Ratgeber", [[R.bestIndex.de, "Bestenlisten"], [R.guides.de, "Kaufberatung"], ["/shop-check/", "Shop-Check"], ["/news/", "News"], ["/wissen/", "Wissen & Fragen"], [R.gifts.de, "Geschenke"], ["/vegan-finder/", "Vegan-Finder"], ["/vegan-ratgeber/", "Vegan-Ratgeber"], ["/wasserdicht/", "Ist das wasserdicht?"]]),
     col("Reseller & Sammler", [["/reseller/", "Reseller-Bereich"], ["/reseller/lego-eol/", "LEGO EOL 2026"], ["/reseller/pokemon/", "Pokémon Neuerscheinungen"], ["/reseller/release-kalender/", "Release-Kalender"], ["/reseller/karten-ankauf/", "Karten verkaufen"], ["/reseller/ebay-shop/", "eBay-Shop & Live"]]),
-    col("perldeals", [[R.account.de, "Preisalarme & Konto"], [R.money.de, u.footerMoney], [R.imprint.de, u.footerImprint], [R.privacy.de, u.footerPrivacy]])
+    col("perldeals", [[R.account.de, "Preisalarme & Konto"], [R.about.de, "Über uns"], [R.money.de, u.footerMoney], [R.imprint.de, u.footerImprint], [R.privacy.de, u.footerPrivacy]])
   ] : [
     col("Deals", [[R.home.en, "All deals"], ...(bfOn ? [[R.bf.en, "Black Friday 2026"]] : []), [R.codes.en, "Coupons & discounts"], ["/en/offers/", "By topic & brand"], ["/en/shop/", "All shops A–Z"], ["/en/expired-deals/", "Expired deals"]]),
     col("Guides", [[R.bestIndex.en, "Best lists"], [R.guides.en, "Buying guides"], ["/en/knowledge/", "Knowledge"], [R.gifts.en, "Gifts"]]),
-    col("perldeals", [[R.account.en, u.account], [R.money.en, u.footerMoney], [R.imprint.en, u.footerImprint], [R.privacy.en, u.footerPrivacy]])
+    col("perldeals", [[R.account.en, u.account], [R.about.en, "About us"], [R.money.en, u.footerMoney], [R.imprint.en, u.footerImprint], [R.privacy.en, u.footerPrivacy]])
   ];
   const season = typeof HUBS !== "undefined" && HUBS && HUBS.seasons ? `<nav aria-label="${de ? "Aktionstage" : "Shopping events"}" class="foot-shops"><strong>${de ? "Gerade aktuell:" : "Right now:"}</strong> ${Object.keys(HUBS.seasons).filter(k => !NEBENSAISON || !/^(singles|cyber|weihnachts|black|nikolaus|advent)/.test(k)).map(k => `<a href="${HUBS.seasons[k].path[lang]}">${esc(HUBS.seasons[k][lang].eyebrow)}</a>`).join("")}</nav>` : "";
   return `<div class="foot-cols">${cols.join("")}</div>${season}
@@ -592,7 +593,7 @@ const impulse = d => NP(d) ? 0 : d.now <= 50 ? 8 : d.now <= 100 ? 4 : 0;
 const topScore = d => pct(d) + (d.low ? 10 : 0) + impulse(d) + 40 * Math.exp(-Math.max(0, NOW_MS - new Date(d.added).getTime()) / 36e5 / 36);
 const sorted = DATA.deals.slice().sort((a,b) => topScore(b) - topScore(a));
 const ORG_SAMEAS = [SOCIAL.wa, SOCIAL.tg, SOCIAL.fb, EBAY_SHOP, "https://www.instagram.com/perldeals/", "https://www.tiktok.com/@perldeals", "https://de.pinterest.com/perldeals/", "https://www.linkedin.com/company/perldeals/"];
-const ORG = {"@type":"Organization","@id":`${BASE}/#org`,"name":"perldeals","alternateName":"perldeals.com","url":`${BASE}/`,"logo":{"@type":"ImageObject","url":`${BASE}/assets/logo.png`,"width":720,"height":720},"image":`${BASE}/assets/logo.png`,"description":"perldeals ist ein unabhängiges Deal-Portal aus Georgsmarienhütte: täglich geprüfte Angebote von Amazon, eBay, OTTO, Alternate und weiteren Shops, mit Preisverlauf, Preisalarm und ohne Fake-Rabatte.","email":SITE.email,"telephone":SITE.phone,"foundingDate":"2026-10","address":{"@type":"PostalAddress","streetAddress":SITE.street,"postalCode":SITE.zip,"addressLocality":SITE.city,"addressCountry":"DE"},"vatID":SITE.vatId,"areaServed":"DE","knowsLanguage":["de","en"],"sameAs":ORG_SAMEAS};
+const ORG = {"@type":"Organization","@id":`${BASE}/#org`,"name":"perldeals","alternateName":"perldeals.com","url":`${BASE}/`,"logo":{"@type":"ImageObject","url":`${BASE}/assets/logo.png`,"width":720,"height":720},"image":`${BASE}/assets/logo.png`,"description":"perldeals ist ein unabhängiges Deal-Portal aus Georgsmarienhütte: täglich geprüfte Angebote von Amazon, eBay, OTTO, Alternate und weiteren Shops, mit Preisverlauf, Preisalarm und ohne Fake-Rabatte.","email":SITE.email,"telephone":SITE.phone,"foundingDate":"2026-10","founder":{"@type":"Person","@id":`${BASE}/ueber-uns/#nico`,"name":"Nico Bökenkröger"},"address":{"@type":"PostalAddress","streetAddress":SITE.street,"postalCode":SITE.zip,"addressLocality":SITE.city,"addressCountry":"DE"},"vatID":SITE.vatId,"areaServed":"DE","knowsLanguage":["de","en"],"sameAs":ORG_SAMEAS};
 const VERSION = (await import("node:crypto")).createHash("md5").update(fs.readdirSync(`${SRC}/assets`).filter(f => /\.(css|js)$/.test(f)).sort().map(f => fs.readFileSync(`${SRC}/assets/${f}`, "utf8")).join("")).digest("hex").slice(0, 8);
 const pages = [];
 
@@ -3759,7 +3760,12 @@ function buildAccount(lang){
 
 /* Legal pages */
 const addr = l => `${esc(SITE.operator)}<br>${esc(SITE.street)}<br>${esc(SITE.zip)} ${esc(SITE.city)}<br>${esc(SITE.country[l])}`;
+const NICO = {"@type":"Person","@id":`${BASE}/ueber-uns/#nico`,"name":"Nico Bökenkröger","url":`${BASE}/ueber-uns/`,"image":`${BASE}/assets/brand/nico.jpg`};
 const LEGAL = {
+  about:{
+    de:{title:"Über uns", desc:"Wer steckt hinter perldeals? Nico Bökenkröger erzählt, warum es die Seite gibt, woher die Deals kommen und womit sie Geld verdient.", raw:true, html:fs.readFileSync(`${SRC}/data/ueber-uns.de.html`,"utf8")},
+    en:{title:"About us", desc:"Who is behind perldeals? Nico Bökenkröger explains why the site exists, where the deals come from and how it makes money.", raw:true, html:fs.readFileSync(`${SRC}/data/ueber-uns.en.html`,"utf8")}
+  },
   imprint:{
     de:{title:"Impressum", html:`
       <div class="eyebrow">Angaben gemäß § 5 DDG</div><h1>Impressum</h1>
@@ -3789,7 +3795,7 @@ const LEGAL = {
       <h2>eBay</h2><p>perldeals nimmt am eBay Partner Network teil. Links zu eBay enthalten eine Kennung, über die eBay Käufe nach einem Klick uns zuordnen kann. Wir erhalten dafür eine Provision, der Preis für dich ändert sich nicht.</p>
       <h2>Weitere Shops</h2><p>Links zu anderen Shops wie OTTO, Alternate, SharkNinja, Myprotein, Imou, ANTHBOT oder Autofull laufen über das Partnernetzwerk Awin. Produktbilder dieser Shops speichern wir auf unserem eigenen Server, damit beim Aufruf unserer Seite keine Daten an die Shops fließen. Auch hier erhalten wir bei einem Kauf eine Provision, der Preis für dich bleibt gleich.</p>
       <h2>Wie wir Deals auswählen</h2><ul>
-        <li>Ein Deal landet nur hier, wenn der Preis im Vergleich zum Preisverlauf und zu anderen Händlern wirklich günstig ist.</li>
+        <li>Wir zeigen reduzierte Artikel und schreiben dazu, womit wir den Preis vergleichen.</li>
         <li>Die Höhe der Provision spielt bei der Auswahl keine Rolle.</li>
         <li>Wir verkaufen keine Platzierungen. Bezahlte Platzierungen würden wir deutlich als solche kennzeichnen.</li></ul>
       <h2>Kaufberatungen</h2><p>Unsere Kaufberatungen beruhen auf Herstellerangaben, Preisdaten und – sobald die Community-Funktion startet – auf Kommentaren von Nutzern, die das Produkt gekauft haben. Wir erfinden keine Bewertungen und übernehmen keine Rezensionen aus Shops.</p>`},
@@ -3800,7 +3806,7 @@ const LEGAL = {
       <h2>eBay</h2><p>perldeals participates in the eBay Partner Network. Links to eBay carry an ID that lets eBay attribute purchases after a click to us. We earn a commission; your price stays the same.</p>
       <h2>Other shops</h2><p>Links to other shops such as OTTO, Alternate, SharkNinja, Myprotein, Imou, ANTHBOT or Autofull run through the Awin affiliate network. We store these shops' product images on our own server, so no data flows to the shops when you view our site. Here too we earn a commission on purchases at no extra cost to you.</p>
       <h2>How we pick deals</h2><ul>
-        <li>A deal only appears here if the price is genuinely low compared with price history and other retailers.</li>
+        <li>We show reduced items and state what we compare the price with.</li>
         <li>The commission rate plays no part in our selection.</li>
         <li>We do not sell placements. Any paid placement would be clearly labelled.</li></ul>
       <h2>Buying guides</h2><p>Our buying guides are based on manufacturer specifications, price data and, once community features launch, comments from people who bought the product. We never invent reviews or copy reviews from shops.</p>`}
@@ -3842,7 +3848,7 @@ const LEGAL = {
 function buildLegal(lang, key){
   const p = LEGAL[key][lang], u = UI[lang];
   const cr = crumbs(lang, [[u.home, R.home[lang]], [p.title]]);
-  layout({lang, pathFor:l=>R[key][l], title:`${p.title} · perldeals`, description:`${p.title} – perldeals`, body:`<div class="wrap">${cr.html}<article class="legal">${p.html}</article></div>`, ld:[{"@context":"https://schema.org", ...cr.ld}]});
+  layout({lang, pathFor:l=>R[key][l], title:`${p.title} · perldeals`, description:p.desc || `${p.title} – perldeals`, body:`<div class="wrap">${cr.html}${p.raw ? p.html : `<article class="legal">${p.html}</article>`}</div>`, ld:[{"@context":"https://schema.org", ...cr.ld}, ...(key === "about" ? [{"@context":"https://schema.org","@type":"AboutPage","name":p.title,"url":BASE+R.about[lang],"inLanguage":lang,"about":{"@id":`${BASE}/#org`},"mainEntity":NICO}] : [])]});
 }
 
 /* ---------------- run ---------------- */
@@ -3897,7 +3903,7 @@ for (const lang of LANGS){
   buildAdvisor(lang);
   if (lang === "en") { TOPICS.forEach(buildTopicEn); buildTopicIndexEn(); buildShopIndex("en"); BRANDS.forEach(buildBrandEn); WISSEN.items.forEach(buildWissenEn); buildWissenIndexEn(); }
   if (lang === "de") { BF_CATS.forEach(buildBFSub); bfBrandList().forEach(buildBFSub); buildBFShops(); buildWasserdicht(); buildVeganHub(); buildAdvent(); if (JOBS_AKTIV) buildKarriere(); buildShare(); buildWhatsapp(); buildGratis(); TOPICS.forEach(buildTopic); buildTopicIndex(); buildShopIndex("de"); BRANDS.forEach(buildBrand); WISSEN.items.forEach(buildWissen); buildWissenIndex(); NEWS.forEach(buildNews); if (NEWS.length) buildNewsIndex(); buildReseller(); buildRsLandings(); buildKonsolen(); buildPokemonSets(); buildPreisindex(); }
-  ["imprint","money","privacy"].forEach(k => buildLegal(lang, k));
+  ["about","imprint","money","privacy"].forEach(k => buildLegal(lang, k));
 }
 
 // IndexNow key file (Bing, Yandex, Seznam, Naver – Bing also feeds ChatGPT search)

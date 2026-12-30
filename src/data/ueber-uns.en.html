@@ -1,0 +1,53 @@
+<style>
+.ub{padding-block:12px 40px}
+.ub-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:32px;align-items:center;background:linear-gradient(135deg,var(--nacre-a),var(--nacre-b) 55%,var(--nacre-c));border:1px solid var(--line);border-radius:24px;padding:28px}
+.ub-hero img{display:block;width:100%;height:auto;border-radius:18px;box-shadow:var(--shadow)}
+.ub-hero h1{font-size:clamp(32px,5vw,50px);line-height:1.08;margin:8px 0 12px}
+.ub-hero p{margin:0 0 16px;font-size:17px}
+.ub-chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.ub-chips li{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:14px;font-weight:600}
+.ub section{margin-top:44px}.ub h2{font-size:clamp(24px,3.2vw,32px);margin:0 0 14px}
+.ub-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.ub-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px;text-decoration:none;display:block}
+.ub-card .i{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--accent-soft);font-size:22px;margin-bottom:12px}
+.ub-card b{display:block;font-size:17px;margin-bottom:4px}.ub-card span{color:var(--muted);font-size:15px;display:block}
+a.ub-card b{color:var(--accent)}
+.ub-warum{border-left:4px solid var(--accent);padding:4px 0 4px 20px;max-width:68ch}
+.ub-warum p{margin:0 0 12px;font-size:17px}.ub-warum p:last-child{margin:0}.ub-warum .q{font-family:var(--f-display);font-size:clamp(20px,2.8vw,26px);line-height:1.3;font-weight:600}
+.ub-kontakt{background:#0C4B44;color:#fff;border-radius:22px;padding:26px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+.ub-kontakt h2{margin:0 0 6px}.ub-kontakt p{margin:0;max-width:52ch}.ub-kontakt .btn{background:#FFD65A;color:#1B1B1B}
+@media(max-width:900px){.ub-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.ub-hero{grid-template-columns:minmax(0,1fr);padding:16px;gap:18px}.ub section{margin-top:36px}.ub-card{padding:15px}.ub-grid{gap:10px}.ub-grid.eins{grid-template-columns:minmax(0,1fr)}.ub-grid.eins .ub-card{display:grid;grid-template-columns:44px 1fr;column-gap:14px}.ub-grid.eins .i{grid-row:1/3;margin:0}}
+</style>
+<div class="ub">
+<div class="ub-hero"><img src="/assets/brand/nico.jpg" alt="Nico Bökenkröger, who runs perldeals" width="900" height="1010">
+<div><div class="eyebrow">About us</div><h1>Hi, I'm Nico.</h1>
+<p>I run perldeals. The site collects good offers and explains what to look for when you buy. It is free, and there is no big company behind it.</p>
+<ul class="ub-chips"><li>📍 Near Osnabrück, Germany</li><li>💻 IT project manager</li><li>🌱 Vegan</li><li>🐶 At home with Line</li></ul></div></div>
+
+<section><h2>Why do I do this?</h2><div class="ub-warum">
+<p class="q">A big red percentage says little about whether a price is really good.</p>
+<p>I notice this all the time, because I buy and sell a lot myself, mostly trading cards, consoles and LEGO. I wanted a site where you can see the price history and decide without pressure.</p></div></section>
+
+<section><h2>What we stand for</h2><div class="ub-grid eins">
+<div class="ub-card"><i class="i" aria-hidden="true">🏷️</i><b>Honest prices</b><span>Each deal shows when we checked the price and what we compare it with.</span></div>
+<div class="ub-card"><i class="i" aria-hidden="true">✍️</i><b>Nothing made up</b><span>We do not invent reviews or customer stories.</span></div>
+<div class="ub-card"><i class="i" aria-hidden="true">🔎</i><b>Clearly marked</b><span>Links that earn us money are marked “Ad”.</span></div>
+<div class="ub-card"><i class="i" aria-hidden="true">🐾</i><b>Respect for animals</b><span>Food, clothing and care products only appear here as deals if they are vegan.</span></div></div></section>
+
+<section><h2>What you find here</h2><div class="ub-grid">
+<a class="ub-card" href="/en/"><i class="i" aria-hidden="true">🔥</i><b>Deals</b><span>Reduced items with price history</span></a>
+<a class="ub-card" href="/en/knowledge/"><i class="i" aria-hidden="true">📚</i><b>Knowledge</b><span>Returns, shipping and your rights in Germany</span></a>
+<a class="ub-card" href="/vegan-finder/" hreflang="de"><i class="i" aria-hidden="true">🌱</i><b>Vegan finder</b><span>Find vegan products fast (in German)</span></a>
+<a class="ub-card" href="/shop-check/" hreflang="de"><i class="i" aria-hidden="true">🛡️</i><b>Shop check</b><span>Check online shops before you buy (in German)</span></a></div></section>
+
+<section class="ub-faq"><h2>Your questions, my answers</h2>
+<details class="faq" open><summary>Who is behind perldeals?</summary><p>My name is Nico Bökenkröger. I manage IT projects for a living and run perldeals myself. At home, Line keeps watch. She is a mix of dachshund and cocker spaniel who was abandoned and then ended up with us.</p></details>
+<details class="faq"><summary>Why does vegan matter so much here?</summary><p>Because I live vegan myself. I did not grow up that way, so I know how tedious the searching is at the start. We do not promote brands that we know test on animals. We also do not advertise New Year's fireworks, because many animals suffer from them.</p></details>
+<details class="faq"><summary>Where do the deals come from?</summary><p>Most offers come from Amazon, plus other shops whose partner programmes we have joined. When a price goes back up, we mark the deal as expired. Prices change fast, so the price you see in the shop is the one that counts.</p></details>
+<details class="faq"><summary>How does perldeals make money?</summary><p>Through commissions. If you buy through a link marked “Ad”, the shop pays us a small share. You do not pay more. As an Amazon Associate we earn from qualifying purchases. Read more under <a href="/en/how-we-make-money/">How we make money</a>.</p></details>
+<details class="faq"><summary>Does perldeals use AI?</summary><p>Yes. AI helps to find offers, write texts and maintain the site. I set the rules: facts need a source, and prices or reviews are never made up. Mistakes can still happen.</p></details>
+<details class="faq"><summary>Does perldeals buy items too?</summary><p>Yes, trading cards, LEGO, consoles and video games. You send photos and get an offer with no obligation.</p></details></section>
+
+<section class="ub-kontakt"><div><h2>Found a mistake or have a question?</h2><p>Write to me. We correct wrong information.</p></div><a class="btn" href="mailto:kontakt@perldeals.com">Send an email</a></section>
+</div>
