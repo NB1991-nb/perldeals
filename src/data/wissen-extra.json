@@ -5509,55 +5509,64 @@
   },
   {
    "slug": "dhl-paketpreise-2026",
-   "title": "DHL Paketpreise 2026: Päckchen ab 4,19 €, Paket ab 6,19 €",
-   "desc": "DHL Päckchen S kostet 4,19 €, M 5,19 €. Pakete: 2 kg 6,19 € (nur online), 5 kg 7,69 €, 10 kg 10,49 €, 20 kg 18,99 €, 31,5 kg 23,99 €. Ab 1.1.2027 gelten neue Preise.",
-   "lead": "Kurze Antwort: Bei DHL kostet national das Päckchen S (bis 2 kg, 35 × 25 × 10 cm) 4,19 € und das Päckchen M (60 × 30 × 15 cm) 5,19 € – beide ohne Sendungsverfolgung und Haftung. Pakete mit Tracking und Haftung kosten 6,19 € (2 kg, nur online), 7,69 € (5 kg), 10,49 € (10 kg), 18,99 € (20 kg) und 23,99 € (31,5 kg). Ab dem 1. Januar 2027 gelten neue, höhere Preise. Du findest sie unter Porto 2027.",
+   "title": "DHL Paketpreise 2027: Alle neuen Preise ab 1. Januar",
+   "desc": "DHL-Päckchen ab 4,49 €, Paket bis 5 kg 7,69 €, bis 10 kg 11,49 €: alle Online-Preise ab 1. Januar 2027 und wie du an der Packstation sparst.",
+   "lead": "Ab dem 1. Januar 2027 kostet ein DHL-Paket online 6,19 € bis 2 kg, 7,69 € bis 5 kg und 11,49 € bis 10 kg. Ein Päckchen S kostet 4,49 €. In der Filiale zahlst du je nach Größe 0,60 bis 1 € mehr. Bis zum 31. Dezember 2026 gelten noch die alten Preise.",
    "sections": [
     [
-     "Päckchen",
+     "Was ist neu bei Päckchen?",
      [
-      "S: bis 2 kg, 35 × 25 × 10 cm – 4,19 €.",
-      "M: bis 2 kg, 60 × 30 × 15 cm – 5,19 €.",
-      "Keine Sendungsverfolgung, keine Haftung."
+      "Päckchen dürfen nur noch 1 kg wiegen, bisher waren es 2 kg. Größe S darf außerdem nur noch 5 cm hoch sein statt 10 cm. Dafür bekommst du eine Sendungsverfolgung, und bei Verlust gibt es bis zu 20 €.",
+      "Wiegt deine Sendung zwischen 1 und 2 kg, brauchst du ab Januar das Paket bis 2 kg für 6,19 €."
      ]
     ],
     [
-     "Pakete",
+     "So zahlst du weniger",
      [
-      "2 kg (60 × 30 × 15 cm): 6,19 € – nur online.",
-      "5 kg: 7,69 €.",
-      "10 kg: 10,49 €.",
-      "20 kg: 18,99 €.",
-      "31,5 kg: 23,99 €.",
-      "Bis 120 × 60 × 60 cm, Gurtmaß max. 300 cm."
+      "1. Kaufe die Marke online oder in der DHL-App und nicht in der Filiale.",
+      "2. Schickst du bis 10 kg an eine Packstation, zahlst du online noch einmal 20 Cent weniger.",
+      "3. Wiege vorher nach. Ein paar Gramm zu viel kosten schnell 4 € mehr.",
+      "4. Vergleiche andere Paketdienste: /wissen/guenstigster-paketdienst-2026/"
      ]
     ],
     [
-     "Gut zu wissen",
+     "Wie groß darf das Paket sein?",
      [
-      "Pakete enthalten Sendungsverfolgung und Haftung.",
-      "Ab 01.01.2027 gelten laut DHL neue Preise für Brief, Päckchen und Paket."
+      "Päckchen S: 35 × 25 × 5 cm. Päckchen M und Paket bis 2 kg: 60 × 30 × 15 cm.",
+      "Größere Pakete: bis 120 × 60 × 60 cm."
      ]
     ]
    ],
    "faq": [
     [
-     "Was kostet ein DHL-Paket 2026?",
-     "Ab 6,19 € (2 kg, online), 5 kg 7,69 €, 10 kg 10,49 €."
+     "Was kostet ein DHL-Paket 2027?",
+     "Online 6,19 € bis 2 kg, 7,69 € bis 5 kg und 11,49 € bis 10 kg."
     ],
     [
-     "Was kostet ein DHL-Päckchen?",
-     "S 4,19 €, M 5,19 €."
+     "Was kostet ein DHL-Päckchen 2027?",
+     "Größe S kostet online 4,49 €, Größe M 5,19 €."
     ],
     [
      "Hat ein Päckchen Sendungsverfolgung?",
-     "Nein, nur Pakete."
+     "Ab dem 1. Januar 2027 ja. Vorher nicht."
+    ],
+    [
+     "Gelten alte DHL-Marken weiter?",
+     "Prüfe das vor dem Verschicken im DHL-Konto. Bei Päckchen gilt ab Januar die neue Grenze von 1 kg."
     ]
    ],
    "sources": [
     [
-     "DHL: Preise und Produkte für Ihren nationalen Versand",
-     "https://www.dhl.de/de/privatkunden/pakete-versenden/deutschlandweit-versenden/preise-national.html"
+     "Deutsche Post: Änderungen 2027",
+     "https://www.deutschepost.de/de/a/aenderungen2027.html"
+    ],
+    [
+     "inside digital: Neue Preise für Briefe und Pakete 2027",
+     "https://www.inside-digital.de/news/briefe-und-pakete-werden-2027-teurer-post-dhl"
+    ],
+    [
+     "web.de: Was sich für Verbraucher im Januar ändert",
+     "https://web.de/magazine/ratgeber/finanzen-verbraucher/mindestlohn-stromsteuer-hoeherekosten-januar-2027-43042990"
     ]
    ],
    "links": [
@@ -5566,7 +5575,53 @@
     "/wissen/dhl-vs-hermes-paket/",
     "/wissen/sammelkarten-versenden/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "DHL-Preise innerhalb Deutschlands",
+    "cols": [
+     "Sendung",
+     "Online ab 01.01.2027",
+     "Filiale und alter Preis"
+    ],
+    "rows": [
+     [
+      "Päckchen S bis 1 kg",
+      "4,49 €",
+      "Filiale 5,19 €, online bisher 4,19 €"
+     ],
+     [
+      "Päckchen M bis 1 kg",
+      "5,19 €",
+      "Filiale 5,79 €, online bisher 5,19 €"
+     ],
+     [
+      "Paket bis 2 kg",
+      "6,19 €",
+      "Filiale 6,79 €, online bisher 6,19 €"
+     ],
+     [
+      "Paket bis 5 kg",
+      "7,69 €",
+      "Filiale 8,29 €, online bisher 7,69 €"
+     ],
+     [
+      "Paket bis 10 kg",
+      "11,49 €",
+      "Filiale 12,49 €, online bisher 10,49 €"
+     ],
+     [
+      "Paket bis 20 kg",
+      "19,99 €",
+      "Filiale 20,99 €, online bisher 18,99 €"
+     ],
+     [
+      "Paket bis 31,5 kg",
+      "24,99 €",
+      "Filiale 25,99 €, online bisher 23,99 €"
+     ]
+    ]
+   },
+   "updated": "2026-12-30"
   },
   {
    "slug": "hermes-paketpreise-2026",
@@ -5682,118 +5737,133 @@
   },
   {
    "slug": "dhl-vs-hermes-paket",
-   "title": "DHL oder Hermes: Wer ist günstiger?",
-   "desc": "Für schwere Pakete gewinnt Hermes klar: 15 kg in Größe L kosten 9,90–10,99 €, bei DHL 18,99 €. Leichte Sendungen bis 2 kg sind bei Hermes ebenfalls etwas günstiger.",
-   "lead": "Kurze Antwort: Hermes ist in fast allen Fällen günstiger – am deutlichsten bei schweren Paketen, weil Hermes nach Größe statt Gewicht abrechnet. Ein 15-kg-Paket bis 120 cm (längste + kürzeste Seite) kostet bei Hermes 9,90 € (PaketShop) bzw. 10,99 € (Haustür, online), bei DHL als 20-kg-Paket 18,99 €. Für kleine Sendungen: Hermes Päckchen 3,99 € gegen DHL Päckchen S 4,19 €. DHL punktet mit dichterem Filialnetz und Päckchen-Maßen bis 60 cm.",
+   "title": "DHL oder Hermes: Wer ist 2027 günstiger?",
+   "desc": "Hermes ist bei fast jeder Größe billiger als DHL. Ein schweres Paket kostet dort 9,90 € statt 19,99 €. Wann sich DHL trotzdem lohnt.",
+   "lead": "Hermes ist fast immer günstiger, vor allem bei schweren Paketen. Ein Paket mit 15 kg kostet bei Hermes 9,90 €, bei DHL ab Januar 2027 19,99 €. DHL lohnt sich, wenn der Empfänger das Paket an die Haustür oder an eine Packstation bekommen soll.",
    "sections": [
     [
-     "Preisbeispiele",
+     "Wichtig beim Vergleich",
      [
-      "Kleines Päckchen: Hermes 3,99 € (PaketShop) – DHL 4,19 € (Päckchen S, ohne Tracking).",
-      "Paket bis 2 kg mit Tracking: Hermes S 4,89 € (PaketShop) / 5,79 € (Haustür) – DHL 6,19 €.",
-      "Paket 5 kg mittel: Hermes M 5,90 € / 6,99 € – DHL 7,69 €.",
-      "Schwer (15 kg, Größe L): Hermes 9,90 € / 10,99 € – DHL 18,99 €."
+      "Die Hermes-Preise gelten für die Abholung im PaketShop. An die Haustür kostet es dort rund 1 € mehr: 5,19 € für das Päckchen, 5,79 € für ein kleines, 6,99 € für ein mittleres und 10,99 € für ein großes Paket.",
+      "Hermes rechnet nach Größe, DHL nach Gewicht. Kleine, schwere Sachen sind deshalb bei Hermes viel günstiger."
      ]
     ],
     [
-     "Wann DHL?",
+     "Wann ist DHL besser?",
      [
-      "Päckchen ohne Tracking reichen dir und das Teil ist länger (Päckchen M bis 60 cm Länge).",
-      "Du willst 31,5 kg als Standardpaket verschicken (23,99 €) – bei Hermes nur XL mit Abholung (28,99 €)."
-     ]
-    ],
-    [
-     "Sieger",
-     [
-      "Hermes – besonders bei schweren, kompakten Paketen."
+      "Der Empfänger nutzt eine Packstation. Dann zahlst du bis 10 kg online noch einmal 20 Cent weniger.",
+      "In deiner Nähe gibt es keinen Hermes-PaketShop.",
+      "Das Paket ist schwerer als 25 kg. Hermes nimmt so schwere Pakete nur in den Größen XL und XXL."
      ]
     ]
    ],
    "faq": [
     [
-     "Ist Hermes oder DHL günstiger?",
-     "Meist Hermes – vor allem bei schweren Paketen."
+     "Ist Hermes günstiger als DHL?",
+     "Ja, bei fast jeder Größe. Bei großen, schweren Paketen sparst du rund 10 €."
     ],
     [
-     "Was kostet ein 20-kg-Paket?",
-     "DHL 18,99 €; Hermes je nach Größe, z. B. L 9,90 € in den PaketShop."
+     "Welcher Paketdienst ist am billigsten?",
+     "Für kleine und mittlere Pakete oft GLS, für große Hermes. Die Tabelle steht unter Günstigster Paketdienst 2027."
     ]
    ],
    "sources": [
     [
-     "DHL: Preise und Produkte für Ihren nationalen Versand",
-     "https://www.dhl.de/de/privatkunden/pakete-versenden/deutschlandweit-versenden/preise-national.html"
+     "Deutsche Post: Änderungen 2027",
+     "https://www.deutschepost.de/de/a/aenderungen2027.html"
     ],
     [
-     "Hermes: Päckchen- und Paketpreise",
-     "https://www.myhermes.de/preise/paeckchen-paket"
+     "Bähr Verpackung: Paketgrößen 2027",
+     "https://www.baehr-verpackung.de/packwissen/paketgroessen-nach-versandunternehmen/"
     ]
    ],
    "links": [
+    "/wissen/porto-2027-brief-paket-preise/",
     "/wissen/gls-paketpreise-2027/",
     "/wissen/dhl-paketpreise-2026/",
     "/wissen/hermes-paketpreise-2026/",
     "/wissen/sammelkarten-versenden/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "DHL und Hermes im Vergleich (online, ab 01.01.2027)",
+    "cols": [
+     "Sendung",
+     "Hermes",
+     "DHL"
+    ],
+    "rows": [
+     [
+      "Kleines Päckchen",
+      "3,99 €",
+      "DHL: 4,49 € bis 5 cm Höhe, sonst 5,19 €"
+     ],
+     [
+      "Paket bis 2 kg",
+      "4,89 €",
+      "DHL: 6,19 €"
+     ],
+     [
+      "Mittleres Paket, 5 kg",
+      "5,90 €",
+      "DHL: 7,69 €"
+     ],
+     [
+      "Großes Paket, 15 kg",
+      "9,90 €",
+      "DHL: 19,99 €"
+     ]
+    ]
+   },
+   "updated": "2026-12-30"
   },
   {
    "slug": "briefporto-2026",
-   "title": "Briefporto 2026: Was kostet ein Brief?",
-   "desc": "Standardbrief und Postkarte kosten 2026 je 0,95 €, Kompaktbrief 1,10 €, Großbrief 1,80 €, Maxibrief 2,90 €. Einschreiben Einwurf +2,35 €, Warensendung bis 1 kg 2,70 €.",
-   "lead": "Kurze Antwort: Ein Standardbrief bis 20 g kostet bei der Deutschen Post 0,95 €, ebenso eine Postkarte. Kompaktbrief bis 50 g: 1,10 €, Großbrief bis 500 g: 1,80 €, Maxibrief bis 1.000 g: 2,90 €. Für ein Einschreiben Einwurf kommen 2,35 € dazu, für ein persönliches Einschreiben 2,65 €. Eine Warensendung bis 1.000 g kostet 2,70 €. Achtung: Ab dem 1. Januar 2027 gelten neue, höhere Preise. Du findest sie unter Porto 2027.",
+   "title": "Was kostet ein Brief? Porto nach Größe und Gewicht",
+   "desc": "Welche Briefmarke brauchst du? Ab 2027: normaler Brief 1,15 €, bis 50 g 1,25 €, DIN-A4-Umschlag 2,35 €. Mit Größen, Gewicht und alten Preisen.",
+   "lead": "Ein normaler Brief kostet ab dem 1. Januar 2027 1,15 €, bis zum 31. Dezember 2026 noch 0,95 €. Er darf 20 g wiegen, das sind etwa drei Blätter mit Umschlag. Ein großer DIN-A4-Umschlag kostet ab Januar 2,35 €.",
    "sections": [
     [
-     "Briefe",
+     "Wie viele Blätter sind 20 g?",
      [
-      "Standardbrief: 0,95 € – bis 20 g, max. 23,5 × 12,5 × 0,5 cm.",
-      "Kompaktbrief: 1,10 € – bis 50 g, bis 1 cm hoch.",
-      "Großbrief: 1,80 € – bis 500 g, 35,3 × 25 × 2 cm.",
-      "Maxibrief: 2,90 € – bis 1.000 g, bis 5 cm hoch.",
-      "Postkarte: 0,95 €."
+      "Ein Blatt DIN A4 wiegt rund 5 g, ein Umschlag etwa 4 g. Drei Blätter passen also in einen Standardbrief. Ab vier Blättern nimmst du besser einen Kompaktbrief."
      ]
     ],
     [
-     "Zusatzleistungen",
+     "Alte Briefmarken aufbrauchen",
      [
-      "Einschreiben Einwurf: +2,35 €.",
-      "Einschreiben (persönlich): +2,65 €.",
-      "Rückschein: +4,85 €.",
-      "Einschreiben Wert: +4,45 € (nur in der Filiale)."
+      "Marken mit 0,95 € gelten weiter. Du klebst ab Januar einfach 0,20 € dazu."
      ]
     ],
     [
-     "Warensendung",
+     "Mit Nachweis verschicken",
      [
-      "Bis 1.000 g: 2,70 €.",
-      "Gewichtszuschlag bis 2.000 g: +0,85 €."
-     ]
-    ],
-    [
-     "Laufzeit",
-     [
-      "Briefe meist am zweiten Werktag, Einschreiben meist am nächsten Werktag."
+      "Ein Einwurf-Einschreiben kostet 2,35 € zusätzlich. Mehr dazu: /wissen/einschreiben-einwurf-oder-persoenlich/"
      ]
     ]
    ],
    "faq": [
     [
-     "Was kostet ein Brief 2026?",
-     "0,95 € für den Standardbrief bis 20 g."
+     "Was kostet ein Brief 2027?",
+     "1,15 € bis 20 g."
     ],
     [
-     "Was kostet ein Einschreiben?",
-     "Porto plus 2,35 € (Einwurf) bzw. 2,65 € (persönlich)."
+     "Was kostet ein DIN-A4-Brief?",
+     "Im großen Umschlag 2,35 € ab dem 1. Januar 2027. Gefaltet im kleinen Umschlag reicht das normale Porto von 1,15 €."
     ],
     [
-     "Was kostet eine Warensendung?",
-     "2,70 € bis 1.000 g."
+     "Kann ich alte Briefmarken noch benutzen?",
+     "Ja. Den fehlenden Betrag klebst du mit einer Ergänzungsmarke dazu."
     ]
    ],
    "sources": [
     [
-     "Deutsche Post: Porto für Briefe in Deutschland",
-     "https://www.deutschepost.de/de/b/briefe-in-deutschland.html"
+     "Deutsche Post: Änderungen 2027",
+     "https://www.deutschepost.de/de/a/aenderungen2027.html"
+    ],
+    [
+     "Bähr Verpackung: Briefporto 2027",
+     "https://www.baehr-verpackung.de/packwissen/briefporto/"
     ]
    ],
    "links": [
@@ -5801,7 +5871,48 @@
     "/wissen/dhl-paketpreise-2026/",
     "/wissen/sammelkarten-versenden/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Welches Porto brauche ich?",
+    "cols": [
+     "Brief",
+     "Ab 01.01.2027",
+     "So groß und schwer"
+    ],
+    "rows": [
+     [
+      "Postkarte",
+      "1,15 €",
+      "bisher 0,95 €"
+     ],
+     [
+      "Standardbrief",
+      "1,15 €",
+      "bis 20 g, höchstens 0,5 cm dick, bisher 0,95 €"
+     ],
+     [
+      "Kompaktbrief",
+      "1,25 €",
+      "bis 50 g, höchstens 1 cm dick, bisher 1,10 €"
+     ],
+     [
+      "Großbrief",
+      "2,35 €",
+      "bis 1.000 g, höchstens 3 cm dick, bisher 1,80 €"
+     ],
+     [
+      "Maxibrief",
+      "5,00 €",
+      "bis 2.000 g, höchstens 3 cm dick, bisher 2,90 €"
+     ],
+     [
+      "Warensendung",
+      "3,10 €",
+      "nur für Waren, bis 1.000 g, bisher 2,70 €"
+     ]
+    ]
+   },
+   "updated": "2026-12-30"
   },
   {
    "slug": "kleinanzeigen-sicher-bezahlen-gebuehr",
@@ -8083,100 +8194,185 @@
   },
   {
    "slug": "einschreiben-einwurf-oder-persoenlich",
-   "title": "Einschreiben Einwurf oder persönlich: Was ist der Unterschied?",
-   "desc": "Einschreiben Einwurf kostet 2,35 € Aufpreis und wird in den Briefkasten geworfen; das persönliche Einschreiben (+2,65 €) wird gegen Unterschrift übergeben. Rückschein +4,85 €.",
-   "lead": "Kurze Antwort: Beim Einschreiben Einwurf (2,35 € plus Porto) wirft der Zusteller den Brief in den Briefkasten und dokumentiert das. Beim persönlichen Einschreiben (2,65 € plus Porto) wird der Brief nur gegen Unterschrift übergeben. Mit Rückschein (+4,85 €) bekommst du die Unterschrift des Empfängers zurück. Einschreiben werden meist am nächsten Werktag zugestellt.",
+   "title": "Einschreiben Kosten 2027: Einwurf oder mit Unterschrift?",
+   "desc": "Ein Einwurf-Einschreiben kostet ab 1. Januar 2027 3,50 €, mit Unterschrift 3,80 €, mit Rückschein 6,00 €. Welches du für Kündigung und Frist brauchst.",
+   "lead": "Ein normaler Brief als Einwurf-Einschreiben kostet ab dem 1. Januar 2027 3,50 €. Mit Unterschrift sind es 3,80 €, mit Rückschein 6,00 €. Für Kündigungen reicht meist das Einwurf-Einschreiben, weil es auch ankommt, wenn niemand zu Hause ist.",
    "sections": [
     [
-     "Preise (zusätzlich zum Porto)",
+     "Welches Einschreiben brauchst du?",
      [
-      "Einschreiben Einwurf: 2,35 €.",
-      "Einschreiben (persönlich): 2,65 €.",
-      "Rückschein: 4,85 €.",
-      "Einschreiben Wert: 4,45 € – Haftung bis 100 € Bargeld oder 500 € Ware, nur in der Filiale."
+      "Kündigung oder Frist: Einwurf. Ist der Empfänger nicht da, liegt der Brief trotzdem im Kasten. Ein Einschreiben mit Unterschrift kann er dagegen einfach nicht abholen.",
+      "Du brauchst die Unterschrift als Beweis: Rückschein.",
+      "Bei sehr wichtigen Briefen hilft ein Zeuge, der den Brief liest und den Einwurf beim Empfänger beobachtet."
      ]
     ],
     [
-     "Beispiel",
+     "So verschickst du es",
      [
-      "Standardbrief als Einwurf-Einschreiben: 0,95 € + 2,35 € = 3,30 €."
+      "1. Brief frankieren. Zum normalen Porto kommt der Zuschlag dazu.",
+      "2. Marke in der Filiale oder online kaufen.",
+      "3. Beleg mit der Nummer aufheben.",
+      "4. Zustellung online prüfen und den Nachweis gleich speichern oder ausdrucken."
+     ]
+    ],
+    [
+     "Warum wird es teurer?",
+     [
+      "Nur das Porto steigt, für den normalen Brief von 0,95 € auf 1,15 €. Die Zuschläge bleiben gleich: 2,35 € für Einwurf, 2,65 € mit Unterschrift, 4,85 € mit Rückschein.",
+      "Alle neuen Portopreise: /wissen/porto-2027-brief-paket-preise/"
      ]
     ]
    ],
    "faq": [
     [
-     "Was kostet ein Einschreiben Einwurf?",
-     "2,35 € plus Porto – als Standardbrief 3,30 €."
+     "Was kostet ein Einwurf-Einschreiben 2027?",
+     "3,50 € für einen normalen Brief bis 20 g."
     ],
     [
-     "Wann brauche ich einen Rückschein?",
-     "Wenn du die Unterschrift des Empfängers als Nachweis zurückhaben willst."
+     "Was kostet ein Einschreiben mit Rückschein 2027?",
+     "6,00 € für einen normalen Brief."
+    ],
+    [
+     "Welches Einschreiben ist für eine Kündigung besser?",
+     "Meist das Einwurf-Einschreiben. Es gilt auch dann als eingeworfen, wenn niemand zu Hause ist."
     ]
    ],
    "sources": [
     [
-     "Deutsche Post: Porto für Briefe in Deutschland",
-     "https://www.deutschepost.de/de/b/briefe-in-deutschland.html"
+     "Bähr Verpackung: Briefporto 2027",
+     "https://www.baehr-verpackung.de/packwissen/briefporto/"
+    ],
+    [
+     "briefsenden.com: Einschreiben, Arten und Kosten 2027",
+     "https://www.briefsenden.com/ratgeber/einschreiben"
+    ],
+    [
+     "DHL Group: Briefporto und Produkte zum 1. Januar 2027",
+     "https://group.dhl.com/de/presse/pressemitteilungen/2026/deutsche-post-ag-passt-briefporto-und-produkte-zum-ersten-januar-2027-an.html"
     ]
    ],
    "links": [
+    "/wissen/porto-2027-brief-paket-preise/",
     "/wissen/briefporto-2026/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Was kostet ein Einschreiben? (Brief bis 20 g)",
+    "cols": [
+     "Art",
+     "Ab 01.01.2027",
+     "So läuft es ab"
+    ],
+    "rows": [
+     [
+      "Einwurf",
+      "3,50 €",
+      "Der Zusteller wirft den Brief ein und notiert es. Bisher 3,30 €."
+     ],
+     [
+      "Mit Unterschrift",
+      "3,80 €",
+      "Der Empfänger muss unterschreiben. Bisher 3,60 €."
+     ],
+     [
+      "Mit Rückschein",
+      "6,00 €",
+      "Du bekommst die Unterschrift per Post zurück. Bisher 5,80 €."
+     ],
+     [
+      "Wert",
+      "5,60 €",
+      "Für wertvollen Inhalt, nur in der Filiale. Bisher 5,40 €."
+     ]
+    ]
+   },
+   "updated": "2026-12-30"
   },
   {
    "slug": "dhl-paeckchen-oder-paket",
-   "title": "DHL Päckchen oder Paket: Was ist der Unterschied?",
-   "desc": "DHL-Päckchen (ab 4,19 €) haben keine Sendungsverfolgung und keine Haftung. Pakete (ab 6,19 €) sind verfolgbar und versichert. Für Wertsachen immer Paket.",
-   "lead": "Kurze Antwort: Ein DHL-Päckchen ist günstiger (S 4,19 €, M 5,19 €, bis 2 kg), hat aber keine Sendungsverfolgung und keine Haftung. Ein Paket kostet ab 6,19 € (2 kg, online) und enthält beides. Verschickst du etwas Wertvolles oder verkaufst online, nimm ein Paket – sonst kannst du die Zustellung nicht nachweisen.",
+   "title": "DHL Päckchen oder Paket? Der Unterschied ab 2027",
+   "desc": "Ab 2027 hat auch das DHL-Päckchen eine Sendungsverfolgung, darf aber nur 1 kg wiegen. Wann das Päckchen reicht und wann du ein Paket brauchst.",
+   "lead": "Nimm ein Päckchen, wenn der Inhalt höchstens 1 kg wiegt und weniger als 20 € wert ist. Sonst nimm ein Paket. Ab dem 1. Januar 2027 haben beide eine Sendungsverfolgung. Ein Päckchen ist aber nur bis 20 € abgesichert.",
    "sections": [
     [
-     "Päckchen",
+     "Für private Verkäufer",
      [
-      "S: 35 × 25 × 10 cm, bis 2 kg – 4,19 €.",
-      "M: 60 × 30 × 15 cm, bis 2 kg – 5,19 €.",
-      "Keine Sendungsverfolgung, keine Haftung."
+      "Verkaufst du etwas für mehr als 20 €, nimm ein Paket. Das Päckchen M ist nur 1 € billiger, und bei Verlust bleibst du sonst auf dem Rest sitzen.",
+      "Heb den Einlieferungsbeleg auf, bis der Käufer die Ware hat. eBay und PayPal fragen im Streitfall nach der Sendungsnummer."
      ]
     ],
     [
-     "Paket",
+     "Bis Ende 2026",
      [
-      "2 kg: 6,19 € (nur online) · 5 kg: 7,69 € · 10 kg: 10,49 €.",
-      "Mit Sendungsverfolgung und Haftung."
-     ]
-    ],
-    [
-     "Für Verkäufer",
-     [
-      "eBay und PayPal prüfen bei „nicht erhalten“ die Sendungsverfolgung – ohne Tracking kein Nachweis."
+      "Bis zum 31. Dezember 2026 darf ein Päckchen noch 2 kg wiegen, hat aber keine Sendungsverfolgung und keine Absicherung."
      ]
     ]
    ],
    "faq": [
     [
      "Hat ein DHL-Päckchen Sendungsverfolgung?",
-     "Nein."
+     "Ab dem 1. Januar 2027 ja."
+    ],
+    [
+     "Wie schwer darf ein Päckchen sein?",
+     "Ab 2027 höchstens 1 kg, vorher 2 kg."
     ],
     [
      "Was kostet das günstigste DHL-Paket?",
-     "6,19 € für 2 kg, nur online."
+     "6,19 € bis 2 kg, wenn du die Marke online kaufst."
     ]
    ],
    "sources": [
     [
-     "DHL: Preise national",
-     "https://www.dhl.de/de/privatkunden/pakete-versenden/deutschlandweit-versenden/preise-national.html"
+     "Deutsche Post: Änderungen 2027",
+     "https://www.deutschepost.de/de/a/aenderungen2027.html"
     ],
     [
-     "eBay: Grundsatz zum eBay-Käuferschutz",
-     "https://www.ebay.de/help/policies/ebay-money-back-guarantee-policy/grundsatz-zum-ebaykuferschutz?id=4210"
+     "inside digital: Neue Preise für Briefe und Pakete 2027",
+     "https://www.inside-digital.de/news/briefe-und-pakete-werden-2027-teurer-post-dhl"
+    ],
+    [
+     "web.de: Was sich für Verbraucher im Januar ändert",
+     "https://web.de/magazine/ratgeber/finanzen-verbraucher/mindestlohn-stromsteuer-hoeherekosten-januar-2027-43042990"
     ]
    ],
    "links": [
+    "/wissen/porto-2027-brief-paket-preise/",
     "/wissen/dhl-paketpreise-2026/",
     "/wissen/guenstigster-paketdienst-2026/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Päckchen und Paket im Vergleich (ab 01.01.2027)",
+    "cols": [
+     "Sendung",
+     "Online-Preis",
+     "Gut zu wissen"
+    ],
+    "rows": [
+     [
+      "Päckchen S",
+      "4,49 €",
+      "bis 1 kg, 35 × 25 × 5 cm, abgesichert bis 20 €"
+     ],
+     [
+      "Päckchen M",
+      "5,19 €",
+      "bis 1 kg, 60 × 30 × 15 cm, abgesichert bis 20 €"
+     ],
+     [
+      "Paket 2 kg",
+      "6,19 €",
+      "60 × 30 × 15 cm, abgesichert bis 500 €"
+     ],
+     [
+      "Paket 5 kg",
+      "7,69 €",
+      "bis 120 × 60 × 60 cm, abgesichert bis 500 €"
+     ]
+    ]
+   },
+   "updated": "2026-12-30"
   },
   {
    "slug": "netflix-zusatzmitglied",
@@ -14412,7 +14608,7 @@
    "slug": "deutschlandticket-2027-preis-kuendigen",
    "title": "Deutschlandticket 2027: Preis, Kündigung und Bahn-Frist",
    "desc": "Ab Januar 2027 kostet das Deutschlandticket 66,80 € statt 63 €. Bahn-Abos ohne Zustimmung enden am 31. Dezember. So reaktivierst oder kündigst du rechtzeitig.",
-   "lead": "Kurze Antwort: Das Deutschlandticket kostet ab dem 1. Januar 2027 66,80 € im Monat, bisher sind es 63 €. Hast du dein Abo bei der Deutschen Bahn und der Erhöhung nicht zugestimmt, endet es am 31. Dezember 2026. Bis dahin kannst du es im DB Navigator oder im Aboportal noch reaktivieren.",
+   "lead": "Das Deutschlandticket kostet ab dem 1. Januar 2027 66,80 € im Monat, bisher sind es 63 €. Hast du dein Abo bei der Deutschen Bahn und der Erhöhung nicht zugestimmt, endet es am 31. Dezember 2026. Bis dahin kannst du es im DB Navigator oder im Aboportal noch reaktivieren.",
    "sections": [
     [
      "Was kostet das Ticket 2027?",
@@ -14492,13 +14688,44 @@
     "/geld/ratgeber/was-aendert-sich-2027-geld/",
     "/geld/ratgeber/minijob-2027-verdienstgrenze/"
    ],
-   "figures": []
+   "figures": [],
+   "updated": "2026-12-30",
+   "table": {
+    "h": "Deutschlandticket 2027 auf einen Blick",
+    "cols": [
+     "Frage",
+     "Antwort",
+     "Details"
+    ],
+    "rows": [
+     [
+      "Preis ab Januar",
+      "66,80 €",
+      "im Monat, bisher 63 €"
+     ],
+     [
+      "Preis im Jahr",
+      "801,60 €",
+      "bisher 756 €"
+     ],
+     [
+      "Jobticket",
+      "63,46 €",
+      "davon zahlt der Arbeitgeber mindestens 25 %"
+     ],
+     [
+      "Kündigen",
+      "bis zum 10.",
+      "dann endet es am Monatsende"
+     ]
+    ]
+   }
   },
   {
    "slug": "porto-2027-brief-paket-preise",
    "title": "Porto 2027: Neue Preise für Briefe und DHL-Pakete",
    "desc": "Ab 1. Januar 2027 kostet der Standardbrief 1,15 € statt 0,95 €. Alle neuen Preise für Briefe, Warensendung, Päckchen und Pakete und wie du beim Versand sparst.",
-   "lead": "Kurze Antwort: Ab dem 1. Januar 2027 kosten Standardbrief und Postkarte 1,15 € statt 0,95 €. Der Großbrief steigt auf 2,35 €, die Warensendung bis 1 kg auf 3,10 €. Auch DHL-Pakete werden teurer, vor allem in der Filiale. Mit der Online-Marke zahlst du weniger. Bis zum 31. Dezember 2026 gelten noch die alten Preise.",
+   "lead": "Ab dem 1. Januar 2027 kosten Standardbrief und Postkarte 1,15 € statt 0,95 €. Der Großbrief steigt auf 2,35 €, die Warensendung bis 1 kg auf 3,10 €. Auch DHL-Pakete werden teurer, vor allem in der Filiale. Mit der Online-Marke zahlst du weniger. Bis zum 31. Dezember 2026 gelten noch die alten Preise.",
    "sections": [
     [
      "Briefe ab 1. Januar 2027",
@@ -14529,7 +14756,7 @@
       "Paket bis 10 kg: Filiale 12,49 €, online 11,49 €.",
       "Paket bis 20 kg: Filiale 20,99 €, online 19,99 €.",
       "Paket bis 31,5 kg: Filiale 25,99 €, online 24,99 €.",
-      "Neu bei Päckchen: Sie dürfen höchstens 1 kg wiegen, haben aber eine Sendungsverfolgung und sind bis 20 € abgesichert."
+      "Neu bei Päckchen: Sie dürfen höchstens 1 kg wiegen, Größe S nur noch 5 cm hoch sein. Dafür haben sie eine Sendungsverfolgung und sind bis 20 € abgesichert."
      ]
     ],
     [
@@ -14589,9 +14816,67 @@
     "/wissen/gls-paketpreise-2027/",
     "/wissen/guenstigster-paketdienst-2026/",
     "/wissen/dhl-paketpreise-2026/",
-    "/wissen/sammelkarten-versenden/"
+    "/wissen/sammelkarten-versenden/",
+    "/wissen/einschreiben-einwurf-oder-persoenlich/",
+    "/wissen/briefporto-2026/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Briefporto alt und neu",
+    "cols": [
+     "Sendung",
+     "Ab 01.01.2027",
+     "Bisher"
+    ],
+    "rows": [
+     [
+      "Postkarte",
+      "1,15 €",
+      "bisher 0,95 €"
+     ],
+     [
+      "Standardbrief bis 20 g",
+      "1,15 €",
+      "bisher 0,95 €"
+     ],
+     [
+      "Kompaktbrief bis 50 g",
+      "1,25 €",
+      "bisher 1,10 €"
+     ],
+     [
+      "Großbrief",
+      "2,35 €",
+      "bisher 1,80 €"
+     ],
+     [
+      "Maxibrief",
+      "5,00 €",
+      "bisher 2,90 €"
+     ],
+     [
+      "Warensendung bis 1 kg",
+      "3,10 €",
+      "bisher 2,70 €"
+     ],
+     [
+      "Warensendung bis 2 kg",
+      "4,00 €",
+      "bisher 3,55 €"
+     ],
+     [
+      "Päckchen S (online)",
+      "4,49 €",
+      "bisher 4,19 €"
+     ],
+     [
+      "Paket bis 5 kg (online)",
+      "7,69 €",
+      "bisher 7,69 €"
+     ]
+    ]
+   },
+   "updated": "2026-12-30"
   },
   {
    "slug": "amazon-30-euro-gutschein-januar-2027-einloesen",

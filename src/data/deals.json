@@ -3,6 +3,63 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "boat-caravan-soft-wc-papier-4-rollen-selbstaufloesendes-campin-pi5a",
+      "asin": "B00HNRPI5A",
+      "brand": "YACHTICON",
+      "cat": "home",
+      "now": 6.95,
+      "was": 9.95,
+      "title": {
+        "de": "Boat & Caravan Soft Camping-Toilettenpapier, 4 Rollen, selbstauflösend",
+        "en": "Boat & Caravan Soft camping toilet paper, 4 rolls, dissolves by itself"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 30.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Team Outdoor (Marketplace).",
+        "en": "Amazon price via Amazon API on 30.12.2026; reference = was-price per Amazon. Sold by Team Outdoor (marketplace)."
+      },
+      "added": "2026-12-30T17:22:00+01:00",
+      "checked": "2026-12-30T17:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
+      "id": "anker-soundcore-2-by-bluetooth-lautsprecher-duale-bass-treiber-vf6s",
+      "asin": "B09944VF6S",
+      "brand": "Anker",
+      "cat": "speaker",
+      "now": 35.99,
+      "was": 49.99,
+      "title": {
+        "de": "Anker Soundcore 2 Bluetooth-Lautsprecher, 24 Stunden Akku",
+        "en": "Anker Soundcore 2 Bluetooth speaker, 24-hour battery"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 30.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch AnkerDirect DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 30.12.2026; reference = list price (RRP) per Amazon. Sold by AnkerDirect DE (marketplace)."
+      },
+      "added": "2026-12-30T17:22:00+01:00",
+      "checked": "2026-12-30T17:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
+      "id": "samsung-oled-s85h-4k-48-zoll-121-cm-uhd-fernseher-smart-tv-202-1rxh",
+      "asin": "B0GXZK1RXH",
+      "brand": "Samsung",
+      "cat": "tv",
+      "now": 754.4,
+      "was": 949.99,
+      "title": {
+        "de": "Samsung OLED S85H 4K-Fernseher, 48 Zoll (2026)",
+        "en": "Samsung OLED S85H 4K TV, 48 inch (2026)"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 30.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 30.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-30T17:22:00+01:00",
+      "checked": "2026-12-30T17:22:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
       "id": "cecotec-saugroboter-mit-wischfunktion-conga-m60-dark-15000-pa-lb1h",
       "asin": "B0GHRWLB1H",
       "brand": "Cecotec",
