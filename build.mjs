@@ -407,8 +407,13 @@ function buildShopIndex(lang){
    Rückgängig: GOOGLE_DUENN immer false liefern. Shop-/EN-Gutscheinseiten ohne Inhalt: idx direkt an der jeweiligen Seite. */
 /* 30.12.: Außerhalb der Saison (27.12. bis 31.08.) zusätzlich die Unterseiten von Black Friday und Adventskalender; die Hauptseiten bleiben. Kommt am 01.09. von selbst zurück. */
 const NEBENSAISON = (() => { const [m, t] = new Intl.DateTimeFormat("en-CA", {month:"2-digit", day:"2-digit", timeZone:"Europe/Berlin"}).format(new Date()).split("-").map(Number); return m < 9 || (m === 12 && t >= 27); })();
-const SAISON_SEITE = path => /^\/(black-friday|adventskalender-angebote)\/[^/]+\/$/.test(path);
+const SAISON_SEITE = path => /^\/(black-friday|adventskalender-angebote)\/[^/]+\/$/.test(path)
+  || /^\/black-friday-[a-z-]+\/$/.test(path) || /^\/en\/[a-z-]+-black-friday(-germany)?\/$/.test(path)
+  || /^\/(geschenke|en\/gifts)\/(last-minute-geschenke|weihnachtsgeschenke|wichtelgeschenke)\/$/.test(path)
+  || /^\/wissen\/(amazon-geschenkkarte-last-minute-weihnachten|last-minute-geschenke-weihnachten|paket-weihnachten|spielzeug-angebote-weihnachten|vegan-geschenke-weihnachten|weihnachten-bestellen|weihnachtsgeschenke-unter|wichtelgeschenke-unter)[^/]*\/$/.test(path);
 const GOOGLE_DUENN = (lang, path) => (NEBENSAISON && SAISON_SEITE(path)) || /^\/reseller\/pokemon-preisindex\/[^/]+\/[^/]+\/$/.test(path)
+  || /^\/en\/gifts\/geschenke-[^/]+\/$/.test(path)
+  || (/^\/(marke|en\/brand)\/[^/]+\/$/.test(path) && brandLive(path.split("/").at(-2)).length < 3)
   || (lang === "en" && /^\/en\/deals\/[^/]+\/$/.test(path) && !GUIDES[path.split("/")[3]]);
 function layout({lang, pathFor, title, description, body, ld = [], bodyClass = "", type = "website", noindex = false, idx = "", scripts = [], image = "", single = false, lastmod = "", esPath = ""}){
   if (!noindex && !idx) { try { if (GOOGLE_DUENN(lang, pathFor(lang) || "")) idx = "google"; } catch (e) {} }
@@ -593,7 +598,7 @@ const impulse = d => NP(d) ? 0 : d.now <= 50 ? 8 : d.now <= 100 ? 4 : 0;
 const topScore = d => pct(d) + (d.low ? 10 : 0) + impulse(d) + 40 * Math.exp(-Math.max(0, NOW_MS - new Date(d.added).getTime()) / 36e5 / 36);
 const sorted = DATA.deals.slice().sort((a,b) => topScore(b) - topScore(a));
 const ORG_SAMEAS = [SOCIAL.wa, SOCIAL.tg, SOCIAL.fb, EBAY_SHOP, "https://www.instagram.com/perldeals/", "https://www.tiktok.com/@perldeals", "https://de.pinterest.com/perldeals/", "https://www.linkedin.com/company/perldeals/"];
-const ORG = {"@type":"Organization","@id":`${BASE}/#org`,"name":"perldeals","alternateName":"perldeals.com","url":`${BASE}/`,"logo":{"@type":"ImageObject","url":`${BASE}/assets/logo.png`,"width":720,"height":720},"image":`${BASE}/assets/logo.png`,"description":"perldeals ist ein unabhängiges Deal-Portal aus Georgsmarienhütte: täglich geprüfte Angebote von Amazon, eBay, OTTO, Alternate und weiteren Shops, mit Preisverlauf, Preisalarm und ohne Fake-Rabatte.","email":SITE.email,"telephone":SITE.phone,"foundingDate":"2026-10","founder":{"@type":"Person","@id":`${BASE}/ueber-uns/#nico`,"name":"Nico Bökenkröger"},"address":{"@type":"PostalAddress","streetAddress":SITE.street,"postalCode":SITE.zip,"addressLocality":SITE.city,"addressCountry":"DE"},"vatID":SITE.vatId,"areaServed":"DE","knowsLanguage":["de","en"],"sameAs":ORG_SAMEAS};
+const ORG = {"@type":"Organization","@id":`${BASE}/#org`,"name":"perldeals","alternateName":"perldeals.com","url":`${BASE}/`,"logo":{"@type":"ImageObject","url":`${BASE}/assets/logo.png`,"width":720,"height":720},"image":`${BASE}/assets/logo.png`,"description":"perldeals ist ein unabhängiges Deal-Portal aus Georgsmarienhütte: täglich geprüfte Angebote von Amazon, eBay, OTTO, Alternate und weiteren Shops, mit Preisverlauf, Preisalarm und Fake-Rabatt-Check.","email":SITE.email,"telephone":SITE.phone,"foundingDate":"2026-10","founder":{"@type":"Person","@id":`${BASE}/ueber-uns/#nico`,"name":"Nico Bökenkröger"},"address":{"@type":"PostalAddress","streetAddress":SITE.street,"postalCode":SITE.zip,"addressLocality":SITE.city,"addressCountry":"DE"},"vatID":SITE.vatId,"areaServed":"DE","knowsLanguage":["de","en"],"sameAs":ORG_SAMEAS};
 const VERSION = (await import("node:crypto")).createHash("md5").update(fs.readdirSync(`${SRC}/assets`).filter(f => /\.(css|js)$/.test(f)).sort().map(f => fs.readFileSync(`${SRC}/assets/${f}`, "utf8")).join("")).digest("hex").slice(0, 8);
 const pages = [];
 
@@ -856,7 +861,7 @@ function buildShop(lang, k){
   const S = SHOPS[k], u = UI[lang], de = lang==="de";
   const list = sorted.filter(d => shopKey(d) === k);
   const h = de ? `${S.name} Angebote` : `${S.name} deals`;
-  const desc = de ? `Aktuelle ${S.name}-Angebote mit Preisverlauf: ${list.length} geprüfte Deals, mehrmals täglich aktualisiert. Ohne Fake-Rabatte.` : `Current ${S.name} deals with price history: ${list.length} checked deals, updated several times a day. No fake discounts.`;
+  const desc = de ? `Aktuelle ${S.name}-Angebote mit Preisverlauf: ${list.length} geprüfte Deals, mehrmals täglich aktualisiert.` : `Current ${S.name} deals with price history: ${list.length} checked deals, updated several times a day. No fake discounts.`;
   const cr = crumbs(lang, [[u.home, R.home[lang]], [h]]);
   const others = Object.keys(SHOPS).filter(x => x !== k).map(x => `<a class="chip" href="${R.shop[lang](x)}">${esc(SHOPS[x].name)}</a>`).join("");
   const faq = de ? [[`Wie aktuell sind die ${S.name}-Angebote?`, `Wir suchen mehrmals täglich nach neuen Deals und entfernen abgelaufene Angebote. Der Preis bei jedem Deal gilt zum angegebenen Zeitpunkt, im Shop kann er sich inzwischen geändert haben.`],[`Sind die Rabatte echt?`, `Wir vergleichen den Preis mit dem Vorpreis des Shops und, sobald vorhanden, mit unserem eigenen Preisverlauf. Deals mit auffällig aufgeblähtem Vergleichspreis nehmen wir nicht auf.`],[`Kostet mich der Kauf über perldeals mehr?`, `Nein. Wir erhalten bei Käufen über unsere Links ggf. eine Provision, der Preis bleibt für dich gleich.`]]
@@ -1307,7 +1312,7 @@ function buildBFSub(c){
     [`Wie finde ich die besten ${name}-Deals?`, `Auf dieser Seite sammeln wir geprüfte ${name}-Angebote aus vielen Shops, sortiert nach Ersparnis. Mit dem Deal-Alarm bekommst du neue Deals per E-Mail.`]];
   const body = `<div class="wrap">${cr.html}<div class="article-head"><div class="eyebrow">Black Friday 2026 · ${esc(name)}</div><h1>Black Friday ${esc(name)} 2026: die besten Angebote</h1>
     <div class="updated"><span>${list.length === 1 ? "1 geprüfter Deal" : `${list.length} geprüfte Deals`}</span>${maxPct?`<span>bis −${maxPct} %</span>`:""}${days?`<span>noch ${days} Tage bis Black Friday</span>`:""}<span>Stand ${fmtDay(DATA.updated,"de")}</span></div>
-    <p class="prose">Hier sammeln wir die besten ${esc(name)}-Angebote rund um Black Friday und Cyber Monday 2026, gegen den Preisverlauf geprüft und mehrmals täglich aktualisiert. Fake-Rabatte mit aufgeblähten Streichpreisen lassen wir weg.</p>${subBox("de", "blackfriday")}</div></div>
+    <p class="prose">Hier sammeln wir die besten ${esc(name)}-Angebote rund um Black Friday und Cyber Monday 2026, gegen den Preisverlauf geprüft und mehrmals täglich aktualisiert. Auf jeder Deal-Seite steht, womit wir den Preis vergleichen.</p>${subBox("de", "blackfriday")}</div></div>
     ${list.length ? grid(list.slice(0, 24), "de", "h2", `Aktuelle ${name}-Deals`) : `<div class="wrap"><p>Gerade gibt es keinen geprüften ${esc(name)}-Deal. Aktiviere den Deal-Alarm, dann verpasst du den ersten nicht.</p></div>`}
     <div class="wrap">${u1.length ? `<section class="section"><h2>${esc(name)} unter ${p1} €</h2><ul class="link-list">${u1.slice(0,10).map(d => `<li><a href="${R.deal.de(d.id)}">${esc(d.title.de)}</a>${NP(d) ? "" : ` – ${eur(d.now,"de")} statt ${eur(d.was,"de")}`}</li>`).join("")}</ul></section>` : ""}
     ${u2.length ? `<section class="section"><h2>${esc(name)} unter ${p2} €</h2><ul class="link-list">${u2.slice(0,10).map(d => `<li><a href="${R.deal.de(d.id)}">${esc(d.title.de)}</a>${NP(d) ? "" : ` – ${eur(d.now,"de")} statt ${eur(d.was,"de")}`}</li>`).join("")}</ul></section>` : ""}
@@ -2208,7 +2213,7 @@ function buildTopic(T){
   const faq = [
     [`Wann gibt es ${T.kw} am günstigsten?`, `Viele Preise fallen rund um Aktionstage wie den Black Friday (nächster: 26. November 2027), die Cyber Week und den Prime Day sowie wenn ein Nachfolgemodell erscheint. Mit dem Preisalarm von perldeals bekommst du Bescheid, sobald ein Preis fällt.`],
     [`Wie viele ${T.kw}-Deals gibt es gerade?`, live.length ? `Aktuell listen wir ${live.length} geprüfte Angebote${maxPct?`, mit bis zu ${maxPct} % Rabatt`:""}${minPrice?` und ab ${eur(minPrice,"de")}`:""}. Stand: ${STAMP("de")} Uhr.` : `Gerade gibt es keinen geprüften Deal. Wir suchen mehrmals täglich nach neuen Angeboten.`],
-    [`Wie prüft perldeals die Angebote?`, `Wir vergleichen den aktuellen Preis mit dem Preisverlauf und mit anderen Shops. Deals mit Fake-Rabatten (künstlich hoher Streichpreis) nehmen wir nicht auf. Die Links sind Affiliate-Links, für dich ändert sich der Preis nicht.`]
+    [`Wie prüft perldeals die Angebote?`, `Auf jeder Deal-Seite steht, womit wir den Preis vergleichen, zum Beispiel mit der UVP. Dazu siehst du den Preisverlauf. Haben wir den Streichpreis zuletzt nie gesehen, weisen wir dich darauf hin. Die Links sind Affiliate-Links, für dich ändert sich der Preis nicht.`]
   ];
   const sib = TOPICS.filter(x => x.slug !== T.slug && x.group === T.group && topicIndexed(x)).slice(0, 12);
   const links = [
@@ -2227,7 +2232,7 @@ function buildTopic(T){
     <section class="section faq"><h2>Häufige Fragen</h2>${faq.map(f => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</section>
     ${sib.length ? `<section class="section"><h2>Verwandte Angebote</h2>${topicChips(sib)}</section>` : ""}
     ${followBox("de")}</div>`;
-  const desc = live.length ? `${live.length} geprüfte ${T.kw}-Angebote im ${MONTH_DE}${maxPct?`, bis zu ${maxPct} % Rabatt`:""}. Mit Preisverlauf, Preisalarm und ohne Fake-Rabatte. Täglich aktualisiert.` : `${T.kw}-Angebote mit Preisverlauf und Preisalarm. ${T.intro}`;
+  const desc = live.length ? `${live.length} geprüfte ${T.kw}-Angebote im ${MONTH_DE}${maxPct?`, bis zu ${maxPct} % Rabatt`:""}. Mit Preisverlauf und Preisalarm. Täglich aktualisiert.` : `${T.kw}-Angebote mit Preisverlauf und Preisalarm. ${T.intro}`;
   layout({lang:"de", single:!TOPICS_EN[T.slug], pathFor:l => l === "en" && TOPICS_EN[T.slug] ? TOPIC_EN_PATH(T) : TOPIC_PATH(T.slug), title:`${T.h} ${MONTH_DE} · perldeals`, description:desc, body, ld, noindex:!indexed,
     image: live[0] && fs.existsSync(`${SRC}/assets/og/deal/${live[0].id}.jpg`) ? `/assets/og/deal/${live[0].id}.jpg` : ""});
 }
@@ -2252,7 +2257,7 @@ function buildBrand(b){
     [`Wann ist ${b.name} am günstigsten?`, `Rund um Black Friday (nächster: 26. November 2027), Cyber Monday und Prime Day sowie beim Erscheinen neuer Modelle sinken die Preise oft deutlich. Der Preisverlauf auf jeder Deal-Seite zeigt dir, ob der Preis wirklich gut ist.`]
   ];
   const body = `<div class="wrap">${cr.html}<div class="feed-head" style="display:block"><div class="eyebrow">Marke · ${esc(MONTH_DE)}</div><h1>${esc(b.name)} Angebote ${esc(MONTH_DE)}</h1>
-    <p class="lead">Alle geprüften ${esc(b.name)}-Deals auf einen Blick${cats.length?`: ${esc(cats.join(", "))}`:""}. Wir vergleichen jeden Preis mit dem Preisverlauf, Fake-Rabatte fliegen raus.</p>
+    <p class="lead">Alle geprüften ${esc(b.name)}-Deals auf einen Blick${cats.length?`: ${esc(cats.join(", "))}`:""}. Beim Deal siehst du den Preisverlauf und womit wir den Preis vergleichen.</p>
     <p class="topic-facts">${live.length ? `<strong>${live.length} ${live.length===1?"Deal":"Deals"}</strong>${maxPct?` · bis −${maxPct} %`:""} · Stand ${STAMP("de")} Uhr` : "Gerade kein geprüfter Deal."}</p></div></div>
     ${live.length ? grid(live, "de", "h2", `Aktuelle ${b.name}-Deals`) : ""}
     <div class="wrap">${tps.length ? `<section class="section"><h2>${esc(b.name)} nach Produktart</h2>${topicChips(tps)}</section>` : ""}
@@ -3597,7 +3602,7 @@ function buildTopicEn(T){
   const faq = [
     [`When are ${E.kw} deals cheapest in Germany?`, `Prices often drop around shopping events such as Black Friday (next: 26 November 2027), Cyber Week and Prime Day, and when a successor model comes out. With a perldeals price alert you get an email as soon as a price falls.`],
     [`How many ${E.kw} deals are there right now?`, live.length ? `We currently list ${live.length} checked offers${maxPct?`, with up to ${maxPct}% off`:""}${minPrice?` and from ${eur(minPrice,"en")}`:""}. As of ${STAMP("en")}.` : `There is no checked deal right now. We look for new offers several times a day.`],
-    [`How does perldeals check deals?`, `We compare the current price with the price history and other shops. Deals with fake discounts (an inflated strike-through price) are left out. Links are affiliate links; your price stays the same.`]
+    [`How does perldeals check deals?`, `Every deal page states what we compare the price with, for example the list price (UVP). You also see the price history. If we never saw the strike-through price recently, we tell you. Links are affiliate links; your price stays the same.`]
   ];
   const sib = TOPICS.filter(x => x.slug !== T.slug && x.group === T.group && topicIndexed(x) && TOPICS_EN[x.slug]).slice(0, 12);
   const ld = [{"@context":"https://schema.org", ...cr.ld}, faqLd(faq), {"@context":"https://schema.org","@type":"ItemList","name":E.h,"numberOfItems":live.length,"itemListElement":live.slice(0,20).map((d,i)=>({"@type":"ListItem","position":i+1,"url":BASE+R.deal.en(d.id),"name":d.title.en}))}];
@@ -3611,7 +3616,7 @@ function buildTopicEn(T){
     <section class="section faq"><h2>FAQ</h2>${faq.map(f => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</section>
     ${sib.length ? `<section class="section"><h2>Related deals</h2>${topicChipsEn(sib)}</section>` : ""}
     ${followBox("en")}</div>`;
-  const desc = live.length ? `${live.length} checked ${E.kw} deals in Germany, ${MONTH_EN}${maxPct?`, up to ${maxPct}% off`:""}. With price history, price alerts and no fake discounts. Updated daily.` : `${E.kw} deals in Germany with price history and price alerts. ${E.intro}`;
+  const desc = live.length ? `${live.length} checked ${E.kw} deals in Germany, ${MONTH_EN}${maxPct?`, up to ${maxPct}% off`:""}. With price history and price alerts. Updated daily.` : `${E.kw} deals in Germany with price history and price alerts. ${E.intro}`;
   layout({lang:"en", pathFor:l => l === "de" ? TOPIC_PATH(T.slug) : TOPIC_EN_PATH(T), title:`${E.title} · perldeals`, description:desc, body, ld, noindex:!indexed,
     image: live[0] && fs.existsSync(`${SRC}/assets/og/deal/${live[0].id}.jpg`) ? `/assets/og/deal/${live[0].id}.jpg` : ""});
 }
@@ -3635,7 +3640,7 @@ function buildBrandEn(b){
     [`When is ${b.name} cheapest?`, `Around Black Friday (next: 26 November 2027), Cyber Monday and Prime Day, and when new models launch, prices often drop noticeably. The price history on every deal page shows whether a price is really good.`]
   ];
   const body = `<div class="wrap">${cr.html}<div class="feed-head" style="display:block"><div class="eyebrow">Brand · ${esc(MONTH_EN)}</div><h1>${esc(b.name)} deals in Germany ${esc(MONTH_EN)}</h1>
-    <p class="lead">All checked ${esc(b.name)} deals at a glance${cats.length?`: ${esc(cats.join(", "))}`:""}. We compare every price with its price history, fake discounts are left out.</p>
+    <p class="lead">All checked ${esc(b.name)} deals at a glance${cats.length?`: ${esc(cats.join(", "))}`:""}. Each deal shows the price history and what we compare the price with.</p>
     <p class="topic-facts">${live.length ? `<strong>${live.length} ${live.length===1?"deal":"deals"}</strong>${maxPct?` · up to −${maxPct}%`:""} · as of ${STAMP("en")}` : "No checked deal right now."}</p></div></div>
     ${live.length ? grid(live, "en", "h2", `Current ${b.name} deals`) : ""}
     <div class="wrap">${oldListEn(old, 10)}
