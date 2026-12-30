@@ -2279,6 +2279,7 @@ for (const f of ["wissen-extra.json", "vegan-guides.json"]) {
 { const M = new Intl.DateTimeFormat("de-DE", {month:"long", year:"numeric", timeZone:"Europe/Berlin"}).format(new Date());
   const neu = v => typeof v === "string" ? v.replace(/(?<!\d\. ?)Dezember 2026/g, M).replace(/ ?\(Text-Stand [\d.]+\)/g, "") : Array.isArray(v) ? v.map(neu) : v;
   WISSEN.items.filter(w => /-dezember-2026$/.test(w.slug) && /angebote/.test(w.slug)).forEach(w => { for (const k of ["title","desc","lead","sections","faq"]) if (w[k]) w[k] = neu(w[k]); }); }
+WISSEN.items.forEach(w => { if (w.lead) w.lead = w.lead.replace(/^Kurze Antwort: ?/, ""); }); /* 30.12.: Einleitung ohne "Kurze Antwort:" */
 const VEGAN_G = fs.existsSync(`${SRC}/data/vegan-guides.json`) ? JSON.parse(fs.readFileSync(`${SRC}/data/vegan-guides.json`, "utf8")) : null;
 /* Eigene Illustrationen in Ratgebern (Nico 05.11.): figures = [[Abschnitt-Index, Pfad, alt, Bildunterschrift]] */
 const figSize = src => { try { const s = fs.readFileSync(`${SRC}${src}`, "utf8").slice(0, 400); const m = s.match(/viewBox="0 0 (\d+) (\d+)"/); return m ? ` width="${m[1]}" height="${m[2]}"` : ""; } catch (e) { return ""; } };

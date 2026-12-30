@@ -3,6 +3,63 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "cuisinart-1-7l-glas-wasserkocher-mit-variabler-temperaturregel-8jmd",
+      "asin": "B0G14M8JMD",
+      "brand": "Cuisinart",
+      "cat": "kitchen",
+      "now": 32.9,
+      "was": 54.9,
+      "title": {
+        "de": "Cuisinart Glas-Wasserkocher 1,7 l mit Temperaturwahl",
+        "en": "Cuisinart glass kettle 1.7 l with temperature control"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 30.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 30.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-30T20:22:00+01:00",
+      "checked": "2026-12-30T20:22:00+01:00",
+      "validUntil": "2027-01-12"
+    },
+    {
+      "id": "duvetnova-bettwaesche-135x200-4teilig-leinen-optik-superweiche-k1fp",
+      "asin": "B0F1FDK1FP",
+      "brand": "Duvetnova",
+      "cat": "home",
+      "now": 25.27,
+      "was": 34.99,
+      "title": {
+        "de": "Duvetnova Bettwäsche 135x200, 4-teilig, Leinen-Optik",
+        "en": "Duvetnova bedding set 135x200, 4 pieces, linen look"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 30.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch KETENGSI (Marketplace).",
+        "en": "Amazon price via Amazon API on 30.12.2026; reference = list price (RRP) per Amazon. Sold by KETENGSI (marketplace)."
+      },
+      "added": "2026-12-30T20:22:00+01:00",
+      "checked": "2026-12-30T20:22:00+01:00",
+      "validUntil": "2027-01-05"
+    },
+    {
+      "id": "pidan-tapioka-tofu-katzenstreu-9-6-kg-4-beutel-klumpstreu-aus-g5zd",
+      "asin": "B0F18FG5ZD",
+      "brand": "pidan",
+      "cat": "pets",
+      "now": 35.99,
+      "was": 44.99,
+      "title": {
+        "de": "pidan Tapioka- und Tofu-Katzenstreu, 9,6 kg",
+        "en": "pidan tapioca and tofu cat litter, 9.6 kg"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 30.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch pidan Store (Marketplace).",
+        "en": "Amazon price via Amazon API on 30.12.2026; reference = was-price per Amazon. Sold by pidan Store (marketplace)."
+      },
+      "added": "2026-12-30T20:22:00+01:00",
+      "checked": "2026-12-30T20:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
       "id": "bestron-kaffeemaschine-mit-isolierbecher-fuer-gemahlenen-filte-yrdc",
       "asin": "B0BGNSYRDC",
       "brand": "Bestron",
