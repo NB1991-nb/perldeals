@@ -6044,40 +6044,52 @@
   },
   {
    "slug": "disney-plus-preise-2026",
-   "title": "Disney+ Preise 2026: Standard, Premium und Jahresabo",
-   "desc": "Disney+ kostet 6,99 € mit Werbung, 10,99 € Standard und 15,99 € Premium pro Monat. Das Jahresabo (109,90 € bzw. 159,90 €) spart rund 17 %.",
-   "lead": "Kurze Antwort: Disney+ kostet in Deutschland (Stand Juli 2026) 6,99 € im Monat für „Standard mit Werbung“, 10,99 € für das werbefreie Standard-Abo und 15,99 € für Premium mit 4K. Im Jahresabo zahlst du 109,90 € (Standard) bzw. 159,90 € (Premium) – rund 17 % weniger als zwölf Monatszahlungen. Mit Werbung gibt es kein Jahresabo.",
+   "title": "Disney+ Preise 2027: Was kostet Disney+ im Monat?",
+   "desc": "Disney+ kostet 6,99 € mit Werbung, 10,99 € ohne Werbung und 15,99 € mit 4K. So zahlst du mit sechs Monaten Laufzeit oder im Jahresabo weniger.",
+   "lead": "Disney+ kostet in Deutschland 6,99 € im Monat mit Werbung, 10,99 € ohne Werbung und 15,99 € mit 4K (Stand 30.12.2026). Eine Erhöhung für 2027 ist bisher nicht angekündigt. Mit sechs Monaten Laufzeit zahlst du 1 bis 4 € weniger im Monat.",
    "sections": [
     [
-     "Monatlich",
+     "6 Monate oder Jahresabo?",
      [
-      "Standard mit Werbung: 6,99 €.",
-      "Standard: 10,99 €.",
-      "Premium (4K): 15,99 €."
+      "Beim Standard-Abo kosten sechs Monate 53,94 €, also 8,99 € im Monat. Im Jahresabo sind es umgerechnet 9,16 €. Die sechs Monate sind also etwas günstiger, und du bist schneller wieder frei.",
+      "Prüfe vor dem Buchen, ob der Sechs-Monats-Preis für dich angezeigt wird. Danach gilt der normale Preis."
      ]
     ],
     [
-     "Jahresabo",
+     "Für wen reicht was?",
      [
-      "Standard: 109,90 € (spart 21,98 €).",
-      "Premium: 159,90 € (spart 31,98 €).",
-      "Für „mit Werbung“ nicht verfügbar."
+      "Du schaust allein oder zu zweit auf Handy, Tablet oder normalem Fernseher: Standard mit Werbung oder Standard.",
+      "Du hast einen großen 4K-Fernseher oder vier Leute schauen gleichzeitig: Premium."
+     ]
+    ],
+    [
+     "Gibt es einen Probemonat?",
+     [
+      "Nein, in Deutschland nicht mehr."
      ]
     ]
    ],
    "faq": [
     [
-     "Was kostet Disney+ 2026?",
-     "6,99 € mit Werbung, 10,99 € Standard, 15,99 € Premium im Monat."
+     "Was kostet Disney+ 2027?",
+     "6,99 € mit Werbung, 10,99 € Standard und 15,99 € Premium im Monat."
     ],
     [
-     "Lohnt sich das Disney+ Jahresabo?",
-     "Es spart rund 17 % – beim Standard 21,98 € pro Jahr."
+     "Lohnt sich das Jahresabo?",
+     "Ja, wenn du Disney+ das ganze Jahr nutzt. Beim Standard-Abo sparst du 21,98 €, bei Premium 31,98 €."
+    ],
+    [
+     "Kann ich mein Abo mit Freunden teilen?",
+     "Nur gegen Aufpreis. Ein Zusatzmitglied außerhalb deines Haushalts kostet 5,99 bis 6,99 € im Monat."
     ]
    ],
    "sources": [
     [
-     "MonsterDealz Magazin: Disney Plus Kosten 2026 (Stand Juli 2026)",
+     "Netzwelt: Disney+ Kosten und Abos",
+     "https://www.netzwelt.de/video-streaming/disney-plus.html"
+    ],
+    [
+     "MonsterDealz Magazin: Disney Plus Kosten 2027",
      "https://www.monsterdealz.de/magazin/disney-plus-kosten"
     ]
    ],
@@ -6086,7 +6098,33 @@
     "/wissen/netflix-vs-disney-plus/",
     "/wissen/streaming-abo-vergleich-2026/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Disney+ Preise im Überblick",
+    "cols": [
+     "Abo",
+     "Im Monat",
+     "Weniger zahlen"
+    ],
+    "rows": [
+     [
+      "Standard mit Werbung",
+      "6,99 €",
+      "5,99 € bei 6 Monaten Laufzeit, kein Jahresabo, keine Downloads"
+     ],
+     [
+      "Standard",
+      "10,99 €",
+      "8,99 € bei 6 Monaten, Jahresabo 109,90 €"
+     ],
+     [
+      "Premium mit 4K",
+      "15,99 €",
+      "11,99 € bei 6 Monaten, Jahresabo 159,90 €"
+     ]
+    ]
+   },
+   "updated": "2026-12-30"
   },
   {
    "slug": "netflix-vs-disney-plus",
@@ -6271,49 +6309,96 @@
   },
   {
    "slug": "spotify-preise-2026",
-   "title": "Spotify Preise 2026: Individual, Duo, Family, Student",
-   "desc": "Spotify Premium kostet in Deutschland 12,99 € (Individual), 17,99 € (Duo), 21,99 € (Family, bis 6 Konten) und 6,99 € (Student) im Monat.",
-   "lead": "Kurze Antwort: Spotify Premium kostet in Deutschland 12,99 € im Monat für ein Konto, 17,99 € für Duo (zwei Personen, gleiche Adresse), 21,99 € für Family (bis zu sechs Konten, gleiche Adresse) und 6,99 € für Studierende. Neue Nutzer bekommen laut Spotify bis 31.12.2026 drei Monate Individual gratis.",
+   "title": "Spotify Preise 2027: Was kostet Spotify Premium?",
+   "desc": "Spotify Premium kostet 12,99 € allein, 17,99 € zu zweit, 21,99 € für bis zu sechs Personen und 6,99 € für Studierende. So zahlst du am wenigsten pro Person.",
+   "lead": "Spotify Premium kostet in Deutschland 12,99 € im Monat für eine Person, 17,99 € für zwei und 21,99 € für bis zu sechs Personen (Stand Dezember 2026). Studierende zahlen 6,99 €. Mit Werbung ist Spotify kostenlos.",
    "sections": [
     [
-     "Preise (Monat)",
+     "Welches Abo lohnt sich?",
      [
-      "Individual: 12,99 €.",
-      "Duo: 17,99 € – 2 Konten, gleiche Adresse.",
-      "Family: 21,99 € – bis 6 Konten, gleiche Adresse.",
-      "Student: 6,99 € – mit Nachweis."
+      "Ihr wohnt zu zweit: Duo. Zusammen spart ihr rund 8 € im Monat gegenüber zwei einzelnen Abos.",
+      "Ihr seid drei oder mehr: Family.",
+      "Alle müssen an derselben Adresse wohnen."
      ]
     ],
     [
-     "Enthalten",
+     "Gibt es etwas Günstigeres?",
      [
-      "Werbefrei, offline, unbegrenzt skippen.",
-      "Lossless bis 24 Bit/44,1 kHz.",
-      "Hörbuch-Kontingent (12 Std./Monat bei Duo und Family für den Hauptaccount)."
+      "Apple Music und YouTube Music kosten allein je 11,99 €, also 1 € weniger. Alle Preise nebeneinander: /wissen/musik-streaming-vergleich-2026/"
+     ]
+    ],
+    [
+     "Das ist in Premium drin",
+     [
+      "Keine Werbung, Musik ohne Internet, beliebig oft überspringen und bessere Tonqualität. Dazu kommt ein Kontingent für Hörbücher."
      ]
     ]
    ],
    "faq": [
     [
-     "Was kostet Spotify Premium 2026?",
-     "12,99 € im Monat (Individual)."
+     "Was kostet Spotify 2027?",
+     "12,99 € im Monat für eine Person."
     ],
     [
      "Was kostet Spotify Family?",
-     "21,99 € für bis zu sechs Konten."
+     "21,99 € im Monat für bis zu sechs Personen in einem Haushalt."
+    ],
+    [
+     "Ist Spotify kostenlos?",
+     "Ja, mit Werbung und ohne Downloads."
     ]
    ],
    "sources": [
     [
      "Spotify: Premium-Abos Deutschland",
      "https://www.spotify.com/de/premium/"
+    ],
+    [
+     "MonsterDealz Magazin: Spotify Kosten 2027",
+     "https://www.monsterdealz.de/magazin/spotify-kosten"
     ]
    ],
    "links": [
     "/wissen/musik-streaming-vergleich-2026/",
     "/wissen/spotify-vs-apple-music/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Spotify Preise im Überblick",
+    "cols": [
+     "Abo",
+     "Im Monat",
+     "Pro Person"
+    ],
+    "rows": [
+     [
+      "Individual",
+      "12,99 €",
+      "12,99 € für ein Konto"
+     ],
+     [
+      "Duo",
+      "17,99 €",
+      "9,00 € bei zwei Personen im selben Haushalt"
+     ],
+     [
+      "Family",
+      "21,99 €",
+      "3,67 € bei sechs Personen im selben Haushalt"
+     ],
+     [
+      "Student",
+      "6,99 €",
+      "6,99 € mit Nachweis"
+     ],
+     [
+      "Free",
+      "0 €",
+      "mit Werbung, ohne Downloads"
+     ]
+    ]
+   },
+   "updated": "2026-12-30"
   },
   {
    "slug": "youtube-premium-preise-2026",
@@ -6449,61 +6534,53 @@
   },
   {
    "slug": "musik-streaming-vergleich-2026",
-   "title": "Günstigstes Musik-Streaming 2026: Spotify, Apple Music, YouTube",
-   "desc": "Sieger: Apple Music – Einzel 11,99 €, Familie 19,99 €. Spotify kostet 12,99 €/21,99 €, YouTube Premium 14,99 €/27,99 € (dafür auch Videos werbefrei).",
-   "lead": "Kurze Antwort: Am günstigsten hörst du Musik mit Apple Music: 11,99 € im Einzelabo und 19,99 € für die Familie. Spotify kostet 12,99 € bzw. 21,99 €, YouTube Premium 14,99 € bzw. 27,99 € – enthält dafür aber auch werbefreies YouTube. Studierende zahlen bei Apple Music und Spotify je 6,99 €, bei YouTube 8,99 €.",
+   "title": "Musik-Streaming Preise 2027: Welcher Dienst ist günstig?",
+   "desc": "Apple Music und YouTube Music kosten 11,99 € im Monat, Spotify 12,99 €. Alle Preise für Einzel, Familie und Studierende in einer Tabelle.",
+   "lead": "Allein zahlst du bei Apple Music, YouTube Music und Deezer je 11,99 € im Monat, bei Spotify 12,99 € (Stand Dezember 2026). Für Familien ist YouTube Music mit 18,99 € am günstigsten. Studierende zahlen bei YouTube Music und Deezer 5,99 €.",
    "sections": [
     [
-     "Einzelabo",
+     "Welcher Dienst passt zu dir?",
      [
-      "Apple Music: 11,99 €.",
-      "Spotify: 12,99 €.",
-      "YouTube Premium: 14,99 €."
+      "Du willst den besten Klang: Apple Music, dort gibt es hochauflösende Musik ohne Aufpreis.",
+      "Du schaust viel YouTube: YouTube Premium. Für 3 € mehr als YouTube Music fällt die Werbung in allen Videos weg.",
+      "Ihr seid zu zweit: Spotify Duo für 17,99 €, also 9 € pro Person."
      ]
     ],
     [
-     "Familie",
+     "So sparst du",
      [
-      "Apple Music: 19,99 €.",
-      "Spotify: 21,99 €.",
-      "YouTube Premium Family: 27,99 €."
-     ]
-    ],
-    [
-     "Student",
-     [
-      "Apple Music: 6,99 € · Spotify: 6,99 € · YouTube: 8,99 €."
-     ]
-    ],
-    [
-     "Sieger",
-     [
-      "Apple Music – in jeder Kategorie am günstigsten oder gleichauf."
+      "1. Erst testen. Viele Dienste haben einen Gratismonat für Neukunden.",
+      "2. Die automatische Verlängerung gleich nach dem Anmelden ausschalten.",
+      "3. YouTube Premium über die Website buchen und nicht in der App auf dem iPhone. Dort ist es teurer."
      ]
     ]
    ],
    "faq": [
     [
      "Welches Musik-Streaming ist am günstigsten?",
-     "Apple Music mit 11,99 € im Monat."
+     "Allein kosten Apple Music, YouTube Music und Deezer je 11,99 €. Für Familien ist YouTube Music mit 18,99 € am günstigsten."
+    ],
+    [
+     "Ist Apple Music günstiger als Spotify?",
+     "Ja. Apple Music kostet allein 1 € und für Familien 2 € weniger im Monat."
     ],
     [
      "Lohnt sich YouTube Premium statt Spotify?",
-     "Nur, wenn du auch YouTube-Videos werbefrei schauen willst – es kostet 14,99 €."
+     "Ja, wenn dich auch die Werbung in YouTube-Videos stört. Es kostet 2 € mehr als Spotify."
     ]
    ],
    "sources": [
     [
-     "Macerkopf: Apple Music in Deutschland ab sofort teurer (18.07.2026)",
-     "https://www.macerkopf.de/2026/07/18/apple-music-in-deutschland-ab-sofort-teurer/"
+     "pressure-magazine.de: Musik-Streaming-Preise",
+     "https://www.pressure-magazine.de/streaming-ratgeber/musik-streaming-preise/"
+    ],
+    [
+     "MonsterDealz Magazin: Musik-Streaming-Dienste im Vergleich",
+     "https://www.monsterdealz.de/magazin/musik-streaming-vergleich"
     ],
     [
      "Spotify: Premium-Abos Deutschland",
      "https://www.spotify.com/de/premium/"
-    ],
-    [
-     "TECHBOOK: YouTube Premium Preise Deutschland 2026 (12.06.2026)",
-     "https://www.techbook.de/streaming/anbieter/youtube-premium-preise-deutschland-2026"
     ]
    ],
    "links": [
@@ -6516,53 +6593,100 @@
      "Amazon Music Unlimited 3 Monate gratis",
      "https://www.amazon.de/AmazonMusicUnlimited"
     ]
-   ]
+   ],
+   "table": {
+    "h": "Musik-Streaming: Preise im Monat",
+    "cols": [
+     "Dienst",
+     "Allein",
+     "Familie und Studierende"
+    ],
+    "rows": [
+     [
+      "Apple Music",
+      "11,99 €",
+      "Familie 19,99 €, Studierende 6,99 €"
+     ],
+     [
+      "YouTube Music",
+      "11,99 €",
+      "Familie 18,99 €, Studierende 5,99 €"
+     ],
+     [
+      "Deezer",
+      "11,99 €",
+      "Studierende 5,99 €"
+     ],
+     [
+      "Spotify",
+      "12,99 €",
+      "Familie 21,99 €, zu zweit 17,99 €, Studierende 6,99 €"
+     ],
+     [
+      "YouTube Premium",
+      "14,99 €",
+      "Familie 27,99 €, Studierende 8,99 €, Musik ist dabei"
+     ]
+    ]
+   },
+   "updated": "2026-12-30"
   },
   {
    "slug": "ps-plus-preise-2026",
-   "title": "PS Plus Preise 2026: Essential, Extra, Premium",
-   "desc": "PS Plus kostet (Stand August 2026) Essential 9,99 €/Monat bzw. 71,99 €/Jahr, Extra 15,99 € bzw. 125,99 €, Premium 18,99 € bzw. 151,99 €. Das Jahresabo ist deutlich günstiger.",
-   "lead": "Kurze Antwort: Im deutschen PlayStation Store kostet PS Plus Essential 9,99 € im Monat, 27,99 € für drei Monate oder 71,99 € im Jahr. Extra kostet 15,99 € / 43,99 € / 125,99 €, Premium 18,99 € / 54,99 € / 151,99 € (Stand 30.08.2026). Wer ein ganzes Jahr spielt, zahlt mit dem 12-Monats-Abo bei Essential umgerechnet 6 € statt 9,99 € im Monat.",
+   "title": "PS Plus Preise 2027: Essential, Extra und Premium",
+   "desc": "PS Plus kostet ab 9,99 € im Monat oder 71,99 € im Jahr. Alle Preise für 1, 3 und 12 Monate und wie viel du mit dem Jahresabo sparst.",
+   "lead": "PS Plus Essential kostet 9,99 € im Monat oder 71,99 € im Jahr. Extra kostet 125,99 € und Premium 151,99 € im Jahr (Stand 30.12.2026). Mit dem Jahresabo sparst du je nach Stufe 48 bis 76 €.",
    "sections": [
     [
-     "Essential",
+     "So viel spart das Jahresabo",
      [
-      "1 Monat 9,99 € · 3 Monate 27,99 € · 12 Monate 71,99 €."
+      "Essential: 47,89 € gegenüber zwölf einzelnen Monaten.",
+      "Extra: 65,89 €.",
+      "Premium: 75,89 €."
      ]
     ],
     [
-     "Extra",
+     "Welche Stufe brauchst du?",
      [
-      "1 Monat 15,99 € · 3 Monate 43,99 € · 12 Monate 125,99 €."
+      "Du willst nur online spielen: Essential. Dazu gibt es jeden Monat ein paar Spiele.",
+      "Du willst viele Spiele ausprobieren: Extra mit einem großen Katalog.",
+      "Du willst alte Klassiker oder Spiele streamen: Premium."
      ]
     ],
     [
-     "Premium",
+     "Noch günstiger",
      [
-      "1 Monat 18,99 € · 3 Monate 54,99 € · 12 Monate 151,99 €."
-     ]
-    ],
-    [
-     "Spar-Tipp",
-     [
-      "Das Jahresabo spart bei Essential 47,89 € gegenüber zwölf Monatszahlungen.",
-      "Preise vor dem Kauf im PlayStation Store prüfen – sie ändern sich häufiger."
+      "1. Lade dein PlayStation-Konto mit Guthabenkarten auf, wenn du sie unter dem aufgedruckten Wert bekommst.",
+      "2. Warte auf Aktionen. Rund um den Black Friday lohnt sich ein Blick in den PlayStation Store.",
+      "3. Schalte die automatische Verlängerung aus, sonst wird das nächste Jahr zum vollen Preis abgebucht."
      ]
     ]
    ],
    "faq": [
     [
-     "Was kostet PS Plus 2026?",
-     "Essential 9,99 € im Monat oder 71,99 € im Jahr."
+     "Was kostet PS Plus 2027?",
+     "Essential kostet 9,99 € im Monat oder 71,99 € im Jahr."
     ],
     [
      "Was kostet PS Plus Premium?",
      "18,99 € im Monat oder 151,99 € im Jahr."
+    ],
+    [
+     "Wann wurde PS Plus zuletzt teurer?",
+     "Im Mai 2026. Damals stiegen die Preise für einen und drei Monate, die Jahresabos blieben gleich."
     ]
    ],
    "sources": [
     [
-     "MonsterDealz Magazin: PlayStation Plus Kosten 2026 (Stand 30.08.2026)",
+     "connect: PS Plus im Dezember 2026",
+     "https://www.connect.de/ratgeber/playstation-plus-spiele-gratis-liste-neu-3205356.html"
+    ],
+    [
+     "Eurogamer: PS Plus Preiserhöhung",
+     "https://www.eurogamer.de/ps-plus-preiserhoehung-deutschland-abos"
+    ],
+    [
+     "MonsterDealz Magazin: PlayStation Plus Kosten",
      "https://www.monsterdealz.de/magazin/playstation-plus-kosten"
     ]
    ],
@@ -6570,56 +6694,130 @@
     "/wissen/konsolen-abo-vergleich/",
     "/wissen/game-pass-preise-2026/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "PS Plus Preise",
+    "cols": [
+     "Stufe",
+     "12 Monate",
+     "Kürzere Laufzeiten"
+    ],
+    "rows": [
+     [
+      "Essential",
+      "71,99 € im Jahr",
+      "1 Monat 9,99 €, 3 Monate 27,99 €"
+     ],
+     [
+      "Extra",
+      "125,99 € im Jahr",
+      "1 Monat 15,99 €, 3 Monate 43,99 €"
+     ],
+     [
+      "Premium",
+      "151,99 € im Jahr",
+      "1 Monat 18,99 €, 3 Monate 54,99 €"
+     ]
+    ]
+   },
+   "updated": "2026-12-30"
   },
   {
    "slug": "game-pass-preise-2026",
-   "title": "Xbox Game Pass Preise 2026: Ultimate jetzt 20,99 €",
-   "desc": "Microsoft hat im April 2026 Game Pass Ultimate von 26,99 € auf 20,99 € im Monat gesenkt, PC Game Pass von 14,99 € auf 12,99 €. Neue Call-of-Duty-Teile kommen erst nach rund einem Jahr.",
-   "lead": "Kurze Antwort: Seit dem Preisupdate vom 21. April 2026 kostet Xbox Game Pass Ultimate 20,99 € im Monat (vorher 26,99 €) und PC Game Pass 12,99 € (vorher 14,99 €). Im Gegenzug landen neue Call-of-Duty-Spiele nicht mehr zum Start im Abo, sondern etwa ein Jahr später.",
+   "title": "Xbox Game Pass Preise 2027: Alle Abos im Vergleich",
+   "desc": "Xbox Game Pass kostet 8,99 € (Essential), 12,99 € (Premium und PC) und 20,99 € (Ultimate) im Monat. Welche Stufe du wirklich brauchst.",
+   "lead": "Xbox Game Pass kostet im Monat 8,99 € für Essential, 12,99 € für Premium oder PC und 20,99 € für Ultimate (Stand Dezember 2026). Ultimate war bis April 2026 mit 26,99 € deutlich teurer. Neue Call-of-Duty-Spiele sind seitdem nicht mehr zum Start dabei.",
    "sections": [
     [
-     "Preise",
+     "Welche Stufe brauchst du?",
      [
-      "Game Pass Ultimate: 20,99 €/Monat (vorher 26,99 €).",
-      "PC Game Pass: 12,99 €/Monat (vorher 14,99 €).",
-      "Preise können je nach Region variieren."
+      "Du spielst nur ein paar Titel online: Essential.",
+      "Du spielst nur am PC: PC Game Pass. Er kostet 8 € weniger als Ultimate.",
+      "Du willst neue Xbox-Spiele sofort auf der Konsole: Ultimate."
      ]
     ],
     [
-     "Was sich geändert hat",
+     "So rechnest du",
      [
-      "Neue Call-of-Duty-Teile kommen ca. ein Jahr nach Release ins Abo.",
-      "Bereits enthaltene CoD-Spiele bleiben verfügbar.",
-      "Ultimate behält Day-One-Releases, Online-Multiplayer und Ingame-Vorteile."
+      "Ultimate kostet im Jahr 251,88 €. Das sind etwa drei bis vier neue Spiele. Spielst du weniger, ist einzeln kaufen günstiger.",
+      "Buche nur die Monate, in denen du Zeit hast. Das Abo ist monatlich kündbar."
+     ]
+    ],
+    [
+     "Schon länger dabei?",
+     [
+      "Manche Bestandskunden zahlen noch einen älteren, niedrigeren Preis. Prüfe das vor dem Kündigen in deinem Microsoft-Konto."
      ]
     ]
    ],
    "faq": [
     [
-     "Was kostet Game Pass Ultimate 2026?",
-     "20,99 € im Monat."
+     "Was kostet Game Pass Ultimate 2027?",
+     "20,99 € im Monat für neue Kunden."
     ],
     [
      "Was kostet PC Game Pass?",
      "12,99 € im Monat."
     ],
     [
-     "Ist Call of Duty noch im Game Pass?",
-     "Neue Teile erst etwa ein Jahr nach dem Start; ältere bleiben drin."
+     "Ist Call of Duty im Game Pass?",
+     "Neue Teile kommen erst etwa ein Jahr nach dem Start dazu. Ältere Teile bleiben drin."
     ]
    ],
    "sources": [
     [
-     "Xbox Wire DE: Xbox Game Pass Ultimate Preisupdate (21.04.2026)",
+     "Xbox Wire: Preisupdate Game Pass Ultimate (21.04.2026)",
      "https://news.xbox.com/de-de/2026/04/21/xbox-game-pass-ultimate-preisupdate/"
+    ],
+    [
+     "GIGA: Xbox Game Pass im Dezember 2026",
+     "https://www.giga.de/games/xbox-game-pass-neue-dezember-spiele-bringen-ueberraschungen-mit-sich--01J4NZTD2S7K8Q4V7Y2RATC1KZ"
+    ],
+    [
+     "gamefinity: Game Pass erklärt",
+     "https://gamefinity.net/game-pass-erklaert/"
+    ],
+    [
+     "MonsterDealz Magazin: Xbox Game Pass Kosten 2027",
+     "https://www.monsterdealz.de/magazin/xbox-game-pass-kosten"
     ]
    ],
    "links": [
     "/wissen/konsolen-abo-vergleich/",
     "/wissen/ps-plus-preise-2026/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Game Pass Preise im Monat",
+    "cols": [
+     "Stufe",
+     "Preis",
+     "Das ist drin"
+    ],
+    "rows": [
+     [
+      "Essential",
+      "8,99 €",
+      "online spielen, über 50 Spiele"
+     ],
+     [
+      "Premium",
+      "12,99 €",
+      "über 200 Spiele, neue Xbox-Spiele innerhalb eines Jahres"
+     ],
+     [
+      "PC Game Pass",
+      "12,99 €",
+      "über 300 PC-Spiele, viele neue Spiele ab dem ersten Tag, EA Play"
+     ],
+     [
+      "Ultimate",
+      "20,99 €",
+      "über 400 Spiele für Konsole und PC, neue Spiele ab dem ersten Tag"
+     ]
+    ]
+   },
+   "updated": "2026-12-30"
   },
   {
    "slug": "nintendo-switch-online-preise",

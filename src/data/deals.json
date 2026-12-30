@@ -3,6 +3,44 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "cecotec-saugroboter-mit-wischfunktion-conga-m60-dark-15000-pa-lb1h",
+      "asin": "B0GHRWLB1H",
+      "brand": "Cecotec",
+      "cat": "home",
+      "now": 103.99,
+      "was": 201.9,
+      "title": {
+        "de": "Cecotec Conga M60 Dark Saugroboter mit Wischfunktion und Laser",
+        "en": "Cecotec Conga M60 Dark robot vacuum and mop with laser navigation"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 30.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 30.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-30T14:22:00+01:00",
+      "checked": "2026-12-30T14:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
+      "id": "amazon-echo-dot-neueste-generation-graphit-kompakter-smarter-l-31qc",
+      "asin": "B0GMKJ31QC",
+      "brand": "Amazon",
+      "cat": "smarthome",
+      "now": 54.99,
+      "was": 104.99,
+      "title": {
+        "de": "Amazon Echo Dot (neueste Generation), Graphit",
+        "en": "Amazon Echo Dot (latest generation), graphite"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 30.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 30.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-30T14:22:00+01:00",
+      "checked": "2026-12-30T14:22:00+01:00",
+      "validUntil": "2027-01-01"
+    },
+    {
       "id": "lerine-10-gefrierbeutel-wiederverwendbar-auslaufsicher-spuelma-jsyp",
       "asin": "B0F5QCJSYP",
       "brand": "Lerine",
