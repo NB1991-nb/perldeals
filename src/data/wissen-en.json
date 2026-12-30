@@ -1569,5 +1569,111 @@
     "No, not in general. Since January 2025 it is 30 days."
    ]
   ]
+ },
+ "streaming-abo-vergleich-2026": {
+  "enSlug": "streaming-prices-germany-2027",
+  "updated": "2026-12-30",
+  "title": "Streaming Prices in Germany 2027: Netflix, Disney+, HBO Max and More",
+  "desc": "Netflix, Disney+ and HBO Max start at €6.99 a month in Germany in 2027. See all prices in one table and which plan without ads is cheapest.",
+  "lead": "In Germany, Netflix, Disney+ and, from January 2027, HBO Max each cost €6.99 a month with ads. Paramount+ is cheaper at €5.99. Without ads, Apple TV and Paramount+ are the cheapest at €9.99, followed by Disney+ at €10.99.",
+  "table": {
+   "h": "Monthly streaming prices in Germany",
+   "cols": [
+    "Service",
+    "Cheapest plan",
+    "Other plans"
+   ],
+   "rows": [
+    [
+     "Netflix",
+     "€6.99 with ads",
+     "no ads €15.99, 4K €21.99"
+    ],
+    [
+     "Disney+",
+     "€6.99 with ads",
+     "no ads €10.99, 4K €15.99"
+    ],
+    [
+     "HBO Max (from 1 January 2027)",
+     "€6.99 with ads",
+     "no ads €12.99, 4K €17.99"
+    ],
+    [
+     "Amazon Prime",
+     "€8.99 with ads",
+     "no ads €2.99 extra, €89.90 a year"
+    ],
+    [
+     "Apple TV",
+     "€9.99",
+     "one plan only, no ads"
+    ],
+    [
+     "Paramount+",
+     "€5.99 with ads",
+     "no ads €9.99, Premium €12.99"
+    ],
+    [
+     "RTL+ (German TV)",
+     "€5.99 with ads",
+     "Premium €9.99, no ads €12.99"
+    ],
+    [
+     "Joyn (German TV)",
+     "free with ads",
+     "PLUS+ €8.99"
+    ]
+   ]
+  },
+  "sections": [
+   [
+    "What changes in 2027?",
+    [
+     "Every HBO Max plan goes up by €1 on 1 January 2027. This also applies to existing customers who booked directly. Netflix last raised its prices in September 2026, by €2 per plan."
+    ]
+   ],
+   [
+    "How to pay less",
+    [
+     "1. Keep one service at a time. Watch Netflix for a month, cancel, then switch to Disney+.",
+     "2. Take a yearly plan only for a service you use every month. Disney+ Standard costs €109.90 a year, about €9.16 a month.",
+     "3. Check bundles. HBO Max with ads plus RTL+ Premium costs €11.99 together."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "How much is Netflix in Germany in 2027?",
+    "€6.99 with ads, €15.99 Standard and €21.99 Premium a month."
+   ],
+   [
+    "How much is HBO Max in Germany?",
+    "From 1 January 2027: €6.99 with ads, €12.99 Standard and €17.99 Premium."
+   ],
+   [
+    "Which streaming service without ads is cheapest?",
+    "Apple TV and Paramount+ Standard at €9.99 a month."
+   ]
+  ],
+  "sources": [
+   [
+    "WirtschaftsWoche: Netflix-Kosten",
+    "https://www.wiwo.de/unternehmen/dienstleister/netflix-kosten-2026-preise-der-standard-premium-abos/27726128.html"
+   ],
+   [
+    "WinFuture: Preiserhöhung bei HBO Max ab Januar",
+    "https://winfuture.de/news,163618.html"
+   ],
+   [
+    "Netzwelt: HBO Max Preise 2027",
+    "https://www.netzwelt.de/video-streaming/hbo-max.html"
+   ],
+   [
+    "pressure-magazine.de: Video-Streaming-Preise (Stand 17.10.2026)",
+    "https://www.pressure-magazine.de/streaming-ratgeber/video-streaming-preise/"
+   ]
+  ],
+  "links": []
  }
 }

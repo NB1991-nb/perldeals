@@ -5988,7 +5988,7 @@
   },
   {
    "slug": "netflix-preise-2026",
-   "title": "Netflix Preise 2026: Was kostet Netflix in Deutschland?",
+   "title": "Netflix Preise 2027: Was kostet Netflix in Deutschland?",
    "desc": "Netflix kostet seit September 2026: Standard mit Werbung 6,99 €, Standard 15,99 €, Premium 21,99 € im Monat. Zusatzmitglieder 4,99 € (mit Werbung) bzw. 5,99 €.",
    "lead": "Kurze Antwort: Nach der Preiserhöhung vom September 2026 kostet Netflix in Deutschland 6,99 € im Monat für „Standard mit Werbung“, 15,99 € für das werbefreie Standard-Abo und 21,99 € für Premium. Ein Zusatzmitglied kostet 4,99 € (mit Werbung) oder 5,99 € (ohne). Neukunden zahlen sofort die neuen Preise, Bestandskunden werden etwa einen Monat vorher per E-Mail informiert.",
    "sections": [
@@ -6016,8 +6016,8 @@
    ],
    "faq": [
     [
-     "Was kostet Netflix 2026?",
-     "6,99 € mit Werbung, 15,99 € Standard, 21,99 € Premium pro Monat."
+     "Was kostet Netflix 2027?",
+     "6,99 € mit Werbung, 15,99 € Standard, 21,99 € Premium pro Monat (Stand 30.12.2026)."
     ],
     [
      "Was kostet ein Netflix-Zusatzmitglied?",
@@ -6026,15 +6026,21 @@
    ],
    "sources": [
     [
+     "WirtschaftsWoche: Netflix-Kosten",
+     "https://www.wiwo.de/unternehmen/dienstleister/netflix-kosten-2026-preise-der-standard-premium-abos/27726128.html"
+    ],
+    [
      "TECHBOOK: Netflix-Preiserhöhung Deutschland (04.09.2026)",
      "https://www.techbook.de/streaming/anbieter/netflix-preiserhoehung-deutschland-2026"
     ]
    ],
    "links": [
+    "/wissen/hbo-max-preise-2027/",
     "/wissen/netflix-vs-disney-plus/",
     "/wissen/streaming-abo-vergleich-2026/"
    ],
-   "figures": []
+   "figures": [],
+   "updated": "2026-12-30"
   },
   {
    "slug": "disney-plus-preise-2026",
@@ -6076,6 +6082,7 @@
     ]
    ],
    "links": [
+    "/wissen/hbo-max-preise-2027/",
     "/wissen/netflix-vs-disney-plus/",
     "/wissen/streaming-abo-vergleich-2026/"
    ],
@@ -6124,6 +6131,7 @@
     ]
    ],
    "links": [
+    "/wissen/hbo-max-preise-2027/",
     "/wissen/netflix-preise-2026/",
     "/wissen/disney-plus-preise-2026/",
     "/wissen/streaming-abo-vergleich-2026/"
@@ -6132,67 +6140,75 @@
   },
   {
    "slug": "streaming-abo-vergleich-2026",
-   "title": "Günstigstes Streaming-Abo 2026: Netflix, Disney+, Prime Video",
-   "desc": "Günstigstes werbefreies Video-Abo: Disney+ Standard für 10,99 €. Mit Werbung ist Amazon Prime (8,99 €) am vielseitigsten – inklusive Gratisversand. Netflix werbefrei kostet 15,99 €.",
-   "lead": "Kurze Antwort: Werbefrei streamst du am günstigsten mit Disney+ Standard für 10,99 € im Monat (im Jahresabo rund 9,16 €). Mit Werbung kosten Netflix und Disney+ je 6,99 €; Amazon Prime kostet 8,99 € im Monat oder 89,90 € im Jahr, enthält aber neben Prime Video auch den Prime-Versand. Am teuersten ist Netflix: 15,99 € Standard, 21,99 € Premium.",
+   "title": "Streaming-Preise 2027: Alle Anbieter im Vergleich",
+   "desc": "Netflix ab 6,99 €, Disney+ ab 6,99 €, HBO Max ab Januar 6,99 €, Prime 8,99 €. Alle Preise für 2027 in einer Tabelle und welches Abo ohne Werbung am günstigsten ist.",
+   "lead": "Mit Werbung kosten Netflix, Disney+ und ab Januar 2027 auch HBO Max je 6,99 € im Monat. Paramount+ ist mit 5,99 € günstiger. Ohne Werbung sind Apple TV und Paramount+ mit je 9,99 € am billigsten, danach folgt Disney+ mit 10,99 €. Am teuersten ist Netflix Premium mit 21,99 €.",
    "sections": [
     [
-     "Mit Werbung",
+     "Was ändert sich 2027?",
      [
-      "Netflix: 6,99 €.",
-      "Disney+: 6,99 €.",
-      "Amazon Prime (inkl. Prime Video): 8,99 € bzw. 89,90 €/Jahr – mit Versandvorteilen."
+      "HBO Max wird zum 1. Januar 2027 in jedem Abo 1 € teurer. Netflix hat die Preise zuletzt im September 2026 um je 2 € erhöht. Für andere Anbieter haben wir keine angekündigte Erhöhung zum Jahreswechsel gefunden (Stand 30.12.2026)."
      ]
     ],
     [
-     "Werbefrei",
+     "Welches Abo passt zu dir?",
      [
-      "Disney+ Standard: 10,99 € (Jahr 109,90 €).",
-      "Netflix Standard: 15,99 €."
+      "Du willst wenig zahlen und Werbung stört dich nicht: Joyn kostenlos, sonst Paramount+ oder RTL+ für 5,99 €.",
+      "Du willst keine Werbung: Apple TV für 9,99 € oder Disney+ für 10,99 €. Im Jahresabo kostet Disney+ 109,90 €, also rund 9,16 € im Monat.",
+      "Du bestellst oft bei Amazon: Prime für 8,99 €. Der schnelle Versand ist dabei."
      ]
     ],
     [
-     "Premium / 4K",
+     "So sparst du am meisten",
      [
-      "Disney+ Premium: 15,99 €.",
-      "Netflix Premium: 21,99 €."
-     ]
-    ],
-    [
-     "Sieger",
-     [
-      "Werbefrei: Disney+. Mit Werbung und Zusatznutzen: Amazon Prime."
+      "1. Immer nur ein Abo haben. Schau einen Monat Netflix, kündige und nimm im nächsten Monat Disney+. Zwei Abos mit Werbung kosten rund 14 € im Monat, im Wechsel zahlst du nur die Hälfte.",
+      "2. Jahresabo nur für den Dienst nehmen, den du wirklich jeden Monat nutzt.",
+      "3. Kombis prüfen. HBO Max Basis und RTL+ Premium kosten zusammen 11,99 €."
      ]
     ]
    ],
    "faq": [
     [
      "Welches Streaming-Abo ist am günstigsten?",
-     "Mit Werbung Netflix oder Disney+ für 6,99 €; werbefrei Disney+ Standard für 10,99 €."
+     "Joyn ist mit Werbung kostenlos. Bezahlte Abos starten bei 5,99 € (Paramount+ und RTL+). Ohne Werbung sind Apple TV und Paramount+ mit 9,99 € am günstigsten."
+    ],
+    [
+     "Was kostet Netflix 2027?",
+     "6,99 € mit Werbung, 15,99 € Standard und 21,99 € Premium."
     ],
     [
      "Was kostet Amazon Prime?",
-     "8,99 € im Monat oder 89,90 € im Jahr."
+     "8,99 € im Monat oder 89,90 € im Jahr. Prime Video ohne Werbung kostet 2,99 € im Monat extra."
+    ],
+    [
+     "Welcher Streamingdienst wird 2027 teurer?",
+     "HBO Max, ab dem 1. Januar 2027 um 1 € je Abo."
     ]
    ],
    "sources": [
     [
-     "TECHBOOK: Netflix-Preiserhöhung Deutschland (04.09.2026)",
-     "https://www.techbook.de/streaming/anbieter/netflix-preiserhoehung-deutschland-2026"
+     "WirtschaftsWoche: Netflix-Kosten",
+     "https://www.wiwo.de/unternehmen/dienstleister/netflix-kosten-2026-preise-der-standard-premium-abos/27726128.html"
     ],
     [
-     "MonsterDealz Magazin: Disney Plus Kosten 2026 (Stand Juli 2026)",
-     "https://www.monsterdealz.de/magazin/disney-plus-kosten"
+     "WinFuture: Preiserhöhung bei HBO Max ab Januar",
+     "https://winfuture.de/news,163618.html"
     ],
     [
-     "Handelsblatt: Amazon Prime-Kosten 2026 (09.02.2026)",
-     "https://www.handelsblatt.com/unternehmen/it-medien/amazon-prime-kosten-2026-das-kostet-ein-abo-aktuell/28935554.html"
+     "Netzwelt: HBO Max Preise 2027",
+     "https://www.netzwelt.de/video-streaming/hbo-max.html"
+    ],
+    [
+     "pressure-magazine.de: Video-Streaming-Preise (Stand 17.10.2026)",
+     "https://www.pressure-magazine.de/streaming-ratgeber/video-streaming-preise/"
     ]
    ],
    "links": [
-    "/wissen/netflix-vs-disney-plus/",
+    "/wissen/hbo-max-preise-2027/",
+    "/wissen/netflix-preise-2026/",
+    "/wissen/disney-plus-preise-2026/",
     "/wissen/amazon-prime-kosten/",
-    "/wissen/netflix-preise-2026/"
+    "/wissen/netflix-vs-disney-plus/"
    ],
    "figures": [],
    "cta": [
@@ -6200,7 +6216,58 @@
      "Prime Video 30 Tage gratis",
      "https://www.amazon.de/gp/video/primesignup"
     ]
-   ]
+   ],
+   "updated": "2026-12-30",
+   "table": {
+    "h": "Streaming-Preise im Monat",
+    "cols": [
+     "Anbieter",
+     "Günstigster Preis",
+     "Weitere Abos"
+    ],
+    "rows": [
+     [
+      "Netflix",
+      "6,99 € mit Werbung",
+      "ohne Werbung 15,99 €, mit 4K 21,99 €"
+     ],
+     [
+      "Disney+",
+      "6,99 € mit Werbung",
+      "ohne Werbung 10,99 €, mit 4K 15,99 €"
+     ],
+     [
+      "HBO Max (ab 01.01.2027)",
+      "6,99 € mit Werbung",
+      "ohne Werbung 12,99 €, mit 4K 17,99 €"
+     ],
+     [
+      "Amazon Prime",
+      "8,99 € mit Werbung",
+      "ohne Werbung 2,99 € extra, im Jahr 89,90 €"
+     ],
+     [
+      "Apple TV",
+      "9,99 €",
+      "nur ein Abo, ohne Werbung"
+     ],
+     [
+      "Paramount+",
+      "5,99 € mit Werbung",
+      "ohne Werbung 9,99 €, Premium 12,99 €"
+     ],
+     [
+      "RTL+",
+      "5,99 € mit Werbung",
+      "Premium 9,99 €, ohne Werbung 12,99 €"
+     ],
+     [
+      "Joyn",
+      "kostenlos mit Werbung",
+      "PLUS+ 8,99 €"
+     ]
+    ]
+   }
   },
   {
    "slug": "spotify-preise-2026",
@@ -17976,6 +18043,117 @@
     "/angebote/waschmaschine/",
     "/angebote/waschmaschine-unter-500-euro/",
     "/wissen/altgeraet-ruecknahme-online-kauf/"
+   ]
+  },
+  {
+   "slug": "hbo-max-preise-2027",
+   "updated": "2026-12-30",
+   "title": "HBO Max Preise 2027: Was kostet HBO Max ab Januar?",
+   "desc": "HBO Max kostet ab 1. Januar 2027 je Abo 1 € mehr: 6,99 € mit Werbung, 12,99 € Standard, 17,99 € Premium. So zahlst du weniger, zum Beispiel mit RTL+.",
+   "lead": "Ab dem 1. Januar 2027 kostet HBO Max 6,99 € mit Werbung, 12,99 € im Standard-Abo und 17,99 € im Premium-Abo. Das ist je 1 € mehr im Monat. Die neuen Preise gelten für neue Kunden und für alle, die schon ein Abo direkt bei HBO Max haben.",
+   "table": {
+    "h": "HBO Max: alte und neue Preise",
+    "cols": [
+     "Abo",
+     "Ab 01.01.2027",
+     "Das bekommst du"
+    ],
+    "rows": [
+     [
+      "Basis mit Werbung",
+      "6,99 € (vorher 5,99 €)",
+      "2 Geräte gleichzeitig, Full HD"
+     ],
+     [
+      "Standard",
+      "12,99 € (vorher 11,99 €)",
+      "ohne Werbung, 2 Geräte, Full HD, 30 Downloads"
+     ],
+     [
+      "Premium",
+      "17,99 € (vorher 16,99 €)",
+      "ohne Werbung, 4 Geräte, 4K, 100 Downloads"
+     ],
+     [
+      "Mit RTL+ Premium",
+      "11,99 € (Stand 30.12.2026)",
+      "HBO Max Basis und RTL+ zusammen, mit Werbung"
+     ],
+     [
+      "Sport dazu",
+      "3 €",
+      "Eurosport, nur zusätzlich zu einem Abo"
+     ]
+    ]
+   },
+   "sections": [
+    [
+     "So zahlst du weniger",
+     [
+      "1. Kombi mit RTL+ prüfen. HBO Max Basis und RTL+ Premium kosten zusammen 11,99 €. Einzeln wären es ab Januar 16,98 €. Das spart rund 5 € im Monat, aber nur, wenn du beides schaust.",
+      "2. Nur einen Monat buchen. Das Abo ist monatlich kündbar. Warte, bis eine Serie komplett ist, schau sie in einem Monat und kündige dann.",
+      "3. Über einen Partner buchen. Bei MagentaTV gilt der alte Preis bis Ende Januar 2027. Bei waipu.tv behältst du den alten Preis für zwölf Monate, wenn du noch bis zum 31.12.2026 ein Jahrespaket buchst. Rechne vorher nach, ob du das Paket wirklich zwölf Monate nutzt."
+     ]
+    ],
+    [
+     "Was gilt, wenn ich schon Kunde bin?",
+     [
+      "Auch dein Abo wird teurer. Den genauen Tag der ersten höheren Abbuchung nennt HBO Max nicht. Schau deshalb im Januar in dein Konto oder auf die Abrechnung."
+     ]
+    ],
+    [
+     "HBO Max kündigen",
+     [
+      "1. Direkt gebucht: auf hbomax.com oder in der App unter Profil und Abonnement.",
+      "2. Über Apple, Google, Amazon oder die Telekom gebucht: Du musst dort kündigen.",
+      "3. Die App zu löschen reicht nicht.",
+      "Nach der Kündigung kannst du bis zum Ende des bezahlten Monats weiterschauen."
+     ]
+    ],
+    [
+     "Gibt es HBO Max kostenlos?",
+     [
+      "Direkt bei HBO Max gibt es keine Testphase. Laut Netzwelt bekommen Prime-Mitglieder über die Prime Video Channels einen Gratiszeitraum. Ob er für dich gilt, siehst du vor dem Buchen auf der Channel-Seite."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Was kostet HBO Max ab Januar 2027?",
+     "6,99 € mit Werbung, 12,99 € Standard und 17,99 € Premium im Monat."
+    ],
+    [
+     "Wird HBO Max auch für Bestandskunden teurer?",
+     "Ja, für alle, die direkt bei HBO Max gebucht haben. Bei Partnern wie MagentaTV können andere Termine gelten."
+    ],
+    [
+     "Gibt es ein Jahresabo von HBO Max?",
+     "Direkt bei HBO Max ist keins ausgewiesen. Partner wie waipu.tv bieten Jahrespakete an."
+    ],
+    [
+     "Welches HBO-Max-Abo hat keine Werbung?",
+     "Standard und Premium zeigen Filme und Serien ohne Werbung."
+    ]
+   ],
+   "sources": [
+    [
+     "WinFuture: Preiserhöhung bei HBO Max ab Januar",
+     "https://winfuture.de/news,163618.html"
+    ],
+    [
+     "Netzwelt: HBO Max Preise 2027",
+     "https://www.netzwelt.de/video-streaming/hbo-max.html"
+    ],
+    [
+     "pressure-magazine.de: Video-Streaming-Preise (Stand 17.10.2026)",
+     "https://www.pressure-magazine.de/streaming-ratgeber/video-streaming-preise/"
+    ]
+   ],
+   "links": [
+    "/wissen/streaming-abo-vergleich-2026/",
+    "/wissen/netflix-preise-2026/",
+    "/wissen/disney-plus-preise-2026/",
+    "/wissen/amazon-prime-kosten/"
    ]
   }
  ]

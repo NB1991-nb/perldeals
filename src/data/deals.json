@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "lerine-10-gefrierbeutel-wiederverwendbar-auslaufsicher-spuelma-jsyp",
+      "asin": "B0F5QCJSYP",
+      "brand": "Lerine",
+      "cat": "kitchen",
+      "now": 11.99,
+      "was": 15.99,
+      "title": {
+        "de": "Lerine 10 wiederverwendbare Gefrierbeutel, auslaufsicher",
+        "en": "Lerine 10 reusable freezer bags, leak-proof"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 30.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Lerine DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 30.12.2026; reference = list price (RRP) per Amazon. Sold by Lerine DE (marketplace)."
+      },
+      "added": "2026-12-30T12:22:00+01:00",
+      "checked": "2026-12-30T12:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
       "id": "huawei-band-10-smartwatch-fitness-tracker-schwarz-schlafanalys-ktrd",
       "asin": "B0DY1JKTRD",
       "brand": "HUAWEI",
