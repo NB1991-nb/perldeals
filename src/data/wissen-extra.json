@@ -14488,6 +14488,7 @@
     ]
    ],
    "links": [
+    "/wissen/spritpreisdeckel-2027/",
     "/geld/ratgeber/was-aendert-sich-2027-geld/",
     "/geld/ratgeber/minijob-2027-verdienstgrenze/"
    ],
@@ -14584,6 +14585,7 @@
     ]
    ],
    "links": [
+    "/wissen/spritpreisdeckel-2027/",
     "/wissen/gls-paketpreise-2027/",
     "/wissen/guenstigster-paketdienst-2026/",
     "/wissen/dhl-paketpreise-2026/",
@@ -14751,6 +14753,7 @@
     ]
    ],
    "links": [
+    "/wissen/spritpreisdeckel-2027/",
     "/wissen/deutschlandticket-2027-preis-kuendigen/",
     "/angebote/dashcam/",
     "/angebote/starthilfe-powerbank/"
@@ -14822,6 +14825,7 @@
     ]
    ],
    "links": [
+    "/wissen/spritpreisdeckel-2027/",
     "/wissen/amazon-prime-kosten/",
     "/geld/ratgeber/was-aendert-sich-2027-geld/"
    ],
@@ -14906,6 +14910,7 @@
     ]
    ],
    "links": [
+    "/wissen/spritpreisdeckel-2027/",
     "/wissen/balkonkraftwerk-regeln-2027/",
     "/wissen/energielabel-verstehen/",
     "/angebote/balkonkraftwerk/",
@@ -18621,6 +18626,128 @@
     "/wissen/amazon-preisverlauf-anzeigen/",
     "/wissen/uvp-bedeutung/",
     "/wissen/preisalarm-einrichten/"
+   ]
+  },
+  {
+   "slug": "spritpreisdeckel-2027",
+   "updated": "2026-12-30",
+   "title": "Spritpreisdeckel 2027: Ab wann er gilt und was er bringt",
+   "desc": "Ab 6. Januar 2027, 12 Uhr, gibt es einen Höchstpreis für Benzin und Diesel. Der Tankrabatt endet schon am 31. Dezember. So tankst du jetzt günstig.",
+   "lead": "Der Spritpreisdeckel gilt ab Mittwoch, dem 6. Januar 2027, um 12 Uhr. Dann darf ein Liter Super E5, Super E10 oder Diesel höchstens so viel kosten, wie das Bundeskartellamt festlegt. Der Tankrabatt von rund 17 Cent endet aber schon am 31. Dezember 2026. Der ADAC rät deshalb, bis zum 30. Dezember zu tanken.",
+   "table": {
+    "h": "Die wichtigsten Termine",
+    "cols": [
+     "Datum",
+     "Was passiert?",
+     "Das heißt für dich"
+    ],
+    "rows": [
+     [
+      "31.12.2026",
+      "Tankrabatt endet",
+      "Rund 17 Cent je Liter fallen weg. Bei 50 Litern sind das gut 8 €."
+     ],
+     [
+      "01.01.2027",
+      "12-Uhr-Regel endet",
+      "Tankstellen dürfen die Preise wieder mehrmals am Tag erhöhen."
+     ],
+     [
+      "05.01.2027",
+      "erste Höchstpreise",
+      "Das Bundeskartellamt veröffentlicht sie im Internet."
+     ],
+     [
+      "06.01.2027, 12 Uhr",
+      "Deckel gilt",
+      "Nur Autobahn-Tankstellen dürfen mehr verlangen."
+     ],
+     [
+      "30.04.2027",
+      "Deckel läuft aus",
+      "So steht es bisher in der Verordnung."
+     ]
+    ]
+   },
+   "sections": [
+    [
+     "Wie hoch ist der Höchstpreis?",
+     [
+      "Das steht noch nicht fest. Den ersten Preis gibt es am 5. Januar. Danach wird er von Montag bis Freitag neu berechnet. Der Preis vom Freitag gilt auch am Wochenende.",
+      "Gerechnet wird so: Einkaufspreis im Großhandel plus ein fester Zuschlag plus Mehrwertsteuer. Der Zuschlag beträgt 15,3 Cent bei Super E5, 12,2 Cent bei Super E10 und 16,1 Cent bei Diesel."
+     ]
+    ],
+    [
+     "Wird Tanken dadurch billiger?",
+     [
+      "Eher nicht. Der Deckel verhindert nur besonders hohe Preise. Wird Öl im Einkauf teurer, steigt auch der Höchstpreis. Der ADAC warnt deshalb vor zu großen Erwartungen.",
+      "Tankstellen dürfen immer weniger verlangen als den Höchstpreis. Vergleichen lohnt sich also weiter."
+     ]
+    ],
+    [
+     "So tankst du günstig",
+     [
+      "1. Tanke noch vor dem Jahreswechsel, wenn dein Tank ohnehin fast leer ist. Extra lange anstehen lohnt sich für 8 € kaum.",
+      "2. Vergleiche ab Januar mit einer Spritpreis-App. Ohne die 12-Uhr-Regel schwanken die Preise am Tag wieder stärker. Abends war es früher meist günstiger als morgens.",
+      "3. Meide die Autobahn. Tankstellen dort dürfen 35 Cent je Liter über dem Höchstpreis liegen.",
+      "4. Nimm Super E10, wenn dein Auto es verträgt. Das steht in der Tankklappe oder in der Anleitung."
+     ]
+    ],
+    [
+     "Was tun, wenn eine Tankstelle zu viel verlangt?",
+     [
+      "Mach ein Foto vom Preis mit Uhrzeit und heb den Kassenbon auf. Verstöße können die Tankstelle bis zu 100.000 € kosten. Vergleiche vorher mit dem Höchstpreis auf der Seite des Bundeskartellamts, denn er ändert sich fast jeden Tag."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Ab wann gilt der Spritpreisdeckel?",
+     "Ab dem 6. Januar 2027 um 12 Uhr."
+    ],
+    [
+     "Wie hoch ist der Spritpreisdeckel?",
+     "Die ersten Höchstpreise werden am 5. Januar 2027 veröffentlicht. Vorher gibt es nur Schätzungen."
+    ],
+    [
+     "Für welche Sorten gilt der Deckel?",
+     "Für Super E5, Super E10 und Diesel."
+    ],
+    [
+     "Wie lange gilt der Spritpreisdeckel?",
+     "Bisher bis zum 30. April 2027."
+    ],
+    [
+     "Wann endet der Tankrabatt?",
+     "Am 31. Dezember 2026."
+    ]
+   ],
+   "sources": [
+    [
+     "ADAC: Spritpreisdeckel ab 2027",
+     "https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/benzin-und-diesel/spritpreisdeckel/"
+    ],
+    [
+     "Stuttgarter Zeitung: Ab wann gilt der erste Höchstpreis?",
+     "https://www.stuttgarter-zeitung.de/wirtschaft/spritpreisdeckel-2027-ab-wann-gilt-der-erste-hoechstpreis-mke-79906156.html"
+    ],
+    [
+     "Dr. Web: Höchstpreis ab 6. Januar",
+     "https://www.drweb.de/spritpreisdeckel-hoechstpreis-ab-6-januar-2027/"
+    ],
+    [
+     "ADAC Südbayern: Neue Regeln an der Tankstelle",
+     "https://presse.adac.de/regionalclubs/suedbayern/ab-2027-neue-regeln-an-der-tankstelle.html"
+    ],
+    [
+     "Netz-Trends: Tankrabatt endet am 31.12.",
+     "https://www.netz-trends.de/tankrabatt-ende-spritpreisdeckel-januar-2027/"
+    ]
+   ],
+   "links": [
+    "/wissen/strom-gas-preiserhoehung-2027-sonderkuendigung/",
+    "/wissen/deutschlandticket-2027-preis-kuendigen/",
+    "/wissen/porto-2027-brief-paket-preise/"
    ]
   }
  ]

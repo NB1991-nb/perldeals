@@ -1767,5 +1767,100 @@
    ]
   ],
   "links": []
+ },
+ "spritpreisdeckel-2027": {
+  "enSlug": "germany-fuel-price-cap-2027",
+  "updated": "2026-12-30",
+  "title": "Germany's Fuel Price Cap 2027: Start Date and Rules",
+  "desc": "From 6 January 2027, petrol and diesel in Germany have a maximum price. The fuel tax discount ends on 31 December. What drivers need to know.",
+  "lead": "Germany's fuel price cap starts on Wednesday, 6 January 2027, at 12 noon. From then on, a litre of Super E5, Super E10 or diesel may not cost more than the official maximum. The fuel discount of about 17 cents per litre already ends on 31 December 2026.",
+  "table": {
+   "h": "Key dates",
+   "cols": [
+    "Date",
+    "What happens",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "31 Dec 2026",
+     "Fuel discount ends",
+     "About 17 cents per litre more tax, or about €8 for 50 litres."
+    ],
+    [
+     "1 Jan 2027",
+     "Noon rule ends",
+     "Stations may raise prices several times a day again."
+    ],
+    [
+     "5 Jan 2027",
+     "First maximum prices",
+     "Published online by the Bundeskartellamt."
+    ],
+    [
+     "6 Jan 2027, noon",
+     "Cap applies",
+     "No station may charge more. Motorway stations may add 35 cents."
+    ],
+    [
+     "30 Apr 2027",
+     "Cap ends",
+     "As the regulation stands now."
+    ]
+   ]
+  },
+  "sections": [
+   [
+    "Will fuel get cheaper?",
+    [
+     "Probably not. The cap only stops very high prices. If wholesale fuel gets more expensive, the maximum rises too. It is recalculated Monday to Friday."
+    ]
+   ],
+   [
+    "How to save",
+    [
+     "1. Avoid motorway stations.",
+     "2. Compare prices with a fuel price app.",
+     "3. Use Super E10 if your car can take it. Check inside the fuel flap."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "When does the fuel price cap start in Germany?",
+    "On 6 January 2027 at 12 noon."
+   ],
+   [
+    "How high is the cap?",
+    "The first maximum prices are published on 5 January 2027."
+   ],
+   [
+    "Which fuels are covered?",
+    "Super E5, Super E10 and diesel."
+   ]
+  ],
+  "sources": [
+   [
+    "ADAC: Spritpreisdeckel ab 2027",
+    "https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/benzin-und-diesel/spritpreisdeckel/"
+   ],
+   [
+    "Stuttgarter Zeitung: Ab wann gilt der erste Höchstpreis?",
+    "https://www.stuttgarter-zeitung.de/wirtschaft/spritpreisdeckel-2027-ab-wann-gilt-der-erste-hoechstpreis-mke-79906156.html"
+   ],
+   [
+    "Dr. Web: Höchstpreis ab 6. Januar",
+    "https://www.drweb.de/spritpreisdeckel-hoechstpreis-ab-6-januar-2027/"
+   ],
+   [
+    "ADAC Südbayern: Neue Regeln an der Tankstelle",
+    "https://presse.adac.de/regionalclubs/suedbayern/ab-2027-neue-regeln-an-der-tankstelle.html"
+   ],
+   [
+    "Netz-Trends: Tankrabatt endet am 31.12.",
+    "https://www.netz-trends.de/tankrabatt-ende-spritpreisdeckel-januar-2027/"
+   ]
+  ],
+  "links": []
  }
 }
