@@ -3,6 +3,101 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "breville-prima-latte-autoluxe-espressomaschine-weiss-kaffeemas-wnk3",
+      "asin": "B0H9S7WNK3",
+      "brand": "Breville",
+      "cat": "kitchen",
+      "now": 338.8,
+      "was": 699,
+      "title": {
+        "de": "Breville Prima Latte AutoLuxe Espressomaschine mit Mahlwerk, weiß",
+        "en": "Breville Prima Latte AutoLuxe espresso machine with grinder, white"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 31.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 31.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-31T13:22:00+01:00",
+      "checked": "2026-12-31T13:22:00+01:00",
+      "validUntil": "2027-01-05"
+    },
+    {
+      "id": "logitech-g-gaming-kopfhoerer-schwarz-gaming-headset-fuer-pc-he-61w7",
+      "asin": "B07TLX61W7",
+      "brand": "Logitech G",
+      "cat": "computer",
+      "now": 70.86,
+      "was": 119.99,
+      "title": {
+        "de": "Logitech G kabelloses Gaming-Headset mit Blue VO!CE, schwarz",
+        "en": "Logitech G wireless gaming headset with Blue VO!CE, black"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 31.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 31.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-31T13:22:00+01:00",
+      "checked": "2026-12-31T13:22:00+01:00",
+      "validUntil": "2027-01-05"
+    },
+    {
+      "id": "jokisa-fitness-handtuch-2er-set-120x50cm-microfaser-schnelltro-cjhg",
+      "asin": "B0F9PGCJHG",
+      "brand": "Jokisa",
+      "cat": "sport",
+      "now": 15.29,
+      "was": 23.99,
+      "title": {
+        "de": "Jokisa Fitness-Handtücher, Mikrofaser, 120 x 50 cm, 2 Stück",
+        "en": "Jokisa microfibre gym towels, 120 x 50 cm, pack of 2"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 31.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Matsuka (Marketplace).",
+        "en": "Amazon price via Amazon API on 31.12.2026; reference = was-price per Amazon. Sold by Matsuka (marketplace)."
+      },
+      "added": "2026-12-31T13:22:00+01:00",
+      "checked": "2026-12-31T13:22:00+01:00",
+      "validUntil": "2027-01-10"
+    },
+    {
+      "id": "karten-sammelalbum-sammelkarten-album-4-faecher-50-seiten-400-yfsf",
+      "asin": "B0GXFRYFSF",
+      "brand": "YLFDAPINXG",
+      "cat": "toys",
+      "now": 12.06,
+      "was": 16.99,
+      "title": {
+        "de": "Sammelkarten-Album für 400 Karten, 4 Fächer",
+        "en": "Trading card binder for 400 cards, 4 pockets"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 31.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch dapinxin (Marketplace).",
+        "en": "Amazon price via Amazon API on 31.12.2026; reference = was-price per Amazon. Sold by dapinxin (marketplace)."
+      },
+      "added": "2026-12-31T13:22:00+01:00",
+      "checked": "2026-12-31T13:22:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "famivac-r10-saugroboter-mit-wischfunktion-3-in-1-6000pa-160min-8n84",
+      "asin": "B0HFJ68N84",
+      "brand": "FAMIVAC",
+      "cat": "home",
+      "now": 99.99,
+      "was": 129.99,
+      "title": {
+        "de": "FAMIVAC R10 Saugroboter mit Wischfunktion",
+        "en": "FAMIVAC R10 robot vacuum with mop function"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 31.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 31.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-31T13:22:00+01:00",
+      "checked": "2026-12-31T13:22:00+01:00",
+      "validUntil": "2027-01-11"
+    },
+    {
       "id": "ps5-tasche-fuer-playstation-5-slim-pro-konsole-voller-schutz-p-fzm5",
       "asin": "B0DKP1FZM5",
       "brand": "Rysker",

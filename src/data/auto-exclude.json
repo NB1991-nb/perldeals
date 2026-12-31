@@ -48,6 +48,10 @@
   {
    "match": "F1-re TV",
    "reason": "No-Name-Nachbau mit verschleiertem Markennamen (29.12.2026)"
+  },
+  {
+   "match": "Vibrator",
+   "reason": "Erotikartikel, passt nicht auf die Startseite (31.12.2026)"
   }
  ]
 }
