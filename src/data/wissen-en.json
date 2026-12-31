@@ -2308,5 +2308,94 @@
    ]
   ],
   "links": []
+ },
+ "flugverspaetung-entschaedigung-2027": {
+  "enSlug": "flight-delay-compensation-eu-2027",
+  "updated": "2026-12-31",
+  "title": "Flight Delayed in the EU? How to Claim Up to €600",
+  "desc": "If you arrive at least three hours late, you can claim €250 to €600 per person. How to claim it yourself and what changes in October 2027.",
+  "lead": "If your flight arrives at least three hours late, you are entitled to €250, €400 or €600 per person, depending on the distance. The ticket price does not matter. You can claim it yourself for free. For flights under the new rules from 23 October 2027, you only have nine months to do so.",
+  "table": {
+   "h": "How much you can claim",
+   "cols": [
+    "Distance",
+    "Amount",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Up to 1,500 km",
+     "€250",
+     "for example Frankfurt to Mallorca"
+    ],
+    [
+     "1,500 to 3,500 km",
+     "€400",
+     "for example Düsseldorf to Tenerife"
+    ],
+    [
+     "Over 3,500 km",
+     "€600",
+     "for example Frankfurt to New York"
+    ]
+   ]
+  },
+  "sections": [
+   [
+    "When does the airline not have to pay?",
+    [
+     "The airline does not pay if the cause was outside its control, such as severe weather or closed airspace. A technical fault usually does not count.",
+     "The rules cover all flights leaving the EU. For flights into the EU, the airline must be based in the EU."
+    ]
+   ],
+   [
+    "How to claim",
+    [
+     "1. Keep your boarding pass and booking.",
+     "2. Note the time when the aircraft door opens at your destination.",
+     "3. Fill in the form on the airline's website and state the amount.",
+     "4. Set a deadline of two to four weeks. You do not have to accept a voucher.",
+     "5. If the airline refuses, contact a dispute resolution body. In Germany this is free for passengers."
+    ]
+   ],
+   [
+    "What changes on 23 October 2027",
+    [
+     "You must claim within nine months of the flight.",
+     "The airline has 30 days to pay or explain its refusal.",
+     "A small bag of up to 40 x 30 x 15 cm always travels free.",
+     "Children under 14 sit next to a companion at no extra cost."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "How late must a flight be for compensation?",
+    "At least three hours at the destination."
+   ],
+   [
+    "Do cheap tickets count too?",
+    "Yes. The ticket price does not matter."
+   ],
+   [
+    "How long can I claim in Germany today?",
+    "Three years, counted from the end of the year you travelled."
+   ]
+  ],
+  "sources": [
+   [
+    "Flightright: Neue EU-Fluggastrechte 2027",
+    "https://www.flightright.de/ihre-rechte/fluggastrechte-reform"
+   ],
+   [
+    "fluege.de: Das ändert sich ab Oktober 2027",
+    "https://www.fluege.de/travel-insights/information/eu-fluggastrechte-reform-2026/"
+   ],
+   [
+    "Verordnung (EU) 2026/2202, Überblick",
+    "https://de.wikipedia.org/wiki/Fluggastrechte"
+   ]
+  ],
+  "links": []
  }
 }

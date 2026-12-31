@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "ninja-crispi-airfryer-3-8-l-2-3-l-4-in-1-heissluftfrittieren-b-mb99",
+      "asin": "B0H95MMB99",
+      "brand": "Ninja",
+      "cat": "kitchen",
+      "now": 119,
+      "was": 179.99,
+      "title": {
+        "de": "Ninja CRISPi Heißluftfritteuse, 3,8 und 2,3 Liter",
+        "en": "Ninja CRISPi air fryer, 3.8 L and 2.3 L containers"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 31.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 31.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-31T15:22:00+01:00",
+      "checked": "2026-12-31T15:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
       "id": "monsga-akku-staubsauger-kabellos-50kpa-50mins-120m2-kabelloser-zzgz",
       "asin": "B0HCW8ZZGZ",
       "brand": "MONSGA",
