@@ -1773,7 +1773,7 @@
   {
    "slug": "steuererklaerung-frist-2025",
    "kat": "Steuern",
-   "updated": "2026-12-21",
+   "updated": "2026-12-31",
    "title": "Steuererklärung 2025: Frist 31. Juli 2026, mit Berater 1. März 2027 – und was bei Verspätung droht",
    "desc": "Abgabefristen der Steuererklärung 2025: 31.07.2026 ohne, 01.03.2027 mit Steuerberater. Verspätungszuschlag nach § 152 AO, freiwillige Abgabe bis vier Jahre rückwirkend.",
    "lead": "Wer zur Abgabe verpflichtet ist, musste die Steuererklärung 2025 bis 31. Juli 2026 abgeben – mit Steuerberater oder Lohnsteuerhilfeverein läuft die Frist bis 1. März 2027. Wer freiwillig abgibt, hat vier Jahre Zeit.",
@@ -1781,7 +1781,8 @@
     [
      "Kurz gesagt",
      [
-      "Ohne Berater: 31. Juli des Folgejahres (für 2025 also 31.07.2026). Mit Berater: 1. März 2027 für das Jahr 2025. Freiwillige Abgabe: vier Jahre, für 2025 bis 31.12.2029."
+      "Ohne Berater: 31. Juli des Folgejahres (für 2025 also 31.07.2026). Mit Berater: 1. März 2027 für das Jahr 2025. Freiwillige Abgabe: vier Jahre, für 2025 bis 31.12.2029.",
+      "Die Fristen für das Jahr 2026 findest du hier: /geld/ratgeber/steuererklaerung-frist-2026/."
      ]
     ],
     [
@@ -3153,10 +3154,10 @@
   {
    "slug": "krankenkasse-wechseln-2027-zusatzbeitrag",
    "kat": "Versicherung",
-   "updated": "2026-12-26",
+   "updated": "2026-12-31",
    "title": "Zusatzbeitrag 2027: Diese Kassen erhöhen, Frist bis 31. Januar",
-   "desc": "Zehn Krankenkassen werden ab Januar 2027 teurer. Prüfe selbst nach, denn ein Brief kommt nicht mehr. So nutzt du das Sonderkündigungsrecht bis 31. Januar.",
-   "lead": "Kurze Antwort: Erhöht deine Krankenkasse zum 1. Januar 2027 den Zusatzbeitrag, kannst du bis zum 31. Januar 2027 wechseln, auch wenn du noch keine zwölf Monate Mitglied bist. Wichtig: Seit Ende Juli 2026 müssen die Kassen dich über eine Erhöhung nicht mehr anschreiben. Du musst also selbst nachsehen.",
+   "desc": "Einige Krankenkassen werden ab Januar 2027 teurer. Sie müssen dich wieder persönlich informieren. So nutzt du das Sonderkündigungsrecht bis 31. Januar.",
+   "lead": "Erhöht deine Krankenkasse zum 1. Januar 2027 den Zusatzbeitrag, kannst du bis zum 31. Januar 2027 wechseln, auch wenn du noch keine zwölf Monate Mitglied bist. Die Kasse muss dich über die Erhöhung wieder persönlich informieren. Diese Pflicht gilt erst seit dem 18. Dezember 2026. Sieh deshalb zur Sicherheit selbst nach.",
    "sections": [
     [
      "Diese Kassen erhöhen zum 1. Januar 2027",
@@ -3207,6 +3208,12 @@
      ]
     ],
     [
+     "Brief zu spät bekommen?",
+     [
+      "Kommt die Mitteilung zu spät, darfst du trotzdem noch kündigen. Deine Kündigung zählt dann so, als hättest du sie rechtzeitig im Januar erklärt. Heb den Umschlag mit dem Datum auf."
+     ]
+    ],
+    [
      "Nicht nur auf den Preis schauen",
      [
       "Die gesetzlichen Leistungen sind weitgehend gleich. Unterschiede gibt es bei Extras wie Zahnreinigung, Reiseimpfungen, Bonusprogrammen und Service.",
@@ -3222,7 +3229,7 @@
     ],
     [
      "Schickt mir die Krankenkasse einen Brief zur Erhöhung?",
-     "Darauf kannst du dich nicht verlassen. Die Pflicht zur persönlichen Mitteilung ist Ende Juli 2026 weggefallen."
+     "Ja, seit dem 18. Dezember 2026 muss sie dich wieder persönlich informieren, per Brief oder unter bestimmten Bedingungen digital. Hast du nichts bekommen, schau selbst auf der Website deiner Kasse nach."
     ],
     [
      "Kann ich wechseln, wenn meine Kasse nicht erhöht?",
@@ -3253,6 +3260,10 @@
     [
      "buerger-geld.org: Zusatzbeitrag 2027, Tabelle und Fristen",
      "https://www.buerger-geld.org/news/finanzen/zusatzbeitrag-2027-neun-krankenkassen-werden-teurer-darunter-die-aok-hessen/"
+    ],
+    [
+     "krankenkasseninfo.de: Informationspflicht seit 18. Dezember 2026",
+     "https://www.krankenkasseninfo.de/ratgeber/nachrichten/zusatzbeitrag-2027-steigt-doch-wo-bleiben-die-briefe-der-krankenkassen-62878.html"
     ]
    ],
    "vergleich": []
@@ -3600,6 +3611,109 @@
    "vergleich": [
     "taxsoftware",
     "mortgages"
+   ]
+  },
+  {
+   "slug": "steuererklaerung-frist-2026",
+   "kat": "Steuern",
+   "updated": "2026-12-31",
+   "published": "2026-12-31",
+   "vergleich": [
+    "taxsoftware"
+   ],
+   "title": "Steuererklärung 2026: Frist bis 2. August 2027 und was neu ist",
+   "desc": "Die Steuererklärung für 2026 ist bis 2. August 2027 fällig. Neu sind 38 Cent ab dem ersten Kilometer. Alle Fristen und Beträge im Überblick.",
+   "lead": "Musst du eine Steuererklärung für 2026 abgeben, hast du bis Montag, den 2. August 2027, Zeit. Mit Steuerberater oder Lohnsteuerhilfe sind es bis zum 29. Februar 2028. Wer freiwillig abgibt, hat vier Jahre Zeit und bekommt oft Geld zurück.",
+   "table": {
+    "h": "Alle Fristen",
+    "cols": [
+     "Steuerjahr",
+     "Selbst gemacht",
+     "Mit Steuerberater"
+    ],
+    "rows": [
+     [
+      "2026",
+      "2. August 2027",
+      "mit Berater: 29. Februar 2028"
+     ],
+     [
+      "2025",
+      "31. Juli 2026, schon vorbei",
+      "mit Berater: 1. März 2027"
+     ],
+     [
+      "2026 freiwillig",
+      "31. Dezember 2030",
+      "gilt mit und ohne Berater"
+     ]
+    ]
+   },
+   "sections": [
+    [
+     "Was ist für 2026 neu?",
+     [
+      "Weg zur Arbeit: Du bekommst 38 Cent je Kilometer ab dem ersten Kilometer. Bisher galt das erst ab Kilometer 21. Gezählt wird nur der einfache Weg.",
+      "Ein Beispiel: 20 Kilometer Arbeitsweg an 220 Tagen ergeben 1.672 €. Im Jahr davor waren es 1.320 €.",
+      "Gewerkschaft: Der Beitrag zählt zusätzlich zum Pauschbetrag von 1.230 €.",
+      "Ehrenamt: Bis zu 960 € im Jahr bleiben steuerfrei, für Übungsleiter 3.300 €.",
+      "Homeoffice: Es bleibt bei 6 € am Tag, höchstens 1.260 € im Jahr."
+     ]
+    ],
+    [
+     "Wann lohnt sich die freiwillige Abgabe?",
+     [
+      "Oft lohnt sie sich, wenn deine Ausgaben für den Beruf über 1.230 € liegen. Das schaffst du schon mit einem Arbeitsweg von 15 Kilometern an 220 Tagen, denn das sind 1.254 €.",
+      "Auch Handwerker, Haushaltshilfe, Spenden oder ein Jobwechsel mitten im Jahr können Geld zurückbringen."
+     ]
+    ],
+    [
+     "So bist du schnell fertig",
+     [
+      "1. Warte bis etwa März. Vorher fehlen dem Finanzamt oft noch Daten von Arbeitgeber und Krankenkasse.",
+      "2. Sammle Belege für Fahrten, Homeoffice-Tage, Handwerker und Spenden.",
+      "3. Nutze ELSTER kostenlos oder ein Steuerprogramm, das dich durch die Fragen führt.",
+      "4. Prüfe den Bescheid. Einspruch kannst du einen Monat lang einlegen."
+     ]
+    ],
+    [
+     "Was kostet eine Verspätung?",
+     [
+      "Bist du zur Abgabe verpflichtet, kostet jeder angefangene Monat mindestens 25 €. Schaffst du es nicht rechtzeitig, bitte das Finanzamt vor Ablauf der Frist um mehr Zeit."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Bis wann muss die Steuererklärung 2026 abgegeben werden?",
+     "Bis zum 2. August 2027, mit Steuerberater bis zum 29. Februar 2028."
+    ],
+    [
+     "Warum ist die Frist nicht der 31. Juli?",
+     "Der 31. Juli 2027 ist ein Samstag. Deshalb gilt der nächste Werktag."
+    ],
+    [
+     "Wie hoch ist die Pendlerpauschale 2026?",
+     "38 Cent je Kilometer ab dem ersten Kilometer, für den einfachen Weg."
+    ],
+    [
+     "Ab wann kann ich die Erklärung für 2026 abgeben?",
+     "Ab Januar 2027. Sinnvoll ist es meist ab März."
+    ]
+   ],
+   "sources": [
+    [
+     "Lohnsteuer kompakt: Steuererklärung 2026, das ist neu",
+     "https://www.lohnsteuer-kompakt.de/steuerwissen/steuererklaerung-2026-das-ist-neu/"
+    ],
+    [
+     "finanzamt24: Abgabetermine 2027",
+     "https://www.finanzamt24.de/ratgeber/steuererklaerung/steuererklaerung-frist-2027-alle-abgabetermine-im-ueberblick/"
+    ],
+    [
+     "Abgabenordnung § 152",
+     "https://www.gesetze-im-internet.de/ao_1977/__152.html"
+    ]
    ]
   }
  ]
