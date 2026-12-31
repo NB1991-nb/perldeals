@@ -3,6 +3,120 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "monsga-akku-staubsauger-kabellos-50kpa-50mins-120m2-kabelloser-zzgz",
+      "asin": "B0HCW8ZZGZ",
+      "brand": "MONSGA",
+      "cat": "home",
+      "now": 69.99,
+      "was": 118.99,
+      "title": {
+        "de": "MONSGA Akku-Staubsauger, kabellos, bis 50 Minuten Laufzeit",
+        "en": "MONSGA cordless vacuum cleaner, up to 50 minutes runtime"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 31.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 31.12.2026; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-31T14:22:00+01:00",
+      "checked": "2026-12-31T14:22:00+01:00",
+      "validUntil": "2027-01-05"
+    },
+    {
+      "id": "fixr-g60-saugroboter-mit-wischfunktion-3-in-1-staubsauger-robo-fx8y",
+      "asin": "B0HFNGFX8Y",
+      "brand": "FIXR",
+      "cat": "home",
+      "now": 92.99,
+      "was": 149.99,
+      "title": {
+        "de": "FIXR G60 Saugroboter mit Wischfunktion",
+        "en": "FIXR G60 robot vacuum with mop function"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 31.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Yy offical store (Marketplace).",
+        "en": "Amazon price via Amazon API on 31.12.2026; reference = list price (RRP) per Amazon. Sold by Yy offical store (marketplace)."
+      },
+      "added": "2026-12-31T14:22:00+01:00",
+      "checked": "2026-12-31T14:22:00+01:00",
+      "validUntil": "2027-01-10"
+    },
+    {
+      "id": "26800mah-power-bank-usb-c-schnellladung-handy-powerbank-22-5w-5j87",
+      "asin": "B0HFSD5J87",
+      "brand": "ZZI",
+      "cat": "phone",
+      "now": 19.99,
+      "was": 31.99,
+      "title": {
+        "de": "Powerbank 26.800 mAh, USB-C, 22,5 W",
+        "en": "Power bank 26,800 mAh, USB-C, 22.5 W"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 31.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch tqsu (Marketplace).",
+        "en": "Amazon price via Amazon API on 31.12.2026; reference = list price (RRP) per Amazon. Sold by tqsu (marketplace)."
+      },
+      "added": "2026-12-31T14:22:00+01:00",
+      "checked": "2026-12-31T14:22:00+01:00",
+      "validUntil": "2027-01-09"
+    },
+    {
+      "id": "jbl-quantum-360-kabellose-over-ear-gaming-kopfhoerer-weiss-2-4-b7w2",
+      "asin": "B0D8QKB7W2",
+      "brand": "JBL",
+      "cat": "computer",
+      "now": 65.29,
+      "was": 99.99,
+      "title": {
+        "de": "JBL Quantum 360 kabelloses Gaming-Headset, weiß",
+        "en": "JBL Quantum 360 wireless gaming headset, white"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 31.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 31.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-31T14:22:00+01:00",
+      "checked": "2026-12-31T14:22:00+01:00",
+      "validUntil": "2027-01-05"
+    },
+    {
+      "id": "sandisk-320-sata-ssd-250-gb-2-5-7-mm-bis-zu-545-mb-s-lesegesch-lbxt",
+      "asin": "B0H1WRLBXT",
+      "brand": "SANDISK",
+      "cat": "computer",
+      "now": 54.97,
+      "was": 81.99,
+      "title": {
+        "de": "SanDisk 320 SATA-SSD, 250 GB",
+        "en": "SanDisk 320 SATA SSD, 250 GB"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 31.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 31.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-31T14:22:00+01:00",
+      "checked": "2026-12-31T14:22:00+01:00",
+      "validUntil": "2027-01-09"
+    },
+    {
+      "id": "playmobil-knights-festung-des-burnham-raiders-ritterburg-fuer-7xfh",
+      "asin": "B0H8YY7XFH",
+      "brand": "PLAYMOBIL",
+      "cat": "toys",
+      "now": 89.99,
+      "was": 134.99,
+      "title": {
+        "de": "Playmobil Knights: Festung der Burnham Raiders",
+        "en": "Playmobil Knights: Burnham Raiders' Fortress"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 31.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 31.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-31T14:22:00+01:00",
+      "checked": "2026-12-31T14:22:00+01:00",
+      "validUntil": "2026-12-31"
+    },
+    {
       "id": "breville-prima-latte-autoluxe-espressomaschine-weiss-kaffeemas-wnk3",
       "asin": "B0H9S7WNK3",
       "brand": "Breville",
