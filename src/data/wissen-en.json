@@ -2397,5 +2397,95 @@
    ]
   ],
   "links": []
+ },
+ "d-you-app-digitaler-personalausweis": {
+  "enSlug": "d-you-app-germany-digital-id",
+  "updated": "2026-12-31",
+  "title": "Germany's d-you App: Digital ID on Your Phone from 2 January",
+  "desc": "Germany's free d-you app is due to start on 2 January 2027. What it can do, which phone and ID you need and how to avoid scams.",
+  "lead": "Germany's digital wallet app d-you is due to start on 2 January 2027. It lets you prove your identity with your phone, at first mainly with public offices and about 40 partners. The app is free and voluntary. You still need your physical ID card.",
+  "table": {
+   "h": "What you need",
+   "cols": [
+    "Item",
+    "Minimum",
+    "Note"
+   ],
+   "rows": [
+    [
+     "iPhone",
+     "iOS 26.4",
+     "see Settings, General, About"
+    ],
+    [
+     "Android phone",
+     "Android 14",
+     "with NFC switched on"
+    ],
+    [
+     "ID document",
+     "online function active",
+     "German ID card or electronic residence permit"
+    ],
+    [
+     "PIN",
+     "6 digits",
+     "the one you set yourself"
+    ]
+   ]
+  },
+  "sections": [
+   [
+    "Can foreigners use d-you?",
+    [
+     "Yes, if you have an electronic residence permit or the eID card for EU citizens with the online function switched on. A foreign passport is not enough."
+    ]
+   ],
+   [
+    "How to set it up",
+    [
+     "1. Download the app only from the App Store or Google Play.",
+     "2. Hold your ID card against the phone when asked.",
+     "3. Enter your 6-digit ID PIN.",
+     "4. Choose a separate 6-digit PIN for the app.",
+     "5. You receive a deletion key. Write it down and keep it away from the phone. You need it if the phone is lost."
+    ]
+   ],
+   [
+    "Beware of scams",
+    [
+     "No public office sends you a set-up link by text message or email. Always check who is asking for your data before you approve it."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "How much does d-you cost?",
+    "Nothing. The app is free."
+   ],
+   [
+    "Does it replace my ID card?",
+    "No. Keep carrying the card."
+   ],
+   [
+    "Can I pay with d-you?",
+    "No, not at the start."
+   ]
+  ],
+  "sources": [
+   [
+    "Bundesministerium für Digitales: EUDI-Wallet d-you",
+    "https://bmds.bund.de/themen/digitaler-staat/digitale-identitaeten/eudi-wallet"
+   ],
+   [
+    "Verbraucherzentrale: d-you-Wallet",
+    "https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/dyouwallet-was-sie-zur-digitalen-brieftasche-wissen-muessen-95821"
+   ],
+   [
+    "t-online: So lässt sich die d-you-App verwenden",
+    "https://www.t-online.de/digital/aktuelles/id_101584446/-d-you-app-das-smartphone-als-ausweis-so-geht-s.html"
+   ]
+  ],
+  "links": []
  }
 }

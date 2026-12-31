@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "liaisimi-taschenlampe-led-aufladbar-1500lm-extrem-helle-zoomba-qhf2",
+      "asin": "B0FND3QHF2",
+      "brand": "LIAISIMI",
+      "cat": "home",
+      "now": 12.27,
+      "was": 15.34,
+      "title": {
+        "de": "LIAISIMI LED-Taschenlampe, aufladbar, mit Zoom",
+        "en": "LIAISIMI rechargeable LED torch, zoomable"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 31.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch outdoorFred (Marketplace).",
+        "en": "Amazon price via Amazon API on 31.12.2026; reference = was-price per Amazon. Sold by outdoorFred (marketplace)."
+      },
+      "added": "2026-12-31T17:22:00+01:00",
+      "checked": "2026-12-31T17:22:00+01:00",
+      "validUntil": "2027-01-09"
+    },
+    {
       "id": "epson-ecotank-et-5805-din-a4-multifunktions-wi-fi-tintentankdr-t2x5",
       "asin": "B0DSJNT2X5",
       "brand": "Epson",

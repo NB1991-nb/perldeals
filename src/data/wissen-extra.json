@@ -15293,7 +15293,8 @@
     "/wissen/was-aendert-sich-2027/",
     "/wissen/vignette-oesterreich-2027-preis-digital/",
     "/wissen/deutschlandticket-2027-preis-kuendigen/",
-    "/angebote/dashcam/"
+    "/angebote/dashcam/",
+    "/wissen/d-you-app-digitaler-personalausweis/"
    ],
    "figures": []
   },
@@ -19603,7 +19604,8 @@
     "/geld/ratgeber/was-aendert-sich-2027-geld/",
     "/geld/ratgeber/krankenkasse-wechseln-2027-zusatzbeitrag/",
     "/wissen/fuehrerschein-kosten-reform-2027/",
-    "/wissen/flugverspaetung-entschaedigung-2027/"
+    "/wissen/flugverspaetung-entschaedigung-2027/",
+    "/wissen/d-you-app-digitaler-personalausweis/"
    ]
   },
   {
@@ -20025,6 +20027,124 @@
    "links": [
     "/wissen/vignette-oesterreich-2027-preis-digital/",
     "/angebote/kurzurlaub/",
+    "/wissen/was-aendert-sich-2027/"
+   ]
+  },
+  {
+   "slug": "d-you-app-digitaler-personalausweis",
+   "updated": "2026-12-31",
+   "title": "d-you-App: Digitaler Personalausweis ab 2. Januar 2027",
+   "desc": "Ab 2. Januar 2027 kommt der Personalausweis aufs Handy. Was die kostenlose App d-you kann, was du brauchst und wie du Betrüger erkennst.",
+   "lead": "Die App d-you soll am 2. Januar 2027 starten. Damit kannst du dich mit dem Handy ausweisen, zuerst vor allem bei Behörden und einigen Partnern. Die App ist kostenlos und freiwillig. Deinen echten Ausweis brauchst du trotzdem weiter.",
+   "table": {
+    "h": "Das brauchst du für d-you",
+    "cols": [
+     "Was?",
+     "Mindestens",
+     "So prüfst du es"
+    ],
+    "rows": [
+     [
+      "iPhone",
+      "iOS 26.4",
+      "steht unter Einstellungen, Allgemein, Info"
+     ],
+     [
+      "Android-Handy",
+      "Android 14",
+      "steht in den Einstellungen unter Telefoninfo"
+     ],
+     [
+      "NFC",
+      "muss eingeschaltet sein",
+      "dieselbe Technik wie beim Bezahlen mit dem Handy"
+     ],
+     [
+      "Personalausweis",
+      "Online-Funktion aktiv",
+      "oder elektronischer Aufenthaltstitel, im Zweifel im Bürgeramt fragen"
+     ],
+     [
+      "PIN",
+      "6 Ziffern",
+      "selbst gesetzt, nicht die 5-stellige aus dem Brief"
+     ]
+    ]
+   },
+   "sections": [
+    [
+     "Was kann die App zum Start?",
+     [
+      "Du kannst deine Daten aus dem Ausweis digital vorzeigen. Rund 40 Partner machen am Anfang mit, darunter Banken, Mobilfunkanbieter, Drogerien, Paketdienste, Städte und Universitäten.",
+      "Der Führerschein soll ebenfalls in die App kommen. Ob er schon am ersten Tag dabei ist, wird unterschiedlich berichtet. Nimm deshalb die Karte weiter mit.",
+      "Bezahlen kannst du mit d-you noch nicht. Auch im Ausland gilt die App erst einmal nicht."
+     ]
+    ],
+    [
+     "So richtest du d-you ein",
+     [
+      "1. Lade die App nur aus dem App Store oder bei Google Play. Vor dem 2. Januar gibt es sie dort nicht.",
+      "2. Halte deinen Personalausweis ans Handy, wenn die App dich dazu auffordert.",
+      "3. Gib deine 6-stellige Ausweis-PIN ein.",
+      "4. Lege eine eigene 6-stellige PIN für die App fest.",
+      "5. Du bekommst einen Löschschlüssel. Schreib ihn auf und bewahre ihn nicht im Handy auf. Damit kannst du die App aus der Ferne löschen, wenn das Handy weg ist."
+     ]
+    ],
+    [
+     "PIN vergessen oder nie gesetzt?",
+     [
+      "Bestelle kostenlos einen Brief mit neuer PIN auf pin-ruecksetzbrief-bestellen.de. Oder geh mit dem Ausweis ins Bürgeramt und setze die PIN dort neu."
+     ]
+    ],
+    [
+     "Vorsicht vor Betrug",
+     [
+      "Rund um den Start gibt es sicher falsche Apps und Nachrichten. Keine Behörde schickt dir per SMS oder Mail einen Link zum Einrichten.",
+      "Prüfe in der App immer, wer deine Daten sehen will. Lehne ab, wenn du die Anfrage nicht selbst gestartet hast. Nur dein Alter zu zeigen, ohne weitere Daten, geht zum Start noch nicht."
+     ]
+    ],
+    [
+     "Musst du mitmachen?",
+     [
+      "Nein. Alles geht weiter auch mit der Karte. Wenn du unsicher bist, warte ein paar Monate, bis mehr Firmen die App annehmen."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Wann startet die d-you-App?",
+     "Geplant ist der 2. Januar 2027."
+    ],
+    [
+     "Was kostet d-you?",
+     "Nichts, die App ist kostenlos."
+    ],
+    [
+     "Ersetzt d-you den Personalausweis?",
+     "Nein. Den echten Ausweis brauchst du weiter, zum Beispiel bei Kontrollen und auf Reisen."
+    ],
+    [
+     "Welches Handy brauche ich?",
+     "Ein iPhone ab iOS 26.4 oder ein Android-Handy ab Android 14 mit NFC."
+    ]
+   ],
+   "sources": [
+    [
+     "Bundesministerium für Digitales: EUDI-Wallet d-you",
+     "https://bmds.bund.de/themen/digitaler-staat/digitale-identitaeten/eudi-wallet"
+    ],
+    [
+     "Verbraucherzentrale: d-you-Wallet",
+     "https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/dyouwallet-was-sie-zur-digitalen-brieftasche-wissen-muessen-95821"
+    ],
+    [
+     "t-online: So lässt sich die d-you-App verwenden",
+     "https://www.t-online.de/digital/aktuelles/id_101584446/-d-you-app-das-smartphone-als-ausweis-so-geht-s.html"
+    ]
+   ],
+   "links": [
+    "/wissen/fuehrerschein-umtauschen-frist-19-januar-2027/",
+    "/angebote/smartphone/",
     "/wissen/was-aendert-sich-2027/"
    ]
   }
