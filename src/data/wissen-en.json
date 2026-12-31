@@ -2487,5 +2487,112 @@
    ]
   ],
   "links": []
+ },
+ "mindestlohn-2027-hoehe-monatslohn": {
+  "enSlug": "minimum-wage-germany-2027",
+  "updated": "2026-12-31",
+  "title": "Minimum Wage Germany 2027: €14.60 per Hour, Monthly Pay",
+  "desc": "Germany's minimum wage rises to €14.60 per hour on 1 January 2027. Monthly pay for 10 to 40 hours, the new minijob limit and who is excluded.",
+  "lead": "From 1 January 2027 the minimum wage in Germany is €14.60 gross per hour, up from €13.90. A 40-hour week pays about €2,531 gross per month. The minijob limit rises to €633 per month.",
+  "table": {
+   "h": "Minimum wage per month (gross)",
+   "cols": [
+    "Hours per week",
+    "Per month",
+    "Note"
+   ],
+   "rows": [
+    [
+     "10 hours",
+     "about €633",
+     "this is the minijob limit"
+    ],
+    [
+     "20 hours",
+     "about €1,265",
+     "midijob with lower social contributions"
+    ],
+    [
+     "30 hours",
+     "about €1,898",
+     "midijob with lower social contributions"
+    ],
+    [
+     "35 hours",
+     "about €2,214",
+     "normal social contributions"
+    ],
+    [
+     "40 hours",
+     "about €2,531",
+     "normal social contributions"
+    ]
+   ]
+  },
+  "sections": [
+   [
+    "Does it apply to foreign workers?",
+    [
+     "Yes. The minimum wage applies to work done in Germany, whatever your nationality."
+    ]
+   ],
+   [
+    "What does it mean for minijobs?",
+    [
+     "You can earn up to €633 a month on average, or €7,596 a year. At €14.60 per hour that is about 43 hours a month."
+    ]
+   ],
+   [
+    "Who is excluded?",
+    [
+     "Apprentices, who have their own minimum pay.",
+     "People under 18 without a completed apprenticeship.",
+     "Volunteers and self-employed people.",
+     "For internships it depends on the type and length."
+    ]
+   ],
+   [
+    "Paid too little?",
+    [
+     "1. Divide your gross pay by all the hours you worked.",
+     "2. Write down your working hours every day.",
+     "3. Ask your employer in writing. Agreeing on less than the minimum wage is not allowed.",
+     "4. Get help from the government's minimum wage hotline, a trade union or an advice centre."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "What is the minimum wage in Germany in 2027?",
+    "€14.60 gross per hour from 1 January 2027."
+   ],
+   [
+    "Does my employer have to raise my pay automatically?",
+    "Yes, even if your contract states a lower amount."
+   ],
+   [
+    "Are there higher minimum wages in some sectors?",
+    "Yes, for example in nursing care."
+   ]
+  ],
+  "sources": [
+   [
+    "Bundesregierung: So hoch liegt der Mindestlohn 2027",
+    "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-2391010"
+   ],
+   [
+    "Fünfte Mindestlohnanpassungsverordnung",
+    "https://www.gesetze-im-internet.de/milov5/BJNR10C0A0025.html"
+   ],
+   [
+    "Deutsche Handwerks Zeitung: Mindestlohn 2027, Monatslohn und Azubis",
+    "https://www.deutsche-handwerks-zeitung.de/mindestlohn-2027-160819/"
+   ],
+   [
+    "DGB: Mindestlohn und Minijob",
+    "https://www.dgb.de/schwerpunkt/mindestlohn"
+   ]
+  ],
+  "links": []
  }
 }

@@ -15469,13 +15469,9 @@
    "lead": "Kurze Antwort: Ab dem 1. Januar 2027 beträgt der gesetzliche Mindestlohn 14,60 € brutto pro Stunde, 70 Cent mehr als 2026. Bei 40 Stunden pro Woche sind das rund 2.531 € brutto im Monat. Die Grenze für Minijobs steigt auf 633 €.",
    "sections": [
     [
-     "So viel ist das im Monat",
+     "Wie wird gerechnet?",
      [
-      "20 Stunden pro Woche: rund 1.265 € brutto.",
-      "30 Stunden pro Woche: rund 1.898 € brutto.",
-      "35 Stunden pro Woche: rund 2.214 € brutto.",
-      "40 Stunden pro Woche: rund 2.531 € brutto.",
-      "Gerechnet mit 4,33 Wochen je Monat (52 Wochen geteilt durch 12). Was netto bleibt, hängt von Steuerklasse und Krankenkasse ab."
+      "Stundenlohn mal Wochenstunden mal 52, geteilt durch 12. Was netto bleibt, hängt von Steuerklasse und Krankenkasse ab."
      ]
     ],
     [
@@ -15552,7 +15548,43 @@
     "/geld/ratgeber/was-aendert-sich-2027-geld/",
     "/wissen/rundfunkbeitrag-2027-hoehe-befreiung/"
    ],
-   "figures": []
+   "figures": [],
+   "updated": "2026-12-31",
+   "table": {
+    "h": "Mindestlohn 2027 im Monat (brutto)",
+    "cols": [
+     "Stunden pro Woche",
+     "Im Monat",
+     "Hinweis"
+    ],
+    "rows": [
+     [
+      "10 Stunden",
+      "rund 633 €",
+      "das ist die Grenze für einen Minijob"
+     ],
+     [
+      "20 Stunden",
+      "rund 1.265 €",
+      "Midijob mit niedrigeren Sozialbeiträgen"
+     ],
+     [
+      "30 Stunden",
+      "rund 1.898 €",
+      "Midijob mit niedrigeren Sozialbeiträgen"
+     ],
+     [
+      "35 Stunden",
+      "rund 2.214 €",
+      "normale Sozialbeiträge"
+     ],
+     [
+      "40 Stunden",
+      "rund 2.531 €",
+      "normale Sozialbeiträge"
+     ]
+    ]
+   }
   },
   {
    "slug": "silvester-essen-vegan",
