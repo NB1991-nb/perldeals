@@ -14686,7 +14686,8 @@
    "links": [
     "/wissen/spritpreisdeckel-2027/",
     "/geld/ratgeber/was-aendert-sich-2027-geld/",
-    "/geld/ratgeber/minijob-2027-verdienstgrenze/"
+    "/geld/ratgeber/minijob-2027-verdienstgrenze/",
+    "/wissen/e-scooter-regeln-2027/"
    ],
    "figures": [],
    "updated": "2026-12-30",
@@ -19102,7 +19103,221 @@
    "links": [
     "/wissen/strom-gas-preiserhoehung-2027-sonderkuendigung/",
     "/wissen/deutschlandticket-2027-preis-kuendigen/",
-    "/wissen/porto-2027-brief-paket-preise/"
+    "/wissen/porto-2027-brief-paket-preise/",
+    "/wissen/e-scooter-regeln-2027/"
+   ]
+  },
+  {
+   "slug": "versicherungskennzeichen-2027-farbe-kosten",
+   "updated": "2026-12-31",
+   "title": "Versicherungskennzeichen 2027: Farbe, Kosten und Stichtag",
+   "desc": "Ab 1. März 2027 ist das Versicherungskennzeichen blau. Das gilt für Moped, Mofa, Roller und E-Scooter. Was es kostet und wo du es bekommst.",
+   "lead": "Das Versicherungskennzeichen 2027 ist blau. Du brauchst es ab dem 1. März 2027 für Moped, Mofa, Roller bis 45 km/h und E-Scooter. Das schwarze Kennzeichen gilt nur noch bis zum 28. Februar 2027. Eine Übergangsfrist gibt es nicht.",
+   "table": {
+    "h": "Welche Farbe gilt wann?",
+    "cols": [
+     "Farbe",
+     "Gültig von",
+     "Gültig bis"
+    ],
+    "rows": [
+     [
+      "Schwarz",
+      "1. März 2026",
+      "gültig bis 28. Februar 2027"
+     ],
+     [
+      "Blau",
+      "1. März 2027",
+      "gültig bis 29. Februar 2028"
+     ],
+     [
+      "Grün",
+      "1. März 2028",
+      "gültig bis 28. Februar 2029"
+     ]
+    ]
+   },
+   "sections": [
+    [
+     "Wer braucht ein neues Kennzeichen?",
+     [
+      "Du brauchst es für Mofas, Mopeds und Roller bis 50 Kubik, die höchstens 45 km/h fahren. Bei manchen älteren Modellen sind bis 60 km/h erlaubt. Auch E-Scooter mit Straßenzulassung brauchen eins. Dort ist es ein kleiner Aufkleber statt eines Blechschilds.",
+      "Ein normales E-Bike bis 25 km/h braucht kein Kennzeichen."
+     ]
+    ],
+    [
+     "Was kostet das Versicherungskennzeichen?",
+     [
+      "Das Kennzeichen selbst bekommst du mit der Versicherung. Der ADAC nennt für die Haftpflicht Preise ab etwa 40 € im Jahr. Mit Teilkasko sind es meist 80 bis 100 €. Für E-Scooter gibt es günstigere Tarife: Die Württembergische nennt 29,90 € im Jahr.",
+      "Die Teilkasko zahlt zum Beispiel bei Diebstahl. Bei einem alten oder günstigen Fahrzeug lohnt sie sich oft nicht. Rechne die Selbstbeteiligung mit ein, häufig sind das 150 €."
+     ]
+    ],
+    [
+     "So bekommst du das blaue Kennzeichen",
+     [
+      "1. Vergleiche im Februar die Preise mehrerer Versicherer. Du musst nicht beim alten bleiben, denn der Vertrag endet von selbst.",
+      "2. Halte die Betriebserlaubnis bereit. Du brauchst daraus die Fahrzeugnummer.",
+      "3. Bestelle online oder hole das Kennzeichen beim Versicherer vor Ort ab. Plane für die Post ein paar Tage ein.",
+      "4. Tausche das Kennzeichen spätestens am 1. März."
+     ]
+    ],
+    [
+     "Später kaufen spart Geld",
+     [
+      "Wer erst im Mai wieder fährt, kann auch erst im Mai versichern. Du zahlst dann nur die Monate bis Ende Februar. Bis dahin darf das Fahrzeug aber nicht auf öffentlichen Straßen fahren oder dort stehen."
+     ]
+    ],
+    [
+     "Was passiert ohne gültiges Kennzeichen?",
+     [
+      "Fahren ohne Versicherung ist eine Straftat. Möglich sind eine Geldstrafe oder bis zu ein Jahr Haft. Bei einem Unfall zahlst du den Schaden außerdem selbst."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Welche Farbe hat das Versicherungskennzeichen 2027?",
+     "Blau. Es gilt vom 1. März 2027 bis zum 29. Februar 2028."
+    ],
+    [
+     "Muss ich die alte Versicherung kündigen?",
+     "Nein. Sie endet automatisch Ende Februar."
+    ],
+    [
+     "Braucht ein E-Scooter ein Kennzeichen?",
+     "Ja, jeder E-Scooter mit Straßenzulassung braucht einen Versicherungsaufkleber."
+    ],
+    [
+     "Kann ich im Winter mit dem schwarzen Kennzeichen fahren?",
+     "Ja, bis einschließlich 28. Februar 2027."
+    ]
+   ],
+   "sources": [
+    [
+     "ADAC: Versicherungskennzeichen 2027",
+     "https://www.adac.de/rund-ums-fahrzeug/auto-kaufen-verkaufen/kfz-zulassung/pruefbescheinigung-versicherungskennzeichen/"
+    ],
+    [
+     "Zulassungsstellen Deutschland: Versicherungskennzeichen 2027",
+     "https://www.zulassungsstellen-deutschland.de/ratgeber/versicherungskennzeichen"
+    ],
+    [
+     "Württembergische: E-Scooter-Versicherung",
+     "https://www.wuerttembergische.de/mobilitaet/e-scooter-versicherung"
+    ]
+   ],
+   "links": [
+    "/wissen/e-scooter-regeln-2027/",
+    "/angebote/e-scooter/",
+    "/geld/haftpflichtversicherung-vergleich/"
+   ]
+  },
+  {
+   "slug": "e-scooter-regeln-2027",
+   "updated": "2026-12-31",
+   "title": "E-Scooter-Regeln 2027: Blinker, Bußgelder, neue Verkehrsregeln",
+   "desc": "Neue E-Scooter brauchen ab 2027 Blinker, ab 1. März gelten neue Verkehrsregeln und höhere Bußgelder. Was für deinen Scooter gilt.",
+   "lead": "Ab 2027 müssen neu gebaute E-Scooter Blinker haben. Deinen alten Scooter darfst du ohne Blinker weiterfahren. Ab dem 1. März 2027 gelten für alle E-Scooter weitgehend die Regeln wie fürs Fahrrad. Auf dem Gehweg zu fahren kostet dann 25 € statt 15 €.",
+   "table": {
+    "h": "Was sich ändert",
+    "cols": [
+     "Thema",
+     "Bisher",
+     "Ab 1. März 2027"
+    ],
+    "rows": [
+     [
+      "Fahren auf dem Gehweg",
+      "15 €",
+      "künftig 25 €"
+     ],
+     [
+      "Zu zweit fahren",
+      "verboten",
+      "weiter verboten, 25 €"
+     ],
+     [
+      "Grüner Pfeil fürs Rad",
+      "gilt nicht",
+      "gilt auch für E-Scooter"
+     ],
+     [
+      "Schild „Radverkehr frei“",
+      "gilt nicht für E-Scooter",
+      "gilt auch für E-Scooter"
+     ],
+     [
+      "Nebeneinander fahren",
+      "verboten",
+      "erlaubt, wenn niemand behindert wird"
+     ]
+    ]
+   },
+   "sections": [
+    [
+     "Muss ich Blinker nachrüsten?",
+     [
+      "Nein. Die Pflicht gilt nach Angaben des Verkehrsministeriums für Fahrzeuge ab dem Baujahr 2027. Hat dein Scooter schon eine Zulassung, darfst du ihn so weiterfahren."
+     ]
+    ],
+    [
+     "Lohnt es sich, jetzt noch einen Scooter ohne Blinker zu kaufen?",
+     [
+      "Das kann sich lohnen, wenn der Preis stimmt. Händler könnten ältere Modelle günstiger verkaufen. Erlaubt bleiben sie. Mit Blinkern musst du beim Abbiegen aber keine Hand vom Lenker nehmen, das ist sicherer."
+     ]
+    ],
+    [
+     "Darauf solltest du beim Kauf achten",
+     [
+      "1. Der Scooter braucht eine Straßenzulassung, kurz ABE. Ohne sie darfst du nur auf Privatgelände fahren.",
+      "2. Er darf höchstens 20 km/h schnell sein.",
+      "3. Manche Shops verkaufen dasselbe Modell mit und ohne Zulassung. Lies die Beschreibung genau.",
+      "4. Du brauchst eine Versicherung mit Aufkleber. Ab 1. März 2027 ist er blau."
+     ]
+    ],
+    [
+     "Was gleich bleibt",
+     [
+      "Du musst mindestens 14 Jahre alt sein. Einen Führerschein brauchst du nicht. Für Alkohol gelten dieselben Grenzen wie beim Auto. Ein normaler Gehweg bleibt tabu."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Brauchen alle E-Scooter ab 2027 Blinker?",
+     "Nein, nur neu gebaute Modelle ab Baujahr 2027."
+    ],
+    [
+     "Was kostet Fahren auf dem Gehweg?",
+     "Bis Ende Februar 2027 sind es 15 €, ab dem 1. März 25 €. Wer andere behindert oder gefährdet, zahlt mehr."
+    ],
+    [
+     "Darf man zu zweit auf dem E-Scooter fahren?",
+     "Nein. Ab dem 1. März 2027 kostet das 25 €."
+    ],
+    [
+     "Ab wie viel Jahren darf man E-Scooter fahren?",
+     "Ab 14 Jahren."
+    ]
+   ],
+   "sources": [
+    [
+     "Bundesministerium für Verkehr: Fragen und Antworten zur Novelle",
+     "https://www.bmv.de/SharedDocs/DE/Artikel/StV/Strassenverkehr/elektrokleinstfahrzeuge-verordnung-faq-novelle.html"
+    ],
+    [
+     "Bussgeldkatalog.news: Regeln ab 1. März 2027",
+     "https://www.bussgeldkatalog.news/e-scooter/neue-regeln-2027/"
+    ],
+    [
+     "EnBW: E-Scooter mit Straßenzulassung",
+     "https://www.enbw.com/blog/elektromobilitaet/fahren/e-scooter-mit-strassenzulassung-kaufen-die-fuenf-besten-modelle-im-vergleich/"
+    ]
+   ],
+   "links": [
+    "/wissen/versicherungskennzeichen-2027-farbe-kosten/",
+    "/angebote/e-scooter/"
    ]
   }
  ]

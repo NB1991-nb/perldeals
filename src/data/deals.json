@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "airmsen-20-bar-siebtraegermaschine-mit-kegelmahlwerk-milchscha-yh6w",
+      "asin": "B0HL7TYH6W",
+      "brand": "AIRMSEN",
+      "cat": "kitchen",
+      "now": 191.99,
+      "was": 239.99,
+      "title": {
+        "de": "AIRMSEN Siebträgermaschine mit Mahlwerk und Milchschäumer, 20 Bar",
+        "en": "AIRMSEN 20-bar espresso machine with grinder and milk frother"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 31.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch SieGen-US (Marketplace).",
+        "en": "Amazon price via Amazon API on 31.12.2026; reference = list price (RRP) per Amazon. Sold by SieGen-US (marketplace)."
+      },
+      "added": "2026-12-31T08:22:00+01:00",
+      "checked": "2026-12-31T08:22:00+01:00",
+      "validUntil": "2027-01-11"
+    },
+    {
       "id": "oivo-ps5-controller-ladestation-ps5-ladestation-controller-mit-mvv7",
       "asin": "B08S3FMVV7",
       "brand": "OIVO",

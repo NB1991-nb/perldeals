@@ -2024,5 +2024,93 @@
    ]
   ],
   "links": []
+ },
+ "e-scooter-regeln-2027": {
+  "enSlug": "e-scooter-rules-germany-2027",
+  "updated": "2026-12-31",
+  "title": "E-Scooter Rules in Germany 2027: Indicators, Fines, Insurance",
+  "desc": "New e-scooters need indicators from 2027. From 1 March new traffic rules and higher fines apply in Germany. What riders and visitors need to know.",
+  "lead": "From 2027, newly built e-scooters in Germany need indicators. Older approved scooters may still be used without them. From 1 March 2027, e-scooters follow mostly the same traffic rules as bicycles, and riding on the pavement costs €25 instead of €15.",
+  "table": {
+   "h": "What changes",
+   "cols": [
+    "Topic",
+    "Until now",
+    "From 1 March 2027"
+   ],
+   "rows": [
+    [
+     "Riding on the pavement",
+     "€15 fine",
+     "€25 fine"
+    ],
+    [
+     "Two people on one scooter",
+     "not allowed",
+     "still not allowed, €25 fine"
+    ],
+    [
+     "Green arrow for cyclists",
+     "does not apply",
+     "applies to e-scooters too"
+    ],
+    [
+     "Riding side by side",
+     "not allowed",
+     "allowed if nobody is obstructed"
+    ]
+   ]
+  },
+  "sections": [
+   [
+    "Do I need insurance?",
+    [
+     "Yes. Every e-scooter needs its own insurance with a sticker on the back. From 1 March 2027 the sticker is blue. The black one is valid until 28 February 2027. Rental scooters are already insured."
+    ]
+   ],
+   [
+    "What to check before you buy",
+    [
+     "1. The scooter needs a German road approval, called ABE.",
+     "2. It may not go faster than 20 km/h.",
+     "3. Some shops sell the same model with and without approval, so read the description carefully."
+    ]
+   ],
+   [
+    "Who may ride?",
+    [
+     "You must be at least 14 years old. You do not need a driving licence. The same alcohol limits apply as for driving a car."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Can I bring my own e-scooter to Germany?",
+    "Only use it on public roads if it has a German road approval and valid insurance."
+   ],
+   [
+    "How fast can e-scooters go in Germany?",
+    "20 km/h at most."
+   ],
+   [
+    "Can I ride on the pavement?",
+    "No, unless a sign allows it."
+   ]
+  ],
+  "sources": [
+   [
+    "Bundesministerium für Verkehr: Fragen und Antworten zur Novelle",
+    "https://www.bmv.de/SharedDocs/DE/Artikel/StV/Strassenverkehr/elektrokleinstfahrzeuge-verordnung-faq-novelle.html"
+   ],
+   [
+    "Bussgeldkatalog.news: Regeln ab 1. März 2027",
+    "https://www.bussgeldkatalog.news/e-scooter/neue-regeln-2027/"
+   ],
+   [
+    "ADAC: Versicherungskennzeichen 2027",
+    "https://www.adac.de/rund-ums-fahrzeug/auto-kaufen-verkaufen/kfz-zulassung/pruefbescheinigung-versicherungskennzeichen/"
+   ]
+  ],
+  "links": []
  }
 }

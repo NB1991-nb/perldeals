@@ -876,7 +876,8 @@
   ],
   "shops": [
    "evercross",
-   "tenways"
+   "tenways",
+   "isinwheel"
   ]
  },
  {
@@ -1793,7 +1794,8 @@
    "lidlreisen",
    "turbopass",
    "meinschiff",
-   "ehoi"
+   "ehoi",
+   "holidu"
   ],
   "intro": "Alle geprüften Reise-Deals auf einen Blick: Kurztrips mit Hotel und Eintritt, Städtereisen und Kreuzfahrten. Wir nehmen nur Angebote mit konkretem Preis und nachvollziehbarem Vergleichspreis auf.",
   "tips": [
@@ -1976,6 +1978,8 @@
   "re": "E-Scooter|Elektroroller|E-Roller",
   "group": "sport",
   "shops": [
+   "isinwheel",
+   "iscooter",
    "evercross",
    "egret",
    "weroll"
