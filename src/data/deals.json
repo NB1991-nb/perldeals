@@ -3,6 +3,44 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "powerbank-fuer-magsafe-12000mah-externe-handyakkus-22-5w-mit-s-q6lq",
+      "asin": "B0HMC8Q6LQ",
+      "brand": "Eissix",
+      "cat": "phone",
+      "now": 25.98,
+      "was": 39.99,
+      "title": {
+        "de": "Magnetische Powerbank für MagSafe, 12.000 mAh, mit Ständer, weiß",
+        "en": "Magnetic power bank for MagSafe, 12,000 mAh, with stand, white"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 31.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch TQSM LTD (Marketplace).",
+        "en": "Amazon price via Amazon API on 31.12.2026; reference = list price (RRP) per Amazon. Sold by TQSM LTD (marketplace)."
+      },
+      "added": "2026-12-31T21:22:00+01:00",
+      "checked": "2026-12-31T21:22:00+01:00",
+      "validUntil": "2027-01-11"
+    },
+    {
+      "id": "ruikasi-bettwaesche-135x200-2teilig-rosa-bettbezuege-135-x-200-7m6v",
+      "asin": "B0F4XM7M6V",
+      "brand": "RUIKASI",
+      "cat": "home",
+      "now": 15.18,
+      "was": 21.99,
+      "title": {
+        "de": "RUIKASI Bettwäsche mit Herzen, rosa, 135 x 200 cm, 2-teilig",
+        "en": "RUIKASI heart bedding set, pink, 135 x 200 cm, 2 pieces"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 31.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch RUIKASI (Marketplace).",
+        "en": "Amazon price via Amazon API on 31.12.2026; reference = list price (RRP) per Amazon. Sold by RUIKASI (marketplace)."
+      },
+      "added": "2026-12-31T21:22:00+01:00",
+      "checked": "2026-12-31T21:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
       "id": "biohy-bodenreiniger-fuer-wischroboter-reinigungsmittel-fuer-sa-4wxy",
       "asin": "B08BWQ4WXY",
       "brand": "BIOHY",
