@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "ps5-tasche-fuer-playstation-5-slim-pro-konsole-voller-schutz-p-fzm5",
+      "asin": "B0DKP1FZM5",
+      "brand": "Rysker",
+      "cat": "computer",
+      "now": 35.98,
+      "was": 44.99,
+      "title": {
+        "de": "Rysker Rucksack für PS5, PS5 Slim und PS5 Pro",
+        "en": "Rysker carrying backpack for the PS5, PS5 Slim and PS5 Pro"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 31.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Rysker Gaming Gear (Marketplace).",
+        "en": "Amazon price via Amazon API on 31.12.2026; reference = list price (RRP) per Amazon. Sold by Rysker Gaming Gear (marketplace)."
+      },
+      "added": "2026-12-31T09:22:00+01:00",
+      "checked": "2026-12-31T09:22:00+01:00",
+      "validUntil": "2027-01-13"
+    },
+    {
       "id": "airmsen-20-bar-siebtraegermaschine-mit-kegelmahlwerk-milchscha-yh6w",
       "asin": "B0HL7TYH6W",
       "brand": "AIRMSEN",

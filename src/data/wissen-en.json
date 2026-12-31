@@ -2112,5 +2112,101 @@
    ]
   ],
   "links": []
+ },
+ "winterreifenpflicht-2027-deutschland-ausland": {
+  "enSlug": "winter-tyres-germany-rules-2027",
+  "updated": "2026-12-31",
+  "title": "Winter Tyres in Germany: Rules, Fines and Symbols 2027",
+  "desc": "Winter tyres are mandatory in Germany when roads are snowy or icy. Only the Alpine symbol counts. Fines, rental cars and rules in nearby countries.",
+  "lead": "Germany has no fixed dates for winter tyres. You need them whenever there is snow, ice, slush or frost on the road. Only tyres with the Alpine symbol, a mountain with a snowflake, are allowed. Otherwise the fine is at least €60 plus one penalty point.",
+  "table": {
+   "h": "Rules in neighbouring countries",
+   "cols": [
+    "Country",
+    "Period",
+    "Rule"
+   ],
+   "rows": [
+    [
+     "Germany",
+     "no fixed dates",
+     "Required on snowy or icy roads"
+    ],
+    [
+     "Austria",
+     "1 Nov to 15 April",
+     "Required on snowy or icy roads, at least 4 mm tread"
+    ],
+    [
+     "South Tyrol (Bolzano, Brenner motorway)",
+     "15 Nov to 15 April",
+     "Required in any weather"
+    ],
+    [
+     "France",
+     "1 Nov to 31 March",
+     "Required in mountain regions, winter tyres or snow chains"
+    ],
+    [
+     "Czech Republic",
+     "1 Nov to 31 March",
+     "Required on snowy or icy roads, at least 4 mm tread"
+    ],
+    [
+     "Switzerland",
+     "no fixed dates",
+     "Not required, snow chains where signs say so"
+    ]
+   ]
+  },
+  "sections": [
+   [
+    "Do all-season tyres count?",
+    [
+     "Yes, if they carry the Alpine symbol. Tyres marked only M+S have not been enough on snowy or icy roads since October 2024."
+    ]
+   ],
+   [
+    "What about rental cars?",
+    [
+     "Check the tyres before you drive off. The driver pays the fine. Ask for winter tyres when you book, because some companies charge extra for them."
+    ]
+   ],
+   [
+    "What do winter tyres cost?",
+    [
+     "A common size costs about €50 to €150 per tyre. Fitting and balancing add roughly €15 to €30 per wheel."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Are winter tyres mandatory in Germany?",
+    "Yes, but only when there is snow, slush, ice or frost on the road."
+   ],
+   [
+    "What is the fine?",
+    "At least €60 and one penalty point. It is higher if you cause an accident."
+   ],
+   [
+    "Are snow chains required?",
+    "Only where a sign says so."
+   ]
+  ],
+  "sources": [
+   [
+    "ADAC: Alpine-Symbol ist Pflicht",
+    "https://www.adac.de/news/auto-winterreifen-neue-regel-oktober/"
+   ],
+   [
+    "ADAC: Winterreifenpflicht im Ausland",
+    "https://presse.adac.de/meldungen/adac-ev/recht/winterreifenpflicht-das-gilt-im-ausland.html"
+   ],
+   [
+    "Bussgeldkatalog.news: Winterreifen in Europa",
+    "https://www.bussgeldkatalog.news/bussgeld-ausland/winterreifenpflicht-europa/"
+   ]
+  ],
+  "links": []
  }
 }
