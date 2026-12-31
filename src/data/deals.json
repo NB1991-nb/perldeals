@@ -3,6 +3,44 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "biohy-bodenreiniger-fuer-wischroboter-reinigungsmittel-fuer-sa-4wxy",
+      "asin": "B08BWQ4WXY",
+      "brand": "BIOHY",
+      "cat": "home",
+      "now": 12.66,
+      "was": 17.33,
+      "title": {
+        "de": "BiOHY Bodenreiniger für Wischroboter, 1 l",
+        "en": "BiOHY floor cleaner for robot mops, 1 l"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 31.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch bioreiniger24com (Marketplace).",
+        "en": "Amazon price via Amazon API on 31.12.2026; reference = list price (RRP) per Amazon. Sold by bioreiniger24com (marketplace)."
+      },
+      "added": "2026-12-31T20:22:00+01:00",
+      "checked": "2026-12-31T20:22:00+01:00",
+      "validUntil": "2027-01-11"
+    },
+    {
+      "id": "digiera-64-gb-ct100-microsdxc-uhs-i-speicherkarte-mit-adapter-v4hk",
+      "asin": "B0DQL5V4HK",
+      "brand": "DIGIERA",
+      "cat": "computer",
+      "now": 25.89,
+      "was": 33.99,
+      "title": {
+        "de": "DIGIERA microSD-Speicherkarte, 64 GB, mit Adapter",
+        "en": "DIGIERA 64 GB microSD card with adapter"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 31.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch DIGIERA Official-EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 31.12.2026; reference = was-price per Amazon. Sold by DIGIERA Official-EU (marketplace)."
+      },
+      "added": "2026-12-31T20:22:00+01:00",
+      "checked": "2026-12-31T20:22:00+01:00",
+      "validUntil": "2027-01-05"
+    },
+    {
       "id": "8er-ersatzbuersten-kompatibel-mit-philips-sonicare-elektrische-1fbg",
       "asin": "B07RZS1FBG",
       "brand": "valuabletry",
