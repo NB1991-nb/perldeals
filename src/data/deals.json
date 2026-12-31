@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "8er-ersatzbuersten-kompatibel-mit-philips-sonicare-elektrische-1fbg",
+      "asin": "B07RZS1FBG",
+      "brand": "valuabletry",
+      "cat": "beauty",
+      "now": 9.99,
+      "was": 13.99,
+      "title": {
+        "de": "8 Ersatzbürsten, passend für Philips Sonicare",
+        "en": "8 replacement brush heads, fit Philips Sonicare"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 31.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch OralCare-DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 31.12.2026; reference = was-price per Amazon. Sold by OralCare-DE (marketplace)."
+      },
+      "added": "2026-12-31T18:22:00+01:00",
+      "checked": "2026-12-31T18:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
       "id": "liaisimi-taschenlampe-led-aufladbar-1500lm-extrem-helle-zoomba-qhf2",
       "asin": "B0FND3QHF2",
       "brand": "LIAISIMI",
