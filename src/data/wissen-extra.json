@@ -15699,18 +15699,43 @@
   },
   {
    "slug": "veganuary-2027",
-   "updated": "2026-12-29",
+   "updated": "2026-12-31",
    "title": "Veganuary 2027: Start, neue Produkte, Aktionen und Plan für 31 Tage",
-   "desc": "Veganuary 2027 startet am 1. Januar. Alle bestätigten Neuheiten und Aktionen, ein Wochenplan für den Einstieg, Einkaufsliste und die wichtigsten Nährstoffe.",
+   "desc": "Veganuary 2027: Diese Aktionen von Lidl, dm, Aldi Süd und Penny stehen fest. Dazu neue Produkte, ein Wochenplan, eine Einkaufsliste und wichtige Nährstoffe.",
    "lead": "Der Veganuary 2027 beginnt am Freitag, 1. Januar, und dauert 31 Tage. Teilnehmen ist kostenlos und ohne Verpflichtung: Du isst einen Monat lang vegan und probierst aus, was dir schmeckt. Das Motto lautet diesmal „Keine große Sache“.",
    "table": {
-    "h": "Neuheiten und Aktionen (Stand 29.12.2026)",
+    "h": "Neuheiten und Aktionen (Stand 31.12.2026)",
     "cols": [
      "Marke",
      "Wann",
      "Was"
     ],
     "rows": [
+     [
+      "Lidl",
+      "4. bis 9. Januar",
+      "10 % Rabatt auf die Eigenmarke Vemondo, nur mit der App Lidl Plus."
+     ],
+     [
+      "dm",
+      "ab 31. Dezember",
+      "Rund 30 vegane Produkte von dmBio, nur solange der Vorrat reicht. Kein Rabatt genannt."
+     ],
+     [
+      "Penny",
+      "ab 4. Januar",
+      "22 Produkte der Eigenmarke Food for Future. Kein Rabatt genannt."
+     ],
+     [
+      "Aldi Süd",
+      "Januar",
+      "Macht mit, im Mittelpunkt steht die Eigenmarke MYVAY. Noch keine Preise."
+     ],
+     [
+      "Kaufland",
+      "Januar",
+      "Tempeh kommt neu ins Regal."
+     ],
      [
       "Haribo",
       "Anfang 2027",
@@ -15720,11 +15745,6 @@
       "Alpro",
       "Januar",
       "Barista Protein auf Sojabasis mit 12,5 Gramm Eiweiß je 250 Milliliter. Preis noch offen."
-     ],
-     [
-      "dmBio",
-      "Januar",
-      "Neue Limited Edition angekündigt, die Produkte sind noch nicht bekannt."
      ],
      [
       "Billie Green",
@@ -15737,9 +15757,9 @@
       "Aus ProteinBites werden Protein Chunks, laut Hersteller mit gleichem Geschmack."
      ],
      [
-      "Lidl, Aldi, Rewe, Penny, Kaufland",
+      "Rewe, Aldi Nord, Netto, Rossmann",
       "noch offen",
-      "Bis Mitte Dezember nicht angekündigt. Viele Händler nennen ihre Aktionen erst Anfang Januar."
+      "Bis 30. Dezember keine Aktion bekannt. Viele Händler melden sich erst Anfang Januar."
      ]
     ]
    },
@@ -15785,7 +15805,7 @@
     ],
     [
      "Welche neuen veganen Produkte gibt es im Januar 2027?",
-     "Bestätigt sind unter anderem Haribo Pommes sauer ohne Gelatine und Alpro Barista Protein auf Sojabasis. dm hat eine neue dmBio Limited Edition angekündigt."
+     "Zum Beispiel Haribo Pommes sauer ohne Gelatine und Alpro Barista Protein auf Sojabasis. Bei dm gibt es rund 30 vegane dmBio-Produkte für kurze Zeit."
     ],
     [
      "Brauche ich im Veganuary Vitamin B12?",
@@ -15793,7 +15813,7 @@
     ],
     [
      "Gibt es Rabatte zum Veganuary?",
-     "Ja, einzelne Marken bieten Cashback, viele Händler starten Aktionen erst Anfang Januar. Wir ergänzen diese Seite, sobald sie feststehen."
+     "Ja. Lidl gibt vom 4. bis 9. Januar 10 % auf Vemondo, aber nur mit der App Lidl Plus. Billie Green zahlt 1,50 € je Person zurück. Weitere Aktionen ergänzen wir hier."
     ]
    ],
    "sources": [
@@ -15808,6 +15828,14 @@
     [
      "vegetarier.pro: Motto und Umfrage",
      "https://www.vegetarier.pro/2026/12/vegetarier-2027-was-uns-dieses-jahr.html"
+    ],
+    [
+     "This is Vegan: Veganuary bei Lidl, dm und Aldi",
+     "https://this-is-vegan.com/veganuary/"
+    ],
+    [
+     "VeganBlatt: Neue Produkte im Handel",
+     "https://www.veganblatt.com/a/veganuary-neue-produkte"
     ]
    ],
    "links": [
