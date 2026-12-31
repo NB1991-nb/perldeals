@@ -2208,5 +2208,105 @@
    ]
   ],
   "links": []
+ },
+ "was-aendert-sich-2027": {
+  "enSlug": "what-changes-in-germany-2027",
+  "updated": "2026-12-31",
+  "title": "What Changes in Germany in 2027: Prices, Rules, Dates",
+  "desc": "Minimum wage, Deutschlandticket, postage, electricity tax and prescriptions: what changes in Germany from 1 January 2027, with old and new amounts.",
+  "lead": "From 1 January 2027 the German minimum wage rises to €14.60 an hour and the electricity tax drops. The Deutschlandticket, postage, fuel and prescription charges go up. These are the changes that affect your money.",
+  "table": {
+   "h": "Changes in January 2027",
+   "cols": [
+    "Topic",
+    "Until now",
+    "From January 2027"
+   ],
+   "rows": [
+    [
+     "Minimum wage",
+     "€13.90",
+     "now €14.60 per hour"
+    ],
+    [
+     "Mini-job limit",
+     "€603",
+     "now €633 per month"
+    ],
+    [
+     "Electricity tax",
+     "2.05 cents",
+     "now 0.1 cents per kWh, 2027 only"
+    ],
+    [
+     "Deutschlandticket",
+     "€63",
+     "now €66.80 per month"
+    ],
+    [
+     "Standard letter",
+     "€0.95",
+     "now €1.15"
+    ],
+    [
+     "Prescription charge",
+     "€5 to €10",
+     "now €7.50 to €15 per pack"
+    ],
+    [
+     "Day in hospital",
+     "€10",
+     "now €15, for up to 28 days a year"
+    ]
+   ]
+  },
+  "sections": [
+   [
+    "Dates to remember",
+    [
+     "6 January, noon: the fuel price cap starts.",
+     "19 January: card driving licences issued from 2002 to 2004 must have been exchanged.",
+     "1 March: new rules for e-scooters, and mopeds need the blue insurance plate.",
+     "23 October: new EU air passenger rights apply."
+    ]
+   ],
+   [
+    "How to save",
+    [
+     "1. Check that your electricity bill shows the lower tax.",
+     "2. Keep every pharmacy receipt. If you pay more than 2 percent of your household income in a year, you can apply for an exemption.",
+     "3. Work out whether the Deutschlandticket still pays off for you."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "What is the minimum wage in Germany in 2027?",
+    "€14.60 gross per hour."
+   ],
+   [
+    "How much is the Deutschlandticket in 2027?",
+    "€66.80 per month."
+   ],
+   [
+    "Will electricity get cheaper?",
+    "The tax cut is worth about 2.3 cents per kWh, or around €81 a year at 3,500 kWh."
+   ]
+  ],
+  "sources": [
+   [
+    "Biallo: Geld-Neuerungen ab Januar 2027",
+    "https://www.biallo.de/verbraucherschutz/news/das-aendert-sich-ab-januar-2027-alle-geld-neuerungen-im-ueberblick/"
+   ],
+   [
+    "inFranken: Änderungen 2027 für Verbraucher",
+    "https://www.infranken.de/ratgeber/verbraucher/gesetze-fristen-preise-diese-aenderungen-kommen-2027-auf-verbraucher-zu-art-6420327"
+   ],
+   [
+    "t-online: Stromsteuer sinkt 2027",
+    "https://www.t-online.de/finanzen/energie/id_101551750/stromsteuer-sinkt-2027-das-bedeutet-die-entlastung-fuer-ihren-haushalt.html"
+   ]
+  ],
+  "links": []
  }
 }
