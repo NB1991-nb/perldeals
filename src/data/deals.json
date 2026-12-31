@@ -3,6 +3,44 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "oivo-ps5-controller-ladestation-ps5-ladestation-controller-mit-mvv7",
+      "asin": "B08S3FMVV7",
+      "brand": "OIVO",
+      "cat": "computer",
+      "now": 14.19,
+      "was": 20.56,
+      "title": {
+        "de": "OIVO Ladestation für PS5-Controller",
+        "en": "OIVO charging station for PS5 controllers"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 31.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 31.12.2026; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2026-12-31T07:22:00+01:00",
+      "checked": "2026-12-31T07:22:00+01:00",
+      "validUntil": "2027-01-05"
+    },
+    {
+      "id": "odys-q27-pro-x-27-zoll-wqhd-curved-gaming-monitor-180-hz-1ms-m-l3s1",
+      "asin": "B0D9P7L3S1",
+      "brand": "Odys",
+      "cat": "computer",
+      "now": 144.99,
+      "was": 189.99,
+      "title": {
+        "de": "ODYS Q27 PRO-X 27 Zoll WQHD Curved Gaming-Monitor, 180 Hz",
+        "en": "ODYS Q27 PRO-X 27-inch WQHD curved gaming monitor, 180 Hz"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 31.12.2026; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Odiporo de (Marketplace).",
+        "en": "Amazon price via Amazon API on 31.12.2026; reference = was-price per Amazon. Sold by Odiporo de (marketplace)."
+      },
+      "added": "2026-12-31T07:22:00+01:00",
+      "checked": "2026-12-31T07:22:00+01:00",
+      "validUntil": "2027-01-05"
+    },
+    {
       "id": "cuisinart-1-7l-glas-wasserkocher-mit-variabler-temperaturregel-8jmd",
       "asin": "B0G14M8JMD",
       "brand": "Cuisinart",
