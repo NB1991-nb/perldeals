@@ -17410,7 +17410,8 @@
     "/wissen/gutscheincode-einloesen/",
     "/wissen/gutschein-gueltigkeit-wie-lange/",
     "/wissen/geschenkkarten-vergleich/",
-    "/rabatte/"
+    "/rabatte/",
+    "/wissen/picnic-liefergebiet-mindestbestellwert-gutschein/"
    ]
   },
   {
@@ -20206,6 +20207,149 @@
     "/wissen/fuehrerschein-umtauschen-frist-19-januar-2027/",
     "/angebote/smartphone/",
     "/wissen/was-aendert-sich-2027/"
+   ]
+  },
+  {
+   "slug": "picnic-liefergebiet-mindestbestellwert-gutschein",
+   "updated": "2027-01-01",
+   "title": "Picnic: Liefergebiet, Mindestbestellwert und Gutschein 2027",
+   "desc": "Wo liefert Picnic, was kostet es und wie bekommst du Rabatt? Alle Regeln zu Mindestbestellwert, Bestellschluss, Pfand und Gutschein einfach erklärt.",
+   "lead": "Picnic ist ein Supermarkt ohne Filialen. Du bestellst in der App, geliefert wird am nächsten Tag bis an die Wohnungstür. Die Lieferung kostet nichts, der Mindestbestellwert liegt meist bei 45 €. Picnic gibt es in rund 70 Städten, die meisten davon in Nordrhein-Westfalen.",
+   "table": {
+    "h": "Picnic auf einen Blick",
+    "cols": [
+     "Frage",
+     "Antwort",
+     "Gut zu wissen"
+    ],
+    "rows": [
+     [
+      "Lieferung",
+      "0 €",
+      "Immer kostenlos, ohne Abo."
+     ],
+     [
+      "Mindestbestellwert",
+      "meist 45 €",
+      "Zu beliebten Zeiten höher, zu ruhigen Zeiten niedriger."
+     ],
+     [
+      "Liefertage",
+      "Mo bis Sa",
+      "Am Liefertag bekommst du ein Zeitfenster von 20 Minuten."
+     ],
+     [
+      "Bestellschluss",
+      "am Vortag",
+      "Bis 13 Uhr für Lieferung bis 14 Uhr, sonst bis 23 Uhr."
+     ],
+     [
+      "Bezahlen",
+      "nur bargeldlos",
+      "Lastschrift, PayPal, Kreditkarte oder Apple Pay."
+     ],
+     [
+      "Pfand",
+      "bis 50 Stück",
+      "Der Fahrer nimmt deutsche Pfandflaschen und Dosen mit."
+     ]
+    ]
+   },
+   "sections": [
+    [
+     "Wo liefert Picnic?",
+     [
+      "Im September 2026 waren es 71 Städte in 13 Bundesländern.",
+      "Nordrhein-Westfalen: 37 Städte, zum Beispiel Köln, Düsseldorf, Dortmund, Essen, Bonn und Münster.",
+      "Niedersachsen: 7 Städte, zum Beispiel Hannover, Braunschweig, Osnabrück und Oldenburg.",
+      "Baden-Württemberg: 7 Städte, zum Beispiel Stuttgart, Mannheim, Karlsruhe und Heidelberg.",
+      "Außerdem unter anderem Berlin, Hamburg, Bremen, München, Nürnberg, Dresden, Wiesbaden und Mainz.",
+      "Nicht jede Straße in diesen Städten gehört dazu. Gib deshalb zuerst deine Postleitzahl in der App ein."
+     ]
+    ],
+    [
+     "Gibt es einen Gutschein?",
+     [
+      "Ja, über Freunde. Wer schon Kunde ist, hat in der App einen eigenen Code. Nutzt du ihn bei deiner ersten Bestellung, sparst du 10 € und dein Freund bekommt ebenfalls 10 €.",
+      "Der Code gilt nur für neue Kunden aus einem anderen Haushalt. Pro Bestellung geht nur ein Code.",
+      "Frag am besten in der Familie oder bei Kollegen. Codes aus dem Internet sind oft schon aufgebraucht."
+     ]
+    ],
+    [
+     "So sparst du beim Einkauf",
+     [
+      "1. Wähle eine ruhige Lieferzeit. Dann ist der Mindestbestellwert oft niedriger.",
+      "2. Achte auf den Bündel-Bonus. Mehrere gleiche Produkte werden günstiger.",
+      "3. Vergleiche den Preis je Kilo oder Liter mit deinem Discounter. Kostenlose Lieferung heißt nicht, dass jedes Produkt am billigsten ist.",
+      "4. Kaufe haltbare Sachen auf Vorrat, damit du die 45 € leicht erreichst."
+     ]
+    ],
+    [
+     "Für wen lohnt sich Picnic?",
+     [
+      "Für alle, die einmal pro Woche groß einkaufen und einen Tag vorher planen können. Auch ohne Auto ist es praktisch.",
+      "Nicht geeignet ist Picnic, wenn du noch heute etwas brauchst oder nur wenige Sachen kaufst."
+     ]
+    ],
+    [
+     "Etwas fehlt oder ist kaputt?",
+     [
+      "Melde es in der App und mach ein Foto. Du bekommst dein Geld zurück oder das Produkt kostenlos bei der nächsten Lieferung.",
+      "Passt dir der Termin nicht mehr? Storniere die ganze Bestellung kostenlos in der App und bestelle neu. Einzelne Produkte kannst du nicht streichen."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Wie hoch ist der Mindestbestellwert bei Picnic?",
+     "Meist 45 €. Je nach Lieferzeit kann er höher oder niedriger sein, die App zeigt ihn vorher an."
+    ],
+    [
+     "Was kostet die Lieferung?",
+     "Nichts, die Lieferung ist immer kostenlos."
+    ],
+    [
+     "Liefert Picnic am Sonntag?",
+     "Nein, nur von Montag bis Samstag."
+    ],
+    [
+     "Liefert Picnic am selben Tag?",
+     "Nein, du bestellst spätestens am Vortag."
+    ],
+    [
+     "Nimmt Picnic Pfandflaschen zurück?",
+     "Ja, bis zu 50 Stück pro Lieferung."
+    ]
+   ],
+   "sources": [
+    [
+     "Picnic: Häufige Fragen",
+     "https://picnic.app/de/faq"
+    ],
+    [
+     "Picnic: Freundschaftsrabatt",
+     "https://picnic.app/de/bedingungen-freundschaftsrabatt/"
+    ],
+    [
+     "Picnic: Angebote",
+     "https://picnic.app/de/online-supermarkt/angebote/"
+    ],
+    [
+     "kochboxen.org: Picnic Liefergebiet (Stand 09.09.2026)",
+     "https://kochboxen.org/magazin/picnic-liefergebiet/"
+    ]
+   ],
+   "links": [
+    "/wissen/vegan-guenstig-einkaufen/",
+    "/wissen/lieferando-gutschein-einloesen/",
+    "/wissen/veganuary-2027/"
+   ],
+   "cta": [
+    [
+     "Liefergebiet bei Picnic prüfen",
+     "https://www.awin1.com/cread.php?awinmid=116041&awinaffid=2721610&clickref=perldeals-wissen&ued=https%3A%2F%2Fpicnic.app%2Fde%2F&platform=pl",
+     "Anzeige: Wenn du über diesen Link Kunde wirst, bekommen wir eine Provision. Für dich bleibt der Preis gleich."
+    ]
    ]
   }
  ]

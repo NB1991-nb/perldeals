@@ -13152,7 +13152,8 @@
         "en": "Amazon price via Amazon API on 15.12.2026; reference = was-price per Amazon. Sold by THRONEDAY UNIPESSOAL LDA (marketplace)."
       },
       "added": "2026-12-15T11:45:00Z",
-      "checked": "2026-12-15T11:45:00Z"
+      "checked": "2026-12-15T11:45:00Z",
+      "validUntil": "2026-12-31"
     },
     {
       "id": "acclafit-smartwatch-damen-herren-nv49",
