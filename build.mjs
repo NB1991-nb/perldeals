@@ -2222,6 +2222,14 @@ function topicShops(T){
   if (!ks.length) return "";
   return `<section class="section"><h2>Hier lohnt sich der Blick: ${esc(T.kw)} bei unseren Partner-Shops</h2><ul class="link-list">${ks.map(k => `<li><strong><a href="${R.shop.de(k)}">${esc(SHOPS[k].name)}</a></strong><br><span>${esc(SHOPS[k].de)}</span><br><a class="btn btn-ghost" href="${awinLink(AWIN_MID[k], SHOPS[k].home).replace("perldeals-rabatte","perldeals-thema")}" ${AFF}>Zum ${esc(SHOPS[k].name)}-Shop <span class="ad-tag">${UI.de.ad}</span></a></li>`).join("")}</ul></section>`;
 }
+/* 01.01.2027: Überblick oben auf jeder Angebotsseite: die 5 stärksten Deals, frisch gemeldete zuerst (Auswertung: diese Seiten bringen die meisten Klicks) */
+const shortTitle = s => { let x = String(s).split(/\s[|–]\s|\s*…|\s*\.\.\./)[0].trim(); if (x.length > 62) { const c = x.lastIndexOf(",", 62); x = c > 20 ? x.slice(0, c) : x.slice(0, x.lastIndexOf(" ", 62)) + " …"; } return x; };
+function topicTop(live, lang){
+  if (live.length < 3) return "";
+  const de = lang === "de", ts = d => String(d.checked || d.added || ""), fresh = new Date(Date.now() - 14 * 864e5).toISOString();
+  const top = [...live].sort((a, b) => (ts(b) >= fresh) - (ts(a) >= fresh) || pct(b) - pct(a)).slice(0, 5);
+  return `<div class="wrap prose"><h2>${de ? "Die stärksten Angebote im Überblick" : "The strongest offers at a glance"}</h2><div class="specs-wrap cmp-wrap"><table class="cmp wtab" style="min-width:0"><thead><tr><th scope="col">${de ? "Angebot" : "Offer"}</th><th scope="col">${de ? "Rabatt" : "Discount"}</th><th scope="col">${de ? "Preis und Shop" : "Price and shop"}</th></tr></thead><tbody>${top.map(d => `<tr><th scope="row"><a href="${R.deal[lang](d.id)}">${esc(shortTitle(d.title[lang]))}</a></th><td>−${pct(d)}${de ? " " : ""}%</td><td>${NP(d) ? (de ? `bei ${esc(shopName(d))}, zuletzt gemeldet am ${npDay(d, lang)}` : `at ${esc(shopName(d))}, last reported on ${npDay(d, lang)}`) : (de ? `${eur(d.now, lang)} bei ${esc(shopName(d))}` : `${eur(d.now, lang)} at ${esc(shopName(d))}`)}</td></tr>`).join("")}</tbody></table></div></div>`;
+}
 function buildTopic(T){
   const live = TOPIC_LIVE[T.slug], old = TOPIC_OLD[T.slug], indexed = topicIndexed(T);
   const shops = [...new Set(live.map(shopName))].slice(0, 5);
@@ -2242,6 +2250,7 @@ function buildTopic(T){
   const body = `<div class="wrap">${cr.html}${waTop("de")}<div class="feed-head topic-head" style="display:block"><div class="eyebrow">Angebote · ${esc(MONTH_DE)}</div><h1>${esc(h1)}</h1>
     <p class="lead">${esc(T.intro)}</p>
     <p class="topic-facts">${live.length ? `<strong>${live.length} ${live.length===1?"Deal":"Deals"}</strong>${maxPct?` · bis −${maxPct} %`:""}${minPrice?` · ab ${eur(minPrice,"de")}`:""}${shops.length?` · bei ${esc(shops.join(", "))}`:""} · Stand ${STAMP("de")} Uhr` : `Gerade kein geprüfter Deal. Stell dir einen Preisalarm, dann verpasst du den nächsten nicht.`}</p></div></div>
+    ${topicTop(live, "de")}
     ${live.length ? grid(live, "de", "h2", `Aktuelle ${T.kw}-Deals`) : ""}
     <div class="wrap">
     ${topicShops(T)}
@@ -3628,6 +3637,7 @@ function buildTopicEn(T){
   const body = `<div class="wrap">${cr.html}<div class="feed-head topic-head" style="display:block"><div class="eyebrow">Deals in Germany · ${esc(MONTH_EN)}</div><h1>${esc(E.h)} ${esc(MONTH_EN)}</h1>
     <p class="lead">${esc(E.intro)}</p>
     <p class="topic-facts">${live.length ? `<strong>${live.length} ${live.length===1?"deal":"deals"}</strong>${maxPct?` · up to −${maxPct}%`:""}${minPrice?` · from ${eur(minPrice,"en")}`:""}${shops.length?` · at ${esc(shops.join(", "))}`:""} · as of ${STAMP("en")}` : `No checked deal right now. Set a price alert so you don't miss the next one.`}</p></div></div>
+    ${topicTop(live, "en")}
     ${live.length ? grid(live, "en", "h2", `Current ${E.kw} deals`) : ""}
     <div class="wrap">
     <section class="section"><h2>What to look for when buying</h2><ul class="tips">${E.tips.map(x => `<li>${esc(x)}</li>`).join("")}</ul>${T.best && BEST[T.best] ? `<ul class="link-list"><li><a href="${R.best.en(T.best)}">Best list: ${esc(BEST[T.best].en.h1 || BEST[T.best].en.title)}</a></li></ul>` : ""}</section>${extraHtml("topic:"+T.slug, "en")}
