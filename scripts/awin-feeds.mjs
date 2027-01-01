@@ -127,5 +127,5 @@ candidates.sort((a, b) => (b.verdict.startsWith("echt") - a.verdict.startsWith("
 fs.writeFileSync(HIST, JSON.stringify(hist));
 const perShop = {}; const picked = candidates.filter(c => (perShop[c.shop] = (perShop[c.shop] || 0) + 1) <= 150);
 const ex = [...existing.values()].map(e => ({ ...e, changed: !e.inStock || Math.abs(e.price - e.ourPrice) > 0.009 }));
-fs.writeFileSync(OUT, JSON.stringify({ fetched: STATUS.at, status: STATUS, existing: ex.filter(x => x.changed), checkedExisting: ex.length, candidates: picked }, null, 1));
+fs.writeFileSync(OUT, JSON.stringify({ fetched: STATUS.at, status: STATUS, existing: ex.filter(x => x.changed), checkedExisting: ex.length, seen: ex.map(x => x.id), candidates: picked }, null, 1));
 console.log(`Awin-Feeds: ${STATUS.feeds.map(f => `${f.shop}:${f.rows ?? f.http ?? "err"}`).join(", ")}; ${candidates.length} Kandidaten, ${existing.size} eigene Deals geprüft.`);

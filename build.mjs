@@ -84,6 +84,18 @@ const AWIN_MID = {picnic:116041, isinwheel:80731, iscooter:45579, holidu:31473, 
       if (e.price >= d.was && d.shop !== "myprotein") { PRICEUP[d.id] = {price:e.price, ts:F.fetched}; console.log(`Feed: nicht mehr reduziert, als abgelaufen markiert: ${d.id}`); return false; }
       if (d.shop === "myprotein") return true; // 08.11.: Myprotein-Feedpreise gehören oft zu einer anderen Packungsgröße – nie automatisch übernehmen
       d.now = e.price; d.priceTs = F.fetched; return true; });
+    // 01.01.2027: Handgepflegte Shop-Deals, deren Preis seit über 30 Tagen niemand bestätigt hat, beenden.
+    //   Bestätigt = Artikel steht im heutigen Feed (F.seen). Fällt der Feed eines Shops heute aus, bleiben dessen Deals online.
+    if (Array.isArray(F.seen) && F.seen.length > 20) {
+      const seen = new Set(F.seen), down = new Set((F.status && F.status.feeds || []).filter(f => !f.rows).map(f => f.shop));
+      const limit = new Date(Date.now() - 30 * 864e5).toISOString(); let ok = 0, off = 0;
+      DATA.deals = DATA.deals.filter(d => {
+        if (d.asin || !d.shop || GUIDES[d.id]) return true;
+        if (seen.has(d.id)) { d.checked = F.fetched; ok++; return true; }
+        if (down.has(d.shop) || String(d.checked || d.added || "") >= limit) return true;
+        console.log(`Seit 30 Tagen unbestätigt, als abgelaufen markiert: ${d.id}`); off++; return false; });
+      console.log(`Shop-Deals: ${ok} im Feed bestätigt, ${off} unbestätigt beendet`);
+    }
     // 2. neue automatische Deals (Auswahl in scripts/auto-deals.mjs, Bilder per scripts/images.mjs geladen)
     const AD = fs.existsSync(`${SRC}/data/auto-deals.json`) ? JSON.parse(fs.readFileSync(`${SRC}/data/auto-deals.json`, "utf8")).deals || [] : [];
     const ids = new Set(DATA.deals.map(d => d.id)), links = DATA.deals.map(d => d.link || "").join(" ");
@@ -4093,6 +4105,7 @@ RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\\. [NC]
 RewriteRule ^ https://perldeals.com%{REQUEST_URI} [L,R=301]
 # 09.12.2026: Feuerwerk-Kaufseite entfernt (perldeals ist gegen Feuerwerk)
+RewriteRule ^reseller/ankauf/?$ /reseller/karten-ankauf/ [L,R=301]
 RewriteRule ^wissen/silvester-feuerwerk-kaufen-2026-ab-wann/?$ /wissen/silvester-ohne-feuerwerk-tiere-2026/ [L,R=301]
 # 25.12.2026: abgelaufene spanische Deal-Seiten auf die Übersicht leiten statt Fehlerseite
 RewriteCond %{DOCUMENT_ROOT}/es/ofertas/$1/index.html !-f
