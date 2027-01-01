@@ -3,6 +3,44 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "amazon-basics-aaa-alkali-batterien-industriequalitaet-1-5-v-la-tpbr",
+      "asin": "B07VNMTPBR",
+      "brand": "Amazon Basics",
+      "cat": "home",
+      "now": 26.89,
+      "was": 38.82,
+      "title": {
+        "de": "Amazon Basics AAA-Batterien, 250 Stück",
+        "en": "Amazon Basics AAA batteries, pack of 250"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2027-01-01T17:22:00+01:00",
+      "checked": "2027-01-01T17:22:00+01:00",
+      "validUntil": "2027-01-09"
+    },
+    {
+      "id": "moto-edge-70-plus-smartphone-200-mp-kamera-8-256gb-dunkelgruen-zdfq",
+      "asin": "B0HCW1ZDFQ",
+      "brand": "Motorola",
+      "cat": "phone",
+      "now": 429,
+      "was": 599,
+      "title": {
+        "de": "Motorola Edge 70 Plus, 256 GB, dunkelgrün",
+        "en": "Motorola Edge 70 Plus, 256 GB, dark green"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2027-01-01T17:22:00+01:00",
+      "checked": "2027-01-01T17:22:00+01:00",
+      "validUntil": "2027-01-06"
+    },
+    {
       "id": "echo-spot-weiss-amazon-basics-eu-smart-plug-funktionert-mit-al-z7t3",
       "asin": "B0DDYBZ7T3",
       "brand": "Amazon",

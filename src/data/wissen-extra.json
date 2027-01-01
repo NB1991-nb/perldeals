@@ -4018,47 +4018,42 @@
   },
   {
    "slug": "kostenlose-ruecksendung-shops",
-   "title": "Kostenlose Rücksendung: Bei welchen Shops zahlst du nichts?",
-   "desc": "Kostenlos zurück ohne Bedingungen: Zalando, Decathlon, Tchibo, MediaMarkt und Rossmann. Bei Douglas und Thalia nur mit dem Shop-Etikett. Klarer Sieger mit Laden-Option: Decathlon.",
-   "lead": "Kurze Antwort: Kostenlos zurückschicken kannst du bei Zalando (mit Zalando-Label), Decathlon (DHL/Hermes oder Filiale), Tchibo, MediaMarkt (inkl. Abholung von Großgeräten), dm (DHL oder Markt) und Rossmann (beiliegende Retourenmarke). Bei Douglas und Thalia ist es nur mit dem Etikett aus dem Kundenkonto gratis – sonst zahlst du das Porto. Die meisten Wege bietet Decathlon: Versand, Filiale ohne Anmeldung und Abholung sperriger Produkte.",
+   "title": "Kostenlose Rücksendung: Welche Shops nehmen nichts?",
+   "desc": "Zalando, Decathlon, Tchibo, MediaMarkt, dm und Lidl verlangen für die Rücksendung nichts. Wo du das richtige Etikett brauchst und wer 2,99 € abzieht.",
+   "lead": "Zalando, ABOUT YOU, Decathlon, Tchibo, MediaMarkt, Galaxus, dm, Rossmann und Lidl nehmen für die Rücksendung nichts. Bei Douglas und Thalia ist sie nur mit dem Etikett aus deinem Kundenkonto gratis. H&M zieht dir 2,99 € ab.",
    "sections": [
     [
-     "Gratis-Rücksendung",
+     "So geht nichts schief",
      [
-      "Zalando: QR-Code/Etikett von Zalando, 30 Tage.",
-      "Decathlon: DHL oder Hermes, Filiale ohne Anmeldung, Abholung sperriger Produkte, 30 Tage.",
-      "Tchibo: kostenlos, ausgelegtes Porto wird erstattet, 30 Tage.",
-      "MediaMarkt: Rücksendekosten trägt MediaMarkt, Speditionsware wird abgeholt, 30 Tage.",
-      "dm: DHL-Etikett im Konto oder Rückgabe im Markt.",
-      "Rossmann: beiliegende Retourenmarke."
+      "Nimm immer das Etikett oder den QR-Code vom Shop. Frankierst du selbst, bleibst du oft auf dem Porto sitzen.",
+      "Heb den Beleg vom Paketshop auf, bis das Geld zurück ist."
      ]
     ],
     [
-     "Nur mit Shop-Etikett gratis",
+     "Große und sperrige Sachen",
      [
-      "Douglas: vorfrankiertes Etikett aus dem Kundenkonto, sonst Porto selbst.",
-      "Thalia: Etikett aus „Mein Konto“, innerhalb der Widerrufsfrist."
+      "Decathlon und MediaMarkt holen sperrige Ware bei dir ab. Melde die Rückgabe vorher an und lass dir den Termin bestätigen."
      ]
     ],
     [
-     "Sieger",
+     "Wenn ein Shop nichts zur Rücksendung schreibt",
      [
-      "Decathlon – kostenlos, 30 Tage und die meisten Rückgabewege."
+      "Online gekaufte Ware kannst du fast immer 14 Tage lang widerrufen. Das Porto zurück zahlst dann meist du, wenn der Shop es nicht freiwillig übernimmt."
      ]
     ]
    ],
    "faq": [
     [
-     "Wo ist die Rücksendung immer kostenlos?",
-     "Unter anderem bei Zalando, Decathlon, Tchibo und MediaMarkt."
+     "Bei welchen Shops ist die Rücksendung kostenlos?",
+     "Unter anderem bei Zalando, ABOUT YOU, Decathlon, Tchibo, MediaMarkt, Galaxus, dm, Rossmann und Lidl."
     ],
     [
      "Ist die Rücksendung bei Douglas kostenlos?",
-     "Nur mit dem vorfrankierten Etikett aus dem Kundenkonto."
+     "Ja, wenn du das Etikett aus deinem Kundenkonto nutzt."
     ],
     [
-     "Welcher Shop holt sperrige Retouren ab?",
-     "Decathlon (z. B. Fahrräder) und MediaMarkt (Speditionsware)."
+     "Was kostet die Rücksendung bei H&M?",
+     "2,99 €."
     ]
    ],
    "sources": [
@@ -4093,6 +4088,22 @@
     [
      "Thalia Hilfe: Rückgabe & Rücksendungen",
      "https://www.thalia.de/hilfe/kaufprozess/warenrueckgabe"
+    ],
+    [
+     "ABOUT YOU Hilfe: Rückversand",
+     "https://www.aboutyou.de/h/ruecksendung-erstattung/q-360014777340"
+    ],
+    [
+     "Galaxus: Rückgaberichtlinien",
+     "https://www.galaxus.de/de/guide/7"
+    ],
+    [
+     "Lidl-Kundenservice: Kann ich meinen Artikel umtauschen?",
+     "https://kundenservice.lidl.de/SelfServiceDE/s/article/Kann-ich-meinen-Artikel-umtauschen"
+    ],
+    [
+     "H&M: Rücksendung",
+     "https://www2.hm.com/de_de/customer-service/returns.html"
     ]
    ],
    "links": [
@@ -4104,7 +4115,78 @@
     "/wissen/douglas-ruecksendung/",
     "/wissen/thalia-ruecksendung/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Was kostet das Zurückschicken?",
+    "cols": [
+     "Shop",
+     "Kosten",
+     "Gut zu wissen"
+    ],
+    "rows": [
+     [
+      "Zalando",
+      "0 €",
+      "30 Tage Zeit"
+     ],
+     [
+      "ABOUT YOU",
+      "0 €",
+      "30 Tage Zeit"
+     ],
+     [
+      "Decathlon",
+      "0 €",
+      "30 Tage Zeit, auch in der Filiale"
+     ],
+     [
+      "Tchibo",
+      "0 €",
+      "30 Tage Zeit"
+     ],
+     [
+      "MediaMarkt",
+      "0 €",
+      "30 Tage Zeit, große Geräte werden abgeholt"
+     ],
+     [
+      "Galaxus",
+      "0 €",
+      "30 Tage Zeit"
+     ],
+     [
+      "dm",
+      "0 €",
+      "per DHL oder im Markt"
+     ],
+     [
+      "Rossmann",
+      "0 €",
+      "mit der Marke aus dem Paket"
+     ],
+     [
+      "Lidl",
+      "0 €",
+      "Etikett aus dem Kundenkonto"
+     ],
+     [
+      "Douglas",
+      "0 €",
+      "nur mit dem Etikett aus dem Kundenkonto"
+     ],
+     [
+      "Thalia",
+      "0 €",
+      "nur mit dem Etikett aus dem Kundenkonto"
+     ],
+     [
+      "H&M",
+      "2,99 €",
+      "wird von der Erstattung abgezogen"
+     ]
+    ]
+   },
+   "updated": "2027-01-01"
   },
   {
    "slug": "ikea-lieferkosten",
@@ -12620,44 +12702,43 @@
   },
   {
    "slug": "gutschein-gueltigkeit-wie-lange",
-   "title": "Wie lange ist ein Gutschein gültig? Die 3-Jahres-Regel einfach erklärt",
-   "desc": "Gutscheine und Geschenkkarten verjähren in Deutschland meist nach drei Jahren, gerechnet ab Ende des Kaufjahres. Was bei kürzeren Fristen gilt und wie man Restguthaben prüft.",
-   "lead": "Kurze Antwort: Ohne gültige Befristung kann ein Gutschein in der Regel drei Jahre lang eingelöst werden – die Frist beginnt am Ende des Jahres, in dem er gekauft wurde. Ein Ende 2026 gekaufter Gutschein gilt damit grundsätzlich bis 31.12.2029.",
+   "title": "Wie lange ist ein Gutschein gültig?",
+   "desc": "Gekaufte Gutscheine gelten meist drei Jahre, gerechnet ab Ende des Kaufjahres. Die Tabelle zeigt, wann deiner abläuft und was bei kürzeren Fristen gilt.",
+   "lead": "Ein gekaufter Gutschein gilt meist drei Jahre. Gezählt wird ab dem Ende des Jahres, in dem er gekauft wurde. Ein Gutschein von Weihnachten 2026 läuft also erst am 31. Dezember 2029 ab.",
    "cta": [],
    "sections": [
     [
-     "Die Regel",
+     "Auf dem Gutschein steht eine kürzere Frist?",
      [
-      "Die regelmäßige Verjährungsfrist beträgt nach § 195 BGB drei Jahre. Sie beginnt nach § 199 BGB mit dem Schluss des Jahres, in dem der Anspruch entstanden ist – beim Gutschein also mit dem Ende des Kaufjahres.",
-      "Ein im Dezember 2026 gekaufter Gutschein ist deshalb erst mit Ablauf des 31.12.2029 verjährt, sofern der Shop keine wirksame andere Frist vorgibt."
+      "Händler dürfen eine Frist setzen, sie darf aber nicht zu kurz sein. Ob sie gilt, hängt vom Einzelfall ab.",
+      "Frag im Laden freundlich nach. Viele nehmen den Gutschein trotzdem oder zahlen einen Teil zurück."
      ]
     ],
     [
-     "Kürzere Fristen auf dem Gutschein",
+     "Wie viel ist noch drauf?",
      [
-      "Händler dürfen Gutscheine befristen. Sehr kurze Fristen können Verbraucher aber unangemessen benachteiligen; ob eine Befristung wirksam ist, hängt vom Einzelfall ab.",
-      "Ist ein Gutschein abgelaufen, lohnt eine freundliche Nachfrage beim Shop – viele lösen trotzdem ein oder erstatten den Wert abzüglich ihres Gewinnanteils."
+      "Das Guthaben kannst du oft online prüfen. So geht es bei Amazon (/wissen/amazon-geschenkkarte-guthaben-pruefen/), MediaMarkt (/wissen/mediamarkt-geschenkkarte-guthaben-pruefen/), IKEA (/wissen/ikea-geschenkkarte-guthaben-abfragen/) und dm (/wissen/dm-geschenkkarte-guthaben/)."
      ]
     ],
     [
-     "Guthaben prüfen",
+     "Am besten gleich einlösen",
      [
-      "Für viele Geschenkkarten gibt es eine Abfrage online. Anleitungen: Amazon (/wissen/amazon-geschenkkarte-guthaben-pruefen/), MediaMarkt (/wissen/mediamarkt-geschenkkarte-guthaben-pruefen/), IKEA (/wissen/ikea-geschenkkarte-guthaben-abfragen/), dm (/wissen/dm-geschenkkarte-guthaben/)."
+      "Geht der Laden pleite, ist dein Gutschein meist kaum noch etwas wert. Löse ihn deshalb lieber bald ein."
      ]
     ]
    ],
    "faq": [
     [
-     "Verfällt ein Amazon-Gutschein?",
-     "Amazon-Geschenkkarten haben eigene Bedingungen – Details unter /wissen/amazon-geschenkkarte-gueltigkeit/."
+     "Wie lange gilt ein Gutschein ohne Datum?",
+     "Drei Jahre, gerechnet ab dem Ende des Kaufjahres."
     ],
     [
      "Kann ich mir einen Gutschein auszahlen lassen?",
-     "In der Regel nicht; das hängt von den Bedingungen des Händlers ab."
+     "Meist nicht. Ausnahmen stehen in den Bedingungen des Händlers."
     ],
     [
-     "Gilt die Regel auch für Aktionsgutscheine?",
-     "Nein. Rabattcodes und Aktionsgutscheine, die man geschenkt bekommt, haben meist ein festes Enddatum. Aktuelle Codes: /rabatte/."
+     "Gilt das auch für Rabattcodes?",
+     "Nein. Codes, die du geschenkt bekommst, gelten nur bis zum angegebenen Datum."
     ]
    ],
    "links": [
@@ -12685,7 +12766,37 @@
      "https://www.gesetze-im-internet.de/bgb/__199.html"
     ]
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Wann läuft dein Gutschein ab?",
+    "cols": [
+     "Gekauft",
+     "Gültig bis"
+    ],
+    "rows": [
+     [
+      "2023",
+      "31.12.2026 (vorbei)"
+     ],
+     [
+      "2024",
+      "31. Dezember 2027"
+     ],
+     [
+      "2025",
+      "31. Dezember 2028"
+     ],
+     [
+      "2026",
+      "31. Dezember 2029"
+     ],
+     [
+      "2027",
+      "31. Dezember 2030"
+     ]
+    ]
+   },
+   "updated": "2027-01-01"
   },
   {
    "slug": "braun-aio3545-aio5545-aio7545-unterschied",
@@ -15759,67 +15870,50 @@
   },
   {
    "slug": "vignette-oesterreich-2027-preis-digital",
-   "title": "Vignette Österreich 2027: Preise und was sich ändert",
-   "desc": "Nur noch digital: Die Jahresvignette 2027 für Pkw kostet bis 31. Dezember 106,80 €, danach 108,90 €. Preise, Kauf, Gültigkeit und die 18-Tage-Falle.",
-   "lead": "Kurze Antwort: Die Jahresvignette 2027 für Pkw kostet bis zum 31. Dezember 2026 noch 106,80 €, ab dem 1. Januar 2027 sind es 108,90 €. Es gibt sie nur noch digital. Wer online kauft, muss bei Jahres- und 2-Monats-Vignetten 18 Tage Vorlauf einplanen.",
+   "title": "Vignette Österreich 2027: Preise und die 18-Tage-Falle",
+   "desc": "Was die Vignette für Österreich 2027 kostet, warum die Jahresvignette online erst nach 18 Tagen gilt und welche sich für den Skiurlaub lohnt.",
+   "lead": "Die 10-Tages-Vignette kostet 2027 für Autos 13,00 €, die Jahresvignette 108,90 €. Es gibt sie nur noch digital. Kaufst du die Jahres- oder 2-Monats-Vignette online, gilt sie erst ab dem 18. Tag.",
    "sections": [
     [
-     "Preise für Pkw ab 1. Januar 2027",
+     "Welche reicht für den Skiurlaub?",
      [
-      "1 Tag: 9,80 €.",
-      "10 Tage: 13,00 €.",
-      "2 Monate: 32,60 €.",
-      "Jahr: 108,90 € (bis 31. Dezember 2026: 106,80 €).",
-      "Jahresvignette fürs Motorrad: 43,50 €."
+      "Liegen Hin- und Rückfahrt innerhalb von zehn Tagen, nimm die 10-Tages-Vignette. Zwei Tagesvignetten kosten mit 19,60 € mehr.",
+      "Auf dem Brenner (A13) und der Tauernautobahn (A10) kommt auf bestimmten Abschnitten noch eine Streckenmaut dazu."
      ]
     ],
     [
-     "Die 18-Tage-Falle",
+     "Du brauchst die Jahresvignette sofort?",
      [
-      "Kaufst du als Privatperson eine Jahres- oder 2-Monats-Vignette im Mautshop oder in der App der ASFINAG, gilt sie frühestens ab dem 18. Tag nach dem Kauf. Grund ist das Widerrufsrecht.",
-      "Beispiel: Soll sie ab dem 1. Februar gelten, musst du spätestens am 14. Januar kaufen.",
-      "Tages- und 10-Tages-Vignetten gelten auch online sofort.",
-      "Brauchst du die Jahresvignette gleich, kaufe sie an einer Verkaufsstelle, zum Beispiel an Tankstellen oder beim ÖAMTC. Dort gilt die Wartezeit nicht."
+      "Dann kauf sie nicht online, sondern an einer Tankstelle oder beim ÖAMTC. Dort gilt sie gleich.",
+      "Online musst du vorausplanen: Soll sie am 1. Februar gelten, kauf sie spätestens am 14. Januar. Der Grund für die Wartezeit ist das Widerrufsrecht."
      ]
     ],
     [
-     "Was gilt für die alte Klebevignette?",
+     "Du hast noch die Klebevignette 2026?",
      [
-      "Eine geklebte Jahresvignette 2026 gilt noch bis zum 31. Januar 2027. Danach zählt auf Autobahnen und Schnellstraßen nur noch die digitale Vignette, die auf dein Kennzeichen läuft."
-     ]
-    ],
-    [
-     "Welche lohnt sich für den Skiurlaub?",
-     [
-      "Für eine Reise bis zehn Tage reicht die 10-Tages-Vignette für 13,00 €, wenn An- und Abreise in diesen Zeitraum fallen.",
-      "Fährst du nur durch, genügt für jede Richtung eine Tagesvignette. Zwei davon kosten mit 19,60 € aber mehr als eine für zehn Tage.",
-      "Für einige Strecken brauchst du zusätzlich eine Streckenmaut, etwa auf dem Brenner (A13) und der Tauernautobahn (A10)."
+      "Sie gilt bis zum 31. Januar 2027. Danach brauchst du die digitale, die auf dein Kennzeichen läuft."
      ]
     ],
     [
      "Ohne Vignette wird es teuer",
      [
       "Die Ersatzmaut kostet 200 €. Zahlst du nicht sofort, droht eine Strafe ab 300 €.",
-      "Kaufe nur beim Betreiber ASFINAG oder an bekannten Verkaufsstellen. Zwischenhändler im Netz verlangen oft einen Aufschlag."
+      "Kauf nur bei der ASFINAG oder an bekannten Verkaufsstellen. Andere Seiten im Netz schlagen oft etwas drauf."
      ]
     ]
    ],
    "faq": [
     [
      "Was kostet die Vignette Österreich 2027?",
-     "Für Pkw 108,90 € im Jahr, bei Kauf bis 31. Dezember 2026 noch 106,80 €. Zehn Tage kosten ab Januar 13,00 €."
+     "Für Autos 9,80 € am Tag, 13,00 € für zehn Tage, 32,60 € für zwei Monate und 108,90 € im Jahr. Fürs Motorrad kostet die Jahresvignette 43,50 €."
     ],
     [
-     "Gibt es noch eine Klebevignette?",
-     "Nein, seit dem 1. Dezember 2026 wird nur noch die digitale Vignette verkauft."
+     "Gibt es noch eine Vignette zum Kleben?",
+     "Nein. Seit dem 1. Dezember 2026 wird nur noch die digitale verkauft."
     ],
     [
      "Wie lange gilt die Jahresvignette 2027?",
-     "Frühestens ab dem 1. Dezember 2026 und bis zum 31. Januar 2028."
-    ],
-    [
-     "Ab wann gilt eine online gekaufte Vignette?",
-     "Jahres- und 2-Monats-Vignetten frühestens ab dem 18. Tag nach dem Kauf, Tages- und 10-Tages-Vignetten sofort."
+     "Bis zum 31. Januar 2028."
     ]
    ],
    "sources": [
@@ -15847,41 +15941,70 @@
     "/angebote/dashcam/",
     "/angebote/starthilfe-powerbank/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Preise für Autos 2027",
+    "cols": [
+     "Vignette",
+     "Preis",
+     "Gilt ab"
+    ],
+    "rows": [
+     [
+      "1 Tag",
+      "9,80 €",
+      "online gekauft sofort gültig"
+     ],
+     [
+      "10 Tage",
+      "13,00 €",
+      "online gekauft sofort gültig"
+     ],
+     [
+      "2 Monate",
+      "32,60 €",
+      "online gekauft erst ab dem 18. Tag"
+     ],
+     [
+      "1 Jahr",
+      "108,90 €",
+      "online gekauft erst ab dem 18. Tag"
+     ]
+    ]
+   },
+   "updated": "2027-01-01"
   },
   {
    "slug": "rundfunkbeitrag-2027-hoehe-befreiung",
    "title": "Rundfunkbeitrag 2027: Höhe, Befreiung und Ermäßigung",
-   "desc": "Der Rundfunkbeitrag bleibt im Januar 2027 bei 18,36 € im Monat. Warum 18,64 € im Gespräch sind, wer nichts zahlt und wo die Befreiung sonst noch spart.",
-   "lead": "Kurze Antwort: Im Januar 2027 zahlst du weiter 18,36 € im Monat, also 55,08 € im Quartal. Empfohlen ist eine Erhöhung auf 18,64 €, die Bundesländer haben sie aber nicht beschlossen (Stand 23. Dezember 2026). An deinem Dauerauftrag musst du nichts ändern.",
+   "desc": "Der Rundfunkbeitrag bleibt 2027 vorerst bei 18,36 € im Monat. Wann das Gericht entscheidet, wer weniger oder gar nichts zahlt und wie du den Antrag stellst.",
+   "lead": "Der Rundfunkbeitrag bleibt auch im Januar 2027 bei 18,36 € im Monat. Empfohlen sind 18,64 €, beschlossen ist das nicht. Das Bundesverfassungsgericht will voraussichtlich bis Ende März entscheiden.",
    "sections": [
     [
-     "Kommt die Erhöhung noch?",
+     "Wird es 2027 noch teurer?",
      [
-      "Die zuständige Kommission KEF empfiehlt 18,64 € ab Januar 2027, das wären 28 Cent mehr im Monat und 3,36 € im Jahr.",
-      "Für eine Erhöhung müssen alle Länder zustimmen. ARD und ZDF haben außerdem vor dem Bundesverfassungsgericht geklagt, ein Urteil gibt es noch nicht.",
-      "Ob bei einer späteren Erhöhung nachgezahlt werden muss, ist offen."
+      "Kommt die Erhöhung auf 18,64 €, zahlst du 28 Cent mehr im Monat, also 3,36 € im Jahr.",
+      "Offen ist auch, ob du dann etwas nachzahlen musst. Deinen Dauerauftrag änderst du erst, wenn der Beitragsservice dir schreibt."
      ]
     ],
     [
-     "Wer kann sich befreien lassen?",
+     "Wer muss nichts zahlen?",
      [
-      "Zum Beispiel Menschen mit Grundsicherungsgeld (früher Bürgergeld), Grundsicherung im Alter oder Sozialhilfe und BAföG-Empfänger, die nicht bei den Eltern wohnen.",
-      "Die Befreiung kommt nicht automatisch. Du beantragst sie beim Beitragsservice und legst deinen Bescheid bei.",
-      "Läuft der Bescheid ab, musst du den neuen nachreichen, sonst wird wieder der volle Beitrag fällig.",
-      "Mit dem Merkzeichen RF im Schwerbehindertenausweis zahlst du ein Drittel, derzeit 6,12 € im Monat."
+      "Zum Beispiel, wenn du Grundsicherungsgeld (früher Bürgergeld), Grundsicherung im Alter oder Sozialhilfe bekommst. Auch mit BAföG geht es, wenn du nicht bei deinen Eltern wohnst.",
+      "Stell den Antrag beim Beitragsservice und leg deinen Bescheid bei. Von allein passiert nichts.",
+      "Läuft dein Bescheid ab, schick gleich den neuen hinterher. Sonst zahlst du wieder den vollen Beitrag."
      ]
     ],
     [
-     "Ein Beitrag pro Wohnung",
+     "Zwei zahlen für dieselbe Wohnung?",
      [
-      "In einer WG oder Familie zahlt nur eine Person. Zahlen zwei Leute für dieselbe Wohnung, meldet euch beim Beitragsservice und lasst einen Vertrag beenden."
+      "Meldet euch beim Beitragsservice und gebt beide Beitragsnummern an. Dann wird ein Konto beendet."
      ]
     ],
     [
-     "Mit der Befreiung weiter sparen",
+     "Befreit? Dann gibt es auch Prime billiger",
      [
-      "Wer befreit ist, bekommt auch Amazon Prime zum halben Preis: 4,49 € im Monat. Wie das geht, steht hier: /wissen/amazon-prime-kosten/."
+      "Mit der Befreiung kostet Amazon Prime nur 4,49 € im Monat. So geht es: /wissen/amazon-prime-kosten/."
      ]
     ]
    ],
@@ -15911,6 +16034,10 @@
     [
      "Stuttgarter Nachrichten: Empfehlung der KEF",
      "https://www.stuttgarter-nachrichten.de/wirtschaft/rundfunkbeitrag-vor-moeglicher-erhoehung-was-2027-auf-haushalte-zukommen-koennte-79720744.html"
+    ],
+    [
+     "inside digital: Was der Rundfunkbeitrag 2027 kostet",
+     "https://www.inside-digital.de/gez-rundfunkbeitrag-hoehe-befreiung-urteile"
     ]
    ],
    "links": [
@@ -15919,70 +16046,88 @@
     "/wissen/amazon-prime-kosten/",
     "/geld/ratgeber/was-aendert-sich-2027-geld/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Wer zahlt wie viel?",
+    "cols": [
+     "Wer",
+     "Im Monat",
+     "Gut zu wissen"
+    ],
+    "rows": [
+     [
+      "Eine Wohnung",
+      "18,36 €",
+      "alle drei Monate 55,08 €"
+     ],
+     [
+      "WG oder Familie",
+      "18,36 €",
+      "nur eine Person zahlt für alle"
+     ],
+     [
+      "Mit Befreiung",
+      "0 €",
+      "nur auf Antrag"
+     ],
+     [
+      "Mit Merkzeichen RF",
+      "6,12 €",
+      "nur auf Antrag"
+     ]
+    ]
+   },
+   "updated": "2027-01-01"
   },
   {
    "slug": "strom-gas-preiserhoehung-2027-sonderkuendigung",
-   "title": "Strom oder Gas teurer 2027? Kündigen bis 31. Dezember",
-   "desc": "Preiserhöhung zum 1. Januar 2027: Deine Kündigung muss bis 31. Dezember beim Anbieter sein. So nutzt du das Sonderkündigungsrecht und vergleichst richtig.",
-   "lead": "Kurze Antwort: Erhöht dein Strom- oder Gasanbieter zum 1. Januar 2027 den Preis, kannst du ohne lange Frist kündigen, auch während der Mindestlaufzeit. Die Kündigung muss spätestens am 31. Dezember 2026 beim Anbieter eingegangen sein. Abschicken allein reicht nicht.",
+   "title": "Strom oder Gas teurer 2027: So kündigst du jetzt noch",
+   "desc": "Preis zum 1. Januar erhöht und Frist verpasst? Was jetzt noch geht, und bis wann du bei Erhöhungen zum 1. Februar oder 1. März kündigen musst.",
+   "lead": "Für eine Preiserhöhung zum 1. Januar ist die Frist seit dem 31. Dezember vorbei. Steigt dein Preis erst im Februar oder März, kannst du noch ohne lange Frist kündigen. In der Grundversorgung kommst du jederzeit mit zwei Wochen Frist raus.",
    "sections": [
     [
-     "So kündigst du rechtzeitig",
+     "Frist zum 1. Januar verpasst?",
      [
-      "1. Such die Mitteilung über die Preiserhöhung heraus, per Post, Mail oder im Kundenportal.",
-      "2. Vergleiche, was du mit deinem Jahresverbrauch künftig zahlst und was andere Anbieter verlangen.",
-      "3. Kündige selbst, am besten online über den Kündigungsbutton oder per Mail, und schreib dazu: „Ich mache von meinem Sonderkündigungsrecht wegen der Preiserhöhung zum 1. Januar 2027 Gebrauch.“",
-      "4. Bitte um eine Bestätigung mit Datum und notiere den Zählerstand.",
-      "Die Verbraucherzentralen raten, die Sonderkündigung nicht dem neuen Anbieter zu überlassen, damit sie nicht zu spät kommt."
+      "Schau zuerst, ob du in der Grundversorgung bist. Dann kündigst du einfach mit zwei Wochen Frist.",
+      "Hast du einen anderen Vertrag, lies auf der letzten Rechnung nach, wann er endet. Nach der Mindestlaufzeit kannst du meist mit einem Monat Frist kündigen.",
+      "Prüfe, wann der Brief zur Erhöhung kam. Er muss spätestens einen Monat vorher da sein, in der Grundversorgung sechs Wochen. Kam er zu spät, ist die Erhöhung nach Einschätzung der Verbraucherzentrale in der Regel unwirksam. Widersprich dann schriftlich. Ein neues Kündigungsrecht bekommst du dadurch nicht."
      ]
     ],
     [
-     "Steigt dein Preis erst im Februar?",
+     "So kündigst du bei einer neuen Erhöhung",
      [
-      "Dann gilt die Frist entsprechend: Die Kündigung muss da sein, bevor der neue Preis beginnt. In der Grundversorgung kannst du sowieso jederzeit mit zwei Wochen Frist wechseln."
+      "Such zuerst einen neuen Tarif, damit du nicht in der teuren Grundversorgung landest.",
+      "Kündige selbst, per Mail oder über den Kündigungsbutton. Der Satz dafür: „Ich kündige wegen der Preiserhöhung zum 1. Februar 2027, hilfsweise zum nächstmöglichen Termin.“",
+      "Es zählt der Tag, an dem die Kündigung beim Anbieter ankommt. Bitte um eine Bestätigung und notiere den Zählerstand."
      ]
     ],
     [
-     "Wie stark steigen die Preise?",
+     "Was kosten neue Verträge?",
      [
-      "Strom: 420 von 769 erfassten Grundversorgern erhöhen zwischen Dezember und Februar. Bei 3.500 kWh sind es dort im Schnitt 8,4 % mehr.",
-      "Gas: 361 Erhöhungen in der Grundversorgung, im Schnitt rund 14 %. Bei 20.000 kWh sind das etwa 370 € im Jahr.",
-      "Günstige neue Verträge gab es am 22. Dezember für etwa 34 Cent je kWh Strom und 13 Cent je kWh Gas."
+      "Am 22. Dezember lagen günstige neue Verträge bei etwa 34 Cent je kWh Strom und 13 Cent je kWh Gas.",
+      "Viele Grundversorger werden zwischen Dezember und Februar teurer: beim Strom im Schnitt um 8,4 %, beim Gas um rund 14 %."
      ]
     ],
     [
      "Darauf achtest du beim Vergleich",
      [
-      "Rechne den Grundpreis mit ein, nicht nur den Preis je Kilowattstunde.",
-      "Lass den Neukundenbonus beim Vergleich weg. Er fällt im zweiten Jahr weg.",
-      "Prüfe, ob die Preisgarantie auch Steuern, Abgaben und Netzentgelte umfasst.",
-      "Zahle keinen Jahresbeitrag im Voraus."
-     ]
-    ],
-    [
-     "Weniger verbrauchen lohnt sich doppelt",
-     [
-      "Bei 34 Cent je kWh spart jede vermiedene Kilowattstunde Strom sofort Geld. Bei neuen Geräten hilft das Energielabel: /wissen/energielabel-verstehen/."
+      "Rechne den Grundpreis mit und lass den Bonus für neue Kunden weg. Im zweiten Jahr gibt es ihn nicht mehr.",
+      "Zahle nie ein ganzes Jahr im Voraus."
      ]
     ]
    ],
    "faq": [
     [
-     "Bis wann muss die Sonderkündigung beim Anbieter sein?",
-     "Bei einer Erhöhung zum 1. Januar 2027 spätestens am 31. Dezember 2026."
+     "Kann ich nach dem 1. Januar noch wegen der Erhöhung kündigen?",
+     "Nein, das Sonderkündigungsrecht endet am Tag vor der Erhöhung. Normal kündigen kannst du weiterhin."
+    ],
+    [
+     "Mein Preis steigt zum 1. Februar. Bis wann muss die Kündigung da sein?",
+     "Bis zum 31. Januar 2027."
     ],
     [
      "Sitze ich ohne Strom da, wenn der Wechsel nicht klappt?",
-     "Nein. Dann versorgt dich der örtliche Grundversorger, das ist meist teurer. Schließ deshalb bald einen neuen Vertrag ab."
-    ],
-    [
-     "Gilt das Sonderkündigungsrecht trotz Mindestlaufzeit?",
-     "Ja, wenn der Anbieter den Preis einseitig erhöht."
-    ],
-    [
-     "Muss mich der Anbieter über die Erhöhung informieren?",
-     "Ja. In der Grundversorgung mindestens sechs Wochen vorher, bei anderen Verträgen in der Regel einen Monat vorher."
+     "Nein. Dann versorgt dich der Grundversorger vor Ort. Das ist meist teurer, aber du kommst mit zwei Wochen Frist wieder raus."
     ]
    ],
    "sources": [
@@ -15997,6 +16142,14 @@
     [
      "strom-report: Sonderkündigung zum 1. Januar 2027",
      "https://strom-report.com/strompreiserhoehung/"
+    ],
+    [
+     "netz-trends: Sonderkündigung bei Strom und Gas",
+     "https://www.netz-trends.de/sonderkuendigungsrecht-strom-gas-preiserhoehung-januar-2027/"
+    ],
+    [
+     "nachbarschafts-strom: Was tun nach der Preiserhöhung?",
+     "https://nachbarschafts-strom.de/de/blog/sonderkuendigungsrecht-strom"
     ]
    ],
    "links": [
@@ -16007,56 +16160,60 @@
     "/angebote/balkonkraftwerk/",
     "/angebote/led-leuchten/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Bis wann muss die Kündigung da sein?",
+    "cols": [
+     "Neuer Preis ab",
+     "Kündigung bis"
+    ],
+    "rows": [
+     [
+      "1. Januar 2027",
+      "31.12.2026 (vorbei)"
+     ],
+     [
+      "1. Februar 2027",
+      "31. Januar 2027"
+     ],
+     [
+      "1. März 2027",
+      "28. Februar 2027"
+     ],
+     [
+      "1. April 2027",
+      "31. März 2027"
+     ]
+    ]
+   },
+   "updated": "2027-01-01"
   },
   {
    "slug": "fuehrerschein-umtauschen-frist-19-januar-2027",
    "title": "Führerschein umtauschen: Frist 19. Januar 2027",
    "desc": "Kartenführerschein aus 2002, 2003 oder 2004? Dann läuft er am 19. Januar 2027 ab. Alle Fristen, Kosten, Unterlagen und was bei Verspätung passiert.",
-   "lead": "Kurze Antwort: Steht auf deinem Kartenführerschein im Feld 4a ein Datum aus 2002, 2003 oder 2004, musst du ihn bis zum 19. Januar 2027 umtauschen. Es zählt das Ausstellungsjahr der Karte, nicht dein Alter. Der Umtausch kostet rund 25 € plus Passfoto, eine Prüfung brauchst du nicht.",
+   "lead": "Wurde dein Kartenführerschein 2002, 2003 oder 2004 ausgestellt? Dann musst du ihn bis zum 19. Januar 2027 umtauschen. Das Datum steht vorn im Feld 4a. Der Umtausch kostet rund 25 € plus Foto, eine Prüfung brauchst du nicht.",
    "sections": [
     [
-     "Bin ich betroffen?",
+     "Du hast noch den grauen oder rosa Schein?",
      [
-      "Schau auf der Vorderseite deiner Karte auf das Feld 4a. Dort steht, wann sie ausgestellt wurde.",
-      "2002 bis 2004: Umtausch bis 19. Januar 2027.",
-      "1999 bis 2001: Die Frist ist am 19. Januar 2026 abgelaufen. Hol den Umtausch bald nach.",
-      "Papierführerschein (grau, rosa oder DDR): Hier ist die Frist ebenfalls abgelaufen, spätestens am 19. Januar 2025.",
-      "Vor 1953 geboren: Du hast bis zum 19. Januar 2033 Zeit, egal welchen Führerschein du hast."
-     ]
-    ],
-    [
-     "Die nächsten Fristen",
-     [
-      "Ausgestellt 2005 bis 2007: 19. Januar 2028.",
-      "Ausgestellt 2008: 19. Januar 2029.",
-      "Ausgestellt 2009: 19. Januar 2030.",
-      "Ausgestellt 2010: 19. Januar 2031.",
-      "Ausgestellt 2011: 19. Januar 2032.",
-      "Ausgestellt 2012 bis 18. Januar 2013: 19. Januar 2033."
+      "Dann ist deine Frist schon abgelaufen, spätestens am 19. Januar 2025. Hol den Umtausch bald nach.",
+      "Bist du vor 1953 geboren, hast du bis zum 19. Januar 2033 Zeit. Welchen Führerschein du hast, ist dann egal."
      ]
     ],
     [
      "So tauschst du um",
      [
-      "1. Termin bei der Führerscheinstelle deines Wohnorts buchen. Prüfe vorher auf ihrer Website, ob der Antrag auch online geht.",
-      "2. Mitbringen: Personalausweis oder Reisepass, biometrisches Passfoto und den alten Führerschein.",
-      "3. Gebühr zahlen: rund 25 €, dazu das Foto und auf Wunsch der Versand.",
-      "4. Hat eine andere Behörde deinen alten Papierführerschein ausgestellt, brauchst du von dort eine Karteikartenabschrift."
+      "Buch einen Termin bei der Führerscheinstelle. In manchen Städten geht der Antrag auch online.",
+      "Nimm Ausweis, biometrisches Foto und den alten Führerschein mit.",
+      "Hat eine andere Stadt deinen alten Papierschein ausgestellt, brauchst du von dort eine Karteikartenabschrift. Ruf dort früh an, das dauert."
      ]
     ],
     [
-     "Was passiert, wenn ich zu spät dran bin?",
+     "Kein Termin mehr vor dem 19. Januar?",
      [
-      "Mit Auto und Motorrad darfst du weiter fahren, denn deine Fahrerlaubnis bleibt bestehen. Bei einer Kontrolle drohen 10 € Verwarnungsgeld.",
-      "Im Ausland kann ein abgelaufener Führerschein Ärger machen, vor allem beim Mietwagen.",
-      "Für Lkw und Bus gelten andere, strengere Regeln."
-     ]
-    ],
-    [
-     "Bekomme ich noch rechtzeitig einen Termin?",
-     [
-      "Das hängt von deiner Stadt ab. Buche den nächsten freien Termin, auch wenn er nach dem 19. Januar liegt, und heb die Bestätigung auf. Ob dir das bei einer Kontrolle hilft, entscheidet die Polizei vor Ort."
+      "Nimm den nächsten freien und heb die Bestätigung auf. Auto und Motorrad darfst du weiter fahren. Bei einer Kontrolle drohen 10 € Verwarnungsgeld.",
+      "Im Ausland kann ein abgelaufener Führerschein Ärger machen, vor allem beim Mietwagen. Für Lkw und Bus gelten strengere Regeln."
      ]
     ]
    ],
@@ -16097,7 +16254,49 @@
     "/wissen/d-you-app-digitaler-personalausweis/",
     "/wissen/personalausweis-reisepass-kosten-2027/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Bis wann musst du umtauschen?",
+    "cols": [
+     "Karte ausgestellt",
+     "Umtausch bis"
+    ],
+    "rows": [
+     [
+      "1999 bis 2001",
+      "19.01.2026 (vorbei)"
+     ],
+     [
+      "2002 bis 2004",
+      "19. Januar 2027"
+     ],
+     [
+      "2005 bis 2007",
+      "19. Januar 2028"
+     ],
+     [
+      "2008",
+      "19. Januar 2029"
+     ],
+     [
+      "2009",
+      "19. Januar 2030"
+     ],
+     [
+      "2010",
+      "19. Januar 2031"
+     ],
+     [
+      "2011",
+      "19. Januar 2032"
+     ],
+     [
+      "2012 bis 18.01.2013",
+      "19. Januar 2033"
+     ]
+    ]
+   },
+   "updated": "2027-01-01"
   },
   {
    "slug": "oeffnungszeiten-silvester-2026-neujahr-2027",

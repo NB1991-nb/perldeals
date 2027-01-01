@@ -892,10 +892,10 @@
  },
  "rundfunkbeitrag-2027-hoehe-befreiung": {
   "enSlug": "german-tv-licence-fee-rundfunkbeitrag-2027",
-  "updated": "2026-12-29",
+  "updated": "2027-01-01",
   "title": "Rundfunkbeitrag 2027: Germany's TV Licence Fee Explained",
   "desc": "How much is the German broadcasting fee in 2027, who has to pay and who is exempt? Rules for shared flats, students and people without a TV, in simple English.",
-  "lead": "The Rundfunkbeitrag is 18.36 euros per month, and one payment covers the whole flat. You have to pay even if you own no TV. An increase to 18.64 euros has been recommended for 2027, but the federal states have not approved it (as of 23 December 2026).",
+  "lead": "The Rundfunkbeitrag is 18.36 euros per month, and one payment covers the whole flat. You have to pay even if you own no TV. An increase to 18.64 euros has been recommended for 2027, but it is not decided. Germany’s Constitutional Court is expected to rule by the end of March 2027.",
   "table": {
    "h": "Who pays what?",
    "cols": [
@@ -1312,10 +1312,10 @@
  },
  "vignette-oesterreich-2027-preis-digital": {
   "enSlug": "austria-vignette-2027-price-digital",
-  "updated": "2026-12-29",
+  "updated": "2027-01-01",
   "title": "Austria Vignette 2027: Prices, Digital Sticker and the 18-Day Rule",
   "desc": "Driving to Austria in 2027? The 10-day car vignette costs 13.00 euros, the annual one 108.90 euros. It is now digital only. Learn about the 18-day rule and how to avoid fines.",
-  "lead": "You need a vignette for motorways in Austria. From 1 January 2027 it costs 9.80 euros for one day, 13.00 euros for ten days and 108.90 euros for a year (cars). It is now only sold as a digital vignette linked to your number plate.",
+  "lead": "You need a vignette for motorways in Austria. In 2027 it costs 9.80 euros for one day, 13.00 euros for ten days and 108.90 euros for a year (cars). It is now only sold as a digital vignette linked to your number plate.",
   "table": {
    "h": "Prices for cars in 2027",
    "cols": [
@@ -1342,7 +1342,7 @@
     [
      "1 year",
      "108.90 €",
-     "From the 18th day after purchase. 106.80 € until 31 December 2026."
+     "From the 18th day after purchase."
     ]
    ]
   },
