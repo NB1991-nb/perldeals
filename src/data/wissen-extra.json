@@ -2910,24 +2910,29 @@
   },
   {
    "slug": "dm-versandkosten",
-   "title": "dm Versandkosten: Ab wann liefert dm gratis?",
+   "title": "dm Versandkosten 2027: Ab wann liefert dm gratis?",
    "desc": "Mit dm-Konto ist der Versand ab 59 € kostenlos, sonst 4,95 € pro Bestellung. Die Express-Abholung im Markt ab 2 Stunden ist für dm-Kunden gratis, sonst 2,95 €.",
-   "lead": "Kurze Antwort: Für dm-Kunden mit dm-Konto entfallen die Versandkosten ab 59 € Bestellwert, sonst kostet eine Bestellung 4,95 €. Das gilt für Lieferung nach Hause, an DHL-Packstation/Hermes PaketShop und in deinen dm-Markt (2–3 Werktage). Die Express-Abholung im Markt (ab 2 Stunden) ist für dm-Kunden kostenlos, sonst 2,95 €.",
+   "lead": "Mit einem dm-Konto ist der Versand ab 59 € kostenlos. Darunter zahlst du 4,95 €. Am günstigsten ist die Express-Abholung im Markt: Sie kostet mit dm-Konto nichts, egal wie klein der Einkauf ist.",
    "sections": [
     [
-     "Lieferarten und Preise",
+     "Wohin dm liefert",
      [
-      "Postadresse: 2–3 Werktage, DHL GoGreen Plus oder Hermes – 0 € ab 59 €, sonst 4,95 €.",
-      "Packstation & Hermes PaketShop: gleiche Konditionen.",
-      "Lieferung an deinen dm-Markt: gleiche Konditionen, bis 3 Pakete, nur Privatkunden.",
-      "Express-Abholung: ab 2 Stunden, für dm-Kunden 0 €, sonst 2,95 € – nur für dm-Produkte."
+      "Nach Hause, an eine Packstation, in einen Hermes PaketShop oder in deinen dm-Markt. Der Preis ist überall gleich.",
+      "Die Lieferung dauert zwei bis drei Werktage."
      ]
     ],
     [
-     "Gut zu wissen",
+     "So funktioniert die Express-Abholung",
      [
-      "Bestellst du gleichzeitig bei dm und der Partner-Apotheke dm-med, werden die Warenwerte zusammengerechnet – Versand zahlst du nur einmal.",
-      "Express-Abholung: max. 100 Produkte, 30 kg, 100 Liter; ab 51 Produkten mindestens 6 Stunden Bereitstellung."
+      "Du bestellst online und holst den Einkauf frühestens nach zwei Stunden im Markt ab.",
+      "Mehr als 100 Artikel oder 30 kg gehen nicht. Ab 51 Artikeln braucht der Markt mindestens sechs Stunden.",
+      "Das gilt nur für Ware, die dm selbst verkauft."
+     ]
+    ],
+    [
+     "Auch etwas aus der Apotheke?",
+     [
+      "Bestellst du gleichzeitig bei dm-med, zählt beides zusammen. So kommst du leichter auf 59 €."
      ]
     ]
    ],
@@ -2956,7 +2961,33 @@
     "/wissen/dm-express-abholung/",
     "/wissen/drogerie-versandkosten-vergleich/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Was kostet die Lieferung bei dm?",
+    "cols": [
+     "Lieferung",
+     "Preis"
+    ],
+    "rows": [
+     [
+      "Ab 59 € mit dm-Konto",
+      "0 €"
+     ],
+     [
+      "Unter 59 €",
+      "4,95 €"
+     ],
+     [
+      "Express-Abholung mit dm-Konto",
+      "0 €"
+     ],
+     [
+      "Express-Abholung ohne dm-Konto",
+      "2,95 €"
+     ]
+    ]
+   },
+   "updated": "2027-01-01"
   },
   {
    "slug": "dm-express-abholung",
@@ -3328,77 +3359,104 @@
   },
   {
    "slug": "douglas-versandkosten",
-   "title": "Douglas Versandkosten, Express und Click & Collect",
-   "desc": "Douglas liefert per DHL in 1–4 Werktagen; unter der Gratisgrenze kostet der Versand 4,95 €. Express (nächster Werktag) kostet 10,95 €, Click & Collect ist kostenlos.",
-   "lead": "Kurze Antwort: Bei Douglas kostet der Standardversand per DHL 4,95 €, wenn du unter der Gratisversand-Grenze bleibst – wie weit du davon entfernt bist, zeigt dir der Warenkorb. Express für den nächsten Werktag (Bestellung Mo–Fr vor 14 Uhr) kostet immer 10,95 €. Click & Collect in der Filiale ist kostenlos.",
+   "title": "Douglas Versandkosten 2027: Gratis ab 34,95 €",
+   "desc": "Douglas liefert ab 34,95 € versandkostenfrei, darunter für 4,95 €. Express kostet 10,95 €, die Abholung in der Filiale ist gratis.",
+   "lead": "Douglas liefert ab 34,95 € kostenlos. Darunter zahlst du 4,95 € Versand. Holst du die Bestellung in der Filiale ab, kostet das nie etwas.",
    "sections": [
     [
-     "Lieferarten",
+     "Gutschein eingelöst? Dann rechne nach",
      [
-      "Standard: DHL, 1–4 Werktage, 4,95 € unter der Gratisgrenze.",
-      "Express: nächster Werktag bei Bestellung Mo–Fr vor 14 Uhr, 10,95 € – auch wenn der Standardversand gratis wäre; nicht an Packstationen, nur Festland.",
-      "Click & Collect: kostenlos."
+      "Für die 34,95 € zählt der Betrag nach allen Rabatten. Mit einem 20-%-Gutschein musst du also für mindestens 43,69 € einkaufen, damit der Versand gratis bleibt."
      ]
     ],
     [
-     "Extras",
+     "Express lohnt sich selten",
      [
-      "Ab 10 € Bestellwert kannst du 2 Gratisproben wählen (nicht mit Click & Collect Express).",
-      "Die Gratisversand-Grenze bezieht sich auf die Zwischensumme nach Rabatten."
+      "Express kostet immer 10,95 €, auch wenn der normale Versand gratis wäre.",
+      "Bestell montags bis freitags vor 14 Uhr, dann kommt das Paket am nächsten Werktag. Eine Samstagsbestellung kommt erst am Dienstag.",
+      "Ist der Artikel in deiner Filiale vorrätig, kannst du ihn oft nach ein bis zwei Stunden kostenlos abholen."
+     ]
+    ],
+    [
+     "Gratisproben mitnehmen",
+     [
+      "Ab 10 € Bestellwert darfst du dir zwei Proben aussuchen."
      ]
     ]
    ],
    "faq": [
     [
-     "Was kostet der Versand bei Douglas?",
-     "4,95 € unter der Gratisversand-Grenze, darüber kostenlos."
+     "Ab wann ist der Versand bei Douglas kostenlos?",
+     "Ab 34,95 €, gerechnet nach allen Rabatten."
+    ],
+    [
+     "Was kostet der Versand darunter?",
+     "4,95 €."
     ],
     [
      "Was kostet Douglas Express?",
-     "10,95 €."
-    ],
-    [
-     "Ist Click & Collect bei Douglas gratis?",
-     "Ja."
+     "10,95 €, auch bei großen Bestellungen."
     ]
    ],
    "sources": [
     [
      "Douglas Hilfe: Lieferoptionen und Versandkosten",
      "https://www.douglas.de/de/cp/helpv2whichdeliveryoptionsarethere/help-which-delivery-options-are-there"
+    ],
+    [
+     "Douglas: AGB, § 4 Lieferung",
+     "https://www.douglas.de/de/cp/bella-help-terms-and-conditions/bella-help-terms-and-conditions"
     ]
    ],
    "links": [
     "/wissen/douglas-ruecksendung/",
     "/wissen/drogerie-versandkosten-vergleich/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Was kostet der Versand bei Douglas?",
+    "cols": [
+     "Lieferung",
+     "Preis"
+    ],
+    "rows": [
+     [
+      "Standard ab 34,95 €",
+      "0 €"
+     ],
+     [
+      "Standard unter 34,95 €",
+      "4,95 €"
+     ],
+     [
+      "Abholung in der Filiale",
+      "0 €"
+     ],
+     [
+      "Express zum nächsten Werktag",
+      "10,95 €"
+     ]
+    ]
+   },
+   "updated": "2027-01-01"
   },
   {
    "slug": "rossmann-versandkosten",
-   "title": "Rossmann Versandkosten: Gratis ab 69 €",
+   "title": "Rossmann Versandkosten 2027: Gratis ab 69 €",
    "desc": "Im Rossmann-Onlineshop kostet der Versand 4,95 €, ab 69 € Bestellwert entfällt er. Lieferung in die Filiale spart die Versandkosten; Sperrgut kann einen Frachtzuschlag haben.",
-   "lead": "Kurze Antwort: Rossmann berechnet online 4,95 € Versand, ab einem Bestellwert von 69 € ist die Lieferung kostenlos. Lässt du in eine Rossmann-Filiale liefern, entfallen die Versandkosten (große, sperrige Artikel ausgenommen). Für Sperrgut kann ein Frachtzuschlag anfallen.",
+   "lead": "Rossmann liefert ab 69 € kostenlos nach Hause. Darunter zahlst du 4,95 €. Lässt du die Bestellung in eine Filiale schicken, kostet der Versand nichts.",
    "sections": [
     [
-     "Kosten",
+     "Für wen lohnt sich was?",
      [
-      "Standard: 4,95 €.",
-      "Gratis ab 69 € Bestellwert.",
-      "Sperrige Artikel: ggf. Frachtzuschlag."
+      "Du kommst regelmäßig an einer Filiale vorbei: Lass dorthin liefern und spar dir die 4,95 €.",
+      "Du bestellst für 59 bis 69 €: Mit einem Kundenkonto liefert dm schon ab 59 € gratis."
      ]
     ],
     [
-     "Lieferung in die Filiale",
+     "Große Artikel",
      [
-      "Keine Versandkosten.",
-      "Nicht für große, sperrige Produkte."
-     ]
-    ],
-    [
-     "Tipp",
-     [
-      "Im Vergleich: dm liefert mit Konto schon ab 59 € gratis."
+      "Sperrige Ware kannst du nicht in die Filiale liefern lassen. Ob ein Zuschlag dazukommt, siehst du beim Artikel und im Warenkorb."
      ]
     ]
    ],
@@ -3427,7 +3485,33 @@
     "/wissen/drogerie-versandkosten-vergleich/",
     "/gutscheine/rossmann/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Was kostet der Versand bei Rossmann?",
+    "cols": [
+     "Lieferung",
+     "Preis"
+    ],
+    "rows": [
+     [
+      "Nach Hause ab 69 €",
+      "0 €"
+     ],
+     [
+      "Nach Hause unter 69 €",
+      "4,95 €"
+     ],
+     [
+      "In die Filiale",
+      "0 €"
+     ],
+     [
+      "Sperrige Artikel",
+      "Zuschlag möglich"
+     ]
+    ]
+   },
+   "updated": "2027-01-01"
   },
   {
    "slug": "rossmann-ruecksendung",
@@ -3490,29 +3574,22 @@
   },
   {
    "slug": "thalia-versandkosten",
-   "title": "Thalia Versandkosten: Bücher immer gratis",
+   "title": "Thalia Versandkosten 2027: Mit Buch immer gratis",
    "desc": "Bei Thalia ist jede Bestellung mit mindestens einem Buch oder Hörbuch versandkostenfrei. Ohne Buch gratis ab 30 €, sonst 3,95 €. KultClub-Mitglieder zahlen nie Versand.",
-   "lead": "Kurze Antwort: Thalia liefert innerhalb Deutschlands versandkostenfrei, sobald mindestens ein Buch (keine eBooks) oder Hörbuch in der Bestellung ist. Bestellungen ohne Buch – etwa Spiele, CDs oder Schreibwaren – sind ab über 30 € Warenwert gratis, darunter kosten sie 3,95 €. KultClub-Mitglieder zahlen nie Versand.",
+   "lead": "Bei Thalia ist der Versand kostenlos, sobald ein gedrucktes Buch oder ein Hörbuch in der Bestellung ist. Ohne Buch liefert Thalia ab 30 € gratis, darunter kostet der Versand 3,95 €.",
    "sections": [
     [
-     "Versandkosten Deutschland",
+     "Spiel oder Stifte für unter 30 €?",
      [
-      "Mit mindestens einem Buch oder Hörbuch: kostenlos.",
-      "Ohne Buch: kostenlos ab über 30 €, sonst 3,95 €.",
-      "KultClub: immer versandkostenfrei."
+      "Leg ein günstiges Taschenbuch dazu, das du wirklich lesen willst. Dann fällt der Versand weg. E-Books zählen nicht.",
+      "Neue Bücher kosten überall gleich viel. Du zahlst bei Thalia also nicht mehr als woanders."
      ]
     ],
     [
-     "Lieferzeit",
+     "Wie lange dauert es?",
      [
-      "Versanddauer laut Thalia 1–3 Werktage, Zustellung meist 1–4 Werktage nach Übergabe an Post/DHL/Hermes.",
-      "Lieferung an Packstation möglich, an Postfilialen derzeit nicht."
-     ]
-    ],
-    [
-     "Spar-Tipp",
-     [
-      "Unter 30 € ohne Buch? Ein günstiges Taschenbuch macht die ganze Bestellung versandkostenfrei – bei Buchpreisbindung zahlst du dafür nirgends weniger."
+      "Thalia verschickt meist nach ein bis drei Werktagen. Danach sind Post, DHL oder Hermes noch ein bis vier Werktage unterwegs.",
+      "An eine Packstation kannst du liefern lassen, an eine Postfiliale nicht."
      ]
     ]
    ],
@@ -3541,7 +3618,33 @@
     "/wissen/thalia-click-and-collect/",
     "/wissen/versandkostenfrei-ab-vergleich/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Was kostet der Versand bei Thalia?",
+    "cols": [
+     "Lieferung",
+     "Preis"
+    ],
+    "rows": [
+     [
+      "Mit Buch oder Hörbuch",
+      "0 €"
+     ],
+     [
+      "Ohne Buch ab 30 €",
+      "0 €"
+     ],
+     [
+      "Ohne Buch unter 30 €",
+      "3,95 €"
+     ],
+     [
+      "Mit KultClub",
+      "0 €"
+     ]
+    ]
+   },
+   "updated": "2027-01-01"
   },
   {
    "slug": "thalia-ruecksendung",
@@ -3652,41 +3755,35 @@
   },
   {
    "slug": "drogerie-versandkosten-vergleich",
-   "title": "dm vs. Rossmann vs. Douglas: Wer liefert am günstigsten?",
-   "desc": "Sieger: dm. Mit dm-Konto gratis ab 59 € (Rossmann erst ab 69 €), dazu kostenlose Express-Abholung in 2 Stunden. Alle drei verlangen sonst 4,95 €.",
-   "lead": "Kurze Antwort: dm gewinnt. Mit dm-Konto liefert dm ab 59 € gratis, Rossmann erst ab 69 €; darunter kosten beide 4,95 €. Dazu bietet dm eine kostenlose Express-Abholung im Markt ab 2 Stunden. Douglas verlangt unter seiner Gratisgrenze ebenfalls 4,95 € und für Express 10,95 €, Click & Collect ist dort gratis.",
+   "title": "dm, Rossmann oder Douglas: Wer liefert am günstigsten?",
+   "desc": "Douglas liefert ab 34,95 € gratis, Müller ab 49 €, dm ab 59 € und Rossmann ab 69 €. So zahlst du bei allen vieren gar keinen Versand.",
+   "lead": "Douglas liefert am frühesten gratis, nämlich ab 34,95 €. Bei dm brauchst du 59 € und ein Kundenkonto, bei Rossmann 69 €. Darunter kosten alle drei 4,95 €. Für normale Drogerieware ist dm trotzdem oft die bessere Wahl, weil du dort kostenlos im Markt abholen kannst.",
    "sections": [
     [
-     "Vergleich",
+     "Gar keinen Versand zahlen",
      [
-      "dm: 4,95 €, gratis ab 59 € (mit Konto); Express-Abholung ab 2 Std. gratis (mit Konto).",
-      "Rossmann: 4,95 €, gratis ab 69 €; Lieferung in die Filiale ohne Versandkosten.",
-      "Douglas: 4,95 € unter der Gratisgrenze; Express 10,95 €; Click & Collect gratis."
+      "dm: Mit Konto kostet die Express-Abholung nichts. Nach etwa zwei Stunden ist alles gepackt.",
+      "Rossmann: Lass die Bestellung in deine Filiale liefern. Nur sperrige Artikel gehen nicht.",
+      "Douglas und Müller: Auch hier ist die Abholung in der Filiale gratis."
      ]
     ],
     [
-     "Rückgabe im Laden",
+     "Zurückgeben im Laden",
      [
-      "dm: mit Beleg sogar angebrochene Ware zurück.",
-      "Douglas: Online-Ware kostenlos in der Filiale (nicht bei Klarna/PayPal).",
-      "Rossmann: Rücknahmegarantie gilt nicht für Online-Bestellungen."
-     ]
-    ],
-    [
-     "Sieger",
-     [
-      "dm – niedrigste Gratisgrenze, schnellste kostenlose Abholung und die kulanteste Rückgabe."
+      "dm nimmt mit Beleg sogar angebrochene Ware zurück.",
+      "Bei Douglas kannst du Online-Käufe in der Filiale abgeben. Hast du mit Klarna oder PayPal bezahlt, geht das nicht.",
+      "Bei Rossmann gilt die Rücknahmegarantie nicht für Online-Bestellungen."
      ]
     ]
    ],
    "faq": [
     [
-     "Wo ist der Drogerie-Versand am günstigsten?",
-     "Bei dm: mit Konto ab 59 € gratis."
+     "Welche Drogerie liefert am frühesten kostenlos?",
+     "Douglas ab 34,95 €. Es folgen Müller ab 49 €, dm ab 59 € und Rossmann ab 69 €."
     ],
     [
-     "Ab wann liefert Rossmann gratis?",
-     "Ab 69 €."
+     "Brauche ich bei dm ein Konto?",
+     "Ja. Ohne dm-Konto zahlst du 4,95 € Versand, auch über 59 €."
     ],
     [
      "Was kostet Express bei Douglas?",
@@ -3713,6 +3810,10 @@
     [
      "Douglas Hilfe: Retoure & Retourenschein",
      "https://www.douglas.de/de/cp/helpv2howcanireturnaorder/help-how-can-i-return-a-order"
+    ],
+    [
+     "Cazanga: Mindestbestellwert in 25 Shops (Müller, Stand 16.11.2026)",
+     "https://www.cazanga.net/de/magazin/versandkostenfrei-ab-mindestbestellwert"
     ]
    ],
    "links": [
@@ -3720,7 +3821,38 @@
     "/wissen/rossmann-versandkosten/",
     "/wissen/douglas-versandkosten/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Ab wann ist der Versand gratis?",
+    "cols": [
+     "Shop",
+     "Gratis ab",
+     "Darunter"
+    ],
+    "rows": [
+     [
+      "Douglas",
+      "34,95 €",
+      "darunter 4,95 €, Abholung in der Filiale gratis"
+     ],
+     [
+      "Müller",
+      "49 €",
+      "darunter 3,95 €, Abholung in der Filiale gratis"
+     ],
+     [
+      "dm",
+      "59 €",
+      "darunter 4,95 €, nur mit dm-Konto"
+     ],
+     [
+      "Rossmann",
+      "69 €",
+      "darunter 4,95 €, Lieferung in die Filiale gratis"
+     ]
+    ]
+   },
+   "updated": "2027-01-01"
   },
   {
    "slug": "weihnachten-rueckgabe-verlaengert-2026",
@@ -4192,24 +4324,27 @@
   },
   {
    "slug": "galaxus-versandkosten",
-   "title": "Galaxus Versandkosten: Gratis ab 30 €",
+   "title": "Galaxus Versandkosten 2027: Gratis ab 30 €",
    "desc": "Galaxus liefert in Deutschland ab 30 € kostenlos, darunter pauschal 3 €. Bestellt bis Freitag 13 Uhr und auf Lager? Dann oft Samstagszustellung gratis.",
-   "lead": "Kurze Antwort: Galaxus verschickt in Deutschland ab 30 € Bestellwert kostenlos, darunter kostet der Versand pauschal 3 €. Bestellst du bis Freitag 13 Uhr Ware, die im Logistikzentrum liegt, kommt sie meist schon am Samstag – ohne Aufpreis. Paletten und Fracht über 31,5 kg liefert eine Spedition nach telefonischer Terminabsprache.",
+   "lead": "Galaxus liefert in Deutschland ab 30 € kostenlos. Darunter zahlst du nur 3 €. Damit gehört Galaxus zu den günstigsten großen Shops beim Versand.",
    "sections": [
     [
-     "Kosten",
+     "Am Samstag geliefert",
      [
-      "Ab 30 €: kostenlos.",
-      "Unter 30 €: pauschal 3 €."
+      "Bestell bis Freitag um 13 Uhr. Liegt der Artikel im Lager von Galaxus, kommt er meist am Samstag, ohne Aufpreis. Für Sperrgut gilt das nicht."
      ]
     ],
     [
-     "Lieferung",
+     "Große und schwere Ware",
      [
-      "Samstagszustellung gratis bei Bestellung bis Fr 13 Uhr und Lagerware (kein Sperrgut).",
-      "Paletten/Fracht über 31,5 kg per Spedition mit Termin.",
-      "Händlerartikel meist bis zur Bordsteinkante.",
-      "Packstation möglich, wenn aus dem Galaxus-Lager und passend."
+      "Ab 31,5 kg bringt eine Spedition die Ware. Sie ruft dich vorher an und macht einen Termin aus.",
+      "Verkauft ein anderer Händler den Artikel, kommt er meist nur bis zur Bordsteinkante."
+     ]
+    ],
+    [
+     "An die Packstation?",
+     [
+      "Das geht, wenn der Artikel aus dem Lager von Galaxus kommt und ins Fach passt."
      ]
     ]
    ],
@@ -4238,7 +4373,29 @@
     "/wissen/versandkostenfrei-ab-vergleich/",
     "/gutscheine/galaxus/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Was kostet der Versand bei Galaxus?",
+    "cols": [
+     "Lieferung",
+     "Preis"
+    ],
+    "rows": [
+     [
+      "Ab 30 €",
+      "0 €"
+     ],
+     [
+      "Unter 30 €",
+      "3 €"
+     ],
+     [
+      "Zustellung am Samstag",
+      "0 €"
+     ]
+    ]
+   },
+   "updated": "2027-01-01"
   },
   {
    "slug": "notebooksbilliger-versandkosten",
@@ -4447,39 +4604,34 @@
   },
   {
    "slug": "technik-shops-versandkosten-vergleich",
-   "title": "Technik-Shops im Versand-Vergleich: Galaxus, ALTERNATE, notebooksbilliger",
-   "desc": "Klarer Sieger: Galaxus – gratis ab 30 €, sonst 3 €. ALTERNATE kostet 7,99 €, notebooksbilliger 5,99 € (über 249 €: 8,99 €), beide ohne Gratisgrenze.",
-   "lead": "Kurze Antwort: Galaxus gewinnt deutlich: Ab 30 € ist der Versand gratis, darunter kostet er nur 3 €. Bei ALTERNATE zahlst du für ein Paket 7,99 €, bei notebooksbilliger.de 5,99 € bis 249 € und 8,99 € darüber – eine Gratisgrenze nennen beide nicht. Auch bei der Rückgabe liegt Galaxus mit 30 Tagen vor notebooksbilliger (14 Tage).",
+   "title": "Technik-Shops: Wer hat 2027 die günstigsten Versandkosten?",
+   "desc": "Coolblue liefert kleine Artikel immer gratis, Galaxus ab 30 €, MediaMarkt ab 69 €. Was ALTERNATE und notebooksbilliger berechnen, zeigt die Tabelle.",
+   "lead": "Coolblue verschickt kleine Artikel immer kostenlos, Galaxus ab 30 €. Bei MediaMarkt brauchst du 69 €. ALTERNATE und notebooksbilliger berechnen immer Versand.",
    "sections": [
     [
-     "Paketversand",
+     "Rechne den Versand immer mit",
      [
-      "Galaxus: gratis ab 30 €, sonst 3 €.",
-      "notebooksbilliger: 5,99 € (bis 249 €) bzw. 8,99 €.",
-      "ALTERNATE: 7,99 €, Express 16,98 €."
+      "Ein Kabel für 12 € kostet bei ALTERNATE mit Versand fast 20 €. Bei Galaxus sind es 15 €."
      ]
     ],
     [
-     "Sperrgut / Spedition",
+     "Große Geräte",
      [
-      "Galaxus: Spedition mit Termin für Fracht über 31,5 kg.",
-      "notebooksbilliger: 35,99 € bis Bordsteinkante.",
-      "ALTERNATE: 29,99 bis 49,99 €, Übergröße 59,99 €."
+      "notebooksbilliger nimmt 35,99 € bis zur Bordsteinkante, ALTERNATE 29,99 bis 59,99 € und MediaMarkt ab 39,90 €."
      ]
     ],
     [
-     "Rückgabe",
+     "Zurückschicken",
      [
-      "Galaxus: 30 Tage kostenlos.",
-      "notebooksbilliger: 14 Tage, Rücksendekosten trägt nbb.",
-      "MediaMarkt zum Vergleich: 30 Tage, kostenlos."
+      "Galaxus und MediaMarkt geben dir 30 Tage und zahlen die Rücksendung.",
+      "Bei notebooksbilliger hast du 14 Tage, die Rücksendung ist ebenfalls kostenlos."
      ]
     ]
    ],
    "faq": [
     [
-     "Welcher Technik-Shop hat die günstigsten Versandkosten?",
-     "Galaxus: ab 30 € gratis, sonst 3 €."
+     "Welcher Technik-Shop liefert am günstigsten?",
+     "Coolblue bei kleinen Artikeln, sonst Galaxus: ab 30 € gratis, darunter 3 €."
     ],
     [
      "Was kostet der Versand bei ALTERNATE?",
@@ -4487,7 +4639,7 @@
     ],
     [
      "Hat notebooksbilliger Gratisversand?",
-     "Laut Hilfe nicht."
+     "Nein, laut Hilfe nicht."
     ]
    ],
    "sources": [
@@ -4514,6 +4666,14 @@
     [
      "MediaMarkt: Rückgabe & Rücksendung",
      "https://www.mediamarkt.de/de/service/umtausch-rueckgabe"
+    ],
+    [
+     "Coolblue: Liefer- und Abholoptionen",
+     "https://www.coolblue.de/kundendienst/liefer-und-abholmoeglichkeiten"
+    ],
+    [
+     "MediaMarkt: Standard-Lieferung",
+     "https://www.mediamarkt.de/de/service/lieferung/standardlieferung"
     ]
    ],
    "links": [
@@ -4521,32 +4681,67 @@
     "/wissen/notebooksbilliger-versandkosten/",
     "/wissen/alternate-versandkosten/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Versand im Vergleich",
+    "cols": [
+     "Shop",
+     "Gratis",
+     "Sonst"
+    ],
+    "rows": [
+     [
+      "Coolblue",
+      "immer gratis",
+      "gilt für kleine Artikel"
+     ],
+     [
+      "Galaxus",
+      "ab 30 €",
+      "darunter 3 €"
+     ],
+     [
+      "MediaMarkt",
+      "ab 69 €",
+      "darunter 4,99 €, Abholung im Markt gratis"
+     ],
+     [
+      "notebooksbilliger",
+      "nie gratis",
+      "5,99 € bis 249 € Warenwert, darüber 8,99 €"
+     ],
+     [
+      "ALTERNATE",
+      "nie gratis",
+      "7,99 € pro Paket"
+     ]
+    ]
+   },
+   "updated": "2027-01-01"
   },
   {
    "slug": "lidl-versandkosten",
-   "title": "Lidl Onlineshop Versandkosten: 5,95 € pro Bestellung",
+   "title": "Lidl Versandkosten 2027: 5,95 € pro Bestellung",
    "desc": "Im Lidl-Onlineshop zahlst du pauschal 5,95 € pro Bestellung, sperrige Artikel kosten einen Zuschlag. Versandkosten sparen: Coupons in der Lidl Plus App. Rücksendung immer gratis.",
-   "lead": "Kurze Antwort: Lidl berechnet im Onlineshop eine Versandpauschale von 5,95 € pro Bestellung – unabhängig vom Bestellwert. Für sperrige Artikel kommt ein Lieferzuschlag dazu, der am Artikel steht. Sparen kannst du mit Coupons aus der Lidl Plus App, die die Pauschale streichen. Die Rücksendung ist immer kostenlos.",
+   "lead": "Im Lidl-Onlineshop kostet der Versand immer 5,95 €, egal für wie viel du bestellst. Umsonst wird er nur mit einem Coupon aus der Lidl-Plus-App. Zurückschicken kostet nichts.",
    "sections": [
     [
-     "Kosten",
+     "So sparst du die 5,95 €",
      [
-      "Pauschale: 5,95 € pro Bestellung.",
-      "Sperrgut: zusätzlicher Lieferzuschlag (am Artikel angezeigt)."
+      "Schau vor dem Bestellen in die Lidl-Plus-App. Dort gibt es immer wieder Coupons für kostenlosen Versand.",
+      "Sammle, was du brauchst, und bestelle alles auf einmal."
      ]
     ],
     [
-     "Versandkosten sparen",
+     "Vorsicht beim Zurückschicken",
      [
-      "In der Lidl Plus App gibt es oft Coupons für versandkostenfreie Lieferung.",
-      "Achtung: Fällt der Coupon-Mindestbestellwert durch eine Retoure weg, kann Lidl die 5,95 € nachträglich berechnen."
+      "Viele Coupons gelten erst ab einem bestimmten Betrag. Schickst du etwas zurück und rutschst darunter, kann Lidl die 5,95 € nachfordern."
      ]
     ],
     [
-     "Rücksendung",
+     "So schickst du etwas zurück",
      [
-      "Immer gratis – Label im Kundenkonto oder über den Link in der Rechnungs-E-Mail."
+      "Das Etikett findest du in deinem Kundenkonto oder über den Link in der Rechnungs-E-Mail."
      ]
     ]
    ],
@@ -4579,7 +4774,33 @@
     "/wissen/lidl-geschenkkarte-guthaben-pruefen/",
     "/wissen/versandkostenfrei-ab-vergleich/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Was kostet der Versand bei Lidl?",
+    "cols": [
+     "Lieferung",
+     "Preis"
+    ],
+    "rows": [
+     [
+      "Jede Bestellung",
+      "5,95 €"
+     ],
+     [
+      "Mit Versand-Coupon aus Lidl Plus",
+      "0 €"
+     ],
+     [
+      "Sperrige Artikel",
+      "Zuschlag, steht am Artikel"
+     ],
+     [
+      "Rücksendung",
+      "0 €"
+     ]
+    ]
+   },
+   "updated": "2027-01-01"
   },
   {
    "slug": "lidl-ruecksendung",
@@ -4699,31 +4920,28 @@
   },
   {
    "slug": "obi-versandkosten",
-   "title": "OBI Versandkosten und Reservieren & Abholen",
+   "title": "OBI Versandkosten 2027: Paket, Spedition, Abholung",
    "desc": "OBI-Pakete kosten 4,95 € bis 19,95 €, Spedition ab 29,95 €. Versandfrei ab 60 €, wenn alles Paketware zu 4,95 € ist. Reservieren & Abholen ist gratis, meist in 2 Stunden.",
-   "lead": "Kurze Antwort: Bei OBI kostet ein Paket je nach Gewicht 4,95 € bis 19,95 €, Speditionsware ab 29,95 € (bis zur Bordsteinkante). Versandfrei wird es ab 60 € Warenkorbwert – aber nur, wenn alle Artikel Paketware mit 4,95 € Versand sind. Kostenlos und schnell ist „Reservieren & Abholen“: meist innerhalb von 2 Stunden, bezahlt wird im Markt.",
+   "lead": "Ein Paket kostet bei OBI je nach Gewicht 4,95 bis 19,95 €, die Spedition ab 29,95 €. Kostenlos ist „Reservieren & Abholen“ im Markt. Gratis nach Hause geht nur ab 60 € und nur mit kleinen Paketen.",
    "sections": [
     [
-     "Kosten",
+     "Wann sind 60 € genug?",
      [
-      "Paket: 4,95 € bis 19,95 € nach Gewicht.",
-      "Spedition: ab 29,95 €, nur bis Bordsteinkante.",
-      "Gratis ab 60 €, wenn alle Artikel als 4,95-€-Paket kommen.",
-      "Mehrere Artikel: pro Adresse und Verkäufer nur der höchste Versandsatz."
+      "Nur wenn jeder Artikel im Warenkorb einzeln 4,95 € Versand kosten würde. Liegt ein schwerer Artikel dabei, zahlst du.",
+      "Kaufst du mehrere Sachen beim selben Verkäufer, zahlst du nur den höchsten Versandpreis, nicht alle zusammen."
      ]
     ],
     [
-     "Reservieren & Abholen",
+     "Im Markt abholen",
      [
-      "Kostenlos.",
-      "Abholung meist innerhalb von 2 Stunden.",
-      "Bezahlung im Markt."
+      "Du reservierst online, holst meist nach zwei Stunden ab und zahlst erst im Markt."
      ]
     ],
     [
-     "Marktplatz",
+     "Worauf du achten solltest",
      [
-      "Externe Verkäufer legen eigene Versandkosten fest."
+      "Die Spedition liefert nur bis zur Bordsteinkante. Plane jemanden zum Tragen ein.",
+      "Andere Verkäufer auf obi.de legen ihre Versandkosten selbst fest."
      ]
     ]
    ],
@@ -4752,7 +4970,33 @@
     "/gutscheine/obi/",
     "/wissen/click-and-collect-vergleich/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Was kostet die Lieferung bei OBI?",
+    "cols": [
+     "Lieferung",
+     "Preis"
+    ],
+    "rows": [
+     [
+      "Reservieren & Abholen",
+      "0 €"
+     ],
+     [
+      "Kleine Pakete ab 60 €",
+      "0 €"
+     ],
+     [
+      "Paket, je nach Gewicht",
+      "4,95 bis 19,95 €"
+     ],
+     [
+      "Spedition",
+      "ab 29,95 €"
+     ]
+    ]
+   },
+   "updated": "2027-01-01"
   },
   {
    "slug": "click-and-collect-vergleich",
@@ -5841,31 +6085,27 @@
   },
   {
    "slug": "coolblue-versandkosten",
-   "title": "Coolblue Lieferung: Kleines gratis, Großgeräte ab 39 €",
+   "title": "Coolblue Versandkosten 2027: Kleines gratis, Großes ab 39 €",
    "desc": "Kleine Pakete liefert Coolblue per DHL kostenlos. Großgeräte kommen per CoolblueLiefert ab 39 € im 4-Stunden-Fenster – aber nur in ausgewählten Regionen. Abholung im Store am selben Tag möglich.",
-   "lead": "Kurze Antwort: Bei Coolblue ist die DHL-Lieferung kleiner Artikel kostenlos. Große Geräte wie Waschmaschinen, Kühlschränke oder große TVs liefert CoolblueLiefert ab 39 € in einem Vormittags- oder Nachmittagsfenster – allerdings nur in bestimmten Regionen (u. a. Rhein-Ruhr, Frankfurt, Hannover, Stuttgart, Nürnberg, Hamburg, Berlin). Ist ein Artikel im Store vorrätig, kannst du ihn noch am selben Tag abholen.",
+   "lead": "Kleine Artikel verschickt Coolblue immer kostenlos. Waschmaschinen, Kühlschränke und große Fernseher bringt Coolblue ab 39 €, aber nur in bestimmten Regionen.",
    "sections": [
     [
-     "Kosten",
+     "Bekommst du große Geräte geliefert?",
      [
-      "Kleine Artikel per DHL: kostenlos.",
-      "Großgeräte (CoolblueLiefert): ab 39 € für Vormittag (7:30–12) oder Nachmittag (12–17)."
+      "Coolblue fährt unter anderem im Raum Rhein-Ruhr, Frankfurt, Hannover, Stuttgart, Nürnberg, Hamburg und Berlin. Gib deine Postleitzahl ein, bevor du dich für ein Gerät entscheidest.",
+      "Du wählst zwischen Vormittag (7:30 bis 12 Uhr) und Nachmittag (12 bis 17 Uhr)."
      ]
     ],
     [
-     "Lieferzeit",
+     "Wann ist das Paket da?",
      [
-      "Je nach Region Bestellung bis 13, 15, 17 oder 23:59 Uhr für Lieferung am nächsten oder übernächsten Tag.",
-      "Keine Lieferung an Sonn- und Feiertagen.",
-      "DHL-Pakete sechs Tage die Woche, 90-Minuten-Fenster per E-Mail."
+      "Je nach Region musst du bis 13, 15, 17 oder 23:59 Uhr bestellen, damit es schnell geht. An Sonn- und Feiertagen kommt nichts."
      ]
     ],
     [
-     "Abholung und Altgerät",
+     "Altes Gerät loswerden",
      [
-      "DHL-Abholpunkt: 7 Tage Zeit zum Abholen.",
-      "Store: „Im Store abholen“ – am selben Tag möglich, wenn vorrätig.",
-      "Altgerät kostenlos im Store, an Sammelstellen oder bei DHL abgeben."
+      "Du kannst es kostenlos im Laden, an Sammelstellen oder bei DHL abgeben."
      ]
     ]
    ],
@@ -5894,7 +6134,29 @@
     "/wissen/coolblue-umtausch/",
     "/gutscheine/coolblue/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Was kostet die Lieferung bei Coolblue?",
+    "cols": [
+     "Lieferung",
+     "Preis"
+    ],
+    "rows": [
+     [
+      "Kleine Artikel mit DHL",
+      "0 €"
+     ],
+     [
+      "Große Geräte",
+      "ab 39 €"
+     ],
+     [
+      "Abholung im Laden",
+      "0 €"
+     ]
+    ]
+   },
+   "updated": "2027-01-01"
   },
   {
    "slug": "dhl-paketpreise-2026",
@@ -8298,25 +8560,28 @@
   },
   {
    "slug": "mediamarkt-versandkosten",
-   "title": "MediaMarkt Versandkosten: Gratis ab 69 €",
-   "desc": "MediaMarkt verschickt ab 69 € kostenlos, darunter kostet der Standardversand 4,99 €. Click & Collect ist gratis, Express-Abholung in 30 Minuten möglich.",
-   "lead": "Kurze Antwort: Bei MediaMarkt ist der Standardversand ab 69 € Warenwert kostenlos, darunter zahlst du 4,99 € – egal wie viele Paketartikel in der Bestellung sind. FSK/USK-18-Artikel kommen separat und kosten einmalig zusätzlich 4,99 €. Die Abholung im Markt (Click & Collect) ist kostenlos; als „Bereit zur Marktabholung“ markierte Artikel liegen schon 30 Minuten nach der Bestellbestätigung bereit.",
+   "title": "MediaMarkt Versandkosten 2027: Gratis ab 69 €",
+   "desc": "MediaMarkt liefert ab 69 € versandkostenfrei, darunter für 4,99 €. Große Fernseher und Waschmaschinen kosten 39,90 €. Alle Preise in der Tabelle.",
+   "lead": "MediaMarkt liefert Pakete ab 69 € kostenlos. Darunter zahlst du 4,99 €. Große Fernseher und Haushaltsgeräte kosten extra, die Abholung im Markt ist immer gratis.",
    "sections": [
     [
-     "Versand",
+     "Mehrere Sachen auf einmal",
      [
-      "Ab 69 €: kostenlos.",
-      "Unter 69 €: 4,99 € einmalig pro Bestellung.",
-      "FSK/USK-18-Artikel: separat, +4,99 €.",
-      "Versandpartner: DHL, Hermes, DPD."
+      "Für mehrere Pakete zahlst du den Versand nur einmal.",
+      "Bestellst du ein großes Gerät und dazu etwas Kleines, zahlst du nur den höheren Betrag.",
+      "Spiele und Filme ab 18 kommen immer getrennt und kosten 4,99 € zusätzlich."
      ]
     ],
     [
-     "Abholung",
+     "Abholen geht oft in 30 Minuten",
      [
-      "Click & Collect: kostenlos.",
-      "Express-Abholung: Bereitstellung in 30 Minuten bei Artikeln „Bereit zur Marktabholung“.",
-      "Letzte Bestellung eine Stunde vor Ladenschluss."
+      "Steht am Artikel „Bereit zur Marktabholung“, kannst du ihn eine halbe Stunde nach der Bestätigung abholen. Bestell spätestens eine Stunde vor Ladenschluss."
+     ]
+    ],
+    [
+     "59 oder 69 €?",
+     [
+      "In älteren Hilfetexten nennt MediaMarkt noch 59 €. Auf der aktuellen Versandseite stehen 69 €. Was für dich gilt, zeigt der Warenkorb."
      ]
     ]
    ],
@@ -8345,7 +8610,49 @@
     "/wissen/click-and-collect-vergleich/",
     "/gutscheine/mediamarkt/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Was kostet der Versand bei MediaMarkt?",
+    "cols": [
+     "Lieferung",
+     "Preis"
+    ],
+    "rows": [
+     [
+      "Paket ab 69 €",
+      "0 €"
+     ],
+     [
+      "Paket unter 69 €",
+      "4,99 €"
+     ],
+     [
+      "CDs und DVDs als Brief",
+      "2,99 €"
+     ],
+     [
+      "Spiele und Filme ab 18",
+      "4,99 € extra"
+     ],
+     [
+      "Sperrgut, Fernseher bis 42 Zoll",
+      "14,99 €"
+     ],
+     [
+      "Fernseher ab 42 Zoll, Waschmaschine",
+      "39,90 €"
+     ],
+     [
+      "Fernseher ab 75 Zoll",
+      "59,90 €"
+     ],
+     [
+      "Abholung im Markt",
+      "0 €"
+     ]
+    ]
+   },
+   "updated": "2027-01-01"
   },
   {
    "slug": "amazon-prime-student-2026",
