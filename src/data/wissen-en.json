@@ -2774,5 +2774,110 @@
    ]
   ],
   "links": []
+ },
+ "weihnachten-rueckgabe-verlaengert-2026": {
+  "enSlug": "return-christmas-gifts-germany-january-2027",
+  "updated": "2027-01-01",
+  "title": "Returning Christmas Gifts in Germany: January 2027 Deadlines",
+  "desc": "How long can you return Christmas gifts in Germany? January 2027 deadlines for Amazon.de, OTTO, Lidl, Apple, H&M, IKEA and more in one table.",
+  "lead": "Many Christmas gifts from Amazon.de, OTTO, Lidl and Thalia can be returned until 31 January 2027. Electronics and toys from Amazon often have to go back by 15 January, Apple products by 8 January. Check the short deadlines first.",
+  "table": {
+   "h": "Return deadlines",
+   "cols": [
+    "Shop",
+    "Return by",
+    "Applies to"
+   ],
+   "rows": [
+    [
+     "Apple",
+     "8 January 2027",
+     "Bought online, delivered 6 Nov to 25 Dec. Not for instalment plans."
+    ],
+    [
+     "H&M",
+     "9 January 2027",
+     "Ordered 25 Nov to 9 Dec. Otherwise 30 days."
+    ],
+    [
+     "Amazon: electronics, toys",
+     "15 January 2027",
+     "Bought 1 Nov to 25 Dec, also books, cameras and software."
+    ],
+    [
+     "Amazon: most other items",
+     "31 January 2027",
+     "Bought 1 Nov to 25 Dec."
+    ],
+    [
+     "OTTO",
+     "31 January 2027",
+     "Ordered from 1 Nov, only if sold by OTTO itself."
+    ],
+    [
+     "Lidl online shop",
+     "31 January 2027",
+     "Ordered by 24 Dec, not for store purchases."
+    ],
+    [
+     "Thalia",
+     "31 January 2027",
+     "Ordered 20 Oct to 26 Dec."
+    ],
+    [
+     "MediaMarkt and Saturn",
+     "30 days",
+     "The longer Christmas period ended on 31 Dec."
+    ],
+    [
+     "Zalando, About You",
+     "30 days",
+     "No longer period for Christmas."
+    ],
+    [
+     "IKEA",
+     "365 days",
+     "Unused and with receipt."
+    ]
+   ]
+  },
+  "sections": [
+   [
+    "How to return a gift",
+    [
+     "1. Ask where it was bought. Usually only the person who ordered it can return it.",
+     "2. Check the exact date in the order. That date counts.",
+     "3. Pack the product, accessories and box.",
+     "4. Start the return in the customer account and keep the drop-off receipt."
+    ]
+   ],
+   [
+    "Bought in a store?",
+    [
+     "In Germany you have no legal right to return something from a store just because you don't like it. The rules on the receipt apply. If the product is faulty, you have a two-year warranty right."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "How long can I return gifts to Amazon.de?",
+    "Most items until 31 January 2027. Electronics, toys and books often only until 15 January."
+   ],
+   [
+    "Which shop has the longest return period?",
+    "IKEA with 365 days."
+   ]
+  ],
+  "sources": [
+   [
+    "drohnen.de: Rückgabe nach Weihnachten 2026, alle Fristen",
+    "https://www.drohnen.de/103132/rueckgabe-weihnachten-2026/"
+   ],
+   [
+    "refundradar.de: Rückgabefristen im Vergleich (geprüft 22.12.2026)",
+    "https://www.refundradar.de/rueckgabefristen-onlineshops"
+   ]
+  ],
+  "links": []
  }
 }

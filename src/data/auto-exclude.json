@@ -60,6 +60,10 @@
     {
       "match": "IOWODO",
       "reason": "No-Name-Uhr, Statt-Preis 199,95 € unglaubwürdig (01.01.2027)"
+    },
+    {
+      "match": "Revlon",
+      "reason": "Kosmetikmarke ohne Quelle zu Tierversuchen (01.01.2027)"
     }
   ]
 }

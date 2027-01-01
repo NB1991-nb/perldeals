@@ -1898,52 +1898,58 @@
   },
   {
    "slug": "amazon-rueckgabe-weihnachten-2026",
-   "title": "Amazon Rückgabe Weihnachten 2026: Fristen bis 31. Januar 2027",
-   "desc": "Amazon verlängert die Rückgabefrist für Bestellungen vom 1. November bis 25. Dezember 2026: meist bis 31. Januar 2027, bei Elektronik, Spielzeug & Co. bis 15. Januar 2027.",
-   "lead": "Kurze Antwort: Was du zwischen dem 1. November und dem 25. Dezember 2026 bei Amazon.de bestellst, kannst du in der Regel bis zum 31. Januar 2027 zurückgeben (oder 30 Tage nach Lieferung, wenn das später ist). Für einige Kategorien wie Elektronik, PCs, Kameras, Videospiele, Spielzeug, Bücher, Software, Küche und große Elektrogeräte gilt der 15. Januar 2027 bzw. 14 Tage nach Lieferung.",
+   "title": "Amazon-Rückgabe nach Weihnachten: 15. oder 31. Januar 2027?",
+   "desc": "Was du vom 1. November bis 25. Dezember 2026 bei Amazon gekauft hast, kannst du meist bis 31. Januar 2027 zurückgeben. Elektronik oft nur bis 15. Januar.",
+   "lead": "Käufe vom 1. November bis 25. Dezember 2026 kannst du bei Amazon meist bis zum 31. Januar 2027 zurückgeben. Für Elektronik, Spielzeug, Bücher und einige andere Waren endet die Frist schon am 15. Januar. Kam das Paket spät, hast du etwas länger Zeit.",
    "sections": [
     [
-     "Welche Bestellungen zählen",
+     "So findest du dein genaues Datum",
      [
-      "Bestellungen vom 1. November bis 25. Dezember 2026 bei Amazon.de.",
-      "Gilt laut Bericht sowohl für Artikel, die Amazon versendet, als auch für Artikel, die Marketplace-Händler selbst versenden."
+      "1. Öffne in der Amazon-App „Meine Bestellungen“.",
+      "2. Tippe auf den Artikel. Dort steht, bis wann du ihn zurückgeben kannst.",
+      "3. Wähle „Artikel zurücksenden“ und einen Grund.",
+      "4. Bring das Paket weg und heb den Beleg auf, bis das Geld da ist."
      ]
     ],
     [
-     "Die Fristen",
+     "Das geht nicht zurück",
      [
-      "Standard: bis 31. Januar 2027 oder 30 Tage nach Lieferung – je nachdem, was später ist.",
-      "Ausnahmen (u. a. Elektronik, PCs, Kameras, Bürobedarf, Videospiele, Bücher, Spielzeug, Software, Küche, große Elektrogeräte): bis 15. Januar 2027 oder 14 Tage nach Lieferung – je nachdem, was später ist.",
-      "Die genaue Frist steht bei jeder Bestellung unter „Meine Bestellungen“."
+      "Geöffnete Software und Spiele, eingelöste Codes und Hygieneartikel, deren Siegel du geöffnet hast."
      ]
     ],
     [
-     "Tipps für Geschenke",
+     "Das Geschenk kam von jemand anderem?",
      [
-      "Verpackung und Zubehör aufheben, bis klar ist, dass das Geschenk bleibt.",
-      "Bei Elektronik und Spielzeug an die frühere Frist (15. Januar) denken.",
-      "Rücksendung startest du unter „Meine Bestellungen“ → „Artikel zurücksenden“."
+      "Am einfachsten startet die Rückgabe die Person, die bestellt hat. Sie bekommt auch das Geld zurück. War das Geschenk als solches markiert, kannst du es mit der Bestellnummer vom Lieferschein oft selbst zurückschicken."
      ]
     ]
    ],
    "faq": [
     [
      "Bis wann kann ich Weihnachtsgeschenke bei Amazon zurückgeben?",
-     "Für Bestellungen vom 1.11. bis 25.12.2026 meist bis 31.01.2027, bei Elektronik, Spielzeug, Videospielen u. a. bis 15.01.2027."
+     "Meist bis zum 31. Januar 2027, Elektronik, Spielzeug und Bücher oft nur bis zum 15. Januar."
     ],
     [
-     "Gilt das auch für Marketplace-Händler?",
-     "Laut Bericht ja, sowohl für Versand durch Amazon als auch durch den Verkäufer."
+     "Gilt das auch für andere Händler bei Amazon?",
+     "Laut onlinemarktplatz.de ja, auch wenn der Händler selbst verschickt."
     ],
     [
-     "Wo sehe ich meine genaue Frist?",
-     "In der Bestellübersicht unter „Meine Bestellungen“ bei der jeweiligen Bestellung."
+     "Was ist mit Käufen nach dem 25. Dezember?",
+     "Dafür gilt die normale Frist. Sie steht bei der Bestellung."
     ]
    ],
    "sources": [
     [
      "onlinemarktplatz.de: Amazon Weihnachtsretouren 2026 (05.11.2026)",
      "https://onlinemarktplatz.de/295099/amazon-weihnachtsretouren-2026/"
+    ],
+    [
+     "drohnen.de: Rückgabe nach Weihnachten 2026, alle Fristen",
+     "https://www.drohnen.de/103132/rueckgabe-weihnachten-2026/"
+    ],
+    [
+     "refundradar.de: Rückgabefristen im Vergleich (geprüft 22.12.2026)",
+     "https://www.refundradar.de/rueckgabefristen-onlineshops"
     ]
    ],
    "links": [
@@ -1951,7 +1957,43 @@
     "/gutscheine/amazon/",
     "/black-friday-amazon/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Welche Frist gilt?",
+    "cols": [
+     "Was hast du gekauft?",
+     "Rückgabe bis",
+     "Oder, wenn das später ist"
+    ],
+    "rows": [
+     [
+      "Elektronik und Computer",
+      "15. Januar 2027",
+      "oder 14 Tage nach der Lieferung"
+     ],
+     [
+      "Kameras und Videospiele",
+      "15. Januar 2027",
+      "oder 14 Tage nach der Lieferung"
+     ],
+     [
+      "Spielzeug und Bücher",
+      "15. Januar 2027",
+      "oder 14 Tage nach der Lieferung"
+     ],
+     [
+      "Küche und große Elektrogeräte",
+      "15. Januar 2027",
+      "oder 14 Tage nach der Lieferung"
+     ],
+     [
+      "Kleidung, Deko und fast alles andere",
+      "31. Januar 2027",
+      "oder 30 Tage nach der Lieferung"
+     ]
+    ]
+   },
+   "updated": "2027-01-01"
   },
   {
    "slug": "preis-gefallen-nach-black-friday",
@@ -1972,7 +2014,7 @@
      "Fristen der großen Shops 2026",
      [
       "Amazon: Käufe 1.11.–25.12.2026 → Rückgabe bis 31.01.2027 oder 30 Tage nach Lieferung (kürzer bei Elektronik u. a.).",
-      "MediaMarkt/Saturn: Käufe 27.10.–01.12.2026 → freiwillig bis 31.12.2026; Drittanbieter und einige Produktgruppen ausgenommen.",
+      "MediaMarkt/Saturn: Die längere Frist ist am 31.12.2026 abgelaufen. Für Käufe ab dem 2.12. gelten 30 Tage.",
       "OTTO: Bestellungen ab 01.11.2026 → bis 31.01.2027, Rücksendung kostenlos (Marktplatz-Händler ggf. abweichend).",
       "eBay: keine einheitliche Verlängerung; gewerbliche Verkäufer 14 Tage ab Erhalt, privat meist kein Widerrufsrecht."
      ]
@@ -2936,45 +2978,38 @@
   },
   {
    "slug": "mediamarkt-umtausch-weihnachten-2026",
-   "title": "MediaMarkt & Saturn Umtausch Weihnachten 2026: bis 31.12.",
-   "desc": "Was du vom 27.10. bis 01.12.2026 bei MediaMarkt kaufst, kannst du bis einschließlich 31.12.2026 zurückgeben. Ab dem 02.12. gilt wieder die normale 30-Tage-Frist.",
-   "lead": "Kurze Antwort: MediaMarkt verlängert das Umtauschrecht für Käufe zwischen dem 27.10. und dem 01.12.2026 bis einschließlich 31.12.2026 – nicht für Drittanbieter-Artikel. Für Käufe ab dem 02.12.2026 gilt wieder das reguläre freiwillige Rückgaberecht von 30 Tagen. Im Markt brauchst du Lieferschein oder Rechnung.",
+   "title": "MediaMarkt und Saturn: Umtausch im Januar 2027",
+   "desc": "Die Weihnachtsfrist von MediaMarkt und Saturn ist am 31. Dezember abgelaufen. Wer ab dem 2. Dezember gekauft hat, kann noch 30 Tage lang zurückgeben.",
+   "lead": "Die längere Weihnachtsfrist bei MediaMarkt und Saturn ist seit dem 31. Dezember 2026 vorbei. Hast du ab dem 2. Dezember gekauft, kannst du noch zurückgeben: Dafür gelten 30 Tage.",
    "sections": [
     [
-     "Die Aktion",
+     "Das brauchst du",
      [
-      "Kaufzeitraum: 27.10. bis 01.12.2026.",
-      "Rückgabe bis einschließlich 31.12.2026.",
-      "Nicht für Artikel von Drittanbietern (Marktplatz)."
+      "Rechnung oder Lieferschein, das vollständige Produkt und die Verpackung. Abgeben kannst du es in jedem MediaMarkt oder Saturn in Deutschland.",
+      "Online gekauft? Dann kannst du es auch zurückschicken. Es reicht, wenn du das Paket rechtzeitig abgibst."
      ]
     ],
     [
-     "Bedingungen",
+     "Ausnahmen",
      [
-      "Ware vollständig und ohne von dir verursachte Beschädigung.",
-      "Abgabe in jedem MediaMarkt oder Saturn in Deutschland oder über den Retourenweg; rechtzeitiges Absenden genügt.",
-      "Im Markt: Kaufnachweis (Lieferschein oder Rechnung) mitbringen."
+      "Für Artikel von anderen Händlern auf der Website gelten deren Regeln."
      ]
     ],
     [
-     "Achtung",
+     "Frist verpasst?",
      [
-      "Ab 02.12.2026 gekauft? Dann zählen die normalen 30 Tage ab Erhalt – ein Kauf am 20.12. läuft also bis in den Januar."
+      "Frag im Markt nach einem Gutschein. Einen Anspruch hast du nicht. Ist das Gerät kaputt, gilt die Gewährleistung."
      ]
     ]
    ],
    "faq": [
     [
-     "Bis wann kann ich bei MediaMarkt Weihnachtsgeschenke umtauschen?",
-     "Für Käufe vom 27.10. bis 01.12.2026 bis einschließlich 31.12.2026."
+     "Kann ich im Januar 2027 noch bei MediaMarkt umtauschen?",
+     "Ja, wenn du ab dem 2. Dezember gekauft hast und noch keine 30 Tage vorbei sind."
     ],
     [
-     "Gilt das auch für Marktplatz-Artikel?",
-     "Nein, Drittanbieter sind ausgenommen."
-    ],
-    [
-     "Was gilt für Käufe ab dem 2. Dezember?",
-     "Das reguläre freiwillige Rückgaberecht von 30 Tagen."
+     "Brauche ich den Kassenbon?",
+     "Ja, du brauchst einen Kaufnachweis, also Rechnung oder Lieferschein."
     ]
    ],
    "sources": [
@@ -2991,7 +3026,38 @@
     "/wissen/mediamarkt-rueckgabe/",
     "/wissen/weihnachten-rueckgabe-verlaengert-2026/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Kannst du noch umtauschen?",
+    "cols": [
+     "Gekauft am",
+     "Letzter Tag",
+     "Hinweis"
+    ],
+    "rows": [
+     [
+      "27.10. bis 01.12.2026",
+      "31.12.2026",
+      "Die Frist ist abgelaufen."
+     ],
+     [
+      "5. Dezember 2026",
+      "4. Januar 2027",
+      "30 Tage ab Kauf oder Lieferung"
+     ],
+     [
+      "15. Dezember 2026",
+      "14. Januar 2027",
+      "30 Tage ab Kauf oder Lieferung"
+     ],
+     [
+      "23. Dezember 2026",
+      "22. Januar 2027",
+      "30 Tage ab Kauf oder Lieferung"
+     ]
+    ]
+   },
+   "updated": "2027-01-01"
   },
   {
    "slug": "douglas-ruecksendung",
@@ -3452,38 +3518,41 @@
   },
   {
    "slug": "weihnachten-rueckgabe-verlaengert-2026",
-   "title": "Verlängerte Rückgabe Weihnachten 2026: Amazon, OTTO, Douglas, Apple, MediaMarkt",
-   "desc": "Am längsten: Amazon, OTTO und Douglas mit Rückgabe bis 31.01.2027. MediaMarkt verlängert Käufe vom 27.10. bis 01.12.2026 bis 31.12.2026. IKEA hat ohnehin 365 Tage.",
-   "lead": "Kurze Antwort: Für Weihnachtsgeschenke 2026 hast du bei Amazon, OTTO und Douglas am längsten Zeit – jeweils bis 31.01.2027 (Amazon: Käufe vom 1.11. bis 25.12.; OTTO: OTTO-Artikel ab 01.11. bestellt). MediaMarkt verlängert nur für Käufe vom 27.10. bis 01.12.2026 bis 31.12.2026. Unschlagbar bleibt IKEA mit 365 Tagen Rückgaberecht das ganze Jahr.",
+   "title": "Geschenke zurückgeben im Januar 2027: Fristen von Amazon bis Zalando",
+   "desc": "Bis wann kannst du Weihnachtsgeschenke 2026 noch zurückgeben? Fristen von Amazon, OTTO, Lidl, Thalia, Apple, H&M und mehr in einer Tabelle.",
+   "lead": "Bei Amazon, OTTO, Lidl und Thalia kannst du viele Weihnachtsgeschenke noch bis zum 31. Januar 2027 zurückgeben. Elektronik und Spielzeug von Amazon müssen oft schon bis zum 15. Januar zurück, Geräte von Apple bis zum 8. Januar. Schau zuerst auf die kurzen Fristen.",
    "sections": [
     [
-     "Übersicht",
+     "So gibst du ein Geschenk zurück",
      [
-      "Amazon: die meisten Käufe vom 1.11. bis 25.12.2026 → bis 31.01.2027.",
-      "OTTO: OTTO-Artikel, bestellt ab 01.11.2026 → bis 31.01.2027 (Marktplatz: 30 Tage ab Erhalt).",
-      "Douglas: verlängerte Retourenfrist bis 31.01.2027.",
-      "MediaMarkt/Saturn: Käufe 27.10.–01.12.2026 → bis 31.12.2026; danach 30 Tage ab Erhalt.",
-      "Apple: online gekauft, geliefert 6.11.–25.12.2026 → bis 8.1.2027 (nicht Ratenkauf).",
-      "IKEA: immer 365 Tage."
+      "1. Frag, wo das Geschenk gekauft wurde. Zurückgeben kann es meist nur, wer es bestellt hat.",
+      "2. Schau in der Bestellung nach dem genauen Datum. Dieses Datum gilt.",
+      "3. Pack alles ein: Produkt, Zubehör und Verpackung.",
+      "4. Starte die Rückgabe im Kundenkonto und heb den Beleg vom Paketshop auf."
      ]
     ],
     [
-     "Worauf achten",
+     "Frist verpasst?",
      [
-      "Marktplatz-Händler sind fast überall ausgenommen.",
-      "Das verbindliche Datum steht meist in der Bestellübersicht.",
-      "Belege (Rechnung, Lieferschein) für die Rückgabe im Laden aufheben."
+      "Frag trotzdem freundlich nach. Viele Geschäfte geben einen Gutschein oder tauschen um, müssen das aber nicht.",
+      "Ist das Produkt kaputt, hat das nichts mit der Rückgabe zu tun. Dann gilt die Gewährleistung, und zwar zwei Jahre lang."
+     ]
+    ],
+    [
+     "Im Laden gekauft?",
+     [
+      "Dort gibt es kein gesetzliches Recht auf Umtausch, wenn das Geschenk nur nicht gefällt. Es gelten die Regeln auf dem Kassenbon."
      ]
     ]
    ],
    "faq": [
     [
-     "Bis wann kann ich Weihnachtsgeschenke 2026 bei Amazon zurückgeben?",
-     "Die meisten Käufe vom 1. November bis 25. Dezember bis 31. Januar 2027."
+     "Bis wann kann ich Weihnachtsgeschenke bei Amazon zurückgeben?",
+     "Die meisten bis zum 31. Januar 2027, Elektronik, Spielzeug und Bücher oft nur bis zum 15. Januar."
     ],
     [
-     "Verlängert MediaMarkt die Rückgabe?",
-     "Ja, für Käufe vom 27.10. bis 01.12.2026 bis 31.12.2026."
+     "Kann ich bei MediaMarkt noch umtauschen?",
+     "Die längere Frist ist vorbei. Für Käufe ab dem 2. Dezember gelten 30 Tage."
     ],
     [
      "Welcher Shop hat die längste Rückgabe?",
@@ -3514,6 +3583,14 @@
     [
      "Apple (DE): Rückgabe & Erstattung",
      "https://www.apple.com/de/shop/help/returns_refund"
+    ],
+    [
+     "drohnen.de: Rückgabe nach Weihnachten 2026, alle Fristen",
+     "https://www.drohnen.de/103132/rueckgabe-weihnachten-2026/"
+    ],
+    [
+     "refundradar.de: Rückgabefristen im Vergleich (geprüft 22.12.2026)",
+     "https://www.refundradar.de/rueckgabefristen-onlineshops"
     ]
    ],
    "links": [
@@ -3524,7 +3601,83 @@
     "/wissen/rueckgabefrist-vergleich-shops/",
     "/wissen/apple-rueckgabe-weihnachten-2026/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "So lange hast du noch Zeit",
+    "cols": [
+     "Shop",
+     "Rückgabe bis",
+     "Gilt für"
+    ],
+    "rows": [
+     [
+      "Apple",
+      "8. Januar 2027",
+      "Online gekauft, Lieferung vom 6.11. bis 25.12. Nicht bei Ratenkauf."
+     ],
+     [
+      "H&M",
+      "9. Januar 2027",
+      "Bestellt vom 25.11. bis 9.12. Sonst 30 Tage."
+     ],
+     [
+      "Amazon: Elektronik, Spielzeug",
+      "15. Januar 2027",
+      "Gekauft vom 1.11. bis 25.12., auch Bücher, Kameras und Software."
+     ],
+     [
+      "Amazon: fast alles andere",
+      "31. Januar 2027",
+      "Gekauft vom 1.11. bis 25.12."
+     ],
+     [
+      "OTTO",
+      "31. Januar 2027",
+      "Bestellt ab 1.11., nur wenn OTTO selbst verkauft."
+     ],
+     [
+      "Douglas",
+      "31. Januar 2027",
+      "Online-Bestellungen laut Hilfe-Seite von Douglas."
+     ],
+     [
+      "Lidl Onlineshop",
+      "31. Januar 2027",
+      "Bestellt bis 24.12., nicht für Käufe in der Filiale."
+     ],
+     [
+      "Thalia",
+      "31. Januar 2027",
+      "Bestellt vom 20.10. bis 26.12."
+     ],
+     [
+      "Cyberport",
+      "31. Januar 2027",
+      "Bestellt bis 31.12."
+     ],
+     [
+      "notebooksbilliger",
+      "31. Januar 2027",
+      "Gekauft vom 4.11. bis 31.12., mit Originalverpackung."
+     ],
+     [
+      "MediaMarkt und Saturn",
+      "30 Tage ab Kauf",
+      "Die längere Frist ist am 31.12. abgelaufen."
+     ],
+     [
+      "Zalando, About You",
+      "30 Tage",
+      "Keine längere Frist zu Weihnachten."
+     ],
+     [
+      "IKEA",
+      "365 Tage",
+      "Unbenutzt und mit Kaufbeleg."
+     ]
+    ]
+   },
+   "updated": "2027-01-01"
   },
   {
    "slug": "kostenlose-ruecksendung-shops",
@@ -4939,7 +5092,7 @@
      "Im Vergleich",
      [
       "Amazon, OTTO und Douglas: bis 31.01.2027 – also gut drei Wochen länger.",
-      "MediaMarkt: Käufe 27.10.–01.12. bis 31.12.2026."
+      "MediaMarkt: Die Weihnachtsfrist ist abgelaufen, es gelten 30 Tage."
      ]
     ]
    ],
