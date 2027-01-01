@@ -2594,5 +2594,94 @@
    ]
   ],
   "links": []
+ },
+ "fitnessstudio-kosten-angebote-januar-2027": {
+  "enSlug": "gym-membership-germany-cost-2027",
+  "updated": "2027-01-01",
+  "title": "Gym Membership in Germany 2027: McFIT, FitX and clever fit Prices",
+  "desc": "What does a gym cost in Germany in 2027? McFIT, FitX and clever fit compared, including New Year offers, first-year cost and how to cancel.",
+  "lead": "McFIT is currently the cheapest big chain in the first year at €302.10, if you stay for twelve months. If you want to cancel any month, FitX at €29 a month is the better choice. McFIT's full New Year offer ends on 5 January 2027.",
+  "table": {
+   "h": "Prices compared (1 January 2027)",
+   "cols": [
+    "Gym and contract",
+    "First year",
+    "Good to know"
+   ],
+   "rows": [
+    [
+     "McFIT New Year deal",
+     "€302.10",
+     "3 months at €1, then €29.90. You are tied in for 12 months."
+    ],
+    [
+     "FitX",
+     "€377",
+     "€29 a month plus €29 joining fee. Cancel any month."
+    ],
+    [
+     "McFIT Standard, 12 months",
+     "€427.80",
+     "€29.90 a month plus joining and service fees."
+    ],
+    [
+     "McFIT Flex",
+     "€637.80",
+     "€49.90 a month plus €39 joining fee. Cancel any month."
+    ],
+    [
+     "clever fit",
+     "depends on the gym",
+     "Each gym sets its own prices. Ask for the total."
+    ]
+   ]
+  },
+  "sections": [
+   [
+    "How German gym contracts work",
+    [
+     "Many contracts run for a fixed period (Mindestlaufzeit), often 12 months. Cancel at least one month before it ends. After that you can usually leave with one month's notice.",
+     "Moving away does not automatically end your contract. If you are only in Germany for a short time, choose a monthly contract."
+    ]
+   ],
+   [
+    "Tips before you sign",
+    [
+     "1. Add up the full cost for one year, including joining and service fees.",
+     "2. Watch out for payments every 4 weeks. That is 13 payments a year, not 12.",
+     "3. Try a free trial session (Probetraining) first.",
+     "4. Sign online. You then have 14 days to withdraw."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Which gym in Germany is the cheapest?",
+    "Among the big chains compared here, McFIT at €302.10 in the first year with a 12-month contract."
+   ],
+   [
+    "Can I join a gym for one month only?",
+    "Yes. New FitX contracts have no minimum term. The first month costs €58 including the joining fee."
+   ],
+   [
+    "Do I need a German bank account?",
+    "Most gyms collect the fee by SEPA direct debit, so you need a bank account that supports it."
+   ]
+  ],
+  "sources": [
+   [
+    "McFIT: Mitgliedschaft und Preise",
+    "https://www.mcfit.com/mitgliedschaft"
+   ],
+   [
+    "FitX: Mitgliedschaft",
+    "https://www.fitx.de/mitgliedschaft"
+   ],
+   [
+    "fitnessmanagement.de: FitX ohne Mindestlaufzeit",
+    "https://www.fitnessmanagement.de/fitx-abschaffung-mindestvertragslaufzeit/"
+   ]
+  ],
+  "links": []
  }
 }
