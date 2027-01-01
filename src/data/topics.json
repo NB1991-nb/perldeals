@@ -1198,7 +1198,6 @@
   "kw": "Babyphone",
   "h": "Babyphone im Angebot",
   "re": "Babyphone|Babyfon",
-  "cat": "home",
   "group": "haushalt",
   "intro": "Babyphones mit geprüftem Rabatt, mit Audio oder Kamera.",
   "tips": [
@@ -2281,7 +2280,6 @@
   "kw": "Gaming Headset Angebote",
   "h": "Gaming-Headsets im Angebot",
   "re": "Gaming.?Headset|Quantum \\d|G733|G435|Arctis|HyperX Cloud|BlackShark",
-  "cat": "headphones",
   "group": "audio",
   "intro": "Gaming-Headsets von Logitech, JBL, SteelSeries, HyperX, Razer und anderen mit geprüftem Rabatt.",
   "tips": [
@@ -2904,5 +2902,181 @@
    "Prüfe, ob das Modell automatisch beidseitig druckt und einen Einzug für mehrere Blätter hat.",
    "Vergleiche, wie viel Tinte im Lieferumfang ist und was die Nachfüllflaschen kosten."
   ]
+ },
+ {
+  "slug": "beamer",
+  "kw": "Beamer",
+  "h": "Beamer im Angebot",
+  "re": "Beamer|Projektor",
+  "group": "tv",
+  "intro": "Hier findest du Mini-Beamer und Beamer fürs Heimkino, die gerade günstiger sind. Für Filme am Abend reicht oft ein kleines Gerät mit Full HD. Für helle Räume brauchst du deutlich mehr Licht.",
+  "tips": [
+   "Achte auf „native“ Auflösung. Steht dort nur „4K unterstützt“, spielt der Beamer 4K-Filme ab, zeigt sie aber gröber.",
+   "Vergleiche die Helligkeit in ANSI-Lumen. Angaben ohne „ANSI“ sind oft viel zu hoch.",
+   "Autofokus und automatische Trapezkorrektur sparen dir das Ausrichten bei jedem Aufstellen.",
+   "Prüfe, ob Netflix direkt läuft. Bei vielen günstigen Geräten brauchst du dafür einen Streaming-Stick."
+  ],
+  "faq": [
+   [
+    "Reicht ein Mini-Beamer als Fernseher-Ersatz?",
+    "Abends im dunklen Zimmer ja. Tagsüber ist das Bild meist zu blass, dann ist ein Fernseher die bessere Wahl."
+   ],
+   [
+    "Was heißt „4K unterstützt“?",
+    "Der Beamer nimmt 4K-Filme an, rechnet sie aber auf seine eigene Auflösung herunter. Entscheidend ist die native Auflösung."
+   ]
+  ],
+  "not": "Soundbar|Halterung|Leinwand"
+ },
+ {
+  "slug": "siebtraegermaschine",
+  "kw": "Siebträgermaschine",
+  "h": "Siebträgermaschinen im Angebot",
+  "re": "Siebträger|Espressomaschine",
+  "group": "kueche",
+  "intro": "Siebträgermaschinen mit und ohne Mahlwerk, die gerade reduziert sind. Fängst du neu an, nimm ein Gerät mit Mahlwerk. Sonst kommt noch eine eigene Kaffeemühle dazu.",
+  "tips": [
+   "Frisch gemahlen schmeckt Espresso am besten. Ein eingebautes Mahlwerk spart dir Platz und die Mühle.",
+   "15 oder 20 Bar auf der Packung sagen wenig. Zum Brühen reichen etwa 9 Bar.",
+   "Mit einer Dampfdüse schäumst du Milch selbst auf. Das braucht etwas Übung.",
+   "Plane Zeit ein: Die meisten Maschinen müssen ein paar Minuten aufheizen."
+  ],
+  "faq": [
+   [
+    "Siebträger oder Vollautomat?",
+    "Ein Vollautomat macht Kaffee auf Knopfdruck. Beim Siebträger mahlst, drückst und brühst du selbst, dafür kannst du den Geschmack genauer einstellen."
+   ],
+   [
+    "Brauche ich eine Kaffeemühle?",
+    "Nur wenn die Maschine kein Mahlwerk hat und du ganze Bohnen nehmen willst."
+   ]
+  ],
+  "not": "Entkalker|Filter für|Reinig"
+ },
+ {
+  "slug": "monitor-27-zoll",
+  "kw": "Monitor 27 Zoll",
+  "h": "27-Zoll-Monitore im Angebot",
+  "re": "27.?Zoll|27\"",
+  "group": "computer",
+  "intro": "27 Zoll ist für die meisten Schreibtische die passende Größe. Nimm dafür WQHD statt Full HD, dann ist die Schrift schärfer. Hier siehst du, welche Modelle gerade günstiger sind.",
+  "tips": [
+   "WQHD (2.560 × 1.440) passt bei 27 Zoll am besten. Full HD wirkt schon etwas grob.",
+   "Fürs Spielen lohnen sich 144 Hz oder mehr. Im Büro reichen 75 bis 100 Hz.",
+   "IPS zeigt Farben auch von der Seite gut. VA hat tieferes Schwarz, OLED den besten Kontrast.",
+   "Ein höhenverstellbarer Fuß ist für den Rücken wichtiger als ein paar Hertz mehr."
+  ],
+  "faq": [
+   [
+    "Ist Full HD bei 27 Zoll genug?",
+    "Für Filme und Spiele geht es. Liest oder schreibst du viel, nimm lieber WQHD."
+   ],
+   [
+    "Wie weit sollte ich vor einem 27-Zoll-Monitor sitzen?",
+    "Etwa 60 bis 80 Zentimeter, also ungefähr eine Armlänge."
+   ]
+  ],
+  "cat": "computer",
+  "best": "bester-gaming-monitor"
+ },
+ {
+  "slug": "gaming-maus",
+  "kw": "Gaming-Maus",
+  "h": "Gaming-Mäuse im Angebot",
+  "re": "(Gaming|MMO|Superlight|G502|G305|Basilisk|Naga|Pulsefire).*Maus|Maus.*Gaming",
+  "group": "computer",
+  "intro": "Gaming-Mäuse von Logitech, Razer, HyperX und anderen, die gerade günstiger sind. Wichtiger als hohe DPI-Zahlen sind Form und Gewicht. Die Maus muss zu deiner Hand passen.",
+  "tips": [
+   "Leichte Mäuse unter 70 Gramm sind gut für schnelle Shooter.",
+   "Für MMOs helfen viele Daumentasten.",
+   "Mehr als etwa 3.200 DPI braucht kaum jemand. Hohe Zahlen sind vor allem Werbung.",
+   "Kabellos ist heute auch zum Spielen schnell genug. Achte auf die Akkulaufzeit."
+  ],
+  "faq": [
+   [
+    "Kabel oder kabellos?",
+    "Beides ist schnell genug. Mit Kabel sparst du Geld und musst nie laden, kabellos hast du mehr Platz auf dem Tisch."
+   ],
+   [
+    "Wie viel sollte eine Gaming-Maus kosten?",
+    "Gute Modelle mit Kabel gibt es im Angebot oft schon für 20 bis 40 Euro."
+   ]
+  ],
+  "not": "Set|Tastatur"
+ },
+ {
+  "slug": "tastatur",
+  "kw": "Tastatur",
+  "h": "Tastaturen im Angebot",
+  "re": "Tastatur",
+  "group": "computer",
+  "intro": "Tastaturen fürs Büro und zum Spielen, die gerade reduziert sind. Schreibst du viel, lohnt sich ein leises Modell mit flachen Tasten. Zum Spielen sind mechanische Tasten beliebt.",
+  "tips": [
+   "Achte auf das deutsche Layout (QWERTZ), sonst fehlen Umlaute.",
+   "Mechanische Tasten halten lange, sind aber lauter. Im Büro nimm leise Schalter.",
+   "TKL heißt: ohne Ziffernblock. Das spart Platz für die Maus.",
+   "Ein Set mit Maus ist meist günstiger als beides einzeln."
+  ],
+  "faq": [
+   [
+    "Was bedeutet TKL?",
+    "Die Abkürzung steht für „tenkeyless“, also eine Tastatur ohne Ziffernblock."
+   ],
+   [
+    "Welche Tastatur ist leise?",
+    "Flache Tastaturen mit Scherentechnik oder mechanische mit als leise beworbenen Schaltern."
+   ]
+  ],
+  "not": "Hülle|Case"
+ },
+ {
+  "slug": "echo-show",
+  "kw": "Echo Show",
+  "h": "Echo Show im Angebot",
+  "re": "Amazon Echo Show",
+  "group": "smarthome",
+  "intro": "Der Echo Show ist der Echo mit Bildschirm. Hier siehst du, welche Größen gerade günstiger sind, einzeln oder im Paket mit Türklingel oder Kamera. Im Paket ist der Rabatt oft am größten.",
+  "tips": [
+   "Echo Show 5 passt auf den Nachttisch, Echo Show 8 in die Küche, 11 und 15 auf die Anrichte oder an die Wand.",
+   "Brauchst du die Kamera oder Türklingel im Paket nicht, vergleiche mit dem Preis ohne Zubehör.",
+   "Für die Kamera gibt es einen Schieber zum Verdecken. Nutze ihn im Schlafzimmer.",
+   "Amazon senkt die Preise mehrmals im Jahr stark. Warte, wenn gerade nur wenige Prozent abgezogen werden."
+  ],
+  "faq": [
+   [
+    "Welcher Echo Show lohnt sich?",
+    "Für die meisten ist der Echo Show 8 die beste Mischung aus Größe und Preis. Für den Nachttisch reicht der Echo Show 5."
+   ],
+   [
+    "Brauche ich Prime für den Echo Show?",
+    "Nein. Uhr, Wetter, Anrufe und Smart Home funktionieren ohne Prime. Für Prime Video und Prime Music brauchst du es."
+   ]
+  ],
+  "cat": "smarthome"
+ },
+ {
+  "slug": "katzenstreu",
+  "kw": "Katzenstreu",
+  "h": "Katzenstreu im Angebot",
+  "re": "Katzenstreu|Klumpstreu",
+  "group": "haushalt",
+  "intro": "Katzenstreu aus Holz, Tofu oder Bentonit, das gerade günstiger ist. Vergleiche immer den Preis pro Liter oder Kilo, die Packungen sind sehr verschieden groß.",
+  "tips": [
+   "Pflanzliches Streu aus Holz oder Tofu ist leichter und staubt meist weniger als Bentonit.",
+   "Wirf benutztes Streu in den Restmüll, auch wenn auf der Packung „für die Toilette geeignet“ steht. Es kann Rohre verstopfen.",
+   "Stell langsam um und mische das neue Streu erst unter das alte. Viele Katzen mögen keine plötzlichen Wechsel.",
+   "Große Säcke sind pro Liter fast immer billiger."
+  ],
+  "faq": [
+   [
+    "Welches Katzenstreu staubt am wenigsten?",
+    "Pflanzliches Streu aus Tofu oder Holz staubt meist weniger als feines Bentonit."
+   ],
+   [
+    "Wie oft sollte ich das Streu wechseln?",
+    "Klumpen entfernst du jeden Tag. Komplett wechselst du Klumpstreu je nach Hersteller etwa alle zwei bis vier Wochen."
+   ]
+  ],
+  "zub": true
  }
 ]

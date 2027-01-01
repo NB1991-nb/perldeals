@@ -2229,7 +2229,7 @@ const shortTitle = s => { let x = String(s).split(/\s[|–]\s|\s*…|\s*\.\.\./)
 function topicTop(live, lang){
   if (live.length < 3) return "";
   const de = lang === "de", ts = d => String(d.checked || d.added || ""), fresh = new Date(Date.now() - 14 * 864e5).toISOString();
-  const top = [...live].sort((a, b) => (ts(b) >= fresh) - (ts(a) >= fresh) || pct(b) - pct(a)).slice(0, 5);
+  const top = [...live].sort((a, b) => (ts(b) >= fresh) - (ts(a) >= fresh) || pct(b) - pct(a)).filter((d, i, l) => l.findIndex(x => shortTitle(x.title[lang]) === shortTitle(d.title[lang])) === i).slice(0, 5);
   return `<div class="wrap prose"><h2>${de ? "Die stärksten Angebote im Überblick" : "The strongest offers at a glance"}</h2><div class="specs-wrap cmp-wrap"><table class="cmp wtab" style="min-width:0"><thead><tr><th scope="col">${de ? "Angebot" : "Offer"}</th><th scope="col">${de ? "Rabatt" : "Discount"}</th><th scope="col">${de ? "Preis und Shop" : "Price and shop"}</th></tr></thead><tbody>${top.map(d => `<tr><th scope="row"><a href="${R.deal[lang](d.id)}">${esc(shortTitle(d.title[lang]))}</a></th><td>−${pct(d)}${de ? " " : ""}%</td><td>${NP(d) ? (de ? `bei ${esc(shopName(d))}, zuletzt gemeldet am ${npDay(d, lang)}` : `at ${esc(shopName(d))}, last reported on ${npDay(d, lang)}`) : (de ? `${eur(d.now, lang)} bei ${esc(shopName(d))}` : `${eur(d.now, lang)} at ${esc(shopName(d))}`)}</td></tr>`).join("")}</tbody></table></div></div>`;
 }
 function buildTopic(T){
@@ -2239,6 +2239,7 @@ function buildTopic(T){
   const h1 = `${T.h} ${MONTH_DE}`;
   const cr = crumbs("de", [["Start", R.home.de], ["Angebote nach Thema", "/angebote/"], [T.h]]);
   const faq = [
+    ...(T.faq || []),
     [`Wann gibt es ${T.kw} am günstigsten?`, `Viele Preise fallen rund um Aktionstage wie den Black Friday (nächster: 26. November 2027), die Cyber Week und den Prime Day sowie wenn ein Nachfolgemodell erscheint. Mit dem Preisalarm von perldeals bekommst du Bescheid, sobald ein Preis fällt.`],
     [`Wie viele ${T.kw}-Deals gibt es gerade?`, live.length ? `Aktuell listen wir ${live.length} geprüfte Angebote${maxPct?`, mit bis zu ${maxPct} % Rabatt`:""}${minPrice?` und ab ${eur(minPrice,"de")}`:""}. Stand: ${STAMP("de")} Uhr.` : `Gerade gibt es keinen geprüften Deal. Wir suchen mehrmals täglich nach neuen Angeboten.`],
     [`Wie prüft perldeals die Angebote?`, `Auf jeder Deal-Seite steht, womit wir den Preis vergleichen, zum Beispiel mit der UVP. Dazu siehst du den Preisverlauf. Haben wir den Streichpreis zuletzt nie gesehen, weisen wir dich darauf hin. Die Links sind Affiliate-Links, für dich ändert sich der Preis nicht.`]
@@ -3630,6 +3631,7 @@ function buildTopicEn(T){
   const priced = live.filter(d => !NP(d)), maxPct = priced.length ? Math.max(...priced.map(pct)) : 0, minPrice = priced.length ? Math.min(...priced.map(d=>d.now)) : 0;
   const cr = crumbs("en", [["Home", R.home.en], ["Deals by topic", "/en/offers/"], [E.h]]);
   const faq = [
+    ...(E.faq || []),
     [`When are ${E.kw} deals cheapest in Germany?`, `Prices often drop around shopping events such as Black Friday (next: 26 November 2027), Cyber Week and Prime Day, and when a successor model comes out. With a perldeals price alert you get an email as soon as a price falls.`],
     [`How many ${E.kw} deals are there right now?`, live.length ? `We currently list ${live.length} checked offers${maxPct?`, with up to ${maxPct}% off`:""}${minPrice?` and from ${eur(minPrice,"en")}`:""}. As of ${STAMP("en")}.` : `There is no checked deal right now. We look for new offers several times a day.`],
     [`How does perldeals check deals?`, `Every deal page states what we compare the price with, for example the list price (UVP). You also see the price history. If we never saw the strike-through price recently, we tell you. Links are affiliate links; your price stays the same.`]

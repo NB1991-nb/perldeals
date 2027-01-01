@@ -1064,5 +1064,159 @@
    "Check for automatic double-sided printing and a document feeder.",
    "Compare how much ink is included and what refill bottles cost."
   ]
+ },
+ "beamer": {
+  "kw": "projector",
+  "h": "Projector Deals",
+  "title": "Projector Deals in Germany: Mini and Home Cinema",
+  "intro": "Mini projectors and home cinema projectors that are reduced right now. A small Full HD model is enough for films in the evening. Bright rooms need far more light.",
+  "tips": [
+   "Check the native resolution. \"4K supported\" only means the projector can play 4K files.",
+   "Compare brightness in ANSI lumens. Figures without \"ANSI\" are often far too high.",
+   "Autofocus and automatic keystone correction save you from adjusting the picture every time.",
+   "Check whether Netflix runs directly. Many cheap models need a streaming stick."
+  ],
+  "faq": [
+   [
+    "Can a mini projector replace a TV?",
+    "In a dark room, yes. In daylight the picture is usually too pale, so a TV is the better choice."
+   ],
+   [
+    "What does \"4K supported\" mean?",
+    "The projector accepts 4K video but scales it down to its own resolution. The native resolution is what counts."
+   ]
+  ]
+ },
+ "siebtraegermaschine": {
+  "kw": "espresso machine",
+  "h": "Espresso Machine Deals",
+  "title": "Espresso Machine Deals in Germany: Portafilter Models",
+  "intro": "Portafilter espresso machines with and without a grinder that are reduced right now. If you are new to this, pick a model with a built-in grinder.",
+  "tips": [
+   "Freshly ground beans taste best. A built-in grinder saves space and an extra purchase.",
+   "15 or 20 bar on the box says little. About 9 bar is enough for brewing.",
+   "A steam wand lets you froth milk yourself. It takes some practice.",
+   "Most machines need a few minutes to heat up."
+  ],
+  "faq": [
+   [
+    "Espresso machine or fully automatic?",
+    "A fully automatic machine makes coffee at the push of a button. With a portafilter you do more yourself and control the taste more closely."
+   ],
+   [
+    "Do I need a grinder?",
+    "Only if the machine has none and you want to use whole beans."
+   ]
+  ]
+ },
+ "monitor-27-zoll": {
+  "kw": "27-inch monitor",
+  "h": "27-Inch Monitor Deals",
+  "title": "27-Inch Monitor Deals in Germany",
+  "intro": "27 inches suits most desks. Choose WQHD over Full HD for sharper text. This page shows which models are reduced right now.",
+  "tips": [
+   "WQHD (2,560 × 1,440) fits 27 inches best. Full HD looks a little coarse.",
+   "For gaming, 144 Hz or more is worth it. For office work, 75 to 100 Hz is enough.",
+   "IPS keeps colours accurate from the side. VA has deeper blacks, OLED the best contrast.",
+   "A height-adjustable stand matters more for your back than a few extra hertz."
+  ],
+  "faq": [
+   [
+    "Is Full HD enough at 27 inches?",
+    "It is fine for films and games. If you read or write a lot, choose WQHD."
+   ],
+   [
+    "How far should I sit from a 27-inch monitor?",
+    "About 60 to 80 centimetres, roughly an arm's length."
+   ]
+  ]
+ },
+ "gaming-maus": {
+  "kw": "gaming mouse",
+  "h": "Gaming Mouse Deals",
+  "title": "Gaming Mouse Deals in Germany",
+  "intro": "Gaming mice from Logitech, Razer, HyperX and others that are reduced right now. Shape and weight matter more than a high DPI number.",
+  "tips": [
+   "Light mice below 70 grams suit fast shooters.",
+   "For MMOs, many thumb buttons help.",
+   "Hardly anyone needs more than about 3,200 DPI.",
+   "Wireless is fast enough for gaming today. Check the battery life."
+  ],
+  "faq": [
+   [
+    "Wired or wireless?",
+    "Both are fast enough. Wired is cheaper and never needs charging, wireless leaves more room on the desk."
+   ],
+   [
+    "Is a high DPI number important?",
+    "No. It is mostly advertising. Shape, weight and a reliable sensor matter more."
+   ]
+  ]
+ },
+ "tastatur": {
+  "kw": "keyboard",
+  "h": "Keyboard Deals",
+  "title": "Keyboard Deals in Germany: Office and Gaming",
+  "intro": "Office and gaming keyboards that are reduced right now. Note that most models sold in Germany have the German QWERTZ layout.",
+  "tips": [
+   "Check the layout. QWERTZ is standard in Germany, QWERTY is rarer.",
+   "Mechanical keys last long but are louder.",
+   "TKL means no number pad, which leaves more room for the mouse.",
+   "A set with a mouse is usually cheaper than buying both separately."
+  ],
+  "faq": [
+   [
+    "Do German shops sell QWERTY keyboards?",
+    "Some do, but most listings are QWERTZ. Look for the layout in the product title."
+   ],
+   [
+    "What does TKL mean?",
+    "Tenkeyless: a keyboard without a number pad."
+   ]
+  ]
+ },
+ "echo-show": {
+  "kw": "Echo Show",
+  "h": "Echo Show Deals",
+  "title": "Echo Show Deals in Germany: Single and Bundles",
+  "intro": "The Echo Show is the Echo with a screen. This page shows which sizes are reduced right now, alone or in a bundle with a doorbell or camera.",
+  "tips": [
+   "Echo Show 5 fits a bedside table, Echo Show 8 the kitchen, 11 and 15 a sideboard or wall.",
+   "If you do not need the camera or doorbell in a bundle, compare the price without it.",
+   "The camera has a shutter you can close.",
+   "Amazon cuts prices sharply several times a year. Wait if the discount is only a few percent."
+  ],
+  "faq": [
+   [
+    "Which Echo Show should I buy?",
+    "For most people the Echo Show 8 is the best mix of size and price. The Echo Show 5 is enough for a bedside table."
+   ],
+   [
+    "Can I use it in English?",
+    "Yes, you can switch the language in the Alexa app."
+   ]
+  ]
+ },
+ "katzenstreu": {
+  "kw": "cat litter",
+  "h": "Cat Litter Deals",
+  "title": "Cat Litter Deals in Germany",
+  "intro": "Cat litter made from wood, tofu or bentonite that is reduced right now. Always compare the price per litre or kilo.",
+  "tips": [
+   "Plant-based litter made from wood or tofu is lighter and usually less dusty than bentonite.",
+   "Switch slowly and mix the new litter with the old one first.",
+   "Large bags are almost always cheaper per litre.",
+   "Put used litter in the residual waste bin (Restmüll), even if the pack says it can be flushed. It can block pipes."
+  ],
+  "faq": [
+   [
+    "Which cat litter creates the least dust?",
+    "Plant-based litter made from tofu or wood is usually less dusty than fine bentonite."
+   ],
+   [
+    "What is cat litter called in German?",
+    "Katzenstreu. Clumping litter is Klumpstreu."
+   ]
+  ]
  }
 }
