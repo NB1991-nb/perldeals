@@ -609,8 +609,9 @@ const NOW_MS = Date.now();
 const impulse = d => NP(d) ? 0 : d.now <= 50 ? 8 : d.now <= 100 ? 4 : 0;
 /* 01.01.2027: −70 % und mehr bei unbekannten Marken sind fast immer hochgesetzte Vergleichspreise. Solche Deals rutschen nach hinten, bekannte Marken stehen vorn. */
 const BEKANNT = /^(amazon|echo|kindle|aeg|acer|alienware|anker|apple|asus|babyliss|bauknecht|beko|belkin|beurer|blink|bosch|bose|braun|breville|brita|brother|canon|cecotec|cherry|corsair|cosori|cybex|de.?longhi|dell|dji|dreame|duracell|dyson|ecovacs|einhell|energizer|epson|eufy|fitbit|garmin|gillette|google|gorenje|graef|grundig|hama|hisense|hot wheels|hp|huawei|hyperx|irobot|jbl|k[aä]rcher|kitchenaid|krups|lego|lenovo|lexar|lg|liebherr|logitech|makita|mammotion|marshall|mattel|medion|melitta|microsoft|miele|motorola|msi|netgear|ninja|nintendo|osram|oral-b|pampers|panasonic|philips|playmobil|pok[eé]mon|ravensburger|razer|reer|remington|ring|roborock|rowenta|russell|samsung|sandisk|schmidt|sennheiser|severin|shark|siemens|sonos|sony|soundcore|steelseries|steinel|switchbot|tapo|tcl|tefal|tp-link|turtle beach|ubisoft|ugreen|utopia|varta|wmf|worx|xiaomi|zewa)/i;
-const bekannt = d => BEKANNT.test(String(d.brand || "")) || BEKANNT.test(String(d.title.de || ""));
-const fairPct = d => bekannt(d) ? pct(d) + 15 : pct(d) > 60 ? 15 : pct(d);
+const ZUBEHOER = /hülle|folio|smart cover|\bcase\b|armband|solo loop|panzerglas|schutzfolie|ersatz|patrone|(für|kompatibel mit) (das |die |den )?(apple|samsung|iphone|ipad|galaxy)/i;
+const bekannt = d => !ZUBEHOER.test(String(d.title.de || "")) && (BEKANNT.test(String(d.brand || "")) || BEKANNT.test(String(d.title.de || "")));
+const fairPct = d => bekannt(d) ? pct(d) + 15 : pct(d) > 50 ? 15 : pct(d);
 const topScore = d => fairPct(d) + (d.low ? 10 : 0) + impulse(d) + 40 * Math.exp(-Math.max(0, NOW_MS - new Date(d.added).getTime()) / 36e5 / 36);
 const sorted = DATA.deals.slice().sort((a,b) => topScore(b) - topScore(a));
 const ORG_SAMEAS = [SOCIAL.wa, SOCIAL.tg, SOCIAL.fb, EBAY_SHOP, "https://www.instagram.com/perldeals/", "https://www.tiktok.com/@perldeals", "https://de.pinterest.com/perldeals/", "https://www.linkedin.com/company/perldeals/"];
