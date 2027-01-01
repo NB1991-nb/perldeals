@@ -165,7 +165,7 @@ for (const c of CASES) { const list = ES.filter(d => c.re.test(d.title.de || "")
 <p class="lead">Comprobamos cada descuento frente al historial de precios y otras tiendas antes de publicarlo. Aquí tienes nuestras ofertas de Amazon con enlace directo a <strong>Amazon.es</strong>.</p>
 <p>${CASES.map(c => `<a class="btn btn-ghost" href="/es/ofertas/${c.slug}/">${esc(c.h.replace(/ en oferta$/, ""))}</a>`).join(" ")}</p></div>
 <h2>Ofertas actuales</h2>${grid(ES)}</div>`;
-  write("/es/", page({ path: "/es/", title: "perldeals en español – ofertas comprobadas en Amazon.es", desc: "Ofertas de Amazon comprobadas frente al historial de precios, con enlace directo a Amazon.es. Sin descuentos falsos.", body, alts: { de: "/", en: "/en/" } }));
+  write("/es/", page({ path: "/es/", title: "perldeals en español – ofertas comprobadas en Amazon.es", desc: "Ofertas de Amazon comprobadas frente al historial de precios, con enlace directo a Amazon.es.", body, alts: { de: "/", en: "/en/" } }));
   built.unshift({ path: "/es/", alts: { de: "/", en: "/en/" } });
 }
 

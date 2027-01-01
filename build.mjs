@@ -633,13 +633,13 @@ function buildHome(lang){
   const C = {
     de:{eyebrow:`${fmtDay(DATA.updated, "de")} · ${DATA.deals.length} Deals geprüft`, h1:"Nur die <em>Perlen</em> unter den Deals.",
         lead:"Wir prüfen jeden Rabatt gegen den Preisverlauf und andere Händler, bevor er hier landet. Zu beliebten Produkten schreiben wir Kaufberatungen, die die wichtigste Frage zuerst beantworten: Lohnt sich das?",
-        facts:["Preisverlauf geprüft","Keine Fake-Rabatte","Täglich neue Deals"], tag:"Perle des Tages",
+        facts:["Preisverlauf geprüft","Preisalarm kostenlos","Täglich neue Deals"], tag:"Perle des Tages",
         bandEyebrow:"Kaufberatung", bandH:"Bevor du kaufst: Lohnt sich das wirklich?", bandP:"Zu Produkten, die viele kaufen, fassen wir Fakten, Stärken und Schwächen zusammen. Bald kommen die Erfahrungen unserer Community dazu: Wer gekauft hat, berichtet.",
         bandCta:"Alle Kaufberatungen", steps:[["Fakten prüfen","Technische Daten und Preisverlauf aus verlässlichen Quellen."],["Stärken und Schwächen","Klar benannt, ohne Werbesprech."],["Regelmäßig aktualisieren","Mit Datum, damit du siehst, wie aktuell es ist."]],
-        title:"perldeals: Deals & Schnäppchen heute – geprüft, ohne Fake-Rabatte", desc:"Die besten Deals und Schnäppchen des Tages bei Amazon, eBay, OTTO und Co., gegen den Preisverlauf geprüft. Mit Kaufberatung zu beliebten Produkten. Täglich aktualisiert."},
+        title:"perldeals: Jeden Tag neue Deals mit Preisverlauf", desc:"Die besten Deals und Schnäppchen des Tages bei Amazon, eBay, OTTO und Co., gegen den Preisverlauf geprüft. Mit Kaufberatung zu beliebten Produkten. Täglich aktualisiert."},
     en:{eyebrow:`${fmtDay(DATA.updated, "en")} · ${DATA.deals.length} deals checked`, h1:"Only the <em>pearls</em> among the deals.",
         lead:"We check every discount against price history and other retailers before it lands here. For popular products we write buying guides that answer the key question first: is it worth it?",
-        facts:["Price history checked","No fake discounts","New deals daily"], tag:"Pearl of the day",
+        facts:["Price history checked","Free price alerts","New deals daily"], tag:"Pearl of the day",
         bandEyebrow:"Buying guides", bandH:"Before you buy: is it really worth it?", bandP:"For products many people buy, we sum up the facts, strengths and weaknesses. Soon our community's experiences will be added: people who bought it report back.",
         bandCta:"All buying guides", steps:[["Check the facts","Specs and price history from reliable sources."],["Strengths and weaknesses","Named clearly, without marketing speak."],["Updated regularly","Dated, so you can see how current it is."]],
         title:"perldeals – checked deals and honest buying guides", desc:"Today's best deals from Amazon.de, OTTO and more, checked against price history. Plus buying guides for popular products. Updated daily."}
@@ -867,7 +867,7 @@ function buildShop(lang, k){
   const S = SHOPS[k], u = UI[lang], de = lang==="de";
   const list = sorted.filter(d => shopKey(d) === k);
   const h = de ? `${S.name} Angebote` : `${S.name} deals`;
-  const desc = de ? `Aktuelle ${S.name}-Angebote mit Preisverlauf: ${list.length} geprüfte Deals, mehrmals täglich aktualisiert.` : `Current ${S.name} deals with price history: ${list.length} checked deals, updated several times a day. No fake discounts.`;
+  const desc = de ? `Aktuelle ${S.name}-Angebote mit Preisverlauf: ${list.length} geprüfte Deals, mehrmals täglich aktualisiert.` : `Current ${S.name} deals with price history: ${list.length} checked deals, updated several times a day.`;
   const cr = crumbs(lang, [[u.home, R.home[lang]], [h]]);
   const others = Object.keys(SHOPS).filter(x => x !== k).map(x => `<a class="chip" href="${R.shop[lang](x)}">${esc(SHOPS[x].name)}</a>`).join("");
   const faq = de ? [[`Wie aktuell sind die ${S.name}-Angebote?`, `Wir suchen mehrmals täglich nach neuen Deals und entfernen abgelaufene Angebote. Der Preis bei jedem Deal gilt zum angegebenen Zeitpunkt, im Shop kann er sich inzwischen geändert haben.`],[`Sind die Rabatte echt?`, `Wir vergleichen den Preis mit dem Vorpreis des Shops und, sobald vorhanden, mit unserem eigenen Preisverlauf. Deals mit auffällig aufgeblähtem Vergleichspreis nehmen wir nicht auf.`],[`Kostet mich der Kauf über perldeals mehr?`, `Nein. Wir erhalten bei Käufen über unsere Links ggf. eine Provision, der Preis bleibt für dich gleich.`]]
@@ -2155,7 +2155,7 @@ function buildWhatsapp(){
     <div class="wa-hero"><div class="wa-pearl" aria-hidden="true"></div>
       <div class="eyebrow">perldeals auf WhatsApp</div>
       <h1>Die besten Deals direkt aufs Handy</h1>
-      <p class="lead">Täglich geprüfte Schnäppchen von Amazon, eBay, OTTO, Alternate und Co., ohne Fake-Rabatte und ohne Spam. Kostenlos.</p></div>
+      <p class="lead">Täglich geprüfte Schnäppchen von Amazon, eBay, OTTO, Alternate und Co. mit Preisverlauf und ohne Spam. Kostenlos.</p></div>
     <div class="wa-steps">
       <a class="wa-btn wa-btn-follow" href="${SOCIAL.wa}" rel="noopener">${waIcon}<span><strong>WhatsApp-Kanal folgen</strong><small>Jeder neue Top-Deal kommt als Nachricht</small></span></a>
       <a class="wa-btn wa-btn-contact" href="/perldeals.vcf" download="perldeals.vcf">${userIcon}<span><strong>perldeals als Kontakt speichern</strong><small>Dann siehst du unseren Status mit den Tagesdeals</small></span></a>
