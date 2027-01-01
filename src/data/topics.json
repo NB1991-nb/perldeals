@@ -3078,5 +3078,131 @@
    ]
   ],
   "zub": true
+ },
+ {
+  "slug": "echo-spot",
+  "kw": "Echo Spot",
+  "h": "Echo Spot im Angebot",
+  "re": "Amazon Echo Spot",
+  "group": "smarthome",
+  "intro": "Der Echo Spot ist ein Wecker mit kleinem Display und Alexa. Hier siehst du, ob er gerade einzeln, generalüberholt oder im Paket mit Lampe oder Steckdose günstiger ist.",
+  "tips": [
+   "Vergleiche das Paket mit dem Einzelpreis. Lampe oder Steckdose sind nur ein Vorteil, wenn du sie wirklich nutzt.",
+   "Der Echo Spot von 2024 hat keine Kamera. Das passt gut fürs Schlafzimmer.",
+   "Videos zeigt das kleine Display nicht. Dafür brauchst du einen Echo Show.",
+   "Generalüberholte Geräte sind gebraucht und geprüft. Oft sind sie deutlich billiger als neue."
+  ],
+  "faq": [
+   [
+    "Hat der Echo Spot eine Kamera?",
+    "Das Modell von 2024 nicht. Das alte Modell von 2017 hatte eine."
+   ],
+   [
+    "Echo Spot oder Echo Show 5?",
+    "Nimm den Echo Spot, wenn du nur Wecker, Musik und Wetter willst. Für Videos und Videoanrufe brauchst du den Echo Show 5."
+   ]
+  ],
+  "cat": "smarthome"
+ },
+ {
+  "slug": "over-ear-kopfhoerer",
+  "kw": "Over-Ear-Kopfhörer",
+  "h": "Over-Ear-Kopfhörer im Angebot",
+  "re": "Over-Ear|On-Ear|QuietComfort SC|WH-CH|WH-1000",
+  "group": "audio",
+  "intro": "Over-Ear-Kopfhörer umschließen das ganze Ohr. Sie sitzen auf langen Reisen und im Homeoffice bequemer als kleine Stöpsel. Hier siehst du, welche Modelle gerade günstiger sind.",
+  "tips": [
+   "ANC filtert gleichmäßige Geräusche wie Zug oder Flugzeug heraus. Stimmen hörst du weiterhin etwas.",
+   "On-Ear liegt auf dem Ohr auf und ist leichter. Over-Ear drückt auf Dauer weniger.",
+   "30 Stunden Akku reichen den meisten für eine Woche Pendeln.",
+   "Achte auf einen Klinkenanschluss, wenn du im Flugzeug hören willst."
+  ],
+  "faq": [
+   [
+    "Was ist der Unterschied zwischen Over-Ear und On-Ear?",
+    "Over-Ear umschließt das Ohr, On-Ear liegt darauf. Over-Ear hält mehr Lärm ab, On-Ear ist kleiner."
+   ],
+   [
+    "Lohnt sich ANC?",
+    "Ja, wenn du viel Bahn oder Flugzeug fährst oder in einem lauten Büro sitzt. Zu Hause brauchst du es meist nicht."
+   ]
+  ],
+  "cat": "headphones",
+  "not": "Earbuds|In-Ear"
+ },
+ {
+  "slug": "wasserfilter",
+  "kw": "Wasserfilter",
+  "h": "Wasserfilter-Kartuschen im Angebot",
+  "re": "Wasserfilter|Filterkartusche",
+  "group": "kueche",
+  "intro": "Kartuschen für BRITA-Kannen und Kaffeevollautomaten, die gerade günstiger sind. Nachbauten kosten oft weniger als das Original. Prüfe vor dem Kauf, ob die Kartusche in deine Kanne oder Maschine passt.",
+  "tips": [
+   "Schau auf deiner alten Kartusche nach dem Namen, zum Beispiel MAXTRA PRO, Classic oder AquaClean.",
+   "Rechne den Preis pro Kartusche aus. Große Packungen sind meist günstiger.",
+   "Wechsle die Kartusche so oft, wie der Hersteller es angibt. Zu alte Filter können Keime ins Wasser abgeben.",
+   "Leitungswasser in Deutschland kannst du auch ohne Filter trinken. Der Filter hilft vor allem gegen Kalk."
+  ],
+  "faq": [
+   [
+    "Welche BRITA-Kartusche brauche ich?",
+    "Die meisten neueren Kannen nehmen MAXTRA PRO. Ältere brauchen die runde Classic. Im Zweifel hilft die Aufschrift auf der alten Kartusche."
+   ],
+   [
+    "Sind Nachbau-Kartuschen genauso gut?",
+    "Sie sind günstiger, filtern aber nicht immer gleich gut. Achte auf die genaue Passform und auf Bewertungen."
+   ]
+  ],
+  "zub": true
+ },
+ {
+  "slug": "toilettenpapier",
+  "kw": "Toilettenpapier",
+  "h": "Toilettenpapier und Küchenrolle im Angebot",
+  "re": "Toilettenpapier|Küchenrolle|Klopapier",
+  "group": "haushalt",
+  "intro": "Toilettenpapier und Küchenrollen in großen Packungen, die gerade reduziert sind. Entscheidend ist der Preis pro Blatt, denn die Rollen sind sehr unterschiedlich dick.",
+  "tips": [
+   "Rechne so: Preis geteilt durch Rollen mal Blatt pro Rolle. Eine billige Packung mit dünnen Rollen ist oft teurer.",
+   "Papier aus Recycling spart Wasser und Energie. Der Blaue Engel ist ein gutes Zeichen dafür.",
+   "Jumbo-Rollen passen nur in einen passenden Spender, nicht auf den normalen Halter.",
+   "Für Wohnwagen und Boot gibt es Papier, das sich schneller auflöst."
+  ],
+  "faq": [
+   [
+    "Wie viel Toilettenpapier brauche ich im Monat?",
+    "Grob gerechnet kommt eine Person mit drei bis fünf normalen Rollen aus."
+   ],
+   [
+    "Passt jede Großpackung auf meinen Halter?",
+    "Nein. Jumbo-Rollen haben oft 25 Zentimeter Durchmesser oder mehr und brauchen einen eigenen Spender."
+   ]
+  ],
+  "zub": true
+ },
+ {
+  "slug": "externe-ssd",
+  "kw": "Externe SSD",
+  "h": "Externe SSDs im Angebot",
+  "re": "Portable SSD|externe SSD|Extreme Portable|External SSD",
+  "group": "computer",
+  "intro": "Eine externe SSD ist klein, leise und viel schneller als eine alte Festplatte. Sie eignet sich für Backups, Fotos und Videos. Hier siehst du, welche Größen gerade günstiger sind.",
+  "tips": [
+   "1 TB reicht den meisten für Backups und Fotos. Für Videos in 4K nimm 2 TB oder mehr.",
+   "Rund 1.000 MB pro Sekunde sind schon schnell. Mehr bringt nur etwas, wenn dein USB-Anschluss es unterstützt.",
+   "Speichere wichtige Daten nie nur auf einer Platte. Ein zweites Backup schützt dich bei einem Defekt.",
+   "Für Spiele auf der PS5 geht eine externe SSD nur zum Aufbewahren. PS5-Spiele starten nur vom internen Speicher."
+  ],
+  "faq": [
+   [
+    "SSD oder externe Festplatte?",
+    "Die SSD ist schneller und verträgt Stöße besser. Eine Festplatte ist pro Terabyte günstiger und reicht für selten genutzte Backups."
+   ],
+   [
+    "Wie groß sollte eine externe SSD sein?",
+    "Mindestens so groß wie der belegte Speicher deines Computers, besser doppelt so groß."
+   ]
+  ],
+  "cat": "computer"
  }
 ]

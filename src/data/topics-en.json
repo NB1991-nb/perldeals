@@ -1218,5 +1218,115 @@
     "Katzenstreu. Clumping litter is Klumpstreu."
    ]
   ]
+ },
+ "echo-spot": {
+  "kw": "Echo Spot",
+  "h": "Echo Spot Deals",
+  "title": "Echo Spot Deals in Germany: New, Refurbished, Bundles",
+  "intro": "The Echo Spot is an alarm clock with a small display and Alexa. This page shows current offers for the single device, refurbished units and bundles with a lamp or smart plug.",
+  "tips": [
+   "Compare the bundle with the single price. A lamp or plug only helps if you will use it.",
+   "The 2024 Echo Spot has no camera, which suits a bedroom.",
+   "The small display does not show videos. You need an Echo Show for that.",
+   "Refurbished units are used and checked, and often much cheaper."
+  ],
+  "faq": [
+   [
+    "Does the Echo Spot have a camera?",
+    "The 2024 model does not. The old 2017 model did."
+   ],
+   [
+    "Echo Spot or Echo Show 5?",
+    "Choose the Echo Spot for alarms, music and weather. Choose the Echo Show 5 for videos and video calls."
+   ]
+  ]
+ },
+ "over-ear-kopfhoerer": {
+  "kw": "over-ear headphones",
+  "h": "Over-Ear Headphone Deals",
+  "title": "Over-Ear Headphone Deals in Germany",
+  "intro": "Over-ear headphones enclose the whole ear and are comfortable on long trips and in the home office. This page shows which models are reduced right now.",
+  "tips": [
+   "Noise cancelling removes steady sounds such as trains or planes. You still hear some speech.",
+   "On-ear models rest on the ear and are lighter. Over-ear models press less over time.",
+   "30 hours of battery life is enough for about a week of commuting.",
+   "Look for a headphone jack if you want to use them on a plane."
+  ],
+  "faq": [
+   [
+    "What is the difference between over-ear and on-ear?",
+    "Over-ear encloses the ear, on-ear rests on it. Over-ear blocks more noise, on-ear is smaller."
+   ],
+   [
+    "Is noise cancelling worth it?",
+    "Yes, if you often travel by train or plane or work in a noisy office. At home you rarely need it."
+   ]
+  ]
+ },
+ "wasserfilter": {
+  "kw": "water filter",
+  "h": "Water Filter Cartridge Deals",
+  "title": "Water Filter Cartridge Deals in Germany",
+  "intro": "Cartridges for BRITA jugs and coffee machines that are reduced right now. Check that the cartridge fits your jug or machine before you buy.",
+  "tips": [
+   "Look for the name on your old cartridge, such as MAXTRA PRO, Classic or AquaClean.",
+   "Work out the price per cartridge. Large packs are usually cheaper.",
+   "Change the cartridge as often as the maker says. Old filters can release germs into the water.",
+   "Tap water in Germany is safe to drink without a filter. The filter mainly helps against limescale."
+  ],
+  "faq": [
+   [
+    "Which BRITA cartridge do I need?",
+    "Most newer jugs take MAXTRA PRO, older ones the round Classic. Check the label on your old cartridge."
+   ],
+   [
+    "Can I drink tap water in Germany?",
+    "Yes. Tap water is strictly controlled. A filter mainly reduces limescale and changes the taste."
+   ]
+  ]
+ },
+ "toilettenpapier": {
+  "kw": "toilet paper",
+  "h": "Toilet Paper and Kitchen Roll Deals",
+  "title": "Toilet Paper Deals in Germany: Bulk Packs",
+  "intro": "Toilet paper and kitchen rolls in bulk packs that are reduced right now. The price per sheet is what counts, because rolls differ a lot.",
+  "tips": [
+   "Divide the price by rolls times sheets per roll. A cheap pack with thin rolls is often more expensive.",
+   "Recycled paper saves water and energy. The Blue Angel label (Blauer Engel) is a good sign.",
+   "Jumbo rolls need a special dispenser.",
+   "For camper vans and boats there is paper that dissolves faster."
+  ],
+  "faq": [
+   [
+    "What is toilet paper called in German?",
+    "Toilettenpapier or, informally, Klopapier. Kitchen roll is Küchenrolle."
+   ],
+   [
+    "Will a bulk pack fit my holder?",
+    "Jumbo rolls will not. They are often 25 centimetres wide or more and need their own dispenser."
+   ]
+  ]
+ },
+ "externe-ssd": {
+  "kw": "external SSD",
+  "h": "External SSD Deals",
+  "title": "External SSD Deals in Germany",
+  "intro": "An external SSD is small, silent and much faster than an old hard drive. This page shows which sizes are reduced right now.",
+  "tips": [
+   "1 TB is enough for most backups and photos. For 4K video choose 2 TB or more.",
+   "About 1,000 MB per second is already fast. More only helps if your USB port supports it.",
+   "Never keep important data on one drive only.",
+   "PS5 games can be stored on an external SSD, but they only start from internal storage."
+  ],
+  "faq": [
+   [
+    "SSD or external hard drive?",
+    "The SSD is faster and handles knocks better. A hard drive costs less per terabyte and is fine for rarely used backups."
+   ],
+   [
+    "How big should an external SSD be?",
+    "At least as big as the used space on your computer, ideally twice that."
+   ]
+  ]
  }
 }

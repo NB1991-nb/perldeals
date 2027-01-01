@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "philips-stacked-airfryer-4000-serie-heissluftfritteuse-schwarz-h1vl",
+      "asin": "B0FNYCH1VL",
+      "brand": "PHILIPS",
+      "cat": "kitchen",
+      "now": 169.99,
+      "was": 299.99,
+      "title": {
+        "de": "Philips Stacked Airfryer 4000, 10 l, 2 Körbe, schwarz",
+        "en": "Philips Stacked Airfryer 4000, 10 l, 2 baskets, black"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2027-01-01T20:22:00+01:00",
+      "checked": "2027-01-01T20:22:00+01:00",
+      "validUntil": "2027-01-13"
+    },
+    {
       "id": "akku-staubsauger-kabellos-65kpa-650w-90min-fuer-tierhaare-tepp-n9l8",
       "asin": "B0H723N9L8",
       "brand": "INTETURE",
@@ -1740,7 +1759,7 @@
       "was": 20.99,
       "title": {
         "de": "ARETHONE Wasserfilter für Philips AquaClean, 4 Stück",
-        "en": "ARETHONE Wasserfilter für Philips AquaClean CA6903 CA6707 Filter, 4 Stück | Kompatibel mit Aqua Clean Filter Philips Saeco Latte Go …"
+        "en": "ARETHONE water filters for Philips AquaClean, pack of 4"
       },
       "note": {
         "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch ARETHONE (Marketplace).",
@@ -1892,7 +1911,7 @@
       "was": 19.99,
       "title": {
         "de": "Waterdrop Wasserfilter für Siemens-EQ-Kaffeevollautomaten, 4 Stück",
-        "en": "Waterdrop Wasserfilter Ersatz für Siemens® EQ Series, EQ6 Plus, 4 Stück | Ersatz für EQ5, EQ6, EQ7, EQ9, EQ500, S700, Brita® Intenza® …"
+        "en": "Waterdrop water filters for Siemens EQ coffee machines, pack of 4"
       },
       "note": {
         "de": "Amazon-Preis laut Amazon-API am 29.12.2026; Vergleichspreis = UVP laut Amazon. Verkauf durch Waterdrop direct (Marketplace).",

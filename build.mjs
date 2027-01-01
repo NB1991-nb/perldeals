@@ -607,7 +607,11 @@ function crumbs(lang, items){
 const NOW_MS = Date.now();
 // Spontankauf-Bonus (Nico 05.11.): günstige Deals konvertieren besser als Großgeräte -> unter 50 € +8, unter 100 € +4
 const impulse = d => NP(d) ? 0 : d.now <= 50 ? 8 : d.now <= 100 ? 4 : 0;
-const topScore = d => pct(d) + (d.low ? 10 : 0) + impulse(d) + 40 * Math.exp(-Math.max(0, NOW_MS - new Date(d.added).getTime()) / 36e5 / 36);
+/* 01.01.2027: −70 % und mehr bei unbekannten Marken sind fast immer hochgesetzte Vergleichspreise. Solche Deals rutschen nach hinten, bekannte Marken stehen vorn. */
+const BEKANNT = /^(amazon|echo|kindle|aeg|acer|alienware|anker|apple|asus|babyliss|bauknecht|beko|belkin|beurer|blink|bosch|bose|braun|breville|brita|brother|canon|cecotec|cherry|corsair|cosori|cybex|de.?longhi|dell|dji|dreame|duracell|dyson|ecovacs|einhell|energizer|epson|eufy|fitbit|garmin|gillette|google|gorenje|graef|grundig|hama|hisense|hot wheels|hp|huawei|hyperx|irobot|jbl|k[aä]rcher|kitchenaid|krups|lego|lenovo|lexar|lg|liebherr|logitech|makita|mammotion|marshall|mattel|medion|melitta|microsoft|miele|motorola|msi|netgear|ninja|nintendo|osram|oral-b|pampers|panasonic|philips|playmobil|pok[eé]mon|ravensburger|razer|reer|remington|ring|roborock|rowenta|russell|samsung|sandisk|schmidt|sennheiser|severin|shark|siemens|sonos|sony|soundcore|steelseries|steinel|switchbot|tapo|tcl|tefal|tp-link|turtle beach|ubisoft|ugreen|utopia|varta|wmf|worx|xiaomi|zewa)/i;
+const bekannt = d => BEKANNT.test(String(d.brand || "")) || BEKANNT.test(String(d.title.de || ""));
+const fairPct = d => bekannt(d) ? pct(d) + 15 : pct(d) > 60 ? 15 : pct(d);
+const topScore = d => fairPct(d) + (d.low ? 10 : 0) + impulse(d) + 40 * Math.exp(-Math.max(0, NOW_MS - new Date(d.added).getTime()) / 36e5 / 36);
 const sorted = DATA.deals.slice().sort((a,b) => topScore(b) - topScore(a));
 const ORG_SAMEAS = [SOCIAL.wa, SOCIAL.tg, SOCIAL.fb, EBAY_SHOP, "https://www.instagram.com/perldeals/", "https://www.tiktok.com/@perldeals", "https://de.pinterest.com/perldeals/", "https://www.linkedin.com/company/perldeals/"];
 const ORG = {"@type":"Organization","@id":`${BASE}/#org`,"name":"perldeals","alternateName":"perldeals.com","url":`${BASE}/`,"logo":{"@type":"ImageObject","url":`${BASE}/assets/logo.png`,"width":720,"height":720},"image":`${BASE}/assets/logo.png`,"description":"perldeals ist ein unabhängiges Deal-Portal aus Georgsmarienhütte: täglich geprüfte Angebote von Amazon, eBay, OTTO, Alternate und weiteren Shops, mit Preisverlauf, Preisalarm und Fake-Rabatt-Check.","email":SITE.email,"telephone":SITE.phone,"foundingDate":"2026-10","founder":{"@type":"Person","@id":`${BASE}/ueber-uns/#nico`,"name":"Nico Bökenkröger"},"address":{"@type":"PostalAddress","streetAddress":SITE.street,"postalCode":SITE.zip,"addressLocality":SITE.city,"addressCountry":"DE"},"vatID":SITE.vatId,"areaServed":"DE","knowsLanguage":["de","en"],"sameAs":ORG_SAMEAS};
@@ -2225,11 +2229,12 @@ function topicShops(T){
   return `<section class="section"><h2>Hier lohnt sich der Blick: ${esc(T.kw)} bei unseren Partner-Shops</h2><ul class="link-list">${ks.map(k => `<li><strong><a href="${R.shop.de(k)}">${esc(SHOPS[k].name)}</a></strong><br><span>${esc(SHOPS[k].de)}</span><br><a class="btn btn-ghost" href="${awinLink(AWIN_MID[k], SHOPS[k].home).replace("perldeals-rabatte","perldeals-thema")}" ${AFF}>Zum ${esc(SHOPS[k].name)}-Shop <span class="ad-tag">${UI.de.ad}</span></a></li>`).join("")}</ul></section>`;
 }
 /* 01.01.2027: Überblick oben auf jeder Angebotsseite: die 5 stärksten Deals, frisch gemeldete zuerst (Auswertung: diese Seiten bringen die meisten Klicks) */
-const shortTitle = s => { let x = String(s).split(/\s[|–]\s|\s*…|\s*\.\.\./)[0].trim(); if (x.length > 62) { const c = x.lastIndexOf(",", 62); x = c > 20 ? x.slice(0, c) : x.slice(0, x.lastIndexOf(" ", 62)) + " …"; } return x; };
+const shortTitle = s => { let x = String(s).split(/\s[|–]\s|\s*…|\s*\.\.\./)[0].trim(); if (x.length > 72) { const c = x.lastIndexOf(", ", 72); x = c > 20 ? x.slice(0, c) : x.slice(0, x.lastIndexOf(" ", 72)) + " …"; } return x; };
 function topicTop(live, lang){
   if (live.length < 3) return "";
-  const de = lang === "de", ts = d => String(d.checked || d.added || ""), fresh = new Date(Date.now() - 14 * 864e5).toISOString();
-  const top = [...live].sort((a, b) => (ts(b) >= fresh) - (ts(a) >= fresh) || pct(b) - pct(a)).filter((d, i, l) => l.findIndex(x => shortTitle(x.title[lang]) === shortTitle(d.title[lang])) === i).slice(0, 5);
+  const de = lang === "de", ts = d => String(d.priceTs || d.checked || d.added || ""), fresh = new Date(Date.now() - 14 * 864e5).toISOString();
+  const sc = d => fairPct(d) + (bekannt(d) ? 15 : 0) + (ts(d) >= fresh ? 20 : 0);
+  const top = [...live].sort((a, b) => sc(b) - sc(a)).filter((d, i, l) => l.findIndex(x => shortTitle(x.title[lang]) === shortTitle(d.title[lang])) === i).slice(0, 5);
   return `<div class="wrap prose"><h2>${de ? "Die stärksten Angebote im Überblick" : "The strongest offers at a glance"}</h2><div class="specs-wrap cmp-wrap"><table class="cmp wtab" style="min-width:0"><thead><tr><th scope="col">${de ? "Angebot" : "Offer"}</th><th scope="col">${de ? "Rabatt" : "Discount"}</th><th scope="col">${de ? "Preis und Shop" : "Price and shop"}</th></tr></thead><tbody>${top.map(d => `<tr><th scope="row"><a href="${R.deal[lang](d.id)}">${esc(shortTitle(d.title[lang]))}</a></th><td>−${pct(d)}${de ? " " : ""}%</td><td>${NP(d) ? (de ? `bei ${esc(shopName(d))}, zuletzt gemeldet am ${npDay(d, lang)}` : `at ${esc(shopName(d))}, last reported on ${npDay(d, lang)}`) : (de ? `${eur(d.now, lang)} bei ${esc(shopName(d))}` : `${eur(d.now, lang)} at ${esc(shopName(d))}`)}</td></tr>`).join("")}</tbody></table></div></div>`;
 }
 function buildTopic(T){
