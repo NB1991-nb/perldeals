@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "akku-staubsauger-kabellos-65kpa-650w-90min-fuer-tierhaare-tepp-n9l8",
+      "asin": "B0H723N9L8",
+      "brand": "INTETURE",
+      "cat": "home",
+      "now": 159.99,
+      "was": 269.99,
+      "title": {
+        "de": "Akku-Staubsauger, kabellos, 65 kPa, bis 90 Minuten",
+        "en": "Cordless vacuum cleaner, 65 kPa, up to 90 minutes"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch LiKroa (Marketplace).",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by LiKroa (marketplace)."
+      },
+      "added": "2027-01-01T18:22:00+01:00",
+      "checked": "2027-01-01T18:22:00+01:00",
+      "validUntil": "2027-01-11"
+    },
+    {
       "id": "amazon-basics-aaa-alkali-batterien-industriequalitaet-1-5-v-la-tpbr",
       "asin": "B07VNMTPBR",
       "brand": "Amazon Basics",

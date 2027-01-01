@@ -2193,6 +2193,8 @@ const slugify = s => s.toLowerCase().replace(/ä/g,"ae").replace(/ö/g,"oe").rep
 const topicMatch = (T, d) => {
   const txt = `${d.title.de} ${d.brand||""}`;
   if (!new RegExp(T.re, "i").test(txt)) return false;
+  // 01.01.2027: Zubehör aussortieren („Wasserfilter für Kaffeevollautomaten“ ist kein Vollautomat): Treffer muss vor „für/kompatibel mit“ stehen
+  if (!T.zub) { const head = txt.split(/\s(?:für|kompatibel|passend|Ersatz für|Zubehör für)\s/i)[0]; if (head.length >= 6 && head.length < txt.length && !new RegExp(T.re, "i").test(head)) { if (process.env.TLOG) console.log("ZUB", T.slug, "|", d.title.de.slice(0, 90)); return false; } }
   if (T.not && new RegExp(T.not, "i").test(txt)) return false;
   if (T.cat && d.cat !== T.cat) return false;
   if (T.vegan && !(d.vegan || d.cat === "vegan")) return false;

@@ -31,7 +31,8 @@
   ],
   "shops": [
    "ecovacs"
-  ]
+  ],
+  "not": "OmniBook|Laptop"
  },
  {
   "slug": "akku-staubsauger",
@@ -48,7 +49,8 @@
   ],
   "shops": [
    "sharkninja"
-  ]
+  ],
+  "not": "Kühl|Einbau"
  },
  {
   "slug": "nass-trocken-sauger",
@@ -61,7 +63,8 @@
    "Selbstreinigung und Trocknung der Walze verhindern Gerüche.",
    "Zwei Tanks (Frisch- und Schmutzwasser) sind Standard; größer heißt weniger Nachfüllen, aber schwerer.",
    "Für Teppiche sind Wischsauger nicht geeignet, dafür brauchst du zusätzlich einen normalen Sauger."
-  ]
+  ],
+  "not": "Saugroboter|Rasierer"
  },
  {
   "slug": "waschtrockner",
@@ -107,7 +110,8 @@
   "shops": [
    "coolblue",
    "otto"
-  ]
+  ],
+  "not": "PLAYMOBIL|LEGO"
  },
  {
   "slug": "geschirrspueler",
@@ -196,7 +200,8 @@
    "Automatisches Milchsystem (LatteCrema, LatteGo) ist bequemer als eine Dampfdüse.",
    "Herausnehmbare Brühgruppe lässt sich leichter sauber halten.",
    "Mahlwerk aus Keramik oder Stahl: beide gut, wichtiger ist die Einstellbarkeit."
-  ]
+  ],
+  "not": "Wasserfilter|Reinigungstab|Entkalker"
  },
  {
   "slug": "kaffeemaschine",
@@ -238,7 +243,8 @@
    "Bei Küchenmaschinen zählt die Motorleistung für schwere Teige.",
    "Zubehör (Fleischwolf, Gemüseschneider) einzeln nachzukaufen ist oft teuer, Sets lohnen sich.",
    "Wassersprudler: auf das CO₂-System achten (Quick-Connect oder Schraubzylinder)."
-  ]
+  ],
+  "not": "Lautsprecher|Kopfhörer|SSD|Headset"
  },
  {
   "slug": "rasierer",
@@ -265,7 +271,8 @@
    "Andruckkontrolle schützt das Zahnfleisch.",
    "Die Ersatzbürsten machen über die Jahre den größten Teil der Kosten aus.",
    "App und Bluetooth sind nett, für saubere Zähne aber nicht nötig."
-  ]
+  ],
+  "not": "Aufsteckbürste|Ersatzbürste"
  },
  {
   "slug": "haarstyler",
@@ -370,7 +377,8 @@
    "Wasserschutz IP67 für Strand und Pool.",
    "Akkulaufzeit gilt meist für mittlere Lautstärke.",
    "Stereo-Kopplung zweier Boxen bringt mehr Raumklang."
-  ]
+  ],
+  "not": "Monitor|Konferenz|Rucksack"
  },
  {
   "slug": "kopfhoerer",
@@ -412,7 +420,8 @@
    "Gutes ANC filtert vor allem tiefe, gleichmäßige Geräusche wie Flugzeug und Bahn.",
    "Transparenzmodus ist wichtig im Straßenverkehr.",
    "Over-Ear dämpft meist besser als In-Ear."
-  ]
+  ],
+  "not": "Tastatur|Heißluft|Monitor"
  },
  {
   "slug": "laptop",
@@ -435,7 +444,8 @@
    "itversand",
    "shifter",
    "akkunet"
-  ]
+  ],
+  "not": "Tastatur|Monitor|SSD|Rucksack|Ständer|Hülle|Tasche|Ladegerät|Netzteil|Lexar|Dockingstation"
  },
  {
   "slug": "gaming-laptop",
@@ -453,7 +463,8 @@
    "notebooksbilliger",
    "alternate",
    "comspot"
-  ]
+  ],
+  "not": "Monitor|27Q|34W"
  },
  {
   "slug": "monitor",
@@ -474,7 +485,8 @@
    "coolblue",
    "itversand",
    "comspot"
-  ]
+  ],
+  "not": "Smartwatch|Babyphone|Baby Monitor|Rückspiegel|Halterung|Ständer|Blutdruck|Laptop-Ständer"
  },
  {
   "slug": "gaming-monitor",
@@ -492,7 +504,8 @@
   "shops": [
    "notebooksbilliger",
    "alternate"
-  ]
+  ],
+  "not": "Mario|Switch|Headset"
  },
  {
   "slug": "oled-monitor",
@@ -530,14 +543,15 @@
   "slug": "nas",
   "kw": "NAS",
   "h": "NAS-Angebote",
-  "re": "NAS",
+  "re": "\\bNAS\\b|NASync|DiskStation",
   "group": "computer",
   "intro": "Netzwerkspeicher (NAS) für Fotos, Backups und Streaming im Angebot.",
   "tips": [
    "Plane mindestens zwei Festplatten für RAID 1 (Spiegelung).",
    "Ein NAS ersetzt kein externes Backup.",
    "2,5-Gbit-LAN lohnt sich bei großen Datenmengen."
-  ]
+  ],
+  "not": "Sauger"
  },
  {
   "slug": "wlan-router",
@@ -560,7 +574,7 @@
   "slug": "netzwerk-switch",
   "kw": "Switch",
   "h": "Netzwerk-Switch-Angebote",
-  "re": "Switch(?!Bot)|PoE",
+  "re": "LAN-Switch|PoE\\+?-Switch|Netzwerk-?Switch|Ethernet.Switch|\\bGS\\d{3}",
   "group": "computer",
   "intro": "Gigabit-, 2,5G- und 10G-Switches sowie PoE-Switches im Angebot.",
   "tips": [
@@ -571,7 +585,8 @@
   "shops": [
    "netzwerkartikel",
    "getgoods"
-  ]
+  ],
+  "not": "Nintendo"
  },
  {
   "slug": "gaming-stuhl",
@@ -619,7 +634,8 @@
    "alternate",
    "notebooksbilliger",
    "getgoods"
-  ]
+  ],
+  "zub": true
  },
  {
   "slug": "tablet",
@@ -635,7 +651,8 @@
   ],
   "shops": [
    "mactrade"
-  ]
+  ],
+  "not": "Tabletten|lutsch|Hülle|Ständer|Halterung|Speicherkarte|microSD|Grafiktablett|Stativ|Schutzfolie|Case"
  },
  {
   "slug": "drucker",
@@ -648,7 +665,8 @@
    "Farblaser lohnen sich bei viel Text, Tintentank-Drucker bei vielen Fotos.",
    "Rechne die Kosten pro Seite, nicht nur den Gerätepreis.",
    "Duplex-Druck spart Papier."
-  ]
+  ],
+  "not": "Patrone|Multipack|Kopierpapier|Etikett"
  },
  {
   "slug": "dockingstation",
@@ -775,7 +793,9 @@
   "shops": [
    "currysmarter",
    "yalehome"
-  ]
+  ],
+  "zub": true,
+  "not": "Echo Spot"
  },
  {
   "slug": "luftreiniger",
@@ -844,7 +864,8 @@
    "alternate",
    "getgoods",
    "akkunet"
-  ]
+  ],
+  "not": "Winkelschraubendreher|Multitool"
  },
  {
   "slug": "wallbox",
@@ -886,7 +907,7 @@
   "h": "Fahrrad-Angebote: Mountainbike, Kinderfahrrad & mehr",
   "re": "Fahrrad|Mountainbike|Kinder-Mountainbike",
   "group": "sport",
-  "not": "E-Bike|Luftpumpe",
+  "not": "E-Bike|Luftpumpe|Trinkflasche",
   "intro": "Fahrräder, Mountainbikes und Kinderfahrräder im Angebot.",
   "tips": [
    "Rahmengröße passend zur Körpergröße wählen.",
@@ -1139,7 +1160,8 @@
    "Viele Switch-1-Spiele laufen auch auf der Switch 2.",
    "Nintendo-Spiele werden selten stark reduziert, ein guter Preis lohnt sich deshalb.",
    "Physische Spiele lassen sich später weiterverkaufen."
-  ]
+  ],
+  "zub": true
  },
  {
   "slug": "wasserkocher",
@@ -1322,7 +1344,8 @@
    "Ein hoher Rabatt allein sagt wenig: Wir vergleichen mit dem Preisverlauf, nicht nur mit der UVP.",
    "Lieferkosten und Rückgaberecht des Shops beachten.",
    "Setz einen Preisalarm, wenn dein Wunschprodukt noch nicht günstig genug ist."
-  ]
+  ],
+  "not": "Tastatur|Monitor|SSD|Rucksack|Ständer|Hülle|Tasche|Ladegerät|Netzteil|Lexar|Dockingstation"
  },
  {
   "slug": "laptop-unter-1000-euro",
@@ -1337,7 +1360,8 @@
    "Ein hoher Rabatt allein sagt wenig: Wir vergleichen mit dem Preisverlauf, nicht nur mit der UVP.",
    "Lieferkosten und Rückgaberecht des Shops beachten.",
    "Setz einen Preisalarm, wenn dein Wunschprodukt noch nicht günstig genug ist."
-  ]
+  ],
+  "not": "Tastatur|Monitor|SSD|Rucksack|Ständer|Hülle|Tasche|Ladegerät|Netzteil|Lexar|Dockingstation"
  },
  {
   "slug": "monitor-unter-200-euro",
@@ -1352,7 +1376,8 @@
    "Ein hoher Rabatt allein sagt wenig: Wir vergleichen mit dem Preisverlauf, nicht nur mit der UVP.",
    "Lieferkosten und Rückgaberecht des Shops beachten.",
    "Setz einen Preisalarm, wenn dein Wunschprodukt noch nicht günstig genug ist."
-  ]
+  ],
+  "not": "Smartwatch|Babyphone|Baby Monitor|Rückspiegel|Halterung|Ständer|Blutdruck|Laptop-Ständer"
  },
  {
   "slug": "monitor-unter-500-euro",
@@ -1367,7 +1392,8 @@
    "Ein hoher Rabatt allein sagt wenig: Wir vergleichen mit dem Preisverlauf, nicht nur mit der UVP.",
    "Lieferkosten und Rückgaberecht des Shops beachten.",
    "Setz einen Preisalarm, wenn dein Wunschprodukt noch nicht günstig genug ist."
-  ]
+  ],
+  "not": "Smartwatch|Babyphone|Baby Monitor|Rückspiegel|Halterung|Ständer|Blutdruck|Laptop-Ständer"
  },
  {
   "slug": "saugroboter-unter-300-euro",
@@ -1495,7 +1521,8 @@
    "Ein hoher Rabatt allein sagt wenig: Wir vergleichen mit dem Preisverlauf, nicht nur mit der UVP.",
    "Lieferkosten und Rückgaberecht des Shops beachten.",
    "Setz einen Preisalarm, wenn dein Wunschprodukt noch nicht günstig genug ist."
-  ]
+  ],
+  "not": "OmniBook|Laptop|Powerbank"
  },
  {
   "slug": "heissluftfritteuse-unter-100-euro",
@@ -1541,7 +1568,8 @@
    "Ein hoher Rabatt allein sagt wenig: Wir vergleichen mit dem Preisverlauf, nicht nur mit der UVP.",
    "Lieferkosten und Rückgaberecht des Shops beachten.",
    "Setz einen Preisalarm, wenn dein Wunschprodukt noch nicht günstig genug ist."
-  ]
+  ],
+  "not": "Mario|Switch|Headset"
  },
  {
   "slug": "ps5-spiele-unter-30-euro",
@@ -1577,7 +1605,7 @@
   "slug": "kuechenmaschine-unter-300-euro",
   "kw": "Küchenmaschine unter 300 Euro",
   "h": "Küchenmaschinen unter 300 Euro",
-  "re": "Küchenmaschine|MUM5|MUMS|Kenwood|KitchenAid",
+  "re": "Küchenmaschine|\\bMUM\\d5|\\bMUM\\dS|Kenwood|KitchenAid",
   "max": 300,
   "group": "preis",
   "price": true,
@@ -1586,7 +1614,8 @@
    "Ein hoher Rabatt allein sagt wenig: Wir vergleichen mit dem Preisverlauf, nicht nur mit der UVP.",
    "Lieferkosten und Rückgaberecht des Shops beachten.",
    "Setz einen Preisalarm, wenn dein Wunschprodukt noch nicht günstig genug ist."
-  ]
+  ],
+  "not": "Lautsprecher|Kopfhörer|SSD|Headset"
  },
  {
   "slug": "drucker-unter-200-euro",
@@ -1601,7 +1630,8 @@
    "Ein hoher Rabatt allein sagt wenig: Wir vergleichen mit dem Preisverlauf, nicht nur mit der UVP.",
    "Lieferkosten und Rückgaberecht des Shops beachten.",
    "Setz einen Preisalarm, wenn dein Wunschprodukt noch nicht günstig genug ist."
-  ]
+  ],
+  "not": "Patrone|Multipack|Kopierpapier|Etikett"
  },
  {
   "slug": "kaffeevollautomat-unter-500-euro",
@@ -1617,7 +1647,8 @@
    "Ein hoher Rabatt allein sagt wenig: Wir vergleichen mit dem Preisverlauf, nicht nur mit der UVP.",
    "Lieferkosten und Rückgaberecht des Shops beachten.",
    "Setz einen Preisalarm, wenn dein Wunschprodukt noch nicht günstig genug ist."
-  ]
+  ],
+  "not": "Wasserfilter|Reinigungstab|Entkalker"
  },
  {
   "slug": "pokemon-unter-30-euro",
@@ -1781,7 +1812,8 @@
    "Prüfe, ob der Nahverkehr inklusive ist, das spart in Städten wie London oder Paris viel.",
    "Achte auf Zeitfenster-Reservierungen, die manche Attraktionen trotz Pass verlangen.",
    "Mehrtages-Pässe sind pro Tag günstiger, aber nur sinnvoll bei vollem Programm."
-  ]
+  ],
+  "zub": true
  },
  {
   "slug": "kurzurlaub",
@@ -1915,7 +1947,9 @@
    "Prüfe die maximale Traglast mit Kamera und schwerstem Objektiv.",
    "Bei Objektiven das richtige Bajonett (z. B. Sony E, Fuji X, L-Mount) wählen.",
    "Anamorphe Objektive erzeugen den typischen Kino-Look mit Breitbild und Lichtreflexen."
-  ]
+  ],
+  "zub": true,
+  "not": "Tablet"
  },
  {
   "slug": "netzwerkkabel",
@@ -1952,7 +1986,8 @@
    "Für Wohnräume eignet sich warmweißes Licht (2.700–3.000 K), für Werkstatt und Büro neutralweiß (4.000 K).",
    "Ein hoher Farbwiedergabeindex (CRI über 90) lässt Farben natürlicher wirken.",
    "Für außen auf die Schutzart achten, mindestens IP65."
-  ]
+  ],
+  "not": "Echo"
  },
  {
   "slug": "tragbare-espressomaschine",
@@ -2047,7 +2082,8 @@
    "Bei Gadgets mit Akku auf Ladeanschluss (USB-C) achten.",
    "Rückgaberecht des Shops prüfen, falls das Geschenk nicht gefällt.",
    "Rechtzeitig vor Feiertagen bestellen, Versand aus dem Ausland dauert länger."
-  ]
+  ],
+  "zub": true
  },
  {
   "slug": "naturkosmetik",
@@ -2100,7 +2136,8 @@
    "Automatische Bettnivellierung spart viel Einrichtungszeit.",
    "Ein geschlossenes Gehäuse hilft bei Materialien wie ABS und hält Geruch und Staub zurück.",
    "Achte auf Ersatzteile und eine aktive Community, gerade bei Open-Source-Druckern."
-  ]
+  ],
+  "not": "Taschentücher|Cookie"
  },
  {
   "slug": "carrera-angebote",
@@ -2204,7 +2241,8 @@
    "Wi-Fi 6 hilft bei schwachem WLAN im Wohnzimmer.",
    "Fire-TV-Sticks sind zu Aktionstagen oft um die Hälfte reduziert.",
    "Ein USB-Netzteil statt des TV-USB-Ports vermeidet Neustarts."
-  ]
+  ],
+  "not": "Fernseher|TV, |QLED|Ember 4"
  },
  {
   "slug": "lego-angebote",
@@ -2219,7 +2257,8 @@
    "Sets kurz vor dem Auslaufen (EOL) werden später oft teurer.",
    "Bei Amazon, Alternate und OTTO gibt es regelmäßig Bestpreise.",
    "Für Sammler: Karton unbeschädigt lassen, das erhöht den Wiederverkaufswert."
-  ]
+  ],
+  "zub": true
  },
  {
   "slug": "brettspiele",
@@ -2234,7 +2273,8 @@
    "Altersangaben sind Richtwerte, für jüngere Kinder gibt es oft eigene Junior-Versionen.",
    "Erweiterungen nur kaufen, wenn das Grundspiel schon da ist.",
    "Vor Weihnachten sind viele Spiele stark reduziert."
-  ]
+  ],
+  "zub": true
  },
  {
   "slug": "gaming-headset",
@@ -2264,7 +2304,8 @@
    "Altersangabe auf der Packung beachten, vor allem bei Kleinteilen für Kinder unter 3 Jahren.",
    "Bei Rennbahnen und ferngesteuerten Autos prüfen, ob Batterien oder Akkus dabei sind.",
    "Ältere Sets fallen oft aus dem Sortiment und werden danach teurer."
-  ]
+  ],
+  "zub": true
  },
  {
   "slug": "windeln-angebote",
@@ -2278,7 +2319,8 @@
    "Große Vorratspacks lohnen sich nur, wenn die Größe noch einige Wochen passt.",
    "Pants sind praktisch, sobald das Kind beim Wickeln nicht mehr stillhält.",
    "Bei Amazon gibt es mit Spar-Abo oft zusätzlich ein paar Prozent Rabatt."
-  ]
+  ],
+  "not": "Feuchttücherwärmer|Windeleimer"
  },
  {
   "slug": "rasierklingen",
@@ -2307,7 +2349,9 @@
    "Für 4K-Video auf U3 bzw. V30 achten.",
    "Für Kameras und Drohnen zählt vor allem die Schreibgeschwindigkeit.",
    "Lieber bei bekannten Händlern kaufen, gefälschte Karten sind ein Problem."
-  ]
+  ],
+  "zub": true,
+  "not": "Digitalkamera|Kamera "
  },
  {
   "slug": "powerbank",
@@ -2322,7 +2366,8 @@
    "10.000 mAh reichen meist für ein bis zwei Smartphone-Ladungen.",
    "Im Flugzeug sind Powerbanks bis 100 Wh im Handgepäck in der Regel erlaubt – Airline-Regeln vorher prüfen.",
    "Starthilfe-Powerbanks fürs Auto sind eine eigene Geräteklasse und laden auch Handys."
-  ]
+  ],
+  "zub": true
  },
  {
   "slug": "fernseher-43-zoll",
@@ -2453,7 +2498,8 @@
    "Für die PS5 empfiehlt Sony eine M.2-NVMe-SSD mit PCIe 4.0 und Kühlkörper.",
    "PCIe-5.0-SSDs bringen nur auf aktuellen Mainboards mehr Tempo.",
    "Auf die TBW-Angabe (geschriebene Terabytes) und die Garantie achten."
-  ]
+  ],
+  "zub": true
  },
  {
   "slug": "ps5-angebote",
@@ -2466,7 +2512,8 @@
    "Viele PS5-Spiele werden wenige Monate nach dem Start deutlich günstiger.",
    "Für mehr Speicher passt eine M.2-NVMe-SSD in den Erweiterungsschacht der PS5.",
    "Bei Spielen auf „Code in a Box“ achten: Dann liegt nur ein Download-Code bei."
-  ]
+  ],
+  "zub": true
  },
  {
   "slug": "duschgel-shampoo",
@@ -2490,7 +2537,8 @@
   "tips": [
    "Zahnpasta mit Fluorid empfehlen Zahnärzte zur Kariesvorbeugung.",
    "Kinderzahnpasta hat einen an das Alter angepassten Fluoridgehalt – auf die Altersangabe achten."
-  ]
+  ],
+  "not": "Aufsteckbürste|Zahnbürste"
  },
  {
   "slug": "bettwaesche",
@@ -2544,7 +2592,8 @@
    "Nachbau-Akkus sind günstiger als Originale, Kapazitätsangaben und Schutzschaltungen variieren aber stark.",
    "Auf das passende System achten: Bosch Professional (blau) und Bosch Home & Garden (grün) sind nicht immer kompatibel.",
    "Original-Akkus haben oft eine längere Herstellergarantie."
-  ]
+  ],
+  "zub": true
  },
  {
   "slug": "sammelkarten-zubehoer",
@@ -2557,7 +2606,8 @@
    "Penny Sleeves plus Toploader schützen wertvolle Karten beim Versand.",
    "Für Sammelalben auf säurefreie, PVC-freie Seiten achten.",
    "Ausführlicher: unser Ratgeber zu Sammelkarten-Zubehör."
-  ]
+  ],
+  "zub": true
  },
  {
   "slug": "pfannen-toepfe",
@@ -2655,7 +2705,8 @@
    "Beutel mit Waffelstruktur funktionieren mit fast allen Balkengeräten.",
    "Vakuumiert halten Lebensmittel im Kühlschrank und Gefrierfach deutlich länger.",
    "Für Sous-vide auf kochfeste Beutel achten."
-  ]
+  ],
+  "not": "Rollen|Folien|Beutel"
  },
  {
   "slug": "putzmittel",
@@ -2707,7 +2758,8 @@
    "Bei Futter auf den Preis pro Kilogramm achten.",
    "Selbstreinigende Katzentoiletten brauchen meist spezielles Streu oder Beutel – Folgekosten einrechnen.",
    "Futterumstellung langsam über mehrere Tage machen."
-  ]
+  ],
+  "zub": true
  },
  {
   "slug": "vegane-koerperpflege",
@@ -2735,7 +2787,8 @@
    "Für Laptops und schnelles Laden auf die Leistung achten: 65 W reichen für die meisten Notebooks.",
    "Mehrere Anschlüsse teilen sich die Gesamtleistung – Angabe pro Port prüfen.",
    "Kabellose Ladepads mit Qi2 bzw. MagSafe richten das iPhone magnetisch aus."
-  ]
+  ],
+  "zub": true
  },
  {
   "slug": "haartrockner",
@@ -2763,7 +2816,8 @@
    "Auf die Maße achten, damit die Katze bequem hineinpasst und sich drehen kann.",
    "Bei Katzenstreu auf Klumpverhalten und Staubentwicklung achten.",
    "Beim Kratzbaum auf Standfestigkeit achten."
-  ]
+  ],
+  "zub": true
  },
  {
   "slug": "barttrimmer",
@@ -2820,7 +2874,8 @@
    "Die Klemmen sollten vor Verpolung und Kurzschluss geschützt sein.",
    "Lade das Gerät alle paar Monate nach, sonst ist es im Ernstfall selbst leer.",
    "Lies vor dem ersten Einsatz die Anleitung von Auto und Gerät, besonders bei Hybrid- und Elektroautos."
-  ]
+  ],
+  "zub": true
  },
  {
   "slug": "druckerpatronen",
@@ -2833,7 +2888,8 @@
    "Vergleiche den Preis pro Seite, nicht pro Patrone. XL-Patronen sind oft günstiger im Verbrauch.",
    "Prüfe vor dem Kauf die genaue Nummer der Patrone und das Modell deines Druckers.",
    "Bei Patronen anderer Hersteller kann der Drucker eine Warnung zeigen. Lies vorher Erfahrungen zu deinem Modell."
-  ]
+  ],
+  "zub": true
  },
  {
   "slug": "tintentankdrucker",
