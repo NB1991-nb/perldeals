@@ -2683,5 +2683,96 @@
    ]
   ],
   "links": []
+ },
+ "nebenkostenabrechnung-2025-zu-spaet-nachzahlung": {
+  "enSlug": "germany-utility-bill-nebenkostenabrechnung-late",
+  "updated": "2027-01-01",
+  "title": "German Utility Bill 2025 Arrived Late? You Usually Don't Have to Pay",
+  "desc": "In Germany, landlords had until 31 December 2026 to send the 2025 utility bill. If it came late, you usually don't have to pay extra. What tenants can do.",
+  "lead": "Did your yearly utility bill (Nebenkostenabrechnung) for 2025 arrive after 31 December 2026? Then you usually don't have to pay extra. You still get any refund. This applies if your landlord bills by calendar year.",
+  "table": {
+   "h": "What applies to you?",
+   "cols": [
+    "Your situation",
+    "Pay extra?",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Arrived by 31 Dec 2026",
+     "yes",
+     "Check it. You have 12 months to object."
+    ],
+    [
+     "Arrived from 1 Jan 2027",
+     "usually no",
+     "Write to your landlord that the deadline has passed."
+    ],
+    [
+     "Late, but with a refund",
+     "no",
+     "The landlord must still pay you the refund."
+    ],
+    [
+     "No bill yet",
+     "no",
+     "Ask for it in writing. You may get money back."
+    ]
+   ]
+  },
+  "sections": [
+   [
+    "Which date counts?",
+    [
+     "The day the bill reaches you, not the date printed on it. Write down when it arrived and take a photo."
+    ]
+   ],
+   [
+    "Are there exceptions?",
+    [
+     "Yes. If the delay was not the landlord's fault, for example because an important invoice came very late, they may still ask for more money. They have to explain this to you."
+    ]
+   ],
+   [
+    "Common mistakes in the bill",
+    [
+     "1. The size of your flat is wrong.",
+     "2. Repairs or administration costs are included. The landlord has to pay those.",
+     "3. Your monthly advance payments were not fully deducted.",
+     "4. Cable TV is still on the bill. That has not been allowed since July 2024."
+    ]
+   ],
+   [
+    "Where to get help",
+    [
+     "Ask a local tenants' association (Mieterverein) or the consumer advice centre (Verbraucherzentrale). This page is not legal advice."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "What is a Nebenkostenabrechnung?",
+    "The yearly bill for heating, water, waste and other costs. It compares your monthly advance payments with the real costs."
+   ],
+   [
+    "How long can I object?",
+    "Twelve months from the day you received the bill."
+   ]
+  ],
+  "sources": [
+   [
+    "§ 556 BGB: Betriebskosten und Fristen",
+    "https://www.gesetze-im-internet.de/bgb/__556.html"
+   ],
+   [
+    "Mieterbund Hannover: Nebenkostenabrechnung prüfen",
+    "https://www.dmb-hannover.de/ratgeber/themen/nebenkostenabrechnung.html"
+   ],
+   [
+    "Mineko: Fristen der Nebenkostenabrechnung",
+    "https://www.mineko.de/fristen-der-nebenkostenabrechnung"
+   ]
+  ],
+  "links": []
  }
 }

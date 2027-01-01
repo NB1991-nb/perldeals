@@ -19702,7 +19702,9 @@
     "/wissen/fuehrerschein-kosten-reform-2027/",
     "/wissen/flugverspaetung-entschaedigung-2027/",
     "/wissen/d-you-app-digitaler-personalausweis/",
-    "/wissen/fitnessstudio-kosten-angebote-januar-2027/"
+    "/wissen/fitnessstudio-kosten-angebote-januar-2027/",
+    "/wissen/nebenkostenabrechnung-2025-zu-spaet-nachzahlung/",
+    "/wissen/spar-challenge-2027-52-wochen/"
    ]
   },
   {
@@ -20623,6 +20625,223 @@
     "/wissen/d-you-app-digitaler-personalausweis/",
     "/wissen/fuehrerschein-umtauschen-frist-19-januar-2027/",
     "/wissen/flugverspaetung-entschaedigung-2027/"
+   ]
+  },
+  {
+   "slug": "nebenkostenabrechnung-2025-zu-spaet-nachzahlung",
+   "updated": "2027-01-01",
+   "title": "Nebenkostenabrechnung 2025 zu spät: Nachzahlung entfällt meist",
+   "desc": "Die Frist für die Nebenkostenabrechnung 2025 ist am 31. Dezember 2026 abgelaufen. Wann du nichts nachzahlen musst und wie du dein Guthaben bekommst.",
+   "lead": "Kam deine Nebenkostenabrechnung für 2025 erst nach dem 31. Dezember 2026 an? Dann musst du in der Regel nichts nachzahlen. Ein Guthaben bekommst du trotzdem. Das gilt, wenn dein Vermieter nach Kalenderjahr abrechnet.",
+   "table": {
+    "h": "Was gilt für dich?",
+    "cols": [
+     "Deine Lage",
+     "Nachzahlen?",
+     "Was du tun kannst"
+    ],
+    "rows": [
+     [
+      "Abrechnung kam bis 31.12.2026",
+      "ja",
+      "Prüfe sie. Du hast 12 Monate Zeit für Einwände."
+     ],
+     [
+      "Abrechnung kam ab 01.01.2027",
+      "meist nein",
+      "Schreib dem Vermieter, dass die Frist vorbei ist."
+     ],
+     [
+      "Zu spät, aber mit Guthaben",
+      "nein",
+      "Das Guthaben muss er dir trotzdem auszahlen."
+     ],
+     [
+      "Noch gar keine Abrechnung",
+      "nein",
+      "Fordere sie schriftlich an, du könntest Geld zurückbekommen."
+     ]
+    ]
+   },
+   "sections": [
+    [
+     "Welcher Tag zählt?",
+     [
+      "Es zählt der Tag, an dem die Abrechnung bei dir ankommt. Das Datum auf dem Brief ist egal. Notiere dir deshalb, wann der Brief im Briefkasten lag, und mach ein Foto.",
+      "Rechnet dein Vermieter nicht nach Kalenderjahr ab, hat er zwölf Monate ab dem Ende seines Zeitraums Zeit. Das Ende steht in der Abrechnung."
+     ]
+    ],
+    [
+     "Gibt es Ausnahmen?",
+     [
+      "Ja. Kann der Vermieter nichts für die Verspätung, darf er doch nachfordern. Zum Beispiel, wenn eine wichtige Rechnung erst viel später kam. Das muss er dir erklären."
+     ]
+    ],
+    [
+     "So schreibst du deinem Vermieter",
+     [
+      "„Ihre Abrechnung für 2025 ist am [Datum] bei mir angekommen. Die Frist nach § 556 BGB ist am 31. Dezember 2026 abgelaufen. Ich zahle die Nachforderung deshalb nicht.“",
+      "Zieh den Betrag nicht einfach von der Miete ab und lass dir eine Antwort schriftlich geben."
+     ]
+    ],
+    [
+     "Abrechnung prüfen: fünf häufige Fehler",
+     [
+      "1. Die Wohnfläche ist falsch.",
+      "2. Reparaturen oder Verwaltung stehen mit drin. Das muss der Vermieter selbst bezahlen.",
+      "3. Deine Vorauszahlungen sind nicht vollständig abgezogen.",
+      "4. Kosten für Kabelfernsehen stehen noch drin. Das ist seit Juli 2024 nicht mehr erlaubt.",
+      "5. Der Zeitraum ist länger als zwölf Monate.",
+      "Du darfst die Rechnungen beim Vermieter ansehen."
+     ]
+    ],
+    [
+     "Wo bekommst du Hilfe?",
+     [
+      "Beim Mieterverein in deiner Stadt oder bei der Verbraucherzentrale. Bekommst du Geld vom Jobcenter, gib die Abrechnung dort ab, bevor du etwas bezahlst.",
+      "Diese Seite ersetzt keine Rechtsberatung."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Muss ich eine verspätete Nebenkostenabrechnung bezahlen?",
+     "In der Regel nicht. Nach Ablauf der zwölf Monate darf der Vermieter meist nichts mehr nachfordern."
+    ],
+    [
+     "Bekomme ich ein Guthaben auch bei einer verspäteten Abrechnung?",
+     "Ja, das Guthaben steht dir weiter zu."
+    ],
+    [
+     "Wie lange kann ich widersprechen?",
+     "Zwölf Monate ab dem Tag, an dem die Abrechnung bei dir ankam."
+    ],
+    [
+     "Bis wann muss die Abrechnung für 2026 da sein?",
+     "Bis zum 31. Dezember 2027, wenn nach Kalenderjahr abgerechnet wird."
+    ]
+   ],
+   "sources": [
+    [
+     "§ 556 BGB: Betriebskosten und Fristen",
+     "https://www.gesetze-im-internet.de/bgb/__556.html"
+    ],
+    [
+     "Mieterbund Hannover: Nebenkostenabrechnung prüfen",
+     "https://www.dmb-hannover.de/ratgeber/themen/nebenkostenabrechnung.html"
+    ],
+    [
+     "Mineko: Fristen der Nebenkostenabrechnung",
+     "https://www.mineko.de/fristen-der-nebenkostenabrechnung"
+    ],
+    [
+     "buerger-geld.org: Was für Jobcenter gilt",
+     "https://www.buerger-geld.org/news/wohnen/nebenkostenabrechnung-2025-kommt-sie-nach-silvester-entfaellt-die-nachzahlung-meist"
+    ]
+   ],
+   "links": [
+    "/wissen/strom-gas-preiserhoehung-2027-sonderkuendigung/",
+    "/wissen/stromsteuer-2027-ersparnis/",
+    "/wissen/was-aendert-sich-2027/"
+   ]
+  },
+  {
+   "slug": "spar-challenge-2027-52-wochen",
+   "updated": "2027-01-01",
+   "title": "Spar-Challenge 2027: 52 Wochen, Umschläge und einfache Pläne",
+   "desc": "Spar-Challenge 2027: So sparst du mit der 52-Wochen-Methode 1.378 €. Fünf Pläne für kleines und großes Budget, mit Tabelle und Tipps zum Durchhalten.",
+   "lead": "Bei der 52-Wochen-Challenge legst du in der ersten Woche 1 € zurück, in der zweiten 2 € und so weiter. Am Jahresende hast du 1.378 € gespart. Ist dir das zu viel, gibt es kleinere Pläne ab 260 € im Jahr.",
+   "table": {
+    "h": "Fünf Spar-Pläne für 2027",
+    "cols": [
+     "Plan",
+     "Am Jahresende",
+     "So geht es"
+    ],
+    "rows": [
+     [
+      "52 Wochen",
+      "1.378 €",
+      "Jede Woche 1 € mehr: 1 €, 2 €, 3 € bis 52 €."
+     ],
+     [
+      "52 Wochen, halb",
+      "689 €",
+      "Jede Woche 50 Cent mehr, am Ende 26 €."
+     ],
+     [
+      "5 € pro Woche",
+      "260 €",
+      "Jede Woche der gleiche Betrag."
+     ],
+     [
+      "12 Monate",
+      "780 €",
+      "Im Januar 10 €, im Februar 20 €, im Dezember 120 €."
+     ],
+     [
+      "100 Umschläge",
+      "5.050 €",
+      "Umschläge von 1 bis 100, du ziehst etwa zwei pro Woche und füllst sie."
+     ]
+    ]
+   },
+   "sections": [
+    [
+     "Welcher Plan passt zu dir?",
+     [
+      "Nimm den Plan, den du auch in einem teuren Monat schaffst. Lieber 260 € wirklich sparen als 1.378 € planen und im März aufhören.",
+      "Tipp: Mach die 52 Wochen rückwärts. Du startest mit 52 € und wirst immer billiger. So ist der teure Dezember am leichtesten."
+     ]
+    ],
+    [
+     "So hältst du durch",
+     [
+      "1. Richte einen Dauerauftrag ein, am besten direkt nach dem Gehalt.",
+      "2. Leg das Geld auf ein eigenes Konto. Auf einem Tagesgeldkonto bekommst du sogar Zinsen.",
+      "3. Hake jede Woche auf einem Zettel am Kühlschrank ab.",
+      "4. Eine Woche verpasst? Mach einfach weiter und hole sie später nach."
+     ]
+    ],
+    [
+     "Woher kommt das Geld?",
+     [
+      "Schau zuerst auf Abos, die du kaum nutzt. Ein Abo für 10 € weniger bringt schon 120 € im Jahr.",
+      "Danach lohnen sich Strom, Handyvertrag und Versicherungen. Ein Wechsel dauert meist weniger als eine Stunde."
+     ]
+    ],
+    [
+     "Wofür sparen?",
+     [
+      "Ohne Notgroschen ist das dein erstes Ziel. Drei Monatsausgaben sind ein guter Richtwert. Hast du Schulden mit hohen Zinsen, bezahle sie zuerst ab."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Wie viel spart man bei der 52-Wochen-Challenge?",
+     "1.378 €, wenn du mit 1 € anfängst und jede Woche 1 € mehr zurücklegst."
+    ],
+    [
+     "Kann ich auch später im Jahr anfangen?",
+     "Ja. Starte einfach mit Woche 1 und spare 52 Wochen lang."
+    ],
+    [
+     "Was ist die Umschlag-Challenge?",
+     "Du beschriftest 100 Umschläge mit 1 bis 100 und füllst sie nach und nach mit diesem Betrag. Am Ende sind es 5.050 €."
+    ]
+   ],
+   "sources": [
+    [
+     "Eigene Berechnung von perldeals",
+     "https://perldeals.com/ueber-uns/"
+    ]
+   ],
+   "links": [
+    "/geld/ratgeber/notgroschen-tagesgeld/",
+    "/geld/ratgeber/tagesgeld-neukundenzinsen-januar-2027/",
+    "/wissen/streaming-abo-vergleich-2026/",
+    "/wissen/fitnessstudio-kosten-angebote-januar-2027/"
    ]
   }
  ]

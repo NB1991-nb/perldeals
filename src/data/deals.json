@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "hot-wheels-5er-pack-formel-1-spielzeugautos-im-massstab-1-64-s-z31k",
+      "asin": "B0FHKKZ31K",
+      "brand": "Hot Wheels",
+      "cat": "toys",
+      "now": 9.99,
+      "was": 12.99,
+      "title": {
+        "de": "Hot Wheels Formel-1-Autos, 5er-Pack, 1:64",
+        "en": "Hot Wheels Formula 1 toy cars, pack of 5, 1:64"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2027-01-01T11:22:00+01:00",
+      "checked": "2027-01-01T11:22:00+01:00",
+      "validUntil": "2027-01-06"
+    },
+    {
       "id": "zertifiziert-und-generalueberholt-amazon-echo-spot-2024-smarte-8xs2",
       "asin": "B0C2S68XS2",
       "brand": "Amazon",
