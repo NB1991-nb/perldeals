@@ -3,6 +3,272 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "zertifiziert-und-generalueberholt-amazon-echo-spot-2024-smarte-8xs2",
+      "asin": "B0C2S68XS2",
+      "brand": "Amazon",
+      "cat": "smarthome",
+      "now": 53.99,
+      "was": 106.99,
+      "title": {
+        "de": "Amazon Echo Spot (2024), generalüberholt, weiß",
+        "en": "Amazon Echo Spot (2024), refurbished, white"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2027-01-01T10:22:00+01:00",
+      "checked": "2027-01-01T10:22:00+01:00",
+      "validUntil": "2027-01-06"
+    },
+    {
+      "id": "amazon-echo-spot-neueste-generation-weiss-amazon-basics-e27-la-r8jc",
+      "asin": "B0GM2YR8JC",
+      "brand": "Amazon",
+      "cat": "smarthome",
+      "now": 70.98,
+      "was": 130.98,
+      "title": {
+        "de": "Amazon Echo Spot, weiß, mit smarter Lampe von Amazon Basics",
+        "en": "Amazon Echo Spot, white, with Amazon Basics smart bulb"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2027-01-01T10:22:00+01:00",
+      "checked": "2027-01-01T10:22:00+01:00",
+      "validUntil": "2027-01-06"
+    },
+    {
+      "id": "echo-spot-mit-alexa-weiss-philips-hue-white-smart-led-lampe-e2-8524",
+      "asin": "B0DWN28524",
+      "brand": "Amazon",
+      "cat": "smarthome",
+      "now": 76.22,
+      "was": 137.98,
+      "title": {
+        "de": "Amazon Echo Spot, weiß, mit smarter LED-Lampe Philips Hue White",
+        "en": "Amazon Echo Spot, white, with Philips Hue White smart LED bulb"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2027-01-01T10:22:00+01:00",
+      "checked": "2027-01-01T10:22:00+01:00",
+      "validUntil": "2027-01-06"
+    },
+    {
+      "id": "echo-spot-weiss-osram-smart-smarte-steckdose-mit-matter-funkti-p65r",
+      "asin": "B0FLK7P65R",
+      "brand": "Amazon",
+      "cat": "smarthome",
+      "now": 79.74,
+      "was": 137.98,
+      "title": {
+        "de": "Amazon Echo Spot, weiß, mit smarter Steckdose von Osram",
+        "en": "Amazon Echo Spot, white, with Osram smart plug"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2027-01-01T10:22:00+01:00",
+      "checked": "2027-01-01T10:22:00+01:00",
+      "validUntil": "2027-01-06"
+    },
+    {
+      "id": "echo-spot-weiss-philips-hue-white-e27-lampe-kompatibel-mit-ama-x6qj",
+      "asin": "B0DB2KX6QJ",
+      "brand": "Amazon",
+      "cat": "smarthome",
+      "now": 77.98,
+      "was": 134.98,
+      "title": {
+        "de": "Amazon Echo Spot, weiß, mit Lampe Philips Hue White E27",
+        "en": "Amazon Echo Spot, white, with Philips Hue White E27 bulb"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2027-01-01T10:22:00+01:00",
+      "checked": "2027-01-01T10:22:00+01:00",
+      "validUntil": "2027-01-06"
+    },
+    {
+      "id": "smart-beamer-kompatibel-mit-netflix-mini-projektor-mit-autofok-fv1p",
+      "asin": "B0HGFVFV1P",
+      "brand": "VOPLLS",
+      "cat": "smarthome",
+      "now": 149.97,
+      "was": 249.99,
+      "title": {
+        "de": "Voplls Mini-Beamer mit Autofokus, Full HD",
+        "en": "Voplls mini projector with autofocus, Full HD"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Yudidirect (Marketplace).",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by Yudidirect (marketplace)."
+      },
+      "added": "2027-01-01T10:22:00+01:00",
+      "checked": "2027-01-01T10:22:00+01:00",
+      "validUntil": "2027-01-10"
+    },
+    {
+      "id": "beamer-4k-mit-google-tv-netfilx-40w-audio-3000-ansi-64gb-fuer-phs8",
+      "asin": "B0HTJSPHS8",
+      "brand": "HEVNIX",
+      "cat": "smarthome",
+      "now": 239.98,
+      "was": 398.99,
+      "title": {
+        "de": "Beamer mit Google TV, Full HD, 64 GB, grau",
+        "en": "Projector with Google TV, Full HD, 64 GB, grey"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch YingShi-DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by YingShi-DE (marketplace)."
+      },
+      "added": "2027-01-01T10:22:00+01:00",
+      "checked": "2027-01-01T10:22:00+01:00",
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "smart-mini-beamer-4k-kompatibel-mit-netflix-dolby-audio-xuanpa-vyxq",
+      "asin": "B0HJ1ZVYXQ",
+      "brand": "XuanPad",
+      "cat": "smarthome",
+      "now": 129.98,
+      "was": 199.99,
+      "title": {
+        "de": "XuanPad Mini-Beamer mit Autofokus und WLAN",
+        "en": "XuanPad mini projector with autofocus and Wi-Fi"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch XuanPad Direct HT Store (Marketplace).",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by XuanPad Direct HT Store (marketplace)."
+      },
+      "added": "2027-01-01T10:22:00+01:00",
+      "checked": "2027-01-01T10:22:00+01:00",
+      "validUntil": "2027-01-11"
+    },
+    {
+      "id": "homemount-staender-fuer-echo-show-11-8-2025-iphone-12-weiss-ti-n1r1",
+      "asin": "B0GGH3N1R1",
+      "brand": "HomeMount",
+      "cat": "smarthome",
+      "now": 18.99,
+      "was": 26.99,
+      "title": {
+        "de": "HomeMount Ständer für Echo Show 8 und 11 (2025), weiß",
+        "en": "HomeMount stand for Echo Show 8 and 11 (2025), white"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Homemount (Marketplace).",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by Homemount (marketplace)."
+      },
+      "added": "2027-01-01T10:22:00+01:00",
+      "checked": "2027-01-01T10:22:00+01:00",
+      "validUntil": "2027-01-06"
+    },
+    {
+      "id": "pitelumeon-premium-staender-fuer-echo-show-15-1-und-2-generati-754q",
+      "asin": "B0F5X7754Q",
+      "brand": "Pitelumeon",
+      "cat": "smarthome",
+      "now": 49.99,
+      "was": 69,
+      "title": {
+        "de": "Pitelumeon Ständer für Echo Show 15 und 21, silber",
+        "en": "Pitelumeon stand for Echo Show 15 and 21, silver"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Game-Whitecow (Marketplace).",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by Game-Whitecow (marketplace)."
+      },
+      "added": "2027-01-01T10:22:00+01:00",
+      "checked": "2027-01-01T10:22:00+01:00",
+      "validUntil": "2027-01-06"
+    },
+    {
+      "id": "wowlink-mini-beamer-4k-unterstuetzt-smart-projektor-mit-wifi-6-ydz5",
+      "asin": "B0FWHKYDZ5",
+      "brand": "wowlink",
+      "cat": "smarthome",
+      "now": 59.99,
+      "was": 81.99,
+      "title": {
+        "de": "Wowlink Mini-Beamer mit WLAN und Bluetooth",
+        "en": "Wowlink mini projector with Wi-Fi and Bluetooth"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch JSC TRADIN (Marketplace).",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by JSC TRADIN (marketplace)."
+      },
+      "added": "2027-01-01T10:22:00+01:00",
+      "checked": "2027-01-01T10:22:00+01:00",
+      "validUntil": "2027-01-06"
+    },
+    {
+      "id": "amazon-ember-4-55-zoll",
+      "asin": "B0DFNM3XZ9",
+      "brand": "Amazon",
+      "cat": "tv",
+      "now": 509.99,
+      "was": 699.99,
+      "title": {
+        "de": "Amazon Ember 4 Fernseher, 55 Zoll, 4K, Fire TV",
+        "en": "Amazon Ember 4 TV, 55 inch, 4K, Fire TV"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2027-01-01T10:22:00+01:00",
+      "checked": "2027-01-01T10:22:00+01:00",
+      "validUntil": "2027-01-06"
+    },
+    {
+      "id": "aurzen-e1-mini-beamer-mit-offiziellem-netflix-smart-projektor-zpd9",
+      "asin": "B0H5W9ZPD9",
+      "brand": "Aurzen",
+      "cat": "smarthome",
+      "now": 99.99,
+      "was": 129.99,
+      "title": {
+        "de": "Aurzen E1 Mini-Beamer mit Netflix",
+        "en": "Aurzen E1 mini projector with Netflix"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Aurzen Direct (Marketplace).",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by Aurzen Direct (marketplace)."
+      },
+      "added": "2027-01-01T10:22:00+01:00",
+      "checked": "2027-01-01T10:22:00+01:00",
+      "validUntil": "2027-01-06"
+    },
+    {
+      "id": "aurzen-eazze-d1-smart-beamer-heimkino-mit-netflix-dolby-1080p-4yz2",
+      "asin": "B0D3T44YZ2",
+      "brand": "Aurzen",
+      "cat": "smarthome",
+      "now": 119.99,
+      "was": 149.99,
+      "title": {
+        "de": "Aurzen Eazze D1 Beamer mit Netflix, Full HD, Autofokus",
+        "en": "Aurzen Eazze D1 projector with Netflix, Full HD, autofocus"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Aurzen Direct (Marketplace).",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by Aurzen Direct (marketplace)."
+      },
+      "added": "2027-01-01T10:22:00+01:00",
+      "checked": "2027-01-01T10:22:00+01:00",
+      "validUntil": "2027-01-06"
+    },
+    {
       "id": "fduxud-akku-staubsauger-kabellos-650w-65kpa-80min-mit-hurrikan-2wc4",
       "asin": "B0GK6Q2WC4",
       "brand": "FDUXUD",
