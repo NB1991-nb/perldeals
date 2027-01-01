@@ -3,6 +3,63 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "echo-spot-weiss-amazon-basics-eu-smart-plug-funktionert-mit-al-z7t3",
+      "asin": "B0DDYBZ7T3",
+      "brand": "Amazon",
+      "cat": "smarthome",
+      "now": 70.98,
+      "was": 130.98,
+      "title": {
+        "de": "Amazon Echo Spot, weiß, mit smarter Steckdose von Amazon Basics",
+        "en": "Amazon Echo Spot, white, with Amazon Basics smart plug"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2027-01-01T14:22:00+01:00",
+      "checked": "2027-01-01T14:22:00+01:00",
+      "validUntil": "2027-01-06"
+    },
+    {
+      "id": "echo-spot-weiss-sengled-smart-plug-funktionert-mit-alexa-smart-q5rz",
+      "asin": "B0D9Y6Q5RZ",
+      "brand": "Amazon",
+      "cat": "smarthome",
+      "now": 74.37,
+      "was": 109.98,
+      "title": {
+        "de": "Amazon Echo Spot, weiß, mit smarter Steckdose von Sengled",
+        "en": "Amazon Echo Spot, white, with Sengled smart plug"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2027-01-01T14:22:00+01:00",
+      "checked": "2027-01-01T14:22:00+01:00",
+      "validUntil": "2027-01-06"
+    },
+    {
+      "id": "fitbeast-widerstandsbaender-set-5-level-pull-up-baender-fuer-k-ls84",
+      "asin": "B0D8PLLS84",
+      "brand": "FitBeast",
+      "cat": "sport",
+      "now": 19.99,
+      "was": 27.99,
+      "title": {
+        "de": "FitBeast Widerstandsbänder, 5 Stärken, für Klimmzüge",
+        "en": "FitBeast resistance bands, 5 levels, for pull-ups"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch YaHU Ltd. (Marketplace).",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = was-price per Amazon. Sold by YaHU Ltd. (marketplace)."
+      },
+      "added": "2027-01-01T14:22:00+01:00",
+      "checked": "2027-01-01T14:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
       "id": "anker-powerconf-konferenzlautsprecher-mikrofon-schwarz-verbess-7prl",
       "asin": "B07ZNT7PRL",
       "brand": "Anker",

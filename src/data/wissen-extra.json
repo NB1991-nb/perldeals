@@ -1432,40 +1432,30 @@
   },
   {
    "slug": "otto-versandkosten",
-   "title": "OTTO Versandkosten: Wann ist die Lieferung kostenlos?",
-   "desc": "OTTO Versandkosten 2026: 4,95 € pro Paket, Spedition 39,95 €, mit UP Basic ab 59,95 € gratis, UP Plus für 9,90 € im Jahr – alle Fakten laut OTTO.",
-   "lead": "Kurze Antwort: Ein Paket kostet bei OTTO normal 4,95 € Versand, Speditionsware 39,95 €. Mit dem kostenlosen UP Basic ist die Paketlieferung für Artikel von OTTO ab 59,95 € Bestellwert gratis. Mit UP Plus (einmalig 9,90 € für 12 Monate) sind Paketlieferungen ein Jahr lang kostenlos – Spedition und Artikel anderer Verkäufer sind davon ausgenommen.",
+   "title": "OTTO Versandkosten 2027: Ab wann ist die Lieferung gratis?",
+   "desc": "Bei OTTO kostet ein Paket 4,95 € und die Spedition 39,95 €. Mit dem kostenlosen UP Basic ist der Versand ab 59,95 € gratis, mit UP Plus ein Jahr lang für 9,90 €.",
+   "lead": "Ein Paket kostet bei OTTO 4,95 € Versand, große Ware mit der Spedition 39,95 €. Meldest du dich kostenlos bei UP Basic an, ist der Paketversand ab 59,95 € gratis. Mit UP Plus für 9,90 € im Jahr zahlst du für Pakete gar keinen Versand mehr.",
    "sections": [
     [
-     "Versandkosten im Überblick",
+     "Lohnt sich UP Plus?",
      [
-      "Paket: 4,95 €.",
-      "Spedition (große Artikel wie Möbel, Waschmaschinen): 39,95 €.",
-      "Bei anderen Marktplatz-Verkäufern stehen Versandart und -kosten auf der jeweiligen Produktseite."
+      "Zwei kleine Bestellungen kosten zusammen genau 9,90 € Versand. Ab der dritten im Jahr sparst du mit UP Plus.",
+      "Bestellst du meist für mehr als 59,95 €, reicht dir das kostenlose UP Basic."
      ]
     ],
     [
-     "Kostenlos liefern lassen",
+     "Wo die Gratis-Lieferung nicht gilt",
      [
-      "UP Basic: Paketversand für Artikel von OTTO ab 59,95 € Bestellwert kostenlos, darunter 4,95 €.",
-      "UP Plus: einmalig 9,90 € – dann 12 Monate kostenloser Paketversand.",
-      "Speditionsware und Artikel anderer Verkäufer sind von der Gratis-Lieferung ausgenommen."
+      "Bei Ware, die mit der Spedition kommt.",
+      "Bei Artikeln von anderen Verkäufern auf otto.de. Deren Versandkosten stehen auf der Produktseite."
      ]
     ],
     [
-     "Lieferzeiten",
+     "Wie schnell kommt die Lieferung?",
      [
-      "Pakete (Hermes) kommen laut OTTO in der Regel in 1–2 Werktagen (Mo–Sa).",
-      "Speditionsware von OTTO, wenn vorrätig: meist 2–3 Werktage.",
-      "Lieferung in einen PaketShop: Dort wird das Paket bis zu 7 Werktage aufbewahrt."
-     ]
-    ],
-    [
-     "Spar-Tipps",
-     [
-      "Bestellungen bündeln, um über 59,95 € zu kommen.",
-      "UP Plus lohnt sich ab etwa zwei Bestellungen unter dem Mindestwert pro Jahr.",
-      "Aktuelle OTTO-Gutscheine findest du auf unserer Gutscheinseite."
+      "Pakete brauchen laut OTTO meist ein bis zwei Werktage.",
+      "Große Ware ist meist nach zwei bis drei Werktagen da, wenn sie auf Lager ist.",
+      "Im PaketShop liegt dein Paket bis zu sieben Werktage."
      ]
     ]
    ],
@@ -1495,7 +1485,37 @@
     "/wissen/otto-gutschein-bestandskunden/",
     "/wissen/amazon-versandkosten-ohne-prime/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Was kostet der Versand bei OTTO?",
+    "cols": [
+     "Lieferung",
+     "Preis"
+    ],
+    "rows": [
+     [
+      "Paket",
+      "4,95 €"
+     ],
+     [
+      "Paket ab 59,95 € mit UP Basic",
+      "0 €"
+     ],
+     [
+      "Paket mit UP Plus",
+      "0 €"
+     ],
+     [
+      "UP Plus für 12 Monate",
+      "9,90 €"
+     ],
+     [
+      "Spedition (Möbel, Waschmaschine)",
+      "39,95 €"
+     ]
+    ]
+   },
+   "updated": "2027-01-01"
   },
   {
    "slug": "ikea-rueckgabe",
@@ -2118,31 +2138,36 @@
   },
   {
    "slug": "zalando-ruecksendung",
-   "title": "Zalando Rücksendung: Frist, Kosten und so geht's",
+   "title": "Zalando Rücksendung: Frist, Kosten und so geht’s",
    "desc": "Zalando gibt dir freiwillig 30 Tage Rückgaberecht ab Erhalt. Die Rücksendung ist mit Zalandos QR-Code oder Etikett kostenlos – auch für Partnerartikel innerhalb Deutschlands.",
-   "lead": "Kurze Antwort: Bei Zalando hast du neben dem gesetzlichen Widerrufsrecht von 14 Tagen ein freiwilliges Rückgaberecht von 30 Tagen ab Erhalt der Ware. Die Rücksendung ist kostenlos, wenn du den QR-Code oder das Rücksendeetikett von Zalando nutzt. Die Ware sollte nur anprobiert und möglichst in der Originalverpackung sein.",
+   "lead": "Bei Zalando kannst du Ware 30 Tage lang zurückschicken, gerechnet ab dem Tag, an dem sie bei dir ankommt. Das kostet nichts, wenn du den QR-Code oder das Etikett von Zalando nutzt. Anprobieren ist erlaubt, tragen nicht.",
    "sections": [
     [
-     "Fristen",
+     "So schickst du zurück",
      [
-      "Gesetzliches Widerrufsrecht: 14 Tage.",
-      "Freiwilliges Rückgaberecht von Zalando: 30 Tage ab Erhalt der Ware.",
-      "Die Ware darf nur so geprüft sein wie im Laden – also anprobiert, nicht getragen."
+      "Öffne in deinem Konto die Bestellung und melde die Rücksendung an.",
+      "Lass dir den QR-Code anzeigen oder drucke das Etikett aus.",
+      "Gib das Paket beim angegebenen Versanddienst ab.",
+      "Heb den Beleg auf, bis das Geld da ist."
      ]
     ],
     [
-     "Kosten",
+     "Was geht zurück, was nicht?",
      [
-      "Kostenlos mit dem Zalando-QR-Code bzw. -Etikett aus dem Lieferland.",
-      "Artikel von Zalando-Partnern: innerhalb Deutschlands ebenfalls kostenlos mit dem Zalando-Etikett."
+      "Du darfst die Sachen so prüfen wie im Laden, also anprobieren.",
+      "Getragene oder verschmutzte Ware kann Zalando ablehnen. Lass die Etiketten dran, bis du sicher bist."
      ]
     ],
     [
-     "So gehst du vor",
+     "Ware von Zalando-Partnern",
      [
-      "Rücksendung im Kundenkonto unter den Bestellungen anmelden.",
-      "QR-Code oder Etikett abrufen und Paket beim angegebenen Versanddienst abgeben.",
-      "Den Einlieferungsbeleg bis zur Erstattung aufheben."
+      "Manche Artikel verschickt ein Partnershop. Sie gehen auch dorthin zurück. Pack sie deshalb getrennt und nutze das passende Etikett."
+     ]
+    ],
+    [
+     "Auf Rechnung bezahlt?",
+     [
+      "Melde die Rücksendung vor dem Zahltag an. Dann zahlst du nur, was du behältst."
      ]
     ]
    ],
@@ -2172,32 +2197,60 @@
     "/wissen/geschenke-umtauschen-rechte/",
     "/wissen/otto-ruecksendung/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Das Wichtigste auf einen Blick",
+    "cols": [
+     "Frage",
+     "Antwort"
+    ],
+    "rows": [
+     [
+      "Frist",
+      "30 Tage nach Lieferung"
+     ],
+     [
+      "Gesetzliches Minimum",
+      "14 Tage"
+     ],
+     [
+      "Kosten mit Zalando-Etikett",
+      "0 €"
+     ],
+     [
+      "Ware von Partnern",
+      "ebenfalls 30 Tage und 0 €"
+     ],
+     [
+      "Geld zurück",
+      "meist nach etwa 14 Tagen"
+     ],
+     [
+      "Längere Frist zu Weihnachten 2026",
+      "keine"
+     ]
+    ]
+   },
+   "updated": "2027-01-01"
   },
   {
    "slug": "zalando-versandkosten",
-   "title": "Zalando Versandkosten: Ab wann ist der Versand gratis?",
+   "title": "Zalando Versandkosten 2027: Ab wann ist der Versand gratis?",
    "desc": "Bei Zalando ist der Versand ab 34,90 € Bestellwert kostenlos, darunter kostet er 4,90 €. Express-Lieferung: Kommt sie zu spät, gibt es die Expresskosten zurück.",
-   "lead": "Kurze Antwort: Zalando liefert ab einem Bestellwert von 34,90 € versandkostenfrei. Darunter zahlst du 4,90 € Versand. Bei der Express-Lieferung (innerhalb von 2 Werktagen) bekommst du die Versandkosten zurück, wenn Zalando zu spät liefert.",
+   "lead": "Zalando liefert ab 34,90 € Bestellwert kostenlos. Darunter zahlst du 4,90 € Versand. Die Rücksendung ist immer kostenlos, wenn du das Etikett oder den QR-Code von Zalando nutzt.",
    "sections": [
     [
-     "Standardversand",
+     "Express-Lieferung",
      [
-      "Kostenlos ab 34,90 € Bestellwert.",
-      "Unter 34,90 €: 4,90 € Versandkosten."
+      "Express kommt innerhalb von zwei Werktagen. Den Preis siehst du an der Kasse.",
+      "Kommt das Paket zu spät, bekommst du die Versandkosten zurück."
      ]
     ],
     [
-     "Express",
+     "Knapp unter 34,90 €?",
      [
-      "Lieferung innerhalb von 2 Werktagen.",
-      "Wird die Express-Frist verpasst, erstattet Zalando die Versandkosten."
-     ]
-    ],
-    [
-     "Tipp",
-     [
-      "Liegst du knapp unter 34,90 €, lohnt oft ein Kleinteil (Socken, Pflegemittel) statt 4,90 € Versand – zurückschicken ist ja kostenlos, aber dann kann die Grenze nachträglich unterschritten werden."
+      "Ein Paar Socken kostet oft kaum mehr als der Versand, und du hast etwas davon.",
+      "Bestell nichts nur zum Zurückschicken. Das kostet dich Zeit und produziert unnötige Wege."
      ]
     ]
    ],
@@ -2226,7 +2279,29 @@
     "/wissen/amazon-versandkosten-ohne-prime/",
     "/wissen/otto-versandkosten/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Versand bei Zalando",
+    "cols": [
+     "Lieferung",
+     "Preis"
+    ],
+    "rows": [
+     [
+      "Standard ab 34,90 €",
+      "kostenlos"
+     ],
+     [
+      "Standard unter 34,90 €",
+      "4,90 €"
+     ],
+     [
+      "Rücksendung",
+      "kostenlos"
+     ]
+    ]
+   },
+   "updated": "2027-01-01"
   },
   {
    "slug": "zalando-zahlungsarten",
@@ -2577,59 +2652,50 @@
   },
   {
    "slug": "versandkostenfrei-ab-vergleich",
-   "title": "Versandkostenfrei ab: 12 Shops im Vergleich",
-   "desc": "Klarer Sieger: Galaxus liefert schon ab 30 € gratis (sonst nur 3 €). Danach Zalando und ABOUT YOU (34,90 €), Amazon ohne Prime (49 €), dm (59 €), OTTO (59,95 €), MediaMarkt und Rossmann (69 €).",
-   "lead": "Kurze Antwort: Am frühesten gratis liefert Galaxus – ab 30 € Bestellwert, darunter kostet der Versand nur 3 €. Zalando und ABOUT YOU folgen mit 34,90 € (sonst 4,90 €), Amazon ohne Prime liefert ab 49 € gratis, dm mit Konto ab 59 €, OTTO mit UP Basic ab 59,95 €, MediaMarkt und Rossmann ab 69 €. Thalia verschickt jede Bestellung mit Buch kostenlos. Keinen Gratisversand haben ALTERNATE (7,99 €), notebooksbilliger (ab 5,99 €) und Lidl (5,95 €).",
+   "title": "Versandkostenfrei ab: 25 Shops im Vergleich 2027",
+   "desc": "Ab wann ist der Versand gratis? Shop Apotheke ab 19 €, H&M ab 25 €, Galaxus ab 30 €, Zalando ab 34,90 €, Amazon ab 49 €, MediaMarkt ab 69 €. Tabelle mit 25 Shops.",
+   "lead": "Am frühesten gratis liefern Shop Apotheke (ab 19 €), H&M für Mitglieder (ab 25 €), Tchibo (ab 29 €) und Galaxus (ab 30 €). Bei Amazon ohne Prime brauchst du 49 €, bei dm 59 €, bei OTTO 59,95 € und bei MediaMarkt und Rossmann 69 €. Lidl, IKEA, bonprix, Decathlon und notebooksbilliger schicken normale Pakete nie kostenlos.",
    "sections": [
     [
-     "Ranking: Gratisversand ab",
+     "So kommst du ohne Trick über die Grenze",
      [
-      "1. Galaxus: 30 € (sonst 3 €).",
-      "2. Zalando: 34,90 € (sonst 4,90 €).",
-      "2. ABOUT YOU: 34,90 € (sonst 4,90 €).",
-      "4. Amazon ohne Prime: 49 € (sonst 2,99–3,99 €).",
-      "5. dm mit Konto: 59 € (sonst 4,95 €).",
-      "6. OTTO mit UP Basic: 59,95 € (sonst 4,95 €).",
-      "7. OBI: 60 €, wenn alles 4,95-€-Paketware ist.",
-      "8. MediaMarkt: 69 € (sonst 4,99 €).",
-      "8. Rossmann: 69 € (sonst 4,95 €)."
+      "Sammle, was du sowieso brauchst, und bestelle einmal im Monat statt jede Woche.",
+      "Rechne nach: Ein Kleinteil für 6 €, das du nicht brauchst, kostet mehr als 4,95 € Versand.",
+      "Viele Läden liefern kostenlos in die Filiale. Das lohnt sich, wenn du dort eh vorbeikommst."
      ]
     ],
     [
-     "Sonderfälle",
+     "Darauf solltest du achten",
      [
-      "Thalia: mit mindestens einem Buch immer gratis, sonst ab über 30 €.",
-      "Coolblue: kleine Artikel per DHL immer gratis."
+      "Ein Gutschein kann dich wieder unter die Grenze bringen. Bei Deichmann und Douglas zählt der Betrag nach allen Rabatten.",
+      "Die Grenze gilt meist nur für Ware vom Shop selbst. Andere Verkäufer bei Amazon, OTTO oder MediaMarkt verlangen oft eigenen Versand.",
+      "Möbel und große Geräte kommen mit der Spedition. Dafür zahlst du fast immer extra."
      ]
     ],
     [
-     "Kein Gratisversand",
+     "Gratisversand mit Abo",
      [
-      "ALTERNATE: 7,99 € pro Paket.",
-      "notebooksbilliger: ab 5,99 €.",
-      "Lidl: 5,95 € pauschal (Lidl-Plus-Coupons möglich)."
-     ]
-    ],
-    [
-     "Mit Abo",
-     [
-      "Amazon Prime: Gratisversand ohne Mindestwert für Prime-Artikel.",
-      "OTTO UP Plus: 9,90 € für 12 Monate."
+      "OTTO UP Plus kostet 9,90 € für 12 Monate. Das lohnt sich ab der dritten kleinen Bestellung.",
+      "Amazon Prime lohnt sich nur für den Versand erst bei vielen kleinen Bestellungen im Jahr."
      ]
     ]
    ],
    "faq": [
     [
-     "Welcher Shop ist am frühesten versandkostenfrei?",
-     "Galaxus ab 30 €."
+     "Welcher Shop liefert am frühesten kostenlos?",
+     "In unserer Liste Shop Apotheke ab 19 €. Danach kommen H&M für Mitglieder ab 25 € und Tchibo ab 29 €."
     ],
     [
      "Ab wann liefert Amazon ohne Prime gratis?",
-     "Ab 49 € Bestellwert."
+     "Ab 49 € für Artikel, die Amazon verschickt. Bücher sind immer versandkostenfrei."
     ],
     [
-     "Welche Shops haben immer Gratisversand?",
-     "Coolblue (kleine Artikel) und Thalia (Bestellungen mit Buch)."
+     "Welche Shops liefern immer gratis?",
+     "Coolblue bei kleinen Artikeln. Thalia und Hugendubel, sobald ein Buch dabei ist."
+    ],
+    [
+     "Ist der Versand bei MediaMarkt ab 59 oder ab 69 € frei?",
+     "Auf der Versandseite nennt MediaMarkt 69 €. In älteren Hilfetexten stehen noch 59 €. Es gilt, was dir der Warenkorb anzeigt."
     ]
    ],
    "sources": [
@@ -2688,6 +2754,10 @@
     [
      "Lidl-Kundenservice: Versandkosten",
      "https://kundenservice.lidl.de/SelfServiceDE/s/article/Kategorie-ecommerce-Delivery-Welche-Versandkosten-fallen-an"
+    ],
+    [
+     "Cazanga: Mindestbestellwert in 25 Shops (Stand 16.11.2026)",
+     "https://www.cazanga.net/de/magazin/versandkostenfrei-ab-mindestbestellwert"
     ]
    ],
    "links": [
@@ -2700,7 +2770,143 @@
     "/wissen/mediamarkt-versandkosten/",
     "/wissen/thalia-versandkosten/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Ab wann ist der Versand gratis?",
+    "cols": [
+     "Shop",
+     "Gratis ab",
+     "Darunter"
+    ],
+    "rows": [
+     [
+      "Shop Apotheke",
+      "19 €",
+      "darunter 3,99 €, mit Rezept immer gratis"
+     ],
+     [
+      "H&M",
+      "25 €",
+      "darunter 4,99 €, nur für Mitglieder (Anmeldung kostenlos)"
+     ],
+     [
+      "Tchibo",
+      "29 €",
+      "darunter 5,95 €, Lieferung in die Filiale gratis"
+     ],
+     [
+      "Hugendubel",
+      "29 €",
+      "darunter 3,95 €, mit einem Buch immer gratis"
+     ],
+     [
+      "Galaxus",
+      "30 €",
+      "darunter 3 €"
+     ],
+     [
+      "Thalia",
+      "30 €",
+      "darunter 3,95 €, mit einem Buch immer gratis"
+     ],
+     [
+      "Zalando",
+      "34,90 €",
+      "darunter 4,90 €"
+     ],
+     [
+      "ABOUT YOU",
+      "34,90 €",
+      "darunter 4,90 €"
+     ],
+     [
+      "Douglas",
+      "34,95 €",
+      "darunter 4,95 €, Abholung in der Filiale gratis"
+     ],
+     [
+      "Deichmann",
+      "39 €",
+      "darunter 2,99 €, Abholung in der Filiale gratis"
+     ],
+     [
+      "zooplus",
+      "39 €",
+      "darunter 2,99 €, Mindestbestellwert 12 €"
+     ],
+     [
+      "Amazon ohne Prime",
+      "49 €",
+      "darunter 2,99 bis 3,99 €, Bücher immer gratis"
+     ],
+     [
+      "Müller",
+      "49 €",
+      "darunter 3,95 €, Abholung in der Filiale gratis"
+     ],
+     [
+      "Fressnapf",
+      "49 €",
+      "darunter 3,99 €, Abholung im Markt gratis"
+     ],
+     [
+      "dm",
+      "59 €",
+      "darunter 4,95 €, nur mit dm-Konto"
+     ],
+     [
+      "OTTO",
+      "59,95 €",
+      "darunter 4,95 €, nur mit UP Basic (kostenlos)"
+     ],
+     [
+      "OBI",
+      "60 €",
+      "nur, wenn alles normale Paketware ist"
+     ],
+     [
+      "MediaMarkt",
+      "69 €",
+      "darunter 4,99 €, Abholung im Markt gratis"
+     ],
+     [
+      "Rossmann",
+      "69 €",
+      "darunter 4,95 €, Lieferung in die Filiale gratis"
+     ],
+     [
+      "Coolblue",
+      "immer",
+      "gilt für kleine Artikel"
+     ],
+     [
+      "Lidl",
+      "nie",
+      "5,95 € pro Bestellung, außer mit Lidl-Plus-Coupon"
+     ],
+     [
+      "IKEA",
+      "nie",
+      "Paket ab 4,99 €, mit IKEA Family ab 3,99 €"
+     ],
+     [
+      "bonprix",
+      "nie",
+      "4,99 €, an den Hermes PaketShop 3,99 €"
+     ],
+     [
+      "notebooksbilliger",
+      "nie",
+      "Paket ab 5,99 €"
+     ],
+     [
+      "ALTERNATE",
+      "nie",
+      "7,99 € pro Paket"
+     ]
+    ]
+   },
+   "updated": "2027-01-01"
   },
   {
    "slug": "dm-versandkosten",
@@ -3771,41 +3977,30 @@
   },
   {
    "slug": "ikea-lieferkosten",
-   "title": "IKEA Lieferkosten 2026: Paket, Bordstein, Spedition",
+   "title": "IKEA Lieferkosten 2027: Paket, Bordstein, Spedition",
    "desc": "IKEA-Pakete kosten 4,99 € (unter 16 kg) bzw. 19,99 € (16–30 kg). Bordsteinlieferung ab 59 €, Spedition in den Raum deiner Wahl ab 89 €. Mindestbestellwert 15 €.",
-   "lead": "Kurze Antwort: Bei IKEA Deutschland kostet eine Paketlieferung 4,99 € unter 16 kg und 19,99 € von 16 bis 30 kg (IKEA Family: 3,99 € bzw. 18,99 €). Größeres kommt per Bordsteinkanten-Lieferung für 59 € (Family 49 €) oder per Spedition in einen Raum deiner Wahl ab 89 €. Der Mindestbestellwert liegt bei 15 €. Sofas ab 500 € liefert IKEA versandkostenfrei.",
+   "lead": "Ein IKEA-Paket unter 16 kg kostet 4,99 €, mit IKEA Family 3,99 €. Große Möbel bringt IKEA ab 59 € bis zur Bordsteinkante oder ab 89 € in die Wohnung. Du musst für mindestens 15 € bestellen.",
    "sections": [
     [
-     "Paket (ab 2 Werktagen)",
+     "Lohnt sich die Lieferung?",
      [
-      "Bis 60 × 60 × 120 cm.",
-      "Unter 16 kg: 4,99 € (Family/Business: 3,99 €).",
-      "16–30 kg: 19,99 € (Family/Business: 18,99 €)."
+      "Ein einzelnes Regal für 60 € wird mit Lieferung in die Wohnung mehr als doppelt so teuer. Frag lieber jemanden mit großem Auto oder bestell mehrere Möbel auf einmal.",
+      "IKEA Family ist kostenlos. Bei Möbeln bis 400 € sparst du damit 10 € Lieferkosten."
      ]
     ],
     [
-     "Bordsteinkante",
+     "Schneller geliefert",
      [
-      "Standard ab 3 Werktagen: 59 € (Family 49 €).",
-      "Express 1–2 Werktage: 89 € (Family 79 €).",
-      "Max. 100 kg und 1 m³ pro Bestellung; Ware kommt nur bis zur Bordsteinkante."
+      "Express in die Wohnung kostet 119 €, ab 1.000 € Warenwert 169 €.",
+      "Express bis zur Bordsteinkante kostet 89 €, mit IKEA Family 79 €."
      ]
     ],
     [
-     "Spedition in einen Raum deiner Wahl",
+     "Ausnahmen",
      [
-      "Bis 400 € Warenwert: 89 € (Family 79 €).",
-      "Bis 1.000 €: 99 €.",
-      "Ab 1.000 €: 159 €.",
-      "Express: 119 € bzw. 169 € ab 1.000 €."
-     ]
-    ],
-    [
-     "Sonderfälle",
-     [
-      "Sofas ab 500 € Warenwert: versandkostenfrei.",
-      "Inseln: pauschal 220 €.",
-      "Topfpflanzen und Lebensmittel nur zur Abholung."
+      "Kaufst du Sofas ab 500 €, ist der Versand gratis.",
+      "Auf Inseln kommen 220 € dazu, wenn eine Inselspedition liefert.",
+      "Topfpflanzen und Lebensmittel gibt es nur zum Abholen."
      ]
     ]
    ],
@@ -3835,7 +4030,48 @@
     "/wissen/ikea-rueckgabe/",
     "/gutscheine/ikea/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Was kostet die Lieferung?",
+    "cols": [
+     "Lieferung",
+     "Preis",
+     "Mit IKEA Family"
+    ],
+    "rows": [
+     [
+      "Paket unter 16 kg",
+      "4,99 €",
+      "mit IKEA Family 3,99 €"
+     ],
+     [
+      "Paket 16 bis 30 kg",
+      "19,99 €",
+      "mit IKEA Family 18,99 €"
+     ],
+     [
+      "Bis zur Bordsteinkante",
+      "59 €",
+      "mit IKEA Family 49 €"
+     ],
+     [
+      "In die Wohnung, Ware bis 400 €",
+      "89 €",
+      "mit IKEA Family 79 €"
+     ],
+     [
+      "In die Wohnung, Ware bis 1.000 €",
+      "99 €",
+      "kein Rabatt"
+     ],
+     [
+      "In die Wohnung, Ware ab 1.000 €",
+      "159 €",
+      "kein Rabatt"
+     ]
+    ]
+   },
+   "updated": "2027-01-01"
   },
   {
    "slug": "ikea-click-and-collect",
@@ -6134,53 +6370,52 @@
   },
   {
    "slug": "ebay-gebuehren-privat",
-   "title": "eBay Gebühren für Privatverkäufer 2026: In Deutschland kostenlos",
-   "desc": "Privat auf eBay.de in Deutschland zu verkaufen ist kostenlos: keine Verkaufsprovision, 320 Angebote pro Monat gratis, danach 0,50 €. Auslandsversand in Eigenregie kostet 5 %.",
-   "lead": "Kurze Antwort: Private Verkäufer zahlen auf eBay.de für Verkäufe innerhalb Deutschlands keine Verkaufsprovision. Pro Monat sind 320 Angebote gebührenfrei, jedes weitere kostet 0,50 €; dazu kommen 2.500 kostenlose Auktionen mit Startpreis bis 1 €. Kosten entstehen nur für Extras (z. B. Galerie Plus 0,75 €) und wenn du ins Ausland selbst verschickst (5 %).",
+   "title": "eBay-Gebühren für Privatverkäufer 2027: In Deutschland kostenlos",
+   "desc": "Privat bei eBay verkaufen kostet in Deutschland nichts. 320 Angebote im Monat sind frei, danach kostet jedes 0,50 €. Wann trotzdem Gebühren anfallen.",
+   "lead": "Wenn du privat bei eBay.de verkaufst und innerhalb Deutschlands verschickst, zahlst du keine Gebühren. 320 Angebote im Monat sind frei, jedes weitere kostet 0,50 €. Teurer wird es nur mit Extras oder wenn du selbst ins Ausland verschickst.",
    "sections": [
     [
-     "Grundgebühren",
+     "Auktionen ab 1 €",
      [
-      "Verkaufsprovision in Deutschland: 0 €.",
-      "320 Angebote/Monat gebührenfrei, danach 0,50 € je Angebot.",
-      "Zusätzlich 2.500 Auktionen/Monat gratis (Start max. 1 €, keine 1- oder 3-Tage-Auktionen).",
-      "Bis zu 24 Fotos kostenlos."
+      "Zusätzlich sind im Monat 2.500 Auktionen mit Startpreis 1 € frei. Auktionen über einen oder drei Tage zählen nicht dazu."
      ]
     ],
     [
-     "Kostenpflichtige Extras",
+     "Ins Ausland verkaufen",
      [
-      "Galerie Plus: 0,75 €.",
-      "Untertitel, zweite Kategorie, private Bieterliste: je 0,50 €."
+      "Mit „eBay Internationaler Versand“ fällt für dich keine Auslandsgebühr an. Du schickst das Paket nur innerhalb Deutschlands.",
+      "Verschickst du selbst ins Ausland, nimmt eBay 5 %."
      ]
     ],
     [
-     "Ausland",
+     "Was zahlt der Käufer?",
      [
-      "Mit eBay-Versand/internationalem Versand: keine Zusatzgebühr.",
-      "Eigener Auslandsversand: 5 %.",
-      "Währungsumrechnung: 3 %, ab 2. Dezember 2026 3,25 %."
+      "Nichts extra. Anders als bei Vinted kommt in Deutschland keine Gebühr für den Käuferschutz dazu."
      ]
     ]
    ],
    "faq": [
     [
      "Kostet privat verkaufen auf eBay etwas?",
-     "In Deutschland nicht – keine Provision, 320 Angebote gratis pro Monat."
+     "In Deutschland nicht. Auch der Käufer zahlt keine Gebühr extra."
     ],
     [
-     "Was kostet ein Angebot über dem Kontingent?",
-     "0,50 €."
+     "Was kostet ein Angebot über die 320 hinaus?",
+     "0,50 € pro Angebot."
     ],
     [
-     "Wann fallen Gebühren an?",
-     "Bei Extras, eigenem Auslandsversand (5 %) und Währungsumrechnung."
+     "Wann fallen trotzdem Gebühren an?",
+     "Bei Extras wie Galerie Plus, bei bezahlter Werbung, bei eigenem Versand ins Ausland und bei der Währungsumrechnung."
     ]
    ],
    "sources": [
     [
      "eBay: Gebühren für private Verkäufer",
      "https://www.ebay.de/help/selling/fees-credits-invoices/selling-fees?id=4822"
+    ],
+    [
+     "eBay: Gebühren im Vergleich mit anderen Anbietern (PDF, Stand 01.07.2026)",
+     "https://static.ebayinc.com/static/assets/Uploads/PressRoom/Local/eBay-Gegenueberstellung-eBay-vs-Mitbewerber.pdf?dl=1"
     ]
    ],
    "links": [
@@ -6189,7 +6424,45 @@
     "/wissen/sammlung-verkaufen/",
     "/wissen/alte-konsole-verkaufen/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Was kostet was?",
+    "cols": [
+     "Posten",
+     "Gebühr"
+    ],
+    "rows": [
+     [
+      "Verkauf in Deutschland",
+      "0 €"
+     ],
+     [
+      "Die ersten 320 Angebote im Monat",
+      "0 €"
+     ],
+     [
+      "Jedes weitere Angebot",
+      "0,50 €"
+     ],
+     [
+      "Galerie Plus",
+      "0,75 €"
+     ],
+     [
+      "Untertitel oder zweite Kategorie",
+      "je 0,50 €"
+     ],
+     [
+      "Selbst ins Ausland verschickt",
+      "5 %"
+     ],
+     [
+      "Währungsumrechnung (seit 2.12.2026)",
+      "3,25 %"
+     ]
+    ]
+   },
+   "updated": "2027-01-01"
   },
   {
    "slug": "ebay-vs-kleinanzeigen-verkaufen",
@@ -6254,27 +6527,26 @@
    "slug": "netflix-preise-2026",
    "title": "Netflix Preise 2027: Was kostet Netflix in Deutschland?",
    "desc": "Netflix kostet seit September 2026: Standard mit Werbung 6,99 €, Standard 15,99 €, Premium 21,99 € im Monat. Zusatzmitglieder 4,99 € (mit Werbung) bzw. 5,99 €.",
-   "lead": "Kurze Antwort: Nach der Preiserhöhung vom September 2026 kostet Netflix in Deutschland 6,99 € im Monat für „Standard mit Werbung“, 15,99 € für das werbefreie Standard-Abo und 21,99 € für Premium. Ein Zusatzmitglied kostet 4,99 € (mit Werbung) oder 5,99 € (ohne). Neukunden zahlen sofort die neuen Preise, Bestandskunden werden etwa einen Monat vorher per E-Mail informiert.",
+   "lead": "Netflix kostet in Deutschland 6,99 € im Monat mit Werbung, 15,99 € ohne Werbung und 21,99 € für Premium. Diese Preise gelten seit September 2026. Jedes Abo ist damit 2 € im Monat teurer als vorher.",
    "sections": [
     [
-     "Preise (Monat)",
+     "Was heißt das im Jahr?",
      [
-      "Standard mit Werbung: 6,99 € (vorher 4,99 €).",
-      "Standard: 15,99 € (vorher 13,99 €).",
-      "Premium: 21,99 € (vorher 19,99 €).",
-      "Zusatzmitglied mit Werbung: 4,99 €, ohne Werbung: 5,99 €."
+      "Mit Werbung zahlst du 83,88 € im Jahr, ohne Werbung 191,88 € und für Premium 263,88 €.",
+      "Der Wechsel von Standard auf Standard mit Werbung spart dir 108 € im Jahr."
      ]
     ],
     [
-     "Bestandskunden",
+     "Du hast schon ein Abo?",
      [
-      "Netflix informiert etwa einen Monat vor dem Rechnungsdatum, ab dem der neue Preis gilt."
+      "Netflix schreibt dir etwa einen Monat, bevor der neue Preis für dich gilt. Bis dahin kannst du wechseln oder kündigen."
      ]
     ],
     [
-     "Spar-Tipp",
+     "So zahlst du weniger",
      [
-      "Wer werbefrei schauen will, zahlt bei Disney+ Standard nur 10,99 € – siehe Vergleich."
+      "Kündige, wenn du gerade nichts schaust. Netflix hat keine lange Laufzeit, du kannst jederzeit wieder einsteigen.",
+      "Ohne Werbung ist Disney+ mit 10,99 € im Monat günstiger. Was sich für dich lohnt, zeigt unser Vergleich."
      ]
     ]
    ],
@@ -6304,7 +6576,42 @@
     "/wissen/streaming-abo-vergleich-2026/"
    ],
    "figures": [],
-   "updated": "2026-12-30"
+   "updated": "2027-01-01",
+   "table": {
+    "h": "Netflix-Preise im Monat",
+    "cols": [
+     "Abo",
+     "Preis",
+     "Vorher"
+    ],
+    "rows": [
+     [
+      "Standard mit Werbung",
+      "6,99 €",
+      "vorher 4,99 €"
+     ],
+     [
+      "Standard",
+      "15,99 €",
+      "vorher 13,99 €"
+     ],
+     [
+      "Premium",
+      "21,99 €",
+      "vorher 19,99 €"
+     ],
+     [
+      "Zusatzmitglied mit Werbung",
+      "4,99 €",
+      "für jemanden außerhalb deines Haushalts"
+     ],
+     [
+      "Zusatzmitglied ohne Werbung",
+      "5,99 €",
+      "für jemanden außerhalb deines Haushalts"
+     ]
+    ]
+   }
   },
   {
    "slug": "disney-plus-preise-2026",
