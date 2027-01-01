@@ -969,10 +969,10 @@
  },
  "deutschlandticket-2027-preis-kuendigen": {
   "enSlug": "deutschlandticket-2027-price-cancel",
-  "updated": "2026-12-29",
+  "updated": "2027-01-01",
   "title": "Deutschlandticket 2027: New Price, Where It Is Valid and How to Cancel",
-  "desc": "The Deutschlandticket costs 66.80 euros per month from January 2027. See where it is valid, how to cancel on time and what Deutsche Bahn customers must check by 31 December.",
-  "lead": "The Deutschlandticket costs 66.80 euros per month from 1 January 2027, up from 63 euros. If your subscription is with Deutsche Bahn and you did not agree to the new price, it ends on 31 December 2026. Until then you can reactivate it in the DB Navigator app.",
+  "desc": "The Deutschlandticket costs 66.80 euros per month in 2027. See where it is valid, how to cancel by the 10th and what to do if your Deutsche Bahn subscription ended.",
+  "lead": "The Deutschlandticket has cost 66.80 euros per month since 1 January 2027, up from 63 euros. If your subscription was with Deutsche Bahn and you did not agree to the new price, it ended on 31 December 2026. You then need to order a new one.",
   "table": {
    "h": "Deutschlandticket at a glance",
    "cols": [
@@ -1010,11 +1010,11 @@
   },
   "sections": [
    [
-    "Deutsche Bahn customers: check your subscription now",
+    "Deutsche Bahn customers: check that your ticket is still valid",
     [
-     "Deutsche Bahn asked customers to agree to the new price by 30 November 2026.",
-     "If the app shows Kündigung eingeleitet (cancellation started), tap Abo reaktivieren by 31 December 2026. After that you need to order a new subscription.",
-     "Did you order your ticket on or after 15 October 2026? Then you do not have to agree separately."
+     "Open the DB Navigator app and check that your ticket is shown.",
+     "If it is gone, order a new subscription from Deutsche Bahn or any other provider. The price is the same everywhere.",
+     "Only travel once the new ticket appears in your app."
     ]
    ],
    [

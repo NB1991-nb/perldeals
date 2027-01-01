@@ -7640,32 +7640,30 @@
   },
   {
    "slug": "dpd-paketpreise-2026",
-   "title": "DPD Paketpreise: Shop2Shop ab 3,59 €",
-   "desc": "DPD rechnet nach Größe (längste + kürzeste Seite): Shop2Shop XS 3,59 €, S 4,09 €, M 5,78 €, L 10,79 €. Zur Haustür (Classic, Abgabe im Shop) ab 5,15 €.",
-   "lead": "Kurze Antwort: DPD berechnet Pakete nach der Summe aus längster und kürzester Seite. Am günstigsten ist Shop2Shop (vom Paketshop in einen Paketshop): XS bis 35 cm 3,59 €, S bis 50 cm 4,09 €, M bis 70 cm 5,78 €, L bis 90 cm 10,79 €. Mit Zustellung an die Haustür (Classic, Abgabe im Paketshop) kostet es 5,15 €, 5,45 €, 6,95 € bzw. 10,95 €; XL bis 300 cm Gurtmaß 18,69 €.",
+   "title": "DPD Preise 2027: Was kostet ein Paket mit DPD?",
+   "desc": "DPD-Paket ab 3,59 €: alle Preise 2027 für Shop2Shop und Lieferung an die Haustür in einer Tabelle, dazu Maße, Gewicht und Spartipps.",
+   "lead": "Ein DPD-Paket kostet 2027 ab 3,59 €. Am günstigsten ist Shop2Shop, dabei holt der Empfänger das Paket im Paketshop ab. Mit Lieferung an die Haustür geht es bei 5,15 € los. Eine Erhöhung zum Jahreswechsel ist bisher nicht bekannt.",
    "sections": [
     [
-     "Shop2Shop",
+     "So misst du dein Paket",
      [
-      "XS (bis 35 cm): 3,59 €.",
-      "S (bis 50 cm): 4,09 €.",
-      "M (bis 70 cm): 5,78 €.",
-      "L (bis 90 cm): 10,79 €."
+      "Miss die längste und die kürzeste Seite und zähle beide zusammen. Beispiel: 40 x 30 x 20 cm ergibt 40 + 20 = 60 cm, also Größe M."
      ]
     ],
     [
-     "Classic (Haustür, Abgabe im Shop)",
+     "Was ist günstiger, DPD oder DHL?",
      [
-      "XS 5,15 € · S 5,45 € · M 6,95 € · L 10,95 € · XL 18,69 €.",
-      "Mit Abholung bei dir: ab 8,29 €."
+      "Das hängt vom Paket ab. DHL rechnet nach Gewicht, DPD nach Größe. Schwere, kleine Pakete sind bei DPD oft günstiger: Bis 20 kg gilt derselbe Preis.",
+      "Ein DHL-Paket bis 5 kg kostet 2027 online 7,69 €. Dasselbe Paket in Größe M kostet bei DPD 6,95 € bis zur Haustür."
      ]
     ],
     [
-     "Grenzen",
+     "Das solltest du wissen",
      [
-      "Paketshop-Abgabe: max. 20 kg, längste Seite 100 cm, Gurtmaß 250 cm.",
-      "Abholung: max. 31,5 kg, 175 cm, Gurtmaß 300 cm.",
-      "Inselzuschlag 15 €."
+      "Die Preise gelten nur, wenn du online bezahlst. Den QR-Code zeigst du im Paketshop.",
+      "Im Paketshop darf das Paket höchstens 20 kg wiegen und 100 cm lang sein.",
+      "Auf manche Inseln kostet die Lieferung extra.",
+      "Das Paket ist bei Lieferung an die Haustür bis 520 € versichert."
      ]
     ]
    ],
@@ -7691,7 +7689,43 @@
     "/wissen/dhl-paketpreise-2026/",
     "/wissen/hermes-paketpreise-2026/"
    ],
-   "figures": []
+   "figures": [],
+   "updated": "2027-01-01",
+   "table": {
+    "h": "DPD-Preise für Pakete in Deutschland",
+    "cols": [
+     "Größe",
+     "Shop zu Shop",
+     "Bis zur Haustür"
+    ],
+    "rows": [
+     [
+      "XS (bis 35 cm)",
+      "3,59 €",
+      "zur Haustür 5,15 €, mit Abholung 8,29 €"
+     ],
+     [
+      "S (bis 50 cm)",
+      "4,09 €",
+      "zur Haustür 5,45 €, mit Abholung 8,29 €"
+     ],
+     [
+      "M (bis 70 cm)",
+      "5,78 €",
+      "zur Haustür 6,95 €, mit Abholung 11,90 €"
+     ],
+     [
+      "L (bis 90 cm)",
+      "10,79 €",
+      "zur Haustür 10,95 €, mit Abholung 18,69 €"
+     ],
+     [
+      "XL (bis 300 cm Gurtmaß)",
+      "nicht möglich",
+      "zur Haustür 18,69 €, mit Abholung 26,00 €"
+     ]
+    ]
+   }
   },
   {
    "slug": "guenstigster-paketdienst-2026",
@@ -14607,8 +14641,8 @@
   {
    "slug": "deutschlandticket-2027-preis-kuendigen",
    "title": "Deutschlandticket 2027: Preis, Kündigung und Bahn-Frist",
-   "desc": "Ab Januar 2027 kostet das Deutschlandticket 66,80 € statt 63 €. Bahn-Abos ohne Zustimmung enden am 31. Dezember. So reaktivierst oder kündigst du rechtzeitig.",
-   "lead": "Das Deutschlandticket kostet ab dem 1. Januar 2027 66,80 € im Monat, bisher sind es 63 €. Hast du dein Abo bei der Deutschen Bahn und der Erhöhung nicht zugestimmt, endet es am 31. Dezember 2026. Bis dahin kannst du es im DB Navigator oder im Aboportal noch reaktivieren.",
+   "desc": "Das Deutschlandticket kostet 2027 im Monat 66,80 €. So kündigst du bis zum 10., so geht es weiter, wenn dein Bahn-Abo am 31. Dezember geendet hat.",
+   "lead": "Das Deutschlandticket kostet seit dem 1. Januar 2027 66,80 € im Monat, vorher waren es 63 €. Hattest du dein Abo bei der Deutschen Bahn und der Erhöhung nicht zugestimmt, ist es am 31. Dezember 2026 ausgelaufen. Dann musst du ein neues Abo bestellen, wenn du weiterfahren willst.",
    "sections": [
     [
      "Was kostet das Ticket 2027?",
@@ -14619,12 +14653,12 @@
      ]
     ],
     [
-     "Bahn-Kunden: bis 31. Dezember prüfen",
+     "Dein Bahn-Abo ist ausgelaufen?",
      [
-      "Die Bahn hat eine Zustimmung zum neuen Preis verlangt, die Frist dafür lief am 30. November 2026 ab.",
-      "Steht bei deinem Abo „Kündigung eingeleitet“, kannst du es bis zum 31. Dezember 2026 über „Abo reaktivieren“ fortsetzen.",
-      "Hast du dein Ticket erst ab dem 15. Oktober 2026 bestellt, brauchst du nicht extra zuzustimmen.",
-      "Bei anderen Anbietern gelten eigene Abläufe. Sieh dort in der App oder in der Mail zum neuen Preis nach."
+      "Die Bahn wollte bis zum 30. November 2026 eine Zustimmung zum neuen Preis. Wer nicht zugestimmt und bis zum 31. Dezember nicht reaktiviert hat, hat seit dem 1. Januar kein gültiges Ticket mehr.",
+      "1. Öffne den DB Navigator und prüfe, ob dein Ticket noch angezeigt wird.",
+      "2. Ist es weg, bestelle dort oder bei einem anderen Anbieter ein neues Abo. Der Preis ist überall gleich.",
+      "3. Fahr erst los, wenn du das neue Ticket in der App siehst."
      ]
     ],
     [
@@ -14653,12 +14687,12 @@
    ],
    "faq": [
     [
-     "Wie viel kostet das Deutschlandticket ab Januar 2027?",
+     "Wie viel kostet das Deutschlandticket 2027?",
      "66,80 € im Monat."
     ],
     [
-     "Mein Bahn-Abo ist gekündigt, was kann ich tun?",
-     "Bis zum 31. Dezember 2026 kannst du es im DB Navigator oder im Aboportal reaktivieren. Danach musst du neu bestellen."
+     "Mein Bahn-Abo ist ausgelaufen, was kann ich tun?",
+     "Bestelle ein neues Abo bei der Bahn oder einem anderen Anbieter. Reaktivieren ging nur bis zum 31. Dezember 2026."
     ],
     [
      "Bis wann muss ich kündigen?",
@@ -14691,7 +14725,7 @@
     "/wissen/e-scooter-regeln-2027/"
    ],
    "figures": [],
-   "updated": "2026-12-30",
+   "updated": "2027-01-01",
    "table": {
     "h": "Deutschlandticket 2027 auf einen Blick",
     "cols": [
@@ -14701,14 +14735,14 @@
     ],
     "rows": [
      [
-      "Preis ab Januar",
+      "Preis 2027",
       "66,80 €",
-      "im Monat, bisher 63 €"
+      "im Monat, vorher 63 €"
      ],
      [
       "Preis im Jahr",
       "801,60 €",
-      "bisher 756 €"
+      "2026 waren es 756 €"
      ],
      [
       "Jobticket",

@@ -3,6 +3,272 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "fduxud-akku-staubsauger-kabellos-650w-65kpa-80min-mit-hurrikan-2wc4",
+      "asin": "B0GK6Q2WC4",
+      "brand": "FDUXUD",
+      "cat": "home",
+      "now": 119.99,
+      "was": 209.99,
+      "title": {
+        "de": "FDUXUD Akku-Staubsauger, kabellos, bis 80 Minuten",
+        "en": "FDUXUD cordless vacuum cleaner, up to 80 minutes"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch JINMING-EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by JINMING-EU (marketplace)."
+      },
+      "added": "2027-01-01T08:22:00+01:00",
+      "checked": "2027-01-01T08:22:00+01:00",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": "severin-wasserkocher-1-5-l-kalkfilter-1-hand-bedienung-2200w-s-xklj",
+      "asin": "B06WVCXKLJ",
+      "brand": "SEVERIN",
+      "cat": "kitchen",
+      "now": 18.49,
+      "was": 29.99,
+      "title": {
+        "de": "Severin Wasserkocher, 1,5 l, schwarz",
+        "en": "Severin kettle, 1.5 l, black"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2027-01-01T08:22:00+01:00",
+      "checked": "2027-01-01T08:22:00+01:00",
+      "validUntil": "2027-01-06"
+    },
+    {
+      "id": "tcl-43v6d-43-zoll-4k-uhd-smart-tv-fire-tv-hdr10-dolby-atmos-dt-cgbb",
+      "asin": "B0GQHTCGBB",
+      "brand": "TCL",
+      "cat": "tv",
+      "now": 279,
+      "was": 399,
+      "title": {
+        "de": "TCL 43V6D Fernseher, 43 Zoll, 4K, Fire TV",
+        "en": "TCL 43V6D TV, 43 inch, 4K, Fire TV"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2027-01-01T08:22:00+01:00",
+      "checked": "2027-01-01T08:22:00+01:00",
+      "validUntil": "2027-01-06"
+    },
+    {
+      "id": "procase-sammelkarten-album-mit-fenster-fuer-216-toploader-9-ta-ryc1",
+      "asin": "B0H2L9RYC1",
+      "brand": "ProCase",
+      "cat": "toys",
+      "now": 16.14,
+      "was": 22.99,
+      "title": {
+        "de": "ProCase Sammelkarten-Album für 216 Toploader",
+        "en": "ProCase trading card binder for 216 toploaders"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch ChangBo Store (Marketplace).",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by ChangBo Store (marketplace)."
+      },
+      "added": "2027-01-01T08:22:00+01:00",
+      "checked": "2027-01-01T08:22:00+01:00",
+      "validUntil": "2027-01-07"
+    },
+    {
+      "id": "tcl-43v5d-qled-43-zoll-fernseher-full-hd-hdr-smart-tv-fire-tv-bjxk",
+      "asin": "B0GYSYBJXK",
+      "brand": "TCL",
+      "cat": "tv",
+      "now": 219,
+      "was": 299,
+      "title": {
+        "de": "TCL 43V5D QLED-Fernseher, 43 Zoll, Full HD, Fire TV",
+        "en": "TCL 43V5D QLED TV, 43 inch, Full HD, Fire TV"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2027-01-01T08:22:00+01:00",
+      "checked": "2027-01-01T08:22:00+01:00",
+      "validUntil": "2027-01-06"
+    },
+    {
+      "id": "krups-coffee-crush-extra-kaffeevollautomat-nur-15-cm-breit-bei-w6hj",
+      "asin": "B0G954W6HJ",
+      "brand": "KRUPS",
+      "cat": "kitchen",
+      "now": 329.99,
+      "was": 439.99,
+      "title": {
+        "de": "Krups Coffee Crush Extra Kaffeevollautomat, 15 cm breit, beige",
+        "en": "Krups Coffee Crush Extra bean-to-cup coffee machine, 15 cm wide, beige"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2027-01-01T08:22:00+01:00",
+      "checked": "2027-01-01T08:22:00+01:00",
+      "validUntil": "2027-01-06"
+    },
+    {
+      "id": "krups-coffee-crush-extra-kaffeevollautomat-nur-15-cm-breit-sch-5bzb",
+      "asin": "B0G94Z5BZB",
+      "brand": "KRUPS",
+      "cat": "kitchen",
+      "now": 329.99,
+      "was": 439.99,
+      "title": {
+        "de": "Krups Coffee Crush Extra Kaffeevollautomat, 15 cm breit, schwarz",
+        "en": "Krups Coffee Crush Extra bean-to-cup coffee machine, 15 cm wide, black"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2027-01-01T08:22:00+01:00",
+      "checked": "2027-01-01T08:22:00+01:00",
+      "validUntil": "2027-01-06"
+    },
+    {
+      "id": "philips-airfryer-dual-basket-3000-serie-heissluftfritteuse-sch-msgl",
+      "asin": "B0CQMDMSGL",
+      "brand": "PHILIPS",
+      "cat": "kitchen",
+      "now": 103.99,
+      "was": 139,
+      "title": {
+        "de": "Philips Airfryer 3000 mit 2 Körben, 9 l, schwarz",
+        "en": "Philips Airfryer 3000 dual basket, 9 l, black"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2027-01-01T08:22:00+01:00",
+      "checked": "2027-01-01T08:22:00+01:00",
+      "validUntil": "2027-01-13"
+    },
+    {
+      "id": "nesture-bettwaesche-135x200-2teilig-mikrofaser-gestreift-schwa-sfkx",
+      "asin": "B0DSZJSFKX",
+      "brand": "Nesture",
+      "cat": "home",
+      "now": 14.99,
+      "was": 19.99,
+      "title": {
+        "de": "Nesture Bettwäsche, gestreift, schwarz, 135 x 200 cm, 2-teilig",
+        "en": "Nesture striped bedding set, black, 135 x 200 cm, 2 pieces"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Eco Nesture (Marketplace).",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = was-price per Amazon. Sold by Eco Nesture (marketplace)."
+      },
+      "added": "2027-01-01T08:22:00+01:00",
+      "checked": "2027-01-01T08:22:00+01:00",
+      "validUntil": "2027-01-07"
+    },
+    {
+      "id": "philips-pureprotect-500",
+      "asin": "B0H6JH1B5F",
+      "brand": "PHILIPS",
+      "cat": "home",
+      "now": 59.99,
+      "was": 79.99,
+      "title": {
+        "de": "Philips PureProtect 500 Luftreiniger, bis 25 m², beige",
+        "en": "Philips PureProtect 500 air purifier, up to 25 m², beige"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2027-01-01T08:22:00+01:00",
+      "checked": "2027-01-01T08:22:00+01:00",
+      "validUntil": "2027-01-13"
+    },
+    {
+      "id": "tcl-32v5d-qled-32-zoll-fernseher-full-hd-hdr-smart-tv-fire-tv-dbnh",
+      "asin": "B0GYSZDBNH",
+      "brand": "TCL",
+      "cat": "tv",
+      "now": 179,
+      "was": 229,
+      "title": {
+        "de": "TCL 32V5D QLED-Fernseher, 32 Zoll, Full HD, Fire TV",
+        "en": "TCL 32V5D QLED TV, 32 inch, Full HD, Fire TV"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2027-01-01T08:22:00+01:00",
+      "checked": "2027-01-01T08:22:00+01:00",
+      "validUntil": "2027-01-06"
+    },
+    {
+      "id": "lamicall-tablet-staender-hoehenverstellbar-tablet-halterung-ta-pxdr",
+      "asin": "B0HJGXPXDR",
+      "brand": "Lamicall",
+      "cat": "computer",
+      "now": 18.97,
+      "was": 23.99,
+      "title": {
+        "de": "Lamicall Tablet-Ständer, höhenverstellbar",
+        "en": "Lamicall height-adjustable tablet stand"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch LA-Malta-Store (Marketplace).",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by LA-Malta-Store (marketplace)."
+      },
+      "added": "2027-01-01T08:22:00+01:00",
+      "checked": "2027-01-01T08:22:00+01:00",
+      "validUntil": "2027-01-10"
+    },
+    {
+      "id": "121-teile-3d-elektrische-eisenbahn-fuer-kinder-612-jahre-train-kqdy",
+      "asin": "B0H3KDKQDY",
+      "brand": "Neikko",
+      "cat": "toys",
+      "now": 55.09,
+      "was": 69.99,
+      "title": {
+        "de": "Elektrische 3D-Eisenbahn für Kinder, 121 Teile, mit Licht und Ton",
+        "en": "Electric 3D train set for children, 121 pieces, with light and sound"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Mefirt-Offical (Marketplace).",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by Mefirt-Offical (marketplace)."
+      },
+      "added": "2027-01-01T08:22:00+01:00",
+      "checked": "2027-01-01T08:22:00+01:00",
+      "validUntil": "2027-01-14"
+    },
+    {
+      "id": "ea-sports-fc-27-standard-edition-nintendo-switch-spielkarte-i-t17c",
+      "asin": "B0H7K5T17C",
+      "brand": "Electronic Arts",
+      "cat": "computer",
+      "now": 47.75,
+      "was": 59.99,
+      "title": {
+        "de": "EA Sports FC 27 für Nintendo Switch",
+        "en": "EA Sports FC 27 for Nintendo Switch"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch mb-shop24 (Marketplace).",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by mb-shop24 (marketplace)."
+      },
+      "added": "2027-01-01T08:22:00+01:00",
+      "checked": "2027-01-01T08:22:00+01:00",
+      "validUntil": "2027-01-06"
+    },
+    {
       "id": "powerbank-fuer-magsafe-12000mah-externe-handyakkus-22-5w-mit-s-q6lq",
       "asin": "B0HMC8Q6LQ",
       "brand": "Eissix",
