@@ -3,6 +3,101 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "anker-powerconf-konferenzlautsprecher-mikrofon-schwarz-verbess-7prl",
+      "asin": "B07ZNT7PRL",
+      "brand": "Anker",
+      "cat": "smarthome",
+      "now": 68.99,
+      "was": 109.99,
+      "title": {
+        "de": "Anker PowerConf Konferenzlautsprecher, schwarz",
+        "en": "Anker PowerConf conference speaker, black"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch AnkerDirect DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by AnkerDirect DE (marketplace)."
+      },
+      "added": "2027-01-01T13:22:00+01:00",
+      "checked": "2027-01-01T13:22:00+01:00",
+      "validUntil": "2027-01-06"
+    },
+    {
+      "id": "avalon-hill-heroquest-first-light-26-7-cm-x-6-3-cm-mehrere-far-w4vl",
+      "asin": "B0DJDCW4VL",
+      "brand": "Avalon Hill",
+      "cat": "toys",
+      "now": 29.3,
+      "was": 44.99,
+      "title": {
+        "de": "HeroQuest First Light Brettspiel von Avalon Hill",
+        "en": "HeroQuest First Light board game by Avalon Hill"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2027-01-01T13:22:00+01:00",
+      "checked": "2027-01-01T13:22:00+01:00",
+      "validUntil": "2027-01-02"
+    },
+    {
+      "id": "fanttik-nb10-nano-tragbarer-akku-drucksprueher-2-1-gallonen-ta-nnpm",
+      "asin": "B0GF7VNNPM",
+      "brand": "Fanttik",
+      "cat": "garden",
+      "now": 89.99,
+      "was": 138.99,
+      "title": {
+        "de": "Fanttik NB10 Nano Akku-Drucksprüher mit LED-Anzeige",
+        "en": "Fanttik NB10 Nano cordless pressure sprayer with LED display"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Fanttik Innovation Germany (Marketplace).",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by Fanttik Innovation Germany (marketplace)."
+      },
+      "added": "2027-01-01T13:22:00+01:00",
+      "checked": "2027-01-01T13:22:00+01:00",
+      "validUntil": "2027-01-04"
+    },
+    {
+      "id": "akku-staubsauger-kabellos-90min-650w-55kpa-fuer-tierhaare-tepp-zjs4",
+      "asin": "B0HTDKZJS4",
+      "brand": "SunSare",
+      "cat": "home",
+      "now": 139.99,
+      "was": 209.99,
+      "title": {
+        "de": "Akku-Staubsauger, kabellos, bis 90 Minuten",
+        "en": "Cordless vacuum cleaner, up to 90 minutes"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Youkefe (Marketplace).",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by Youkefe (marketplace)."
+      },
+      "added": "2027-01-01T13:22:00+01:00",
+      "checked": "2027-01-01T13:22:00+01:00",
+      "validUntil": "2027-01-06"
+    },
+    {
+      "id": "lehmann-kuechenmaschine-mit-beheizbarer-5-l-schuessel-bis-45-c-ph64",
+      "asin": "B0FDWYPH64",
+      "brand": "LEHMANN",
+      "cat": "kitchen",
+      "now": 99.99,
+      "was": 129.99,
+      "title": {
+        "de": "Lehmann Küchenmaschine mit beheizbarer 5-Liter-Schüssel",
+        "en": "Lehmann stand mixer with heated 5-litre bowl"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 01.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Lehmann HG (Marketplace).",
+        "en": "Amazon price via Amazon API on 01.01.2027; reference = list price (RRP) per Amazon. Sold by Lehmann HG (marketplace)."
+      },
+      "added": "2027-01-01T13:22:00+01:00",
+      "checked": "2027-01-01T13:22:00+01:00",
+      "validUntil": "2027-01-06"
+    },
+    {
       "id": "hot-wheels-5er-pack-formel-1-spielzeugautos-im-massstab-1-64-s-z31k",
       "asin": "B0FHKKZ31K",
       "brand": "Hot Wheels",
