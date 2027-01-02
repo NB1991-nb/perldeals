@@ -1,0 +1,192 @@
+{
+ "ninja": {
+  "intro": "Alle Ninja-Geräte, die gerade günstiger sind, auf einen Blick. Dazu gehören Heißluftfritteusen wie MAX PRO, Dual Zone und Double Stack, aber auch Wasserkocher und Eismaschinen.",
+  "tips": [
+   "Vergleiche die Modellnummer. Ninja verkauft sehr ähnliche Geräte mit verschiedener Ausstattung.",
+   "MAX PRO hat einen Korb. Dual Zone und FlexDrawer haben zwei Bereiche. Double Stack stapelt zwei Körbe übereinander.",
+   "Viele Farben haben eigene Preise. Kupfer oder Grau kann billiger sein als Schwarz.",
+   "Prüfe auf der Dealseite den Preisverlauf, bevor du kaufst."
+  ],
+  "faq": [
+   [
+    "Welche Ninja Heißluftfritteuse passt zu mir?",
+    "Für ein bis zwei Personen reicht ein Gerät mit einem Korb und rund 5 bis 6 Litern. Für Familien passt ein Modell mit zwei Körben und 9,5 Litern."
+   ],
+   [
+    "Wann sind Ninja-Geräte am günstigsten?",
+    "Große Rabatte gibt es oft rund um den Prime Day, den Black Friday und im Januar. Ob der Preis wirklich gut ist, zeigt der Preisverlauf."
+   ]
+  ]
+ },
+ "jbl": {
+  "intro": "JBL-Lautsprecher, Kopfhörer und Gaming-Headsets, die gerade reduziert sind. Vergleiche vor dem Kauf die genaue Modellnummer, denn Vorgänger sind oft viel günstiger.",
+  "tips": [
+   "Flip ist die handliche Box für unterwegs. Charge ist größer und lädt auch dein Handy.",
+   "Tune ist die günstige Kopfhörer-Reihe, Live und Tour kosten mehr.",
+   "Quantum heißt die Reihe für Spieler. Achte darauf, ob das Headset Kabel oder Funk hat.",
+   "Die Zahl am Ende steht für die Generation. Eine ältere reicht vielen völlig aus."
+  ],
+  "faq": [
+   [
+    "JBL Flip oder Charge?",
+    "Nimm die Flip, wenn die Box in den Rucksack soll. Die Charge ist schwerer, hält länger durch und klingt kräftiger."
+   ],
+   [
+    "Sind JBL-Boxen wasserdicht?",
+    "Die meisten tragbaren Modelle sind gegen Wasser geschützt. Den genauen Schutz nennt die IP-Angabe, zum Beispiel IP68."
+   ]
+  ]
+ },
+ "bose": {
+  "intro": "Bose ist selten billig, aber regelmäßig reduziert. Hier siehst du, welche Kopfhörer, Lautsprecher und Soundbars gerade weniger kosten.",
+  "tips": [
+   "QuietComfort ist die Reihe mit Geräuschunterdrückung. Ultra ist die teurere Ausführung davon.",
+   "QuietComfort SC ist der QuietComfort-Kopfhörer mit weicher Tasche statt festem Etui.",
+   "SoundLink heißen die tragbaren Boxen.",
+   "Schau dir bei Bose immer den Preisverlauf an. Die gleichen Rabatte kommen oft wieder."
+  ],
+  "faq": [
+   [
+    "Was ist der Unterschied zwischen QuietComfort und QuietComfort Ultra?",
+    "Die Ultra-Modelle sind die Spitzenreihe mit räumlichem Klang. Wer vor allem Ruhe will, kommt mit dem normalen QuietComfort gut aus."
+   ],
+   [
+    "Lohnt sich ein älteres Bose-Modell?",
+    "Ja, oft. Die Geräuschunterdrückung ist schon länger sehr gut. Prüfe nur, ob es noch Ohrpolster zum Nachkaufen gibt."
+   ]
+  ]
+ },
+ "soundcore": {
+  "intro": "Soundcore ist die Audio-Marke von Anker. Die Kopfhörer und Boxen sind günstig und oft zusätzlich reduziert. Hier siehst du die aktuellen Angebote.",
+  "tips": [
+   "P20i, P30i und P31i sind kleine Ohrhörer. Die höheren Zahlen haben eine Geräuschunterdrückung.",
+   "Q20i ist ein Kopfhörer, der das ganze Ohr umschließt, ebenfalls mit Geräuschunterdrückung.",
+   "Bei den Boxen gilt: Mini und Select Go für die Tasche, Boom für draußen und Partys.",
+   "Warte nicht zu lange. Die Rabatte laufen oft nur wenige Tage."
+  ],
+  "faq": [
+   [
+    "Ist Soundcore das Gleiche wie Anker?",
+    "Soundcore gehört zu Anker. Ladegeräte heißen Anker, Kopfhörer und Boxen heißen Soundcore."
+   ],
+   [
+    "Welcher Soundcore-Kopfhörer hat Geräuschunterdrückung?",
+    "Zum Beispiel P30i, P31i und Q20i. Beim P20i fehlt sie."
+   ]
+  ]
+ },
+ "roborock": {
+  "intro": "Roborock-Saugroboter von der günstigen Q-Reihe bis zum flachen Saros. Hier siehst du, welche Modelle gerade reduziert sind und ob der Preis wirklich gut ist.",
+  "tips": [
+   "Q7 ist die günstige Reihe. Qrevo hat drehende Wischmopps und eine Station, die mehr selbst macht. Saros ist die teuerste Reihe.",
+   "Miss die Höhe unter Sofa und Bett. Flache Modelle wie der Saros 10R kommen weiter drunter.",
+   "Hohe Pascal-Zahlen klingen gut. Auf Hartboden merkst du ab etwa 8.000 Pa kaum noch einen Unterschied.",
+   "Rechne Staubbeutel und Reinigungsmittel mit ein. Sets enthalten sie oft schon."
+  ],
+  "faq": [
+   [
+    "Welcher Roborock lohnt sich für die meisten?",
+    "Ein Qrevo ist ein guter Mittelweg: Er saugt, wischt und reinigt die Mopps in der Station. Wer nur saugen will, spart mit der Q-Reihe viel Geld."
+   ],
+   [
+    "Wann ist Roborock am günstigsten?",
+    "Starke Rabatte gibt es oft rund um Prime Day und Black Friday. Auch wenn ein Nachfolger kommt, fällt der Preis des alten Modells."
+   ]
+  ]
+ },
+ "lego": {
+  "intro": "LEGO-Sets kosten bei Händlern oft weniger als im LEGO Store. Hier siehst du alle Sets, die gerade reduziert sind, von City bis Star Wars.",
+  "tips": [
+   "Die Setnummer ist eindeutig. Mit ihr vergleichst du Preise am schnellsten.",
+   "Rabatte von 30 Prozent sind bei vielen Sets normal. Ein kleinerer Rabatt lohnt nur bei Sets, die selten billiger werden.",
+   "LEGO nimmt Sets nach einiger Zeit aus dem Programm. Danach steigen die Preise oft.",
+   "Achte auf die Altersangabe. 18+ steht für große Sets mit vielen Teilen, nicht für ungeeignete Inhalte."
+  ],
+  "faq": [
+   [
+    "Wo ist LEGO am günstigsten?",
+    "Meist bei Amazon, großen Händlern und Spielzeugläden im Angebot. Der LEGO Store lohnt sich eher wegen Geschenken zum Einkauf und Punkten."
+   ],
+   [
+    "Kann ich LEGO-Sets später mit Gewinn verkaufen?",
+    "Manche Sets steigen nach dem Ende der Produktion im Wert. Sicher ist das nicht, und die Gebühren beim Verkauf gehen davon ab."
+   ]
+  ]
+ },
+ "playmobil": {
+  "intro": "PLAYMOBIL ist oft stark reduziert, vor allem ältere Themenwelten. Hier findest du alle Sets, die gerade weniger kosten.",
+  "tips": [
+   "Vergleiche die Setnummer. Ähnliche Sets heißen oft fast gleich.",
+   "Kleine Sets und Promo Packs eignen sich gut als Mitbringsel.",
+   "Für Kinder unter drei Jahren gibt es eigene Reihen mit großen Teilen. Die normalen Sets haben verschluckbare Kleinteile.",
+   "Große Häuser und Burgen werden vor allem nach Weihnachten und im Sommer günstiger."
+  ],
+  "faq": [
+   [
+    "Ab welchem Alter ist PLAYMOBIL geeignet?",
+    "Die meisten Sets sind ab vier oder fünf Jahren. Für Kleinere gibt es eigene Reihen. Maßgeblich ist die Angabe auf der Packung."
+   ],
+   [
+    "Gibt es Ersatzteile für PLAYMOBIL?",
+    "Ja, der Hersteller bietet viele Einzelteile über seinen Kundenservice an."
+   ]
+  ]
+ },
+ "samsung": {
+  "intro": "Von der Galaxy-Uhr bis zum Fernseher: Hier siehst du alle Samsung-Angebote, die wir geprüft haben, mit Preisverlauf.",
+  "tips": [
+   "Bei Galaxy-Handys fällt der Preis in den ersten Monaten nach dem Start oft deutlich. Warten lohnt sich.",
+   "Prüfe, ob der Preis an einen Handyvertrag oder ein Altgerät gebunden ist.",
+   "Bei Fernsehern steht QLED für LCD mit besseren Farben. OLED zeigt echtes Schwarz und kostet mehr.",
+   "Samsung zahlt manchmal Geld zurück, wenn du das Gerät nach dem Kauf registrierst. Notiere dir die Frist."
+  ],
+  "faq": [
+   [
+    "Wann werden Samsung Galaxy Handys billiger?",
+    "Meist schon wenige Wochen nach dem Start und noch einmal, wenn der Nachfolger kommt. Die A-Reihe ist von Anfang an günstiger."
+   ],
+   [
+    "Was bedeutet Cashback bei Samsung?",
+    "Du bezahlst zuerst den vollen Preis und bekommst nach der Registrierung einen Teil zurück. Ohne Registrierung gibt es kein Geld."
+   ]
+  ]
+ },
+ "motorola": {
+  "intro": "Motorola baut günstige Handys mit fast unverändertem Android. Hier siehst du die aktuellen Angebote, auch für Uhren und Babyphones der Marke.",
+  "tips": [
+   "Die G-Reihe ist die günstige, die Edge-Reihe die bessere Ausstattung.",
+   "RAM-Boost ist kein echter Arbeitsspeicher. Vergleiche die Zahl ohne Boost.",
+   "Schau nach, wie lange es Updates gibt. Das unterscheidet sich je nach Modell.",
+   "Babyphones von Motorola Nursery baut ein Lizenzpartner. Sie haben mit den Handys nichts zu tun."
+  ],
+  "faq": [
+   [
+    "Ist Motorola eine gute Handymarke?",
+    "Für Einsteiger und Mittelklasse ja: viel Ausstattung zum kleinen Preis. Wer sehr lange Updates will, sollte vorher die Zusage des Herstellers prüfen."
+   ],
+   [
+    "Moto G oder Edge?",
+    "Moto G reicht für Nachrichten, Surfen und Videos. Edge lohnt sich, wenn dir Kamera und Bildschirm wichtig sind."
+   ]
+  ]
+ },
+ "sandisk": {
+  "intro": "SD-Karten, USB-Sticks und SSDs von SanDisk sind oft stark reduziert. Hier siehst du die aktuellen Angebote mit Preisverlauf.",
+  "tips": [
+   "Rechne den Preis pro Gigabyte aus. Die größte Karte ist nicht immer die günstigste.",
+   "Ultra reicht für Handy und Fotos. Extreme und Extreme PRO sind schneller und für 4K-Videos gedacht.",
+   "Kaufe Speicherkarten nur beim Händler selbst oder mit Versand durch Amazon. Fälschungen kommen vor.",
+   "Für die Nintendo Switch 2 brauchst du eine microSD-Express-Karte. Normale Karten gehen dort nicht für Spiele."
+  ],
+  "faq": [
+   [
+    "Woran erkenne ich eine gefälschte Speicherkarte?",
+    "Am viel zu niedrigen Preis und an langsamen Werten. Kostenlose Programme wie H2testw prüfen, ob der Speicher wirklich da ist."
+   ],
+   [
+    "Welche SanDisk-Karte passt zur Switch?",
+    "Für die erste Switch reicht eine microSD Ultra. Die Switch 2 braucht microSD Express."
+   ]
+  ]
+ }
+}

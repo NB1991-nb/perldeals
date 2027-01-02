@@ -3204,5 +3204,127 @@
    ]
   ],
   "cat": "computer"
+ },
+ {
+  "slug": "heissluftfritteuse-2-koerbe",
+  "kw": "Heißluftfritteuse mit 2 Körben",
+  "h": "Heißluftfritteusen mit 2 Körben im Angebot",
+  "re": "Dual Zone|DualZone|FlexDrawer|Double Stack|DuoLevel|Stacked|(2|zwei) Körb",
+  "group": "kueche",
+  "intro": "Mit zwei Körben werden Pommes und Gemüse gleichzeitig fertig, jeweils mit eigener Temperatur. Hier siehst du, welche Modelle von Ninja, Philips, Cosori und anderen gerade günstiger sind.",
+  "tips": [
+   "Für zwei Personen reichen 7 bis 8 Liter. Für vier Personen nimm 9 Liter oder mehr.",
+   "Gestapelte Geräte stehen übereinander statt nebeneinander. Sie sind schmaler, aber höher. Miss den Platz unter dem Hängeschrank.",
+   "Bei manchen Modellen nimmst du die Trennwand heraus. Dann passt auch eine große Pizza oder ein ganzer Braten hinein.",
+   "Achte auf eine Funktion, die beide Körbe zur gleichen Zeit fertig werden lässt. Sie heißt oft Sync."
+  ],
+  "faq": [
+   [
+    "Lohnt sich eine Heißluftfritteuse mit zwei Körben?",
+    "Ja, wenn du oft für mehrere Personen kochst oder zwei Dinge gleichzeitig brauchst. Für eine Person ist ein Korb meist genug und billiger."
+   ],
+   [
+    "Brauchen zwei Körbe mehr Strom?",
+    "Die Geräte haben meist mehr Watt, oft 2.400 bis 2.700. Dafür sparst du einen zweiten Durchgang. Nutzt du nur einen Korb, läuft auch nur eine Heizung."
+   ]
+  ]
+ },
+ {
+  "slug": "xiaomi-smartphone",
+  "kw": "Xiaomi Smartphone",
+  "h": "Xiaomi-, Redmi- und Poco-Smartphones im Angebot",
+  "re": "(Xiaomi|Redmi|Poco).*(GB|Smartphone)",
+  "group": "handy",
+  "intro": "Xiaomi verkauft Handys unter drei Namen: Xiaomi, Redmi und Poco. Poco und Redmi sind günstiger. Hier siehst du, welche Modelle und Speichergrößen gerade weniger kosten.",
+  "tips": [
+   "Nimm mindestens 6 GB Arbeitsspeicher, wenn du das Handy mehrere Jahre nutzen willst.",
+   "128 GB Speicher reichen für Fotos und Apps meist aus. Wer viel filmt, nimmt 256 GB.",
+   "Vergleiche alle Farben. Die Preise unterscheiden sich oft deutlich.",
+   "Achte darauf, wie lange der Hersteller Updates verspricht. Bei sehr billigen Modellen ist die Zeit oft kürzer."
+  ],
+  "faq": [
+   [
+    "Was ist der Unterschied zwischen Xiaomi, Redmi und Poco?",
+    "Alle drei gehören zu Xiaomi. Xiaomi ist die teurere Reihe, Redmi die günstige für den Alltag und Poco die Reihe mit viel Leistung fürs Geld."
+   ],
+   [
+    "Funktionieren Xiaomi-Handys in Deutschland ohne Einschränkung?",
+    "Ja, wenn du die europäische Version kaufst. Sie hat Google-Dienste und alle deutschen Netzfrequenzen. Bei Importen aus China solltest du das prüfen."
+   ]
+  ],
+  "not": "Watch|Band|Hülle|Tablet|Pad"
+ },
+ {
+  "slug": "amazon-geraete-generalueberholt",
+  "kw": "Amazon-Geräte generalüberholt",
+  "h": "Generalüberholte Amazon-Geräte: Fire TV, Kindle und Echo",
+  "re": "(Generalüberholt).*(Amazon|Kindle|Fire TV|Echo)|(Amazon|Kindle|Echo).*generalüberholt",
+  "group": "smarthome",
+  "intro": "Amazon verkauft eigene Geräte auch geprüft aus zweiter Hand. Sie heißen zertifiziert und generalüberholt und kosten weniger als neue. Hier siehst du die aktuellen Angebote.",
+  "tips": [
+   "Vergleiche immer mit dem Neupreis. Bei Aktionen ist das neue Gerät manchmal fast genauso günstig.",
+   "Generalüberholt heißt: gebraucht, geprüft und gereinigt. Kleine Kratzer sind möglich.",
+   "Schau beim Kindle, ob die Ausführung Werbung auf dem Sperrbildschirm zeigt.",
+   "Auch bei diesen Geräten kannst du die Bestellung innerhalb der Frist zurückgeben."
+  ],
+  "faq": [
+   [
+    "Wie gut sind generalüberholte Amazon-Geräte?",
+    "Amazon prüft sie und gibt eine Garantie wie auf ein neues Gerät. Die genauen Bedingungen stehen auf der Produktseite."
+   ],
+   [
+    "Was ist der Unterschied zu Amazon Resale?",
+    "Resale verkauft Rückläufer vieler Marken in verschiedenen Zuständen. Zertifiziert und generalüberholt sind nur geprüfte Geräte von Amazon selbst."
+   ]
+  ]
+ },
+ {
+  "slug": "aufsteckbuersten-sonicare",
+  "kw": "Aufsteckbürsten für Sonicare",
+  "h": "Aufsteckbürsten für Philips Sonicare im Angebot",
+  "re": "Sonicare.*(Bürst|Ersatz|Aufsteck)|(Bürst|Ersatz|Aufsteck).*Sonicare",
+  "group": "haushalt",
+  "intro": "Aufsteckbürsten für Philips Sonicare, original und als Nachbau. Große Packungen sind meist günstiger. Entscheidend ist der Preis pro Bürste.",
+  "tips": [
+   "Teile den Preis durch die Anzahl. So siehst du sofort, welche Packung sich lohnt.",
+   "Die meisten Bürsten klickst du nur auf. Sehr alte Sonicare-Modelle brauchen Bürsten zum Schrauben.",
+   "C steht bei Philips für Plaque, W für weißere Zähne und G für das Zahnfleisch.",
+   "Wechsle die Bürste etwa alle drei Monate oder früher, wenn die Borsten abstehen."
+  ],
+  "faq": [
+   [
+    "Sind Nachbau-Bürsten für Sonicare gut?",
+    "Sie kosten deutlich weniger, sitzen aber nicht immer so fest. Lies die Bewertungen und probiere erst eine kleine Packung."
+   ],
+   [
+    "Passt jede Sonicare-Bürste auf mein Gerät?",
+    "Die klickbaren Bürsten passen auf fast alle heutigen Sonicare-Zahnbürsten. Eine Ausnahme ist die Philips One mit eigenen Köpfen."
+   ]
+  ],
+  "zub": true
+ },
+ {
+  "slug": "luftentfeuchter",
+  "kw": "Luftentfeuchter",
+  "h": "Luftentfeuchter im Angebot",
+  "re": "Luftentfeuchter",
+  "group": "haushalt",
+  "intro": "Ein Luftentfeuchter hilft gegen feuchte Keller, nasse Fenster und Wäsche in der Wohnung. Hier siehst du, welche Geräte gerade günstiger sind.",
+  "tips": [
+   "Die Literzahl pro Tag gilt bei Wärme und sehr feuchter Luft. Im normalen Zimmer schafft das Gerät deutlich weniger.",
+   "Geräte mit Kompressor arbeiten in warmen Räumen gut. In kalten Kellern und Garagen werden sie schwächer.",
+   "Ein Schlauchanschluss spart dir das Leeren des Tanks.",
+   "Miss zuerst mit einem Hygrometer. Gut sind in Wohnräumen etwa 40 bis 60 Prozent Luftfeuchte."
+  ],
+  "faq": [
+   [
+    "Hilft ein Luftentfeuchter gegen Schimmel?",
+    "Er senkt die Feuchte und macht es Schimmel schwerer. Die Ursache, etwa ein undichtes Rohr oder eine kalte Wand, musst du trotzdem beheben lassen."
+   ],
+   [
+    "Was kostet der Betrieb?",
+    "Ein Gerät mit 300 Watt braucht in 8 Stunden 2,4 Kilowattstunden. Bei 35 Cent pro Kilowattstunde sind das 84 Cent am Tag."
+   ]
+  ]
  }
 ]

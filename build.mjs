@@ -2231,6 +2231,8 @@ function topicShops(T){
 }
 /* 01.01.2027: Überblick oben auf jeder Angebotsseite: die 5 stärksten Deals, frisch gemeldete zuerst (Auswertung: diese Seiten bringen die meisten Klicks) */
 const shortTitle = s => { let x = String(s).split(/\s[|–]\s|\s*…|\s*\.\.\./)[0].trim(); if (x.length > 72) { const c = x.lastIndexOf(", ", 72); x = c > 20 ? x.slice(0, c) : x.slice(0, x.lastIndexOf(" ", 72)) + " …"; } return x; };
+/* „bis −x %“ nur, wenn kein anderer Deal der Seite (z. B. Amazon ohne Preis) einen höheren Rabatt zeigt */
+const ehrlichMax = live => { const p = live.filter(d => !NP(d)).map(pct); if (!p.length) return 0; const m = Math.max(...p); return live.some(d => NP(d) && pct(d) > m) ? 0 : m; };
 function topicTop(live, lang){
   if (live.length < 3) return "";
   const de = lang === "de", ts = d => String(d.priceTs || d.checked || d.added || ""), fresh = new Date(Date.now() - 14 * 864e5).toISOString();
@@ -2241,7 +2243,7 @@ function topicTop(live, lang){
 function buildTopic(T){
   const live = TOPIC_LIVE[T.slug], old = TOPIC_OLD[T.slug], indexed = topicIndexed(T);
   const shops = [...new Set(live.map(shopName))].slice(0, 5);
-  const priced = live.filter(d => !NP(d)), maxPct = priced.length ? Math.max(...priced.map(pct)) : 0, minPrice = priced.length ? Math.min(...priced.map(d=>d.now)) : 0;
+  const priced = live.filter(d => !NP(d)), maxPct = ehrlichMax(live), minPrice = priced.length ? Math.min(...priced.map(d=>d.now)) : 0;
   const h1 = `${T.h} ${MONTH_DE}`;
   const cr = crumbs("de", [["Start", R.home.de], ["Angebote nach Thema", "/angebote/"], [T.h]]);
   const faq = [
@@ -2281,22 +2283,26 @@ function buildTopicIndex(){
     <section class="section"><h2>Nach Marke</h2><nav class="chips topic-chips" aria-label="Marken">${br.map(b => `<a class="chip" href="${BRAND_PATH(b.key)}">${esc(b.name)} <span class="n">${brandLive(b.key).length}</span></a>`).join("")}</nav></section>${followBox("de")}</div>`;
   layout({lang:"de", pathFor:l => l === "en" ? "/en/offers/" : "/angebote/", title:"Angebote nach Thema und Marke · perldeals", description:`Alle geprüften Deals nach Produktart, Preis und Marke: Saugroboter, Fernseher, Kopfhörer, Laptops, LEGO, vegane Produkte und mehr. Stand ${MONTH_DE}.`, body, ld:[{"@context":"https://schema.org", ...cr.ld}]});
 }
+const MARKEN_TEXT = fs.existsSync(`${SRC}/data/marken-texte.json`) ? JSON.parse(fs.readFileSync(`${SRC}/data/marken-texte.json`, "utf8")) : {};
 function buildBrand(b){
+  const MT = MARKEN_TEXT[b.key];
   const live = brandLive(b.key), old = EXPIRED.filter(a => brandKeyOf(a) === b.key && a.now && a.was);
   const cats = [...new Set(live.concat(old).map(d => CATS[d.cat] ? CATS[d.cat].de[0] : null).filter(Boolean))];
   const shops = [...new Set(live.concat(old).map(shopName))];
-  const maxPct = live.filter(d => !NP(d)).length ? Math.max(...live.filter(d => !NP(d)).map(pct)) : 0;
+  const maxPct = ehrlichMax(live);
   const cr = crumbs("de", [["Start", R.home.de], ["Angebote nach Thema", "/angebote/"], [`${b.name} Angebote`]]);
   const tps = TOPICS.filter(T => !T.price && topicIndexed(T) && live.some(d => topicMatch(T, d))).slice(0, 10);
   const faq = [
+    ...(MT ? MT.faq : []),
     [`Wo gibt es ${b.name}-Produkte gerade günstig?`, live.length ? `Aktuell haben wir ${live.length} geprüfte ${b.name}-Angebote bei ${[...new Set(live.map(shopName))].join(", ")}${maxPct?`, mit bis zu ${maxPct} % Rabatt`:""}.` : `Gerade gibt es keinen geprüften ${b.name}-Deal. Bisher hatten wir Angebote bei ${shops.join(", ")}.`],
     [`Wann ist ${b.name} am günstigsten?`, `Rund um Black Friday (nächster: 26. November 2027), Cyber Monday und Prime Day sowie beim Erscheinen neuer Modelle sinken die Preise oft deutlich. Der Preisverlauf auf jeder Deal-Seite zeigt dir, ob der Preis wirklich gut ist.`]
   ];
   const body = `<div class="wrap">${cr.html}<div class="feed-head" style="display:block"><div class="eyebrow">Marke · ${esc(MONTH_DE)}</div><h1>${esc(b.name)} Angebote ${esc(MONTH_DE)}</h1>
-    <p class="lead">Alle geprüften ${esc(b.name)}-Deals auf einen Blick${cats.length?`: ${esc(cats.join(", "))}`:""}. Beim Deal siehst du den Preisverlauf und womit wir den Preis vergleichen.</p>
+    <p class="lead">${MT ? esc(MT.intro) : `Alle geprüften ${esc(b.name)}-Deals auf einen Blick${cats.length?`: ${esc(cats.join(", "))}`:""}. Beim Deal siehst du den Preisverlauf und womit wir den Preis vergleichen.`}</p>
     <p class="topic-facts">${live.length ? `<strong>${live.length} ${live.length===1?"Deal":"Deals"}</strong>${maxPct?` · bis −${maxPct} %`:""} · Stand ${STAMP("de")} Uhr` : "Gerade kein geprüfter Deal."}</p></div></div>
+    ${topicTop(live, "de")}
     ${live.length ? grid(live, "de", "h2", `Aktuelle ${b.name}-Deals`) : ""}
-    <div class="wrap">${tps.length ? `<section class="section"><h2>${esc(b.name)} nach Produktart</h2>${topicChips(tps)}</section>` : ""}
+    <div class="wrap">${MT ? `<section class="section"><h2>Darauf solltest du beim Kauf achten</h2><ul class="tips">${MT.tips.map(x => `<li>${esc(x)}</li>`).join("")}</ul></section>` : ""}${tps.length ? `<section class="section"><h2>${esc(b.name)} nach Produktart</h2>${topicChips(tps)}</section>` : ""}
     ${oldList(old, 10)}
     <section class="section faq"><h2>Häufige Fragen</h2>${faq.map(f => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</section>${followBox("de")}</div>`;
   layout({lang:"de", single:true, pathFor:l => l === "en" ? BRAND_EN_PATH(b.key) : BRAND_PATH(b.key), title:`${b.name} Angebote ${MONTH_DE} · perldeals`, description: live.length ? `${live.length} geprüfte ${b.name}-Angebote${maxPct?` mit bis zu ${maxPct} % Rabatt`:""}: ${cats.slice(0,4).join(", ")}. Mit Preisverlauf und Preisalarm, täglich aktualisiert.` : `${b.name}-Angebote mit Preisverlauf und Preisalarm. Zuletzt abgelaufene Deals und Preise.`, body, ld:[{"@context":"https://schema.org", ...cr.ld}, faqLd(faq)], noindex: !live.length});
@@ -3634,7 +3640,7 @@ function buildTopicEn(T){
   const E = TOPICS_EN[T.slug]; if (!E) return;
   const live = TOPIC_LIVE[T.slug], old = TOPIC_OLD[T.slug], indexed = topicIndexed(T);
   const shops = [...new Set(live.map(shopName))].slice(0, 5);
-  const priced = live.filter(d => !NP(d)), maxPct = priced.length ? Math.max(...priced.map(pct)) : 0, minPrice = priced.length ? Math.min(...priced.map(d=>d.now)) : 0;
+  const priced = live.filter(d => !NP(d)), maxPct = ehrlichMax(live), minPrice = priced.length ? Math.min(...priced.map(d=>d.now)) : 0;
   const cr = crumbs("en", [["Home", R.home.en], ["Deals by topic", "/en/offers/"], [E.h]]);
   const faq = [
     ...(E.faq || []),
@@ -3672,7 +3678,7 @@ function buildBrandEn(b){
   const live = brandLive(b.key), old = EXPIRED.filter(a => brandKeyOf(a) === b.key && a.now && a.was);
   const cats = [...new Set(live.concat(old).map(d => CATS[d.cat] ? CATS[d.cat].en[0] : null).filter(Boolean))];
   const shops = [...new Set(live.concat(old).map(shopName))];
-  const maxPct = live.filter(d => !NP(d)).length ? Math.max(...live.filter(d => !NP(d)).map(pct)) : 0;
+  const maxPct = ehrlichMax(live);
   const cr = crumbs("en", [["Home", R.home.en], ["Deals by topic", "/en/offers/"], [`${b.name} deals`]]);
   const faq = [
     [`Where are ${b.name} products cheap in Germany right now?`, live.length ? `We currently have ${live.length} checked ${b.name} deals at ${[...new Set(live.map(shopName))].join(", ")}${maxPct?`, with up to ${maxPct}% off`:""}.` : `There is no checked ${b.name} deal right now. So far we had offers at ${shops.join(", ")}.`],

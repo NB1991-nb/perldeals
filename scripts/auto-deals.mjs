@@ -20,7 +20,7 @@ const deals = [];
 for (const c of picked) {
   const id = `auto-${c.shop}-${slug(c.name)}`.replace(/-+$/, ""); if (ids.has(id)) continue; ids.add(id);
   deals.push({ id, shop: c.shop, url: c.url, brand: c.brand || "", cat: (CATMAP.find(([re]) => re.test(`${c.cat} ${c.name}`)) || [null, "home"])[1],
-    now: c.price, was: c.histMedian, days: c.historyDays, pct: c.histPct, title: c.name.slice(0, 120), imageSrc: c.img.replace(/^http:/, "https:") });
+    now: c.price, was: c.histMedian, days: c.historyDays, pct: c.histPct, title: c.name.replace(/\s*[|–-]?\s*Aosom\.de\s*$/i, "").slice(0, 120), imageSrc: c.img.replace(/^http:/, "https:") });
 }
 fs.writeFileSync(OUT, JSON.stringify({ fetched: F.fetched, deals }, null, 1));
 console.log(`Auto-Deals ausgewählt: ${deals.length}`);
