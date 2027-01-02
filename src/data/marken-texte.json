@@ -188,5 +188,195 @@
     "Für die erste Switch reicht eine microSD Ultra. Die Switch 2 braucht microSD Express."
    ]
   ]
+ },
+ "philips": {
+  "intro": "Kaffeevollautomaten, Heißluftfritteusen, Zahnbürsten, Fernseher: Philips ist oft reduziert. Hier siehst du alle geprüften Angebote mit Preisverlauf.",
+  "tips": [
+   "LatteGo heißt das Milchsystem ohne Schläuche. Es besteht aus wenigen Teilen und lässt sich schnell ausspülen.",
+   "Die Serie 2300 ist ein günstiger Einstieg bei Kaffeevollautomaten. Teurere Serien bieten mehr Getränke.",
+   "Bei den Airfryern gibt es Modelle mit einem Korb, mit zwei Körben nebeneinander und gestapelt.",
+   "Rechne Zubehör mit ein, zum Beispiel AquaClean-Filter für die Kaffeemaschine oder Bürstenköpfe für Sonicare."
+  ],
+  "faq": [
+   [
+    "Welcher Philips Kaffeevollautomat lohnt sich?",
+    "Für Kaffee, Espresso und Cappuccino reicht ein Modell der unteren Serien mit LatteGo. Mehr Geld lohnt sich nur, wenn du die zusätzlichen Getränke und eigene Profile nutzt."
+   ],
+   [
+    "Werden alle Philips-Geräte von Philips gebaut?",
+    "Nein. Haushaltsgeräte kommen von Versuni und Fernseher von TP Vision, beide mit Lizenz für den Namen. Garantie bekommst du trotzdem wie gewohnt."
+   ]
+  ]
+ },
+ "logitech": {
+  "intro": "Mäuse, Tastaturen und Webcams von Logitech sind fast immer irgendwo günstiger als beim Hersteller. Hier siehst du, welche Modelle sich gerade lohnen.",
+  "tips": [
+   "MX ist die Reihe für viel Büroarbeit, M und MK sind die günstigen Modelle. Gaming-Geräte heißen Logitech G.",
+   "Achte auf die Verbindung. Ein Logi-Bolt-Empfänger passt nicht zu alten Unifying-Geräten.",
+   "Sets aus Maus und Tastatur sind meist billiger als beides einzeln.",
+   "Prüfe das Tastenlayout. Bei Importen ist manchmal eine englische Tastatur ohne Umlaute dabei."
+  ],
+  "faq": [
+   [
+    "Lohnt sich eine MX-Maus?",
+    "Ja, wenn du täglich viele Stunden am Computer arbeitest. Für gelegentliche Nutzung reicht ein Modell für 15 bis 30 Euro."
+   ],
+   [
+    "Funktioniert Logitech auch mit dem Mac?",
+    "Die meisten Bluetooth-Modelle ja. Steht auf der Packung nur Windows, können einzelne Tasten fehlen."
+   ]
+  ]
+ },
+ "bosch": {
+  "intro": "Bosch steht für Werkzeug und für Haushaltsgeräte. Hier findest du beides, sobald ein Preis gefallen ist.",
+  "tips": [
+   "Grünes Werkzeug ist für Heimwerker, blaues heißt Professional und ist für den täglichen Einsatz gedacht.",
+   "Die 18-Volt-Akkus von Grün und Blau passen nicht zueinander. Bleib bei einem System.",
+   "Solo bedeutet: ohne Akku und Ladegerät. Vergleiche das immer mit dem Set.",
+   "Bei Haushaltsgeräten steht die Serie für die Ausstattung. Serie 2 ist einfach, Serie 8 am besten ausgestattet."
+  ],
+  "faq": [
+   [
+    "Bosch Grün oder Blau?",
+    "Grün reicht für Regale, Möbel und kleine Projekte. Blau lohnt sich, wenn du oft und lange arbeitest."
+   ],
+   [
+    "Wann sind Bosch-Geräte am günstigsten?",
+    "Werkzeug wird oft im Frühjahr, zum Vatertag und zum Black Friday reduziert. Bei Haushaltsgeräten lohnt sich der Blick auf ausgelaufene Modelle."
+   ]
+  ]
+ },
+ "xiaomi": {
+  "intro": "Xiaomi verkauft viel mehr als Handys: Saugroboter, Fernseher, Uhren und Küchengeräte. Hier siehst du alle geprüften Angebote der Marke.",
+  "tips": [
+   "Redmi und Poco gehören auch zu Xiaomi. Sie sind meist günstiger.",
+   "Xiaomi senkt Preise im eigenen Shop oft und legt manchmal Zubehör dazu. Vergleiche den Gesamtwert.",
+   "Kaufe die europäische Version. Dann stimmen Stecker, Sprache und Garantie.",
+   "Viele Geräte brauchen die App Xiaomi Home und ein Konto."
+  ],
+  "faq": [
+   [
+    "Ist Xiaomi eine gute Marke?",
+    "Xiaomi bietet viel Technik für wenig Geld. Dafür zeigen manche Handys Werbung im System, die du in den Einstellungen abschalten kannst."
+   ],
+   [
+    "Woher weiß ich, ob es die EU-Version ist?",
+    "In der Beschreibung steht EU-Version oder Global, und der Verkäufer sitzt in der EU. Im Zweifel frag vor dem Kauf nach."
+   ]
+  ]
+ },
+ "lenovo": {
+  "intro": "Lenovo baut Laptops für jedes Budget, dazu Tablets und Monitore. Hier siehst du die aktuellen Angebote und was die Namen bedeuten.",
+  "tips": [
+   "IdeaPad ist die günstige Reihe, ThinkPad die robuste fürs Büro, Yoga die schicke und Legion oder LOQ sind für Spiele.",
+   "Achte auf mindestens 16 GB Arbeitsspeicher, denn bei vielen Modellen kannst du ihn später nicht erweitern.",
+   "Prüfe, ob Windows dabei ist. Manche günstigen Modelle kommen ohne Betriebssystem.",
+   "Vergleiche die genaue Modellnummer. Unter einem Namen gibt es oft viele Ausstattungen."
+  ],
+  "faq": [
+   [
+    "IdeaPad oder ThinkPad?",
+    "Ein IdeaPad reicht für Surfen, Schule und Büro zu Hause. Ein ThinkPad hält mehr aus und hat meist die bessere Tastatur."
+   ],
+   [
+    "Lohnt sich ein gebrauchtes ThinkPad?",
+    "Oft ja. Viele stammen aus Firmen und sind gut gepflegt. Achte darauf, dass Windows 11 darauf läuft."
+   ]
+  ]
+ },
+ "tcl": {
+  "intro": "TCL baut große Fernseher zu kleinen Preisen. Hier siehst du, welche Größen und Modelle gerade reduziert sind.",
+  "tips": [
+   "Die Zahl am Anfang ist die Größe in Zoll. Ein 65V6D hat also 65 Zoll.",
+   "Mini-LED leuchtet heller und zeigt bessere Kontraste als einfache LED-Modelle. Für helle Wohnzimmer lohnt sich das.",
+   "Für Konsolen achte auf 120 oder 144 Hertz und HDMI 2.1. Günstige Modelle haben oft nur 60 Hertz.",
+   "Manche Modelle laufen mit Fire TV, andere mit Google TV. Nimm das System, das du schon kennst."
+  ],
+  "faq": [
+   [
+    "Sind TCL-Fernseher gut?",
+    "Gerade die Mini-LED-Modelle bieten viel Bild fürs Geld. Bei den einfachen Reihen musst du Abstriche bei Helligkeit und Ton machen."
+   ],
+   [
+    "Welche Größe passt zu mir?",
+    "Als Faustregel gilt: Sitzabstand in Zentimetern geteilt durch 4 ergibt ungefähr die Größe in Zoll. Bei 2,60 Metern sind das 65 Zoll."
+   ]
+  ]
+ },
+ "sony": {
+  "intro": "Kopfhörer, Kameras, Fernseher und PlayStation: Sony ist selten billig, aber regelmäßig reduziert. Hier siehst du die aktuellen Angebote.",
+  "tips": [
+   "WH steht für Kopfhörer mit Bügel, WF für kleine Ohrhörer.",
+   "Die 1000X-Reihe ist die Spitze mit starker Geräuschunterdrückung. CH-Modelle sind die günstigen.",
+   "Der Vorgänger ist oft viel günstiger und für die meisten gut genug.",
+   "Sony bietet manchmal Cashback an. Notiere dir die Frist, sonst verfällt das Geld."
+  ],
+  "faq": [
+   [
+    "Welche Sony-Kopfhörer lohnen sich?",
+    "Für Bahn und Flugzeug die 1000X-Reihe, gern als Vorgänger. Für Musik zu Hause reicht ein günstiges CH-Modell."
+   ],
+   [
+    "Wann wird Sony billiger?",
+    "Oft rund um Black Friday und Prime Day und wenn ein Nachfolger vorgestellt wird."
+   ]
+  ]
+ },
+ "hp": {
+  "intro": "Drucker und Laptops von HP sind oft günstig zu haben. Beim Drucker entscheiden aber die Kosten für Tinte und Toner.",
+  "tips": [
+   "Rechne vor dem Kauf den Preis pro Seite aus. Ein billiger Drucker kann auf Dauer teuer werden.",
+   "Viele HP-Drucker nehmen nur Patronen mit HP-Chip an. Nachbauten können abgelehnt werden.",
+   "Ein „e“ hinter dem Modellnamen steht für HP+. Der Drucker braucht dann dauerhaft Internet und Original-Tinte.",
+   "Für wenig Druck reicht ein Laserdrucker in Schwarz-Weiß. Toner trocknet nicht ein."
+  ],
+  "faq": [
+   [
+    "Lohnt sich HP Instant Ink?",
+    "Ja, wenn du jeden Monat ungefähr gleich viel druckst. Druckst du selten, zahlst du für Seiten, die du nicht nutzt."
+   ],
+   [
+    "Was passiert mit den Patronen, wenn ich Instant Ink kündige?",
+    "Die Abo-Patronen funktionieren nach dem Ende des Abos nicht mehr. Du brauchst dann normale Patronen."
+   ]
+  ]
+ },
+ "ecovacs": {
+  "intro": "Saugroboter, Mähroboter und Fensterputzer von Ecovacs sind oft stark reduziert. Hier siehst du die aktuellen Angebote mit Preisverlauf.",
+  "tips": [
+   "Deebot heißen die Saugroboter, Goat die Mähroboter und Winbot die Fensterputzer.",
+   "Omni bedeutet: Die Station leert den Staub, wäscht die Mopps und trocknet sie.",
+   "Ein Vorgänger kostet oft viel weniger und saugt fast genauso gut.",
+   "Miss den Platz für die Station aus. Sie ist deutlich größer als der Roboter."
+  ],
+  "faq": [
+   [
+    "Welcher Deebot lohnt sich?",
+    "Für die meisten Wohnungen reicht ein Modell aus der T-Reihe mit Omni-Station. Die X-Reihe ist teurer und hat die neueste Technik."
+   ],
+   [
+    "Ecovacs oder Roborock?",
+    "Beide bauen gute Geräte. Vergleiche Preis, Höhe des Roboters und Kosten für Ersatzteile. Die App-Bedienung ist Geschmackssache."
+   ]
+  ]
+ },
+ "de-longhi": {
+  "intro": "De'Longhi baut Kaffeevollautomaten und Siebträger. Hier siehst du, welche Modelle gerade reduziert sind und ob sich der Preis lohnt.",
+  "tips": [
+   "Magnifica ist die günstige Reihe bei den Vollautomaten. Dinamica, Eletta und PrimaDonna können mehr und kosten mehr.",
+   "Bei einfachen Modellen schäumst du Milch oder Haferdrink selbst mit der Dampfdüse auf. LatteCrema macht das auf Knopfdruck.",
+   "Dedica heißen die schmalen Siebträger. Sie passen auch in kleine Küchen.",
+   "Plane Entkalker und Filter mit ein. Regelmäßiges Entkalken verlängert das Leben der Maschine."
+  ],
+  "faq": [
+   [
+    "Welcher De'Longhi Vollautomat reicht aus?",
+    "Für Kaffee und Espresso genügt eine Magnifica S. Willst du Cappuccino auf Knopfdruck, nimm ein Modell mit LatteCrema."
+   ],
+   [
+    "Kann ich Pflanzenmilch verwenden?",
+    "Ja. Am besten schäumen Sorten mit dem Zusatz Barista. Reinige den Milchbehälter danach wie bei Kuhmilch."
+   ]
+  ]
  }
 }
