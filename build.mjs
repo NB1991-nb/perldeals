@@ -2249,7 +2249,7 @@ function buildTopic(T){
   const faq = [
     ...(T.faq || []),
     [`Wann gibt es ${T.kw} am günstigsten?`, `Viele Preise fallen rund um Aktionstage wie den Black Friday (nächster: 26. November 2027), die Cyber Week und den Prime Day sowie wenn ein Nachfolgemodell erscheint. Mit dem Preisalarm von perldeals bekommst du Bescheid, sobald ein Preis fällt.`],
-    [`Wie viele ${T.kw}-Deals gibt es gerade?`, live.length ? `Aktuell listen wir ${live.length} geprüfte Angebote${maxPct?`, mit bis zu ${maxPct} % Rabatt`:""}${minPrice?` und ab ${eur(minPrice,"de")}`:""}. Stand: ${STAMP("de")} Uhr.` : `Gerade gibt es keinen geprüften Deal. Wir suchen mehrmals täglich nach neuen Angeboten.`],
+    [T.kw.includes(" ") ? `Wie viele Deals für ${T.kw} gibt es gerade?` : `Wie viele ${T.kw}-Deals gibt es gerade?`, live.length ? `Aktuell listen wir ${live.length} geprüfte Angebote${maxPct?`, mit bis zu ${maxPct} % Rabatt`:""}${minPrice?` und ab ${eur(minPrice,"de")}`:""}. Stand: ${STAMP("de")} Uhr.` : `Gerade gibt es keinen geprüften Deal. Wir suchen mehrmals täglich nach neuen Angeboten.`],
     [`Wie prüft perldeals die Angebote?`, `Auf jeder Deal-Seite steht, womit wir den Preis vergleichen, zum Beispiel mit der UVP. Dazu siehst du den Preisverlauf. Haben wir den Streichpreis zuletzt nie gesehen, weisen wir dich darauf hin. Die Links sind Affiliate-Links, für dich ändert sich der Preis nicht.`]
   ];
   const sib = TOPICS.filter(x => x.slug !== T.slug && x.group === T.group && topicIndexed(x)).slice(0, 12);
@@ -2262,7 +2262,7 @@ function buildTopic(T){
     <p class="lead">${esc(T.intro)}</p>
     <p class="topic-facts">${live.length ? `<strong>${live.length} ${live.length===1?"Deal":"Deals"}</strong>${maxPct?` · bis −${maxPct} %`:""}${minPrice?` · ab ${eur(minPrice,"de")}`:""}${shops.length?` · bei ${esc(shops.join(", "))}`:""} · Stand ${STAMP("de")} Uhr` : `Gerade kein geprüfter Deal. Stell dir einen Preisalarm, dann verpasst du den nächsten nicht.`}</p></div></div>
     ${topicTop(live, "de")}
-    ${live.length ? grid(live, "de", "h2", `Aktuelle ${T.kw}-Deals`) : ""}
+    ${live.length ? grid(live, "de", "h2", T.kw.includes(" ") ? `Aktuelle Deals: ${T.kw}` : `Aktuelle ${T.kw}-Deals`) : ""}
     <div class="wrap">
     ${topicShops(T)}
     <section class="section"><h2>Darauf solltest du beim Kauf achten</h2><ul class="tips">${T.tips.map(x => `<li>${esc(x)}</li>`).join("")}</ul>${links ? `<ul class="link-list">${links}</ul>` : ""}</section>${extraHtml("topic:"+T.slug, "de")}

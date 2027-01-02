@@ -3,6 +3,44 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "4k-smart-beamer-kogata-kurzdistanz-1-1-1-tragbar-kompatibel-mi-xch8",
+      "asin": "B0HN4NXCH8",
+      "brand": "KOGATA",
+      "cat": "smarthome",
+      "now": 180.49,
+      "was": 299.99,
+      "title": {
+        "de": "KOGATA Smart-Beamer 4K, tragbar, Kurzdistanz",
+        "en": "KOGATA 4K smart projector, portable, short throw"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 02.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch KOGATA DE (Marketplace).",
+        "en": "Amazon price via Amazon API on 02.01.2027; reference = list price (RRP) per Amazon. Sold by KOGATA DE (marketplace)."
+      },
+      "added": "2027-01-02T10:22:00+01:00",
+      "checked": "2027-01-02T10:22:00+01:00",
+      "validUntil": "2027-01-11"
+    },
+    {
+      "id": "meta-glasses-adventurer-ai-glasses-standard-schwarz-transition-flqp",
+      "asin": "B0GXLBFLQP",
+      "brand": "Meta",
+      "cat": "smarthome",
+      "now": 279,
+      "was": 399,
+      "title": {
+        "de": "Meta Glasses Adventurer KI-Brille, schwarz, selbsttönend",
+        "en": "Meta Glasses Adventurer AI glasses, black, Transitions lenses"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 02.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 02.01.2027; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2027-01-02T10:22:00+01:00",
+      "checked": "2027-01-02T10:22:00+01:00",
+      "validUntil": "2027-01-07"
+    },
+    {
       "id": "philips-kaffeevollautomat-lattego-2300-serie-schwarz-4-spezial-z9k8",
       "asin": "B0CDCCZ9K8",
       "brand": "PHILIPS",
