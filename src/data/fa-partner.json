@@ -5871,6 +5871,256 @@
     "kreditkarte-oder-debitkarte"
    ],
    "updated": "2027-01-02"
+  },
+  {
+   "slug": "psd-bank-rhein-ruhr-baufinanzierung",
+   "provKey": "psd-rhein-ruhr",
+   "name": "PSD Bank Rhein-Ruhr Baufinanzierung",
+   "kat": "Baufinanzierung",
+   "vergleich": [
+    "mortgages",
+    "forwardloans"
+   ],
+   "title": "PSD Bank Rhein-Ruhr Baufinanzierung: Bedingungen und Zinsrabatte",
+   "desc": "Baufinanzierung ab 50.000 € bei der PSD Bank Rhein-Ruhr: Sondertilgung, Rabatt für sparsame Häuser und Kredit zum Modernisieren ohne Grundbuch.",
+   "lead": "Die PSD Bank Rhein-Ruhr finanziert laut Preisübersicht Kauf, Neubau und Umschuldung ab 50.000 €. Du kannst jedes Jahr bis zu 10 % extra zurückzahlen, und für sparsame Häuser gibt es einen kleinen Zinsrabatt. Den genauen Zins nennt die Bank erst auf Anfrage. Hol dir deshalb immer mindestens drei Angebote ein.",
+   "facts": [
+    [
+     "Kreditsumme",
+     "ab 50.000 € laut Bank, Stiftung Warentest nennt 75.000 €"
+    ],
+    [
+     "Wofür",
+     "Kauf, Neubau, Umbau, Umschuldung"
+    ],
+    [
+     "Sondertilgung",
+     "bis 10 % im Jahr, je nach Höhe mit Zinsaufschlag"
+    ],
+    [
+     "Zinsrabatt",
+     "0,10 % bei Energieklasse B oder besser"
+    ],
+    [
+     "Neubau: ohne Bereitstellungszinsen",
+     "12 Monate"
+    ],
+    [
+     "Modernisieren (ImmoFlex)",
+     "10.000 bis 75.000 €, ohne Eintrag ins Grundbuch"
+    ],
+    [
+     "Laufzeit ImmoFlex",
+     "5 bis 20 Jahre"
+    ],
+    [
+     "Rabatt für Energiesparmaßnahmen",
+     "0,50 % beim ImmoFlex"
+    ],
+    [
+     "Filialen",
+     "Düsseldorf und Dortmund"
+    ],
+    [
+     "Aktueller Zins",
+     "nur auf Anfrage"
+    ]
+   ],
+   "pros": [
+    "Extra zurückzahlen ist jedes Jahr möglich",
+    "Rabatt für sparsame Häuser",
+    "Modernisierung ohne Grundbuch und ohne Nachweis der Ausgaben",
+    "Filialen vor Ort und Beratung am Telefon"
+   ],
+   "cons": [
+    "Kein Zins auf den ersten Blick, du musst anfragen",
+    "Nur zwei Filialen",
+    "Mindestens 50.000 € bei der Baufinanzierung",
+    "Veröffentlichte Preisübersicht ist von Juli 2025"
+   ],
+   "sections": [
+    [
+     "Warum die Sondertilgung so wichtig ist",
+     [
+      "Jeder Euro, den du früher zurückzahlst, kostet keine Zinsen mehr. Zahlst du 5.000 € extra zurück und dein Zins liegt bei 4 %, sparst du im ersten Jahr rund 200 €. Das läuft bis zum Ende der Zinsbindung weiter.",
+      "Frag im Gespräch, bis zu welcher Höhe die Sondertilgung ohne Aufschlag möglich ist. Plane nur so viel ein, wie du wirklich nutzen willst."
+     ]
+    ],
+    [
+     "Modernisieren ohne Grundbuch",
+     [
+      "Für eine neue Heizung oder Dämmung reicht oft ein kleinerer Kredit. Beim ImmoFlex sparst du Notar und Grundbuch. Dafür ist der Zins höher als bei einer normalen Baufinanzierung.",
+      "Ein Beispiel der Bank aus dem Jahr 2025: 10.000 € über 10 Jahre kosteten 107,78 € im Monat, effektiv 5,49 %. Aktuelle Werte können abweichen. Prüfe vorher, ob es einen günstigeren Förderkredit der KfW gibt."
+     ]
+    ],
+    [
+     "So gehst du vor",
+     [
+      "1. Kaufpreis, Nebenkosten und Eigenkapital zusammenrechnen. Die Nebenkosten solltest du selbst bezahlen können.",
+      "2. Drei Angebote mit gleicher Zinsbindung und gleicher Tilgung einholen.",
+      "3. Den effektiven Jahreszins und die Restschuld am Ende der Zinsbindung vergleichen."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Welche Zinsen nimmt die PSD Bank Rhein-Ruhr?",
+     "Das hängt von Haus, Eigenkapital und Zinsbindung ab. Die Bank nennt den Zins nach einer Anfrage."
+    ],
+    [
+     "Kann ich jedes Jahr extra zurückzahlen?",
+     "Ja, bis zu 10 % im Jahr. Je nach Höhe kostet das einen Aufschlag beim Zins."
+    ],
+    [
+     "Muss ich in der Region wohnen?",
+     "Kläre das direkt mit der Bank. Filialen gibt es in Düsseldorf und Dortmund."
+    ],
+    [
+     "Was sind Bereitstellungszinsen?",
+     "Gebühren für Geld, das die Bank bereithält und du noch nicht abgerufen hast. Beim Neubau fallen sie hier 12 Monate lang nicht an."
+    ]
+   ],
+   "ctas": [
+    [
+     "Anfrage bei der PSD Bank Rhein-Ruhr",
+     "https://www.financeads.net/tc.php?t=90757C5760137074T"
+    ]
+   ],
+   "sources": [
+    [
+     "PSD Bank Rhein-Ruhr: Preisübersicht (Stand 07/2025)",
+     "https://www.psd-rhein-ruhr.de/content/dam/f0715-0/media/pdf/Preisuebersicht.pdf"
+    ],
+    [
+     "Stiftung Warentest: Darlehensbedingungen der PSD Bank Rhein-Ruhr",
+     "https://www.test.de/Immobilienkredite-Diese-Bedingungen-bieten-die-Baufinanzierer-6096433-detail/2018970001!66/"
+    ]
+   ],
+   "ratgeber": [
+    "schufa-auskunft-kostenlos"
+   ],
+   "updated": "2027-01-02"
+  },
+  {
+   "slug": "ce-baufinanz-vermittler",
+   "provKey": "ce-baufinanz",
+   "name": "CE-Baufinanz",
+   "kat": "Baufinanzierung",
+   "vergleich": [
+    "mortgages",
+    "forwardloans"
+   ],
+   "title": "CE-Baufinanz: Was der Vermittler kostet und wie die Anfrage läuft",
+   "desc": "CE-Baufinanz vermittelt Immobilienkredite vieler Banken. Was die Beratung kostet, wie der Vermittler verdient und welche Fragen du stellen solltest.",
+   "lead": "CE-Baufinanz aus Hamburg ist keine Bank, sondern ein Vermittler. Du stellst eine Anfrage, und er sucht passende Angebote bei seinen Partnerbanken. Für dich ist die Beratung kostenlos, denn bei einem Abschluss zahlt die Bank eine Provision. Vergleiche das Angebot trotzdem mit dem deiner Hausbank.",
+   "facts": [
+    [
+     "Art",
+     "Vermittler, keine Bank"
+    ],
+    [
+     "Sitz",
+     "Hamburg"
+    ],
+    [
+     "Partner",
+     "laut Anbieter über 500 Banken, Sparkassen und Versicherer"
+    ],
+    [
+     "Kosten für dich",
+     "Beratung kostenlos und unverbindlich"
+    ],
+    [
+     "Wer bezahlt den Vermittler?",
+     "die Bank, wenn du abschließt"
+    ],
+    [
+     "Angebote",
+     "Baufinanzierung, Anschlussfinanzierung, Forward-Darlehen, Modernisierung, Förderkredite"
+    ],
+    [
+     "Beratung",
+     "telefonisch und per E-Mail, werktags"
+    ],
+    [
+     "Zinsen",
+     "hängen von deinem Angebot ab"
+    ]
+   ],
+   "pros": [
+    "Eine Anfrage statt vieler Banktermine",
+    "Keine Kosten für die Beratung",
+    "Auch für Anschlussfinanzierung und Gewerbe",
+    "Fester Ansprechpartner"
+   ],
+   "cons": [
+    "Keine Filialen zum Vorbeigehen",
+    "Verdient nur bei einem Abschluss",
+    "Nicht jede Bank ist dabei",
+    "Konkrete Zinsen siehst du erst nach der Anfrage"
+   ],
+   "sections": [
+    [
+     "So läuft es ab",
+     [
+      "1. Du schickst eine unverbindliche Anfrage mit Kaufpreis, Eigenkapital und Einkommen.",
+      "2. Ein Berater meldet sich und bespricht mit dir, was möglich ist.",
+      "3. Du bekommst einen Vorschlag mit passender Bank. Den Vertrag schließt du direkt mit der Bank."
+     ]
+    ],
+    [
+     "Diese Fragen solltest du stellen",
+     [
+      "Wie hoch ist die Provision? Nach welchen Banken habt ihr gesucht, und welche fehlen? Wie viel kostet die Sondertilgung? Wie hoch ist die Restschuld am Ende der Zinsbindung?",
+      "Frag auch, ob deine Anfrage als Konditionsanfrage bei der SCHUFA läuft. Die ist neutral und verschlechtert deinen Score nicht."
+     ]
+    ],
+    [
+     "Lohnt sich ein Vermittler?",
+     [
+      "Oft ja, weil du schnell mehrere Banken vergleichst. Schon 0,2 Prozentpunkte weniger sparen bei 300.000 € rund 600 € Zinsen im ersten Jahr.",
+      "Hol dir trotzdem ein Angebot der Hausbank und eins von einem zweiten Vermittler. So merkst du, ob der Zins wirklich gut ist."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Ist CE-Baufinanz eine Bank?",
+     "Nein. Der Kredit kommt von einer Partnerbank."
+    ],
+    [
+     "Was kostet die Beratung?",
+     "Nichts. Der Vermittler bekommt bei einem Abschluss Geld von der Bank."
+    ],
+    [
+     "Muss ich nach der Anfrage abschließen?",
+     "Nein, sie ist unverbindlich."
+    ],
+    [
+     "Schadet die Anfrage meiner SCHUFA?",
+     "Eine Konditionsanfrage ist neutral. Lass dir bestätigen, dass deine Anfrage so gestellt wird."
+    ]
+   ],
+   "ctas": [
+    [
+     "Unverbindliche Anfrage bei CE-Baufinanz",
+     "https://www.financeads.net/tc.php?t=90757C88324544T"
+    ]
+   ],
+   "sources": [
+    [
+     "Webwiki: CE-Baufinanz, Angaben des Anbieters (Abruf 02.01.2027)",
+     "https://webwiki.de/ce-baufinanz.de"
+    ],
+    [
+     "Leipziger Zeitung: CE-Baufinanz im Überblick",
+     "https://www.l-iz.de/finanzen/erfahrungen/ce-baufinanz/"
+    ]
+   ],
+   "ratgeber": [
+    "schufa-auskunft-kostenlos"
+   ],
+   "updated": "2027-01-02"
   }
  ]
 }
