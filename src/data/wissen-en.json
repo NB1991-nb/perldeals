@@ -2879,5 +2879,193 @@
    ]
   ],
   "links": []
+ },
+ "geschenkkarten-vergleich": {
+  "enSlug": "german-gift-cards-balance-expiry-compared",
+  "updated": "2027-01-02",
+  "title": "German Gift Cards: Check Balance, Expiry and Where They Work",
+  "desc": "Lidl, ALDI, REWE, EDEKA, Kaufland, dm, Thalia and Zalando gift cards in Germany: how to check the balance, how long they last, where you can use them.",
+  "lead": "In Germany, most supermarket gift cards are valid for 36 months. You check the balance online or at the till. REWE, Kaufland, EDEKA and ALDI cards only work in stores, while Lidl and dm cards also work online. None of the supermarkets here pays out the balance in cash at the till.",
+  "table": {
+   "h": "Gift cards compared",
+   "cols": [
+    "Card",
+    "Check balance",
+    "Works online",
+    "Valid for"
+   ],
+   "rows": [
+    [
+     "Lidl",
+     "lidl.de or at the till",
+     "yes, one per order",
+     "36 months"
+    ],
+    [
+     "ALDI",
+     "helaba.com/de/aldi",
+     "no",
+     "36 months"
+    ],
+    [
+     "REWE",
+     "rewe-kartenwelt.de/guthaben or at the till",
+     "no",
+     "3 years"
+    ],
+    [
+     "EDEKA",
+     "A1.bank, in some stores",
+     "no",
+     "36 months, then a monthly fee"
+    ],
+    [
+     "Kaufland",
+     "giftcard.kaufland.com or at the till",
+     "no",
+     "see the card"
+    ],
+    [
+     "dm",
+     "dm.de or in the store",
+     "yes",
+     "see the card"
+    ],
+    [
+     "Thalia",
+     "thalia.de/geschenkkarte",
+     "yes",
+     "usually at least 3 years"
+    ],
+    [
+     "Zalando",
+     "see zalando.de",
+     "yes",
+     "5 years"
+    ]
+   ]
+  },
+  "sections": [
+   [
+    "How to check your balance",
+    [
+     "1. Find the card number and the PIN. You may have to scratch off a strip.",
+     "2. Open the page from the table and look for “Guthaben abfragen”. That means “check balance”.",
+     "3. Enter the number and PIN.",
+     "4. No PIN on the card? Ask at the till in the store."
+    ]
+   ],
+   [
+    "Expired card: what now?",
+    [
+     "ALDI: the issuing bank Helaba transfers the rest to your account. It is free in the first year after expiry, otherwise it costs €2.50.",
+     "EDEKA: after 36 months the bank deducts €0.50 a month. A payout by bank transfer is possible.",
+     "Lidl and REWE: according to their terms, the remaining balance is lost."
+    ]
+   ],
+   [
+    "Good to know",
+    [
+     "ALDI cards work at both ALDI Nord and ALDI SÜD in Germany.",
+     "EDEKA cards only work in participating stores, as many are run by independent owners.",
+     "Cards bought in Germany are meant for stores in Germany, not for other countries.",
+     "Never read out card codes on the phone or send them in a message. That is a common scam."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Can I use an ALDI gift card online?",
+    "No. According to the terms it only works in ALDI stores in Germany."
+   ],
+   [
+    "Can I get cash for the remaining balance?",
+    "Not at the till. ALDI and EDEKA cards can be paid out by bank transfer through the issuing bank."
+   ],
+   [
+    "What does Guthaben mean?",
+    "Guthaben is the German word for credit or balance. “Guthaben abfragen” means “check balance”."
+   ],
+   [
+    "How long are gift cards valid in Germany?",
+    "Supermarket cards usually 36 months. Zalando vouchers last five years."
+   ]
+  ]
+ },
+ "dm-express-abholung": {
+  "enSlug": "dm-express-pickup-germany",
+  "updated": "2027-01-02",
+  "title": "dm Express Pickup in Germany: Ready in 2 Hours, Cost and Limits",
+  "desc": "Order at dm.de, pick up from 2 hours later. Free with a dm account, €2.95 without. Limits: 100 items, 30 kg. How Express-Abholung works.",
+  "lead": "With dm express pickup (Express-Abholung) you order online or in the app and collect your order in the store from two hours later. It is free with a dm account and costs €2.95 without one. You can order up to 100 items, and there is no minimum order value.",
+  "table": {
+   "h": "dm delivery options",
+   "cols": [
+    "Option",
+    "Time",
+    "With dm account",
+    "Without account"
+   ],
+   "rows": [
+    [
+     "Express pickup, up to 50 items",
+     "from 2 hours",
+     "€0",
+     "€2.95"
+    ],
+    [
+     "Express pickup, 51 to 100 items",
+     "from 6 hours",
+     "€0",
+     "€2.95"
+    ],
+    [
+     "Delivery to a dm store",
+     "2–3 working days",
+     "€0 from €59, otherwise €4.95",
+     "€4.95"
+    ],
+    [
+     "Home delivery (DHL, Hermes)",
+     "2–3 working days",
+     "€0 from €59, otherwise €4.95",
+     "€4.95"
+    ]
+   ]
+  },
+  "sections": [
+   [
+    "How it works",
+    [
+     "1. Add products at dm.de or in the dm app.",
+     "2. Choose “Express-Abholung” and a participating store.",
+     "3. Pick a collection time within opening hours.",
+     "4. Pay online, for example with PayPal, Visa, Mastercard or Klarna.",
+     "5. Wait for the message that your order is ready, then collect it."
+    ]
+   ],
+   [
+    "Limits",
+    [
+     "Up to 100 items, 30 kg and 100 litres per order.",
+     "Only for products sold by dm itself. The partner pharmacy dm-med is excluded.",
+     "Only in participating stores."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Is dm express pickup free?",
+    "Yes, with a free dm account. Without one it costs €2.95."
+   ],
+   [
+    "Is there a minimum order value?",
+    "No, dm has no minimum order value."
+   ],
+   [
+    "Can I pick up medicine?",
+    "No. Products from dm-med are only delivered by the normal options."
+   ]
+  ]
  }
 }

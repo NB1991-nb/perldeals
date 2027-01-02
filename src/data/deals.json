@@ -3,6 +3,44 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "lenovo-tab-pen-plus-gybb",
+      "asin": "B0CCV4GYBB",
+      "brand": "Lenovo",
+      "cat": "computer",
+      "now": 39.8,
+      "was": 59.99,
+      "title": {
+        "de": "Lenovo Tab Pen Plus, Eingabestift für Lenovo-Tablets",
+        "en": "Lenovo Tab Pen Plus stylus for Lenovo tablets"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 02.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch cszshop (Marketplace).",
+        "en": "Amazon price via Amazon API on 02.01.2027; reference = list price (RRP) per Amazon. Sold by cszshop (marketplace)."
+      },
+      "added": "2027-01-02T20:22:00+01:00",
+      "checked": "2027-01-02T20:22:00+01:00",
+      "validUntil": "2027-01-07"
+    },
+    {
+      "id": "mini-beamer-4kjetzt-mit-netflix-live-tv-330-drehbar-smart-beam-9thq",
+      "asin": "B0H6FM9THQ",
+      "brand": "PUTRIMS",
+      "cat": "smarthome",
+      "now": 149,
+      "was": 199,
+      "title": {
+        "de": "Mini-Beamer mit Netflix, Autofokus, 330° drehbar",
+        "en": "Mini projector with Netflix, autofocus, 330° rotatable"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 02.01.2027; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch TimZanp (Marketplace).",
+        "en": "Amazon price via Amazon API on 02.01.2027; reference = was-price per Amazon. Sold by TimZanp (marketplace)."
+      },
+      "added": "2027-01-02T20:22:00+01:00",
+      "checked": "2027-01-02T20:22:00+01:00",
+      "validUntil": "2027-01-11"
+    },
+    {
       "id": "logitech-signature-k650-comfort-kabellose-tastatur-mit-handbal-hxft",
       "asin": "B07W4DHXFT",
       "brand": "Logitech",
