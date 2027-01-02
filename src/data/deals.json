@@ -3,6 +3,25 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "philips-kaffeevollautomat-lattego-2300-serie-schwarz-4-spezial-z9k8",
+      "asin": "B0CDCCZ9K8",
+      "brand": "PHILIPS",
+      "cat": "kitchen",
+      "now": 309.99,
+      "was": 549.99,
+      "title": {
+        "de": "Philips LatteGo 2300 Kaffeevollautomat, 4 Spezialitäten, schwarz",
+        "en": "Philips LatteGo 2300 fully automatic coffee machine, 4 drinks, black"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 02.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 02.01.2027; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2027-01-02T08:22:00+01:00",
+      "checked": "2027-01-02T08:22:00+01:00",
+      "validUntil": "2027-01-13"
+    },
+    {
       "id": "philips-stacked-airfryer-4000-serie-heissluftfritteuse-schwarz-h1vl",
       "asin": "B0FNYCH1VL",
       "brand": "PHILIPS",
