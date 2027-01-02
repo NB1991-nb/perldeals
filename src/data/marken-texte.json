@@ -378,5 +378,195 @@
     "Ja. Am besten schäumen Sorten mit dem Zusatz Barista. Reinige den Milchbehälter danach wie bei Kuhmilch."
    ]
   ]
+ },
+ "hisense": {
+  "intro": "Hisense baut Fernseher, Soundbars und Haushaltsgeräte zu eher kleinen Preisen. Hier siehst du die geprüften Angebote mit Preisverlauf.",
+  "tips": [
+   "Ein U in der Modellnummer steht für die bessere Reihe mit Mini-LED. Modelle mit A oder E sind einfacher.",
+   "Die ersten Ziffern nennen die Größe in Zoll. Ein 65U7 hat also 65 Zoll.",
+   "Hisense nutzt das System VIDAA. Prüfe vorher, ob es deine Streaming-Apps gibt.",
+   "Für Konsolen sind 120 oder 144 Hertz und HDMI 2.1 wichtig."
+  ],
+  "faq": [
+   [
+    "Ist Hisense gut?",
+    "Bei Fernsehern bekommst du viel Bild fürs Geld, vor allem in der U-Reihe. Die billigsten Modelle sind dunkler und klingen dünn."
+   ],
+   [
+    "Hisense oder TCL?",
+    "Beide sind preislich ähnlich. Vergleiche Helligkeit, Hertz und das Betriebssystem. TCL nutzt Fire TV oder Google TV, Hisense meist VIDAA."
+   ]
+  ]
+ },
+ "krups": {
+  "intro": "Krups baut Kaffeevollautomaten, Filtermaschinen und Kapselmaschinen. Hier siehst du, welche Modelle gerade reduziert sind.",
+  "tips": [
+   "Miss die Breite deiner Stellfläche. Es gibt sehr schmale Vollautomaten mit rund 15 Zentimetern.",
+   "Filtermaschinen mit Thermokanne halten Kaffee warm, ohne dass er bitter wird.",
+   "Bei Kapselmaschinen entscheidet der Preis der Kapseln, nicht der Preis der Maschine.",
+   "Plane Reinigungstabletten und Entkalker mit ein."
+  ],
+  "faq": [
+   [
+    "Lohnt sich ein Krups Vollautomat?",
+    "Ja, wenn du mehrere Tassen am Tag trinkst. Bei ein bis zwei Tassen ist eine Filtermaschine günstiger und leichter zu pflegen."
+   ],
+   [
+    "Passen Nachbau-Kapseln in Krups Nespresso-Maschinen?",
+    "Bei Nespresso Original meist ja. Für Vertuo gibt es viel weniger Auswahl, weil die Kapseln einen Code haben."
+   ]
+  ]
+ },
+ "amazon": {
+  "intro": "Echo, Fire TV, Kindle, Ring und Blink: Amazon senkt die Preise eigener Geräte mehrmals im Jahr. Hier siehst du, was gerade günstiger ist.",
+  "tips": [
+   "Warte beim Kauf ohne Eile auf die nächste Aktion. Rabatte von 30 bis 50 Prozent kommen immer wieder.",
+   "Vergleiche neu und generalüberholt. In Aktionen ist der Unterschied oft klein.",
+   "Pakete lohnen sich nur, wenn du beide Teile brauchst.",
+   "Manche Preise gelten nur mit Prime. Das steht beim Angebot dabei."
+  ],
+  "faq": [
+   [
+    "Wann sind Echo und Fire TV am günstigsten?",
+    "Meist am Prime Day, am Black Friday und bei kleineren Aktionen dazwischen. Der Preisverlauf zeigt dir den bisherigen Tiefstpreis."
+   ],
+   [
+    "Brauche ich Prime für Amazon-Geräte?",
+    "Nein. Echo, Fire TV und Kindle laufen auch ohne Prime. Du brauchst nur ein Amazon-Konto."
+   ]
+  ]
+ },
+ "ugreen": {
+  "intro": "UGREEN baut Ladegeräte, Kabel, Dockingstations und Netzwerkspeicher. Die Preise schwanken stark, ein Blick auf den Verlauf lohnt sich.",
+  "tips": [
+   "Beim Ladegerät zählt die Leistung pro Anschluss. Nutzt du mehrere gleichzeitig, teilen sie sich die Watt.",
+   "Nicht jedes USB-C-Kabel überträgt ein Bild. Achte auf USB 3 oder Thunderbolt, wenn ein Monitor dranhängt.",
+   "Bei Dockingstations prüfe, wie viele Monitore dein Laptop unterstützt. Viele MacBooks schaffen nur einen oder zwei.",
+   "NAS-Gehäuse kommen meist ohne Festplatten. Rechne sie dazu."
+  ],
+  "faq": [
+   [
+    "Wie viel Watt braucht mein Ladegerät?",
+    "Für ein Handy reichen 20 bis 45 Watt. Für einen Laptop nimm 65 Watt oder mehr, je nach Angabe auf dem alten Netzteil."
+   ],
+   [
+    "Ist UGREEN eine gute Marke?",
+    "Kabel und Ladegeräte gelten als solide und günstig. Achte auf das CE-Zeichen und kaufe beim offiziellen Händler."
+   ]
+  ]
+ },
+ "netgear": {
+  "intro": "Router, Mesh-Systeme und Switches von Netgear sind beim Hersteller teuer und im Angebot oft viel günstiger. Hier siehst du die aktuellen Preise.",
+  "tips": [
+   "Nighthawk sind einzelne Router, Orbi ist ein Mesh-System für große Wohnungen.",
+   "Die meisten Netgear-Router haben kein eingebautes Modem. Prüfe, was dein Anschluss braucht.",
+   "Manche Funktionen wie Virenschutz kosten nach einer Testzeit extra. Das WLAN läuft auch ohne.",
+   "Für ein paar zusätzliche LAN-Anschlüsse reicht ein einfacher Switch ohne Verwaltung."
+  ],
+  "faq": [
+   [
+    "Brauche ich ein Mesh-System?",
+    "Nur, wenn ein einzelner Router nicht alle Räume erreicht. Stelle ihn zuerst möglichst zentral und offen auf."
+   ],
+   [
+    "Kann ich Netgear hinter einer FRITZ!Box nutzen?",
+    "Ja. Am einfachsten stellst du den Netgear auf den Modus Access Point. Dann gibt es keine doppelten Netze."
+   ]
+  ]
+ },
+ "hot-wheels": {
+  "intro": "Kleine Autos, Bahnen und ferngesteuerte Monster Trucks: Hier siehst du, welche Hot-Wheels-Sets gerade günstiger sind.",
+  "tips": [
+   "Mehrfachpackungen sind pro Auto meist deutlich billiger als einzelne.",
+   "Viele Bahnen lassen sich verbinden. Achte auf den Hinweis zum Stecksystem.",
+   "Monster Trucks sind größer und passen nicht auf normale Bahnen.",
+   "Die Autos haben Kleinteile und sind für Kinder ab drei Jahren gedacht."
+  ],
+  "faq": [
+   [
+    "Welche Hot-Wheels-Bahn eignet sich für den Anfang?",
+    "Eine einfache Bahn mit Looping oder Starter reicht. Große Sets brauchen viel Platz und oft Batterien."
+   ],
+   [
+    "Sind Hot Wheels etwas wert?",
+    "Die meisten nicht. Seltene Modelle wie Treasure Hunts sind bei Sammlern gefragt, vor allem ungeöffnet."
+   ]
+  ]
+ },
+ "msi": {
+  "intro": "Gaming-Laptops, Grafikkarten und Monitore von MSI: Hier siehst du die geprüften Angebote und worauf es beim Vergleich ankommt.",
+  "tips": [
+   "Beim Laptop zählt auch die Leistung der Grafikkarte in Watt. Gleiche Karten können unterschiedlich schnell sein.",
+   "Thin und Cyborg sind günstige Reihen, Vector, Raider und Titan die teuren.",
+   "Achte auf 16 GB Arbeitsspeicher und 1 TB Speicher. Spiele sind groß.",
+   "Bei Monitoren reichen 144 bis 180 Hertz den meisten völlig aus."
+  ],
+  "faq": [
+   [
+    "Lohnt sich ein MSI Gaming-Laptop?",
+    "Ja, wenn du unterwegs spielen willst. Zu Hause bekommst du mit einem Desktop-PC mehr Leistung fürs Geld."
+   ],
+   [
+    "Wann werden Gaming-Laptops billiger?",
+    "Vor allem, wenn neue Grafikkarten erscheinen, und rund um den Black Friday."
+   ]
+  ]
+ },
+ "severin": {
+  "intro": "Wasserkocher, Kaffeemaschinen und Mikrowellen von Severin kosten wenig und sind oft zusätzlich reduziert. Hier siehst du die aktuellen Angebote.",
+  "tips": [
+   "Beim Wasserkocher reicht 1 Liter für ein bis zwei Personen. Familien nehmen 1,5 bis 1,7 Liter.",
+   "Eine Thermokanne spart Strom, weil keine Heizplatte nachläuft.",
+   "Achte auf einen herausnehmbaren Kalkfilter. Er lässt sich leichter reinigen.",
+   "Modelle mit zwei Kannen lohnen sich nur für Feiern oder das Büro."
+  ],
+  "faq": [
+   [
+    "Ist Severin eine deutsche Marke?",
+    "Ja. Severin kommt aus Sundern im Sauerland. Gebaut wird aber nicht alles in Deutschland."
+   ],
+   [
+    "Glaskanne oder Thermokanne?",
+    "Glas ist günstiger und gut, wenn du den Kaffee gleich trinkst. Die Thermokanne hält ihn länger warm, ohne dass er bitter wird."
+   ]
+  ]
+ },
+ "shark": {
+  "intro": "Akkusauger, Dampfreiniger und Haartrockner von Shark sind regelmäßig reduziert. Hier siehst du die aktuellen Angebote.",
+  "tips": [
+   "Clean & Empty heißt: Der Sauger leert sich in der Ladestation von selbst.",
+   "Pet-Modelle haben eine Zusatzbürste für Tierhaare.",
+   "Vergleiche die Akkulaufzeit im normalen Modus. Auf voller Stufe ist der Akku viel schneller leer.",
+   "Shark und Ninja gehören zusammen. Im eigenen Shop gelten Aktionen oft für beide Marken."
+  ],
+  "faq": [
+   [
+    "Shark oder Dyson?",
+    "Vergleiche Preis, Gewicht und Laufzeit der beiden Modelle, die du im Blick hast. Bei Shark bekommst du die Absaugstation oft schon für weniger Geld."
+   ],
+   [
+    "Lohnt sich die Absaugstation?",
+    "Ja, wenn dich das Leeren stört oder du auf Staub empfindlich reagierst. Sie braucht aber einen festen Platz mit Steckdose."
+   ]
+  ]
+ },
+ "dreame": {
+  "intro": "Dreame baut Saugroboter, Akkusauger und Mähroboter mit viel Technik. Hier siehst du, welche Modelle gerade reduziert sind.",
+  "tips": [
+   "L ist die gehobene Reihe, X die teuerste und D die günstige.",
+   "Ultra bedeutet meist: Die Station wäscht und trocknet die Mopps und leert den Staub.",
+   "Vorgänger werden nach wenigen Monaten viel billiger. Der Unterschied beim Putzen ist oft klein.",
+   "Bei Mährobotern prüfe die Fläche und ob das Gerät Bäume und enge Stellen schafft."
+  ],
+  "faq": [
+   [
+    "Dreame oder Roborock?",
+    "Beide haben Modelle in jeder Preisklasse. Vergleiche Höhe, Station und die Kosten für Ersatzteile, nicht nur die Saugkraft auf dem Papier."
+   ],
+   [
+    "Wie lange hält ein Saugroboter?",
+    "Bei guter Pflege mehrere Jahre. Bürsten, Filter und Mopps musst du regelmäßig tauschen, den Akku oft nach einigen Jahren."
+   ]
+  ]
  }
 }
