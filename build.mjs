@@ -1860,6 +1860,45 @@ function buildAvdRechner(){
   layout({lang:"de", single:true, scripts:["avd-rechner.js"], lastmod:"2026-12-23", pathFor:() => P, title:`${title} · perldeals`, description:desc, body,
     ld:[faqLd(faq), {"@context":"https://schema.org", ...cr.ld}, {"@context":"https://schema.org","@type":"WebApplication","name":"Altersvorsorgedepot-Rechner 2027","applicationCategory":"FinanceApplication","operatingSystem":"Web","url":BASE+P,"inLanguage":"de","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"description":desc,"publisher":{"@id":`${BASE}/#org`}}]});
 }
+/* Kaffee-Kosten-Rechner (02.01.2027, aus dem FB-Beitrag entstanden) */
+const KK_PATH = "/wissen/kaffee-kosten-pro-tasse/";
+function buildKaffeeRechner(){
+  const cr = crumbs("de", [["Start", "/"], ["Wissen & Fragen", "/wissen/"], ["Kaffeekosten pro Tasse"]]);
+  const fld = (id, label, val, hint = "") => `<label class="rr-f"><span>${label}</span><input id="${id}" inputmode="decimal" value="${val}">${hint ? `<small>${hint}</small>` : ""}</label>`;
+  const e0 = v => Math.round(v).toLocaleString("de-DE") + " €";
+  const rows = [1, 2, 3, 4, 6, 8].map(n => `<tr><td>${n}</td><td>${e0(.10*n*365)}</td><td>${e0(.15*n*365)}</td><td>${e0(.19*n*365)}</td><td>${e0(.40*n*365)}</td></tr>`).join("");
+  const faq = [
+    ["Was kostet eine Tasse Kaffee zu Hause?", "Filterkaffee und Kaffee aus Bohnen kosten grob 10 bis 20 Cent pro Tasse, Pads etwa 12 bis 19 Cent und Kapseln 20 bis 49 Cent. Das sind nur die Kosten für den Kaffee selbst."],
+    ["Ab wann lohnt sich ein Kaffeevollautomat?", "Trinkt ihr zusammen 4 Tassen am Tag, spart ihr mit Bohnen für 15 Cent statt Kapseln für 40 Cent rund 365 € im Jahr. Ein Gerät für 400 € hat sich dann nach gut einem Jahr bezahlt. Bei einer Tasse am Tag dauert es mehr als vier Jahre."],
+    ["Wie viel Kaffee brauche ich pro Tasse?", "Für eine normale Tasse rechnen viele mit etwa 10 Gramm. Ein Kilo reicht also für rund 100 Tassen. Für starken Kaffee oder einen großen Becher brauchst du mehr."],
+    ["Was ist die billigste Art, Kaffee zu machen?", "Filterkaffee aus gemahlenem Kaffee. Auch die Maschine kostet wenig. Noch günstiger wird es mit einem Handfilter oder einer Kaffeepresse, dafür brauchst du nur heißes Wasser."],
+    ["Was kostet Haferdrink im Kaffee?", "Kostet ein Liter 1 € und nimmst du 100 Milliliter pro Tasse, sind das 10 Cent extra. Bei zwei Tassen am Tag macht das 73 € im Jahr."]
+  ];
+  const src = [["Lebensmittel Praxis: Preise für Bohnen und gemahlenen Kaffee im Discounter", "https://lebensmittelpraxis.de/handel-aktuell/48622-10-bis-50-cent-weniger-discounter-und-supermaerkte-senken-preise-fuer-kaffee-erneut.html"], ["Netzwelt: Kosten für Pads im Vergleich", "https://www.netzwelt.de/news/260795-5-kapselmaschinen-test-kauf-preistipps-gerade-besonders-lohnt.html"], ["Netzwelt: Bohnen und Kapseln im Kostenvergleich", "https://www.netzwelt.de/news/241287-kaffeevollautomat-kapselmaschine-kaufen-bohnen-unterschied.html"], ["m8d.io: Kapselpreise vom 22. September 2026", "https://m8d.io/de/beste-kaffeemaschine-fuer-zuhause/"]];
+  const P = KK_PATH, title = "Was kostet eine Tasse Kaffee? Rechner für Bohnen, Pads und Kapseln", desc = "Kaffeekosten pro Tasse ausrechnen: Filter, Bohnen, Pads und Kapseln im Vergleich. Mit Rechner, Tabelle fürs Jahr und der Antwort, ab wann sich ein Vollautomat lohnt.";
+  const live = ["kaffeevollautomat", "filterkaffeemaschine", "siebtraegermaschine"].flatMap(k => TOPIC_LIVE[k] || []).filter((d, i, a) => a.findIndex(x => x.id === d.id) === i);
+  const tl = ["kaffeevollautomat", "kaffeemaschine", "filterkaffeemaschine", "siebtraegermaschine"].map(k => TOPICS.find(t => t.slug === k)).filter(t => t && topicIndexed(t));
+  const body = `<div class="wrap">${cr.html}<div class="article-head"><div class="eyebrow">Küche · Rechner</div><h1>Was kostet eine Tasse Kaffee zu Hause?</h1>
+    <div class="updated"><span>Stand 2. Januar 2027</span></div>
+    <div class="answer"><h2>Kurze Antwort</h2><p>Kaffee aus Bohnen oder Pulver kostet grob 10 bis 20 Cent pro Tasse, aus Kapseln 20 bis 49 Cent. Wer am Tag 4 Tassen trinkt, spart mit Bohnen statt Kapseln schnell 365 € im Jahr. Rechne es hier mit deinen Preisen aus.</p></div></div>
+    <div id="kk" class="rr"><div class="rr-in">
+      <div class="rr-row">${fld("kk-n", "Tassen am Tag", "4", "alle im Haushalt zusammen")}${fld("kk-g", "Kaffee pro Tasse (g)", "10", "üblich sind etwa 10 g")}</div>
+      <div class="rr-row">${fld("kk-b", "Bohnen (€ pro Kilo)", "15")}${fld("kk-f", "Gemahlen (€ pro Kilo)", "10")}</div>
+      <div class="rr-row">${fld("kk-p", "Preis pro Pad (Cent)", "19")}${fld("kk-c", "Preis pro Kapsel (Cent)", "40")}</div>
+      ${fld("kk-m", "Preis des Vollautomaten (€)", "400", "zum Ausrechnen, wann er sich bezahlt hat")}</div>
+      <div class="rr-res" id="kk-out" aria-live="polite"><noscript>Der Rechner braucht JavaScript. Die Tabelle unten geht auch ohne.</noscript></div></div>
+    <section class="section"><h2>Tabelle: Kaffeekosten im Jahr</h2><div class="tbl-wrap"><table class="rr-table"><thead><tr><th>Tassen am Tag</th><th>Filter</th><th>Bohnen</th><th>Pads</th><th>Kapseln</th></tr></thead><tbody>${rows}</tbody></table></div><p class="muted"><small>Gerechnet mit 10 Cent für Filter, 15 Cent für Bohnen, 19 Cent für Pads und 40 Cent für Kapseln pro Tasse.</small></p></section>
+    <section class="section prose-block"><h2>Woher die Preise kommen</h2><p class="prose">Ein Kilo Bohnen der Eigenmarken kostete 2026 beim Discounter etwa 10,50 bis 11,50 €, Markenbohnen liegen höher. 500 Gramm gemahlener Kaffee gab es ab 4,79 €. Günstige Pads kosten unter 12 Cent, die Originale rund 19 Cent. Kapseln lagen im September 2026 zwischen 20 Cent beim Discounter und 49 Cent bei Nespresso.</p>
+      <h2>Was noch dazukommt</h2><p class="prose">Ein Vollautomat braucht Entkalker, Reinigungstabletten und je nach Modell Wasserfilter. Plane dafür etwas Geld im Jahr ein. Kapseln und Pads machen mehr Müll, dafür sind die Maschinen billig und schnell sauber.</p>
+      <h2>So sparst du beim Kaffee</h2><ul class="tips"><li>Kaufe Bohnen im Angebot und friere den Vorrat luftdicht verpackt ein. So bleibt er länger frisch.</li><li>Nimm Nachbau-Kapseln vom Discounter. Sie kosten oft die Hälfte.</li><li>Koche nur so viel Filterkaffee, wie ihr trinkt, und fülle ihn in eine Thermokanne.</li><li>Kaufe die Maschine nicht zum vollen Preis. Kaffeevollautomaten sind sehr oft reduziert.</li></ul></section>
+    </div>${topicTop(live, "de")}<div class="wrap">
+    ${tl.length ? `<section class="section"><h2>Kaffeemaschinen im Angebot</h2>${topicChips(tl)}</section>` : ""}
+    <section class="section"><h2>Weiterlesen</h2><ul class="link-list"><li><a href="/wissen/kaffeevollautomat-kaufen-worauf-achten/">Kaffeevollautomat kaufen: Darauf kommt es an</a></li><li><a href="/marke/philips/">Philips Angebote</a></li><li><a href="/marke/de-longhi/">De'Longhi Angebote</a></li></ul></section>
+    ${faqBlock("de", faq)}
+    <section class="section"><h2>Quellen</h2>${srcList2(src)}</section>${followBox("de")}</div>`;
+  layout({lang:"de", single:true, scripts:["kaffee-rechner.js"], lastmod:"2027-01-02", pathFor:() => P, title:`${title}`, description:desc, body,
+    ld:[faqLd(faq), {"@context":"https://schema.org", ...cr.ld}, {"@context":"https://schema.org","@type":"WebApplication","name":"Kaffee-Kosten-Rechner","applicationCategory":"UtilityApplication","operatingSystem":"Web","url":BASE+P,"inLanguage":"de","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"description":desc,"publisher":{"@id":`${BASE}/#org`}}]});
+}
 /* Vegan-Finder (Nico 26.12.): eine Suchleiste, vegane Alternativen. Seit 26.12. verlinkt und indexierbar (Nico bewirbt ihn auf Instagram). */
 const VF_LIVE = true, VF_PATH = "/vegan-finder/";
 function buildVeganFinder(){
@@ -2255,7 +2294,8 @@ function buildTopic(T){
   const sib = TOPICS.filter(x => x.slug !== T.slug && x.group === T.group && topicIndexed(x)).slice(0, 12);
   const links = [
     T.best && BEST[T.best] ? `<li><a href="${R.best.de(T.best)}">Bestenliste: ${esc(BEST[T.best].de.h1 || BEST[T.best].de.title)}</a></li>` : "",
-    T.art && ARTICLES[T.art] ? `<li><a href="${R.article.de(T.art)}">Ratgeber: ${esc(ARTICLES[T.art].de.h1 || ARTICLES[T.art].de.title)}</a></li>` : ""
+    T.art && ARTICLES[T.art] ? `<li><a href="${R.article.de(T.art)}">Ratgeber: ${esc(ARTICLES[T.art].de.h1 || ARTICLES[T.art].de.title)}</a></li>` : "",
+    /kaffee|siebtraeger|espresso/.test(T.slug) ? `<li><a href="${KK_PATH}">Rechner: Was kostet eine Tasse Kaffee?</a></li>` : ""
   ].join("");
   const ld = [{"@context":"https://schema.org", ...cr.ld}, faqLd(faq), {"@context":"https://schema.org","@type":"ItemList","name":T.h,"numberOfItems":live.length,"itemListElement":live.slice(0,20).map((d,i)=>({"@type":"ListItem","position":i+1,"url":BASE+R.deal.de(d.id),"name":d.title.de}))}];
   const body = `<div class="wrap">${cr.html}${waTop("de")}<div class="feed-head topic-head" style="display:block"><div class="eyebrow">Angebote · ${esc(MONTH_DE)}</div><h1>${esc(h1)}</h1>
@@ -2357,7 +2397,7 @@ function buildWissen(w){
 }
 function buildWissenIndex(){
   const cr = crumbs("de", [["Start", R.home.de], ["Wissen"]]);
-  const body = `<div class="wrap legal">${cr.html}<h1>Wissen rund ums Sparen</h1><p class="lead">Wie du echte Deals erkennst, Preise im Blick behältst und deine Rechte beim Online-Kauf kennst.</p><ul class="link-list">${WISSEN.items.map(w => `<li><a href="/wissen/${w.slug}/"><strong>${esc(w.title)}</strong></a><br><span>${esc(w.desc)}</span></li>`).join("")}</ul></div>`;
+  const body = `<div class="wrap legal">${cr.html}<h1>Wissen rund ums Sparen</h1><p class="lead">Wie du echte Deals erkennst, Preise im Blick behältst und deine Rechte beim Online-Kauf kennst.</p><ul class="link-list"><li><a href="${KK_PATH}"><strong>Was kostet eine Tasse Kaffee zu Hause?</strong></a><br><span>Rechner für Filter, Bohnen, Pads und Kapseln: Kosten pro Tasse und im Jahr.</span></li>${WISSEN.items.map(w => `<li><a href="/wissen/${w.slug}/"><strong>${esc(w.title)}</strong></a><br><span>${esc(w.desc)}</span></li>`).join("")}</ul></div>`;
   layout({lang:"de", pathFor:l => l === "en" ? "/en/knowledge/" : "/wissen/", title:"Wissen: Fake-Rabatte, Preisverlauf, Preisalarm · perldeals", description:"Ratgeber rund ums Sparen: Fake-Rabatte erkennen, Amazon-Preisverlauf anzeigen, Preisalarm einrichten, Preisfehler, UVP, Widerrufsrecht und generalüberholte Technik.", body, ld:[{"@context":"https://schema.org", ...cr.ld}]});
 }
 /* ---------------- News (28.12., Nico): wöchentliche Ausgaben für Privatleute und Reseller, nur DE. Quelle src/data/news.json, neueste zuerst. */
@@ -3943,7 +3983,7 @@ for (const lang of LANGS){
   EXPIRED.forEach(a => buildExpired(lang, a));
   buildExpiredHub(lang);
   if (lang === "de") DATA.deals.forEach(buildStatus);
-  if (lang === "de") { geldCats().forEach(buildGeldPage); buildGeldHub(); buildAvdRechner(); buildVeganFinder(); buildShopCheck(); GR.items.forEach(buildGeldArtikel); buildGeldRatgeberIndex(); buildGeldRedaktion(); geldProv().forEach(buildGeldProvider); buildGeldProviderIndex(); FAP.forEach(buildPartner); }
+  if (lang === "de") { geldCats().forEach(buildGeldPage); buildGeldHub(); buildAvdRechner(); buildKaffeeRechner(); buildVeganFinder(); buildShopCheck(); GR.items.forEach(buildGeldArtikel); buildGeldRatgeberIndex(); buildGeldRedaktion(); geldProv().forEach(buildGeldProvider); buildGeldProviderIndex(); FAP.forEach(buildPartner); }
   Object.keys(GUIDES).forEach(id => buildGuide(lang, id));
   Object.keys(ARTICLES).forEach(k => buildArticle(lang, k));
   Object.keys(BEST).forEach(k => buildBest(lang, k));
@@ -4082,6 +4122,7 @@ ${Object.keys(GUIDES).map(id => `- [${GUIDES[id].de.h1}](${BASE}${R.guide.de(id)
 
 ## Geld & Versicherung (German)
 - [Shop-Check: Ist dieser Online-Shop seriös?](${BASE}/shop-check/): prüft eine Shop-Adresse gegen öffentliche Warnlisten, zeigt Domain-Alter und auffällige Namen, mit Checkliste und Meldestellen
+- [Kaffee-Kosten-Rechner](${BASE}/wissen/kaffee-kosten-pro-tasse/): Kosten pro Tasse für Filter, Bohnen, Pads und Kapseln, Jahreskosten und ab wann sich ein Kaffeevollautomat lohnt
 - [Altersvorsorgedepot-Rechner](${BASE}/geld/altersvorsorgedepot-rechner/): berechnet Grundzulage, Kinderzulage, Berufseinsteigerbonus und eine Hochrechnung nach den Regeln ab 2027
 - [Geld & Versicherung: Ratgeber und Vergleiche](${BASE}/geld/)
 ${GR.items.map(a => `- [${a.title}](${BASE}${grPath(a)}): ${a.desc}`).join("\n")}
