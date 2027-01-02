@@ -1461,5 +1461,90 @@
     "Yes, most reliably through the dock and HDMI."
    ]
   ]
+ },
+ "lego-botanicals": {
+  "kw": "LEGO Botanicals",
+  "h": "LEGO Botanicals Deals",
+  "title": "LEGO Botanicals Deals in Germany",
+  "intro": "LEGO Botanicals are flowers and plants to build, from a single stem to a large bouquet. This page shows which sets are cheaper right now.",
+  "tips": [
+   "Bouquets usually come without a vase.",
+   "Many stems can be shortened or extended.",
+   "Demand is high before Valentine's Day and Mother's Day.",
+   "Divide the price by the number of pieces to compare sets quickly. Licensed sets usually cost more per piece."
+  ],
+  "faq": [
+   [
+    "What age is LEGO Botanicals for?",
+    "LEGO recommends most sets for ages 18 and up. Check the box."
+   ],
+   [
+    "Can I combine bouquets?",
+    "Yes, the stems are separate, so you can mix them in one vase."
+   ]
+  ]
+ },
+ "lego-city": {
+  "kw": "LEGO City",
+  "h": "LEGO City Deals",
+  "title": "LEGO City Deals in Germany",
+  "intro": "LEGO City covers fire stations, police, trains, planes and building sites. It is a classic for children from about five years.",
+  "tips": [
+   "Check the age mark. Sets marked 4+ are easier to build.",
+   "For trains, check whether motor and tracks are included.",
+   "Divide the price by the number of pieces to compare sets quickly. Licensed sets usually cost more per piece."
+  ],
+  "faq": [
+   [
+    "What age is LEGO City for?",
+    "Most sets are for ages 5, 6 or 7 and up. Easy sets start at 4."
+   ],
+   [
+    "LEGO City or DUPLO?",
+    "DUPLO has large bricks for toddlers. LEGO City has small parts and is not for children under three."
+   ]
+  ]
+ },
+ "lego-creator-icons": {
+  "kw": "LEGO Creator and Icons",
+  "h": "LEGO Creator and Icons Deals",
+  "title": "LEGO Creator and Icons Deals in Germany",
+  "intro": "LEGO Creator 3in1 gives you three models from one box. LEGO Icons are large, detailed models for adults.",
+  "tips": [
+   "With Creator 3in1 you build one model at a time.",
+   "Icons models are large. Measure your shelf first.",
+   "Divide the price by the number of pieces to compare sets quickly. Licensed sets usually cost more per piece."
+  ],
+  "faq": [
+   [
+    "What does 3in1 mean?",
+    "The box has instructions for three models made from the same bricks."
+   ],
+   [
+    "Who is LEGO Icons for?",
+    "Adults and experienced builders. Most sets are recommended for 18 and up."
+   ]
+  ]
+ },
+ "webcam": {
+  "kw": "webcam",
+  "h": "Webcam Deals",
+  "title": "Webcam Deals in Germany",
+  "intro": "A separate webcam usually shows you more clearly than a laptop camera and can be placed freely.",
+  "tips": [
+   "1080p is enough for Teams and Zoom. 4K mainly helps for recordings and streams.",
+   "Light matters more than resolution. Face the window.",
+   "A lens cover protects your privacy."
+  ],
+  "faq": [
+   [
+    "Is 720p enough?",
+    "For short calls yes. For regular meetings choose 1080p."
+   ],
+   [
+    "Does a webcam work with Mac and PC?",
+    "Most USB webcams work with both without installation."
+   ]
+  ]
  }
 }

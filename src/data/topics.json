@@ -968,11 +968,27 @@
   "re": "LEGO Star Wars",
   "group": "spielzeug",
   "art": "lego-angebote",
-  "intro": "LEGO Star Wars Sets im Angebot, vom kleinen Raumschiff bis zum großen UCS-Modell.",
+  "intro": "LEGO Star Wars reicht vom kleinen Raumschiff bis zum großen Sammlermodell. Hier siehst du, welche Sets gerade günstiger sind.",
   "tips": [
-   "Sets laufen meist nach 1 bis 2 Jahren aus, danach steigen die Preise oft.",
-   "Der Preis pro Teil hilft beim Vergleich.",
-   "Große Sets gibt es zu Aktionstagen oft am günstigsten."
+   "Kleine Microfighter und Battle Packs sind der günstigste Einstieg.",
+   "Bei vielen Sammlern zählen die Minifiguren. Schau nach, welche im Set sind.",
+   "Rund um den 4. Mai gibt es oft Aktionen zu Star Wars.",
+   "Teile den Preis durch die Anzahl der Teile. So vergleichst du Sets schnell. Lizenzsets sind pro Teil meist teurer.",
+   "Ausgelaufene Sets werden oft teurer. Prüfe dann auch gebrauchte Angebote."
+  ],
+  "faq": [
+   [
+    "Was ist ein UCS-Set?",
+    "UCS steht für Ultimate Collector Series. Das sind große, sehr detaillierte Modelle für erwachsene Sammler."
+   ],
+   [
+    "Wann ist LEGO Star Wars am günstigsten?",
+    "Oft an Aktionstagen wie dem Black Friday und rund um den 4. Mai. Vergleiche den Preis trotzdem mit dem Verlauf der letzten Wochen."
+   ],
+   [
+    "Lohnt sich LEGO Star Wars als Geldanlage?",
+    "Manche Sets steigen nach dem Ende im Wert, viele aber kaum. Verlassen solltest du dich darauf nicht."
+   ]
   ]
  },
  {
@@ -982,11 +998,26 @@
   "re": "LEGO Technic",
   "group": "spielzeug",
   "art": "lego-angebote",
-  "intro": "LEGO Technic Fahrzeuge und Maschinen im Angebot.",
+  "intro": "LEGO Technic baut Technik nach: Lenkung, Getriebe, Federung und manchmal echte Motoren. Die Reihe reicht vom kleinen Motorrad bis zum großen Supersportwagen. Hier siehst du die aktuellen Angebote.",
   "tips": [
-   "Achte auf Funktionen wie Motoren und Getriebe.",
-   "Für Kinder ab etwa 9 bis 10 Jahren, große Sets ab 18.",
-   "Lizenzmodelle (McLaren, Volvo) sind beliebte Geschenke."
+   "Achte darauf, ob ein Motor dabei ist. Viele Sets bewegst du von Hand.",
+   "Sets mit App-Steuerung brauchen Batterien oder einen Akku und ein passendes Handy.",
+   "Für den Einstieg reichen kleine Sets ab 7 oder 8 Jahren. Große Supersportwagen sind ab 18.",
+   "Teile den Preis durch die Anzahl der Teile. So vergleichst du Sets schnell. Lizenzsets sind pro Teil meist teurer."
+  ],
+  "faq": [
+   [
+    "Ab welchem Alter ist LEGO Technic?",
+    "Kleine Sets gibt es ab etwa 7 Jahren, mittlere ab 9 oder 10, große Modelle ab 18."
+   ],
+   [
+    "Passt LEGO Technic zu normalem LEGO?",
+    "Ja. Technic nutzt aber viele Stifte und Lochbalken statt Noppen und baut sich deshalb anders."
+   ],
+   [
+    "Kann ich einen Motor nachrüsten?",
+    "Nur bei Sets, die dafür vorgesehen sind. Sonst brauchst du eigene Ideen für den Umbau."
+   ]
   ]
  },
  {
@@ -3355,5 +3386,124 @@
     "Ein Modell mit 15,6 Zoll braucht grob 8 bis 15 Watt. Hängt es nur am Laptop, ist dessen Akku deutlich schneller leer."
    ]
   ]
+ },
+ {
+  "slug": "lego-botanicals",
+  "kw": "LEGO Botanicals",
+  "h": "LEGO Botanicals im Angebot",
+  "re": "LEGO Botanicals?|LEGO.*(Orchidee|Rosenstrauß|Bonsai|Sonnenblume|Blumenstrauß)",
+  "group": "spielzeug",
+  "intro": "LEGO Botanicals sind Blumen und Pflanzen zum Bauen, vom einzelnen Rosenstiel bis zum großen Strauß. Hier siehst du, welche Sets gerade günstiger sind.",
+  "tips": [
+   "Die Vase ist bei Sträußen in der Regel nicht dabei. Plane sie als Geschenk gleich mit ein.",
+   "Die Stiele lassen sich bei vielen Sträußen kürzen oder verlängern, indem du Teile weglässt oder ergänzt.",
+   "Zum Valentinstag und Muttertag ist die Nachfrage hoch. Wer früher kauft, hat mehr Auswahl.",
+   "Teile den Preis durch die Anzahl der Teile. So vergleichst du Sets schnell. Lizenzsets sind pro Teil meist teurer.",
+   "Staub geht am besten mit einem weichen Pinsel ab."
+  ],
+  "faq": [
+   [
+    "Für welches Alter ist LEGO Botanicals?",
+    "Die meisten Sets empfiehlt LEGO ab 18 Jahren. Geübte jüngere Bauer schaffen kleine Sets trotzdem. Die Altersangabe steht auf der Packung."
+   ],
+   [
+    "Kann man mehrere Sträuße kombinieren?",
+    "Ja, die Stiele sind einzeln. Du kannst sie in einer Vase beliebig mischen."
+   ],
+   [
+    "Ist LEGO Botanicals ein gutes Geschenk?",
+    "Ja, vor allem für Erwachsene, die gern basteln. Die Blumen welken nicht und brauchen kein Wasser."
+   ]
+  ],
+  "art": "lego-angebote"
+ },
+ {
+  "slug": "lego-city",
+  "kw": "LEGO City",
+  "h": "LEGO City im Angebot",
+  "re": "LEGO City",
+  "group": "spielzeug",
+  "intro": "LEGO City zeigt den Alltag: Feuerwehr, Polizei, Züge, Flugzeuge und Baustellen. Die Sets sind ein Klassiker für Kinder ab etwa fünf Jahren. Hier siehst du die aktuellen Angebote.",
+  "tips": [
+   "Schau auf die Altersangabe. Sets mit 4+ haben größere Grundteile und lassen sich leichter bauen.",
+   "Bei Zügen prüfen, ob Motor und Schienen dabei sind. Das steht in der Beschreibung.",
+   "Ein Set mit Fahrzeug und Gebäude bietet mehr Spielideen als ein einzelnes Fahrzeug.",
+   "Teile den Preis durch die Anzahl der Teile. So vergleichst du Sets schnell. Lizenzsets sind pro Teil meist teurer.",
+   "Sets passen zusammen. Auch gebrauchte Steine lassen sich gut ergänzen."
+  ],
+  "faq": [
+   [
+    "Ab welchem Alter ist LEGO City?",
+    "Die meisten Sets sind ab 5, 6 oder 7 Jahren. Einfache Sets gibt es ab 4 Jahren."
+   ],
+   [
+    "LEGO City oder DUPLO?",
+    "DUPLO ist für Kinder ab etwa anderthalb Jahren, mit großen Steinen. LEGO City hat kleine Teile und ist nichts für Kinder unter drei Jahren."
+   ],
+   [
+    "Passen alte und neue LEGO City Sets zusammen?",
+    "Ja, die Steine passen zusammen. Bei Zügen gibt es je nach Alter verschiedene Antriebe und Stecker."
+   ]
+  ],
+  "art": "lego-angebote"
+ },
+ {
+  "slug": "lego-creator-icons",
+  "kw": "LEGO Creator und Icons",
+  "h": "LEGO Creator und LEGO Icons im Angebot",
+  "re": "LEGO (Creator|Icons)",
+  "group": "spielzeug",
+  "intro": "Bei LEGO Creator 3in1 baust du aus einem Set drei verschiedene Modelle. LEGO Icons sind große, detailreiche Modelle für Erwachsene. Hier siehst du, was gerade günstiger ist.",
+  "tips": [
+   "Bei Creator 3in1 steht immer nur ein Modell gleichzeitig. Für das nächste baust du das alte auseinander.",
+   "Creator 3in1 lohnt sich für Kinder, die gern umbauen. Du bekommst drei Anleitungen zum Preis von einer.",
+   "Icons-Modelle sind groß. Miss vorher den Platz im Regal aus.",
+   "Teile den Preis durch die Anzahl der Teile. So vergleichst du Sets schnell. Lizenzsets sind pro Teil meist teurer."
+  ],
+  "faq": [
+   [
+    "Was heißt 3in1 bei LEGO Creator?",
+    "Im Karton sind Anleitungen für drei Modelle. Du baust sie nacheinander aus denselben Steinen."
+   ],
+   [
+    "Für wen ist LEGO Icons?",
+    "Für Erwachsene und geübte Bauer. LEGO empfiehlt die meisten Sets ab 18 Jahren."
+   ],
+   [
+    "Werden LEGO Sets günstiger, wenn sie auslaufen?",
+    "Kurz vor dem Ende senken Händler manchmal den Preis. Sind die Sets ausverkauft, steigen die Preise oft."
+   ]
+  ],
+  "art": "lego-angebote"
+ },
+ {
+  "slug": "webcam",
+  "kw": "Webcam",
+  "h": "Webcams im Angebot",
+  "re": "Webcam",
+  "group": "computer",
+  "intro": "Eine eigene Webcam zeigt dich in Videoanrufen meist klarer als die Kamera im Laptop und lässt sich frei ausrichten. Gute Full-HD-Modelle kosten nicht viel. Hier siehst du die aktuellen Angebote.",
+  "tips": [
+   "Full HD (1080p) reicht für Teams, Zoom und Co. 4K lohnt sich vor allem für Aufnahmen und Streams.",
+   "Licht bringt mehr als Auflösung. Setz dich mit dem Gesicht zum Fenster.",
+   "Autofokus ist praktisch, wenn du Dinge in die Kamera hältst.",
+   "Eine Abdeckung vor der Linse schützt deine Privatsphäre. Fehlt sie, hilft ein kleiner Schieber zum Aufkleben.",
+   "Für guten Ton ist ein Headset besser als das eingebaute Mikrofon."
+  ],
+  "faq": [
+   [
+    "Reicht eine Webcam mit 720p?",
+    "Für kurze Videoanrufe ja. Wer öfter Besprechungen hat, sollte 1080p nehmen. Das Bild ist sichtbar schärfer."
+   ],
+   [
+    "Funktioniert eine Webcam am Mac und am PC?",
+    "Die meisten USB-Webcams laufen an beiden ohne Installation. Extras wie Zoom brauchen oft ein Programm des Herstellers."
+   ],
+   [
+    "Kann ich eine Webcam am Fernseher nutzen?",
+    "Nur, wenn der Fernseher das unterstützt. Das steht in der Anleitung des Fernsehers."
+   ]
+  ],
+  "not": "Digitalkamera|Yoga|Laptop|Notebook|OLED"
  }
 ]
