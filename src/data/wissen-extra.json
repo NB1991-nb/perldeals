@@ -1292,9 +1292,45 @@
     "/wissen/mediamarkt-geschenkkarte-guthaben-pruefen/",
     "/wissen/ikea-geschenkkarte-guthaben-abfragen/",
     "/wissen/amazon-geschenkkarte-guthaben-pruefen/",
-    "/gutscheine/amazon/"
+    "/gutscheine/amazon/",
+    "/wissen/rewe-geschenkkarte-guthaben/",
+    "/wissen/kaufland-geschenkkarte-guthaben/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Das Wichtigste auf einen Blick",
+    "cols": [
+     "Frage",
+     "Antwort"
+    ],
+    "rows": [
+     [
+      "Guthaben online prüfen",
+      "lidl.de → Guthabenkarten & Gutscheine → Lidl Geschenkkarte"
+     ],
+     [
+      "Guthaben vor Ort prüfen",
+      "an der Kasse"
+     ],
+     [
+      "Einlösen",
+      "Filialen in Deutschland und lidl.de"
+     ],
+     [
+      "Karten pro Online-Bestellung",
+      "1"
+     ],
+     [
+      "Gültigkeit",
+      "36 Monate ab Aktivierung"
+     ],
+     [
+      "Auszahlung in bar",
+      "nicht möglich"
+     ]
+    ]
+   },
+   "updated": "2027-01-02"
   },
   {
    "slug": "heissluftfritteuse-reinigen",
@@ -3023,19 +3059,67 @@
     [
      "Kann ich dm-med-Produkte express abholen?",
      "Nein, dafür stehen nur die normalen Lieferarten zur Verfügung."
+    ],
+    [
+     "Gibt es einen Mindestbestellwert?",
+     "Nein. dm nennt für keine seiner Lieferarten einen Mindestbestellwert."
+    ],
+    [
+     "Wie bezahle ich die Express-Abholung?",
+     "Online bei der Bestellung, zum Beispiel mit PayPal, Visa, Mastercard, Lastschrift oder Rechnung über Klarna."
     ]
    ],
    "sources": [
     [
      "dm: Lieferung & Versand",
      "https://www.dm.de/services/onlineshop/lieferung-und-versand"
+    ],
+    [
+     "dm: Express-Abholung",
+     "https://www.dm.de/services/onlineshop/lieferung-und-versand/expressabholung-79146"
     ]
    ],
    "links": [
     "/wissen/dm-versandkosten/",
     "/wissen/dm-ruecksendung/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "dm-Lieferarten im Vergleich",
+    "cols": [
+     "Lieferart",
+     "Dauer",
+     "Mit dm-Konto",
+     "Ohne Konto"
+    ],
+    "rows": [
+     [
+      "Express-Abholung, bis 50 Produkte",
+      "ab 2 Stunden",
+      "0 €",
+      "2,95 €"
+     ],
+     [
+      "Express-Abholung, 51 bis 100 Produkte",
+      "ab 6 Stunden",
+      "0 €",
+      "2,95 €"
+     ],
+     [
+      "Lieferung an den dm-Markt",
+      "2–3 Werktage",
+      "0 € ab 59 €, sonst 4,95 €",
+      "4,95 €"
+     ],
+     [
+      "Lieferung nach Hause (DHL, Hermes)",
+      "2–3 Werktage",
+      "0 € ab 59 €, sonst 4,95 €",
+      "4,95 €"
+     ]
+    ]
+   },
+   "updated": "2027-01-02"
   },
   {
    "slug": "dm-ruecksendung",
@@ -5278,7 +5362,8 @@
    "links": [
     "/wissen/kaufland-versandkosten/",
     "/gutscheine/kaufland/",
-    "/wissen/widerrufsrecht-online-kauf/"
+    "/wissen/widerrufsrecht-online-kauf/",
+    "/wissen/kaufland-geschenkkarte-guthaben/"
    ],
    "figures": []
   },
@@ -5326,7 +5411,8 @@
    ],
    "links": [
     "/wissen/kaufland-ruecksendung/",
-    "/gutscheine/kaufland/"
+    "/gutscheine/kaufland/",
+    "/wissen/kaufland-geschenkkarte-guthaben/"
    ],
    "figures": []
   },
@@ -8327,6 +8413,18 @@
     [
      "Douglas Hilfe: Wo kann ich mein Guthaben der Gutscheinkarte abfragen?",
      "https://www.douglas.de/de/cp/helpv2wherecanicheckthebalanceofmygiftcard/help-where-can-i-check-the-balance-of-my-gift-card"
+    ],
+    [
+     "REWE: Kunden-FAQ zur Geschenkkarte (PDF)",
+     "https://eu-assets.contentstack.com/v3/assets/blt085f7ef3068b29af/blt30b42579c45e498e/69f32579d96b173ff520a6a9/Kunden-FAQs_-_REWE_GK_B2B-Portal_2.pdf"
+    ],
+    [
+     "Kaufland Geschenkkarten-Shop: FAQ",
+     "https://giftcard.kaufland.com/en_gb/faq"
+    ],
+    [
+     "Lidl: AGB Lidl-Geschenkkarte (Stand September 2026)",
+     "https://www.lidl.de/static/assets/AGB_Lidl-Geschenkkarte_Stand-September2026-2388105.pdf"
     ]
    ],
    "links": [
@@ -8336,9 +8434,74 @@
     "/wissen/dm-geschenkkarte-guthaben/",
     "/wissen/zalando-gutschein-regeln/",
     "/wissen/thalia-geschenkkarte-guthaben/",
-    "/wissen/rossmann-geschenkkarte/"
+    "/wissen/rossmann-geschenkkarte/",
+    "/wissen/rewe-geschenkkarte-guthaben/",
+    "/wissen/kaufland-geschenkkarte-guthaben/",
+    "/wissen/lidl-geschenkkarte-guthaben-pruefen/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Geschenkkarten im Vergleich",
+    "cols": [
+     "Karte",
+     "Im Laden",
+     "Online",
+     "Gültig",
+     "Höchstwert"
+    ],
+    "rows": [
+     [
+      "dm",
+      "ja",
+      "ja",
+      "siehe Karte",
+      "200 € (digital)"
+     ],
+     [
+      "Lidl",
+      "ja",
+      "ja, 1 pro Bestellung",
+      "3 Jahre",
+      "250 €"
+     ],
+     [
+      "REWE",
+      "ja",
+      "nein",
+      "3 Jahre",
+      "250 €"
+     ],
+     [
+      "Kaufland",
+      "ja",
+      "nein",
+      "siehe Karte",
+      "250 €"
+     ],
+     [
+      "ROSSMANN",
+      "ja",
+      "nein",
+      "3 Jahre",
+      "100 €"
+     ],
+     [
+      "Thalia",
+      "ja",
+      "ja",
+      "meist mind. 3 Jahre",
+      "250 € pro Aufladung"
+     ],
+     [
+      "Zalando",
+      "nein",
+      "ja",
+      "5 Jahre",
+      "200 €"
+     ]
+    ]
+   },
+   "updated": "2027-01-02"
   },
   {
    "slug": "vinted-gebuehr",
@@ -21808,6 +21971,214 @@
     "/wissen/streaming-abo-vergleich-2026/",
     "/wissen/fitnessstudio-kosten-angebote-januar-2027/"
    ]
+  },
+  {
+   "slug": "rewe-geschenkkarte-guthaben",
+   "title": "REWE Geschenkkarte: Guthaben abfragen, einlösen, Gültigkeit",
+   "desc": "Guthaben der REWE Geschenkkarte prüfen: online unter rewe-kartenwelt.de/guthaben oder an der Kasse. Gültig 3 Jahre, nur im Markt einlösbar, nicht online.",
+   "lead": "Kurze Antwort: Das Guthaben einer REWE Geschenkkarte prüfst du online unter rewe-kartenwelt.de/guthaben oder an der Kasse in jedem REWE Markt. Einlösen kannst du die Karte nur im Markt, nicht im Onlineshop oder beim Lieferservice. Das Guthaben gilt laut REWE drei Jahre ab Aktivierung, danach verfällt es.",
+   "table": {
+    "h": "Das Wichtigste auf einen Blick",
+    "cols": [
+     "Frage",
+     "Antwort"
+    ],
+    "rows": [
+     [
+      "Guthaben online prüfen",
+      "rewe-kartenwelt.de/guthaben"
+     ],
+     [
+      "Guthaben vor Ort prüfen",
+      "an der Kasse in jedem REWE Markt"
+     ],
+     [
+      "Einlösen",
+      "nur im REWE Markt"
+     ],
+     [
+      "Online oder Lieferservice",
+      "nicht möglich"
+     ],
+     [
+      "Gültigkeit",
+      "3 Jahre ab Aktivierung"
+     ],
+     [
+      "Höchstwert pro Karte",
+      "250 €"
+     ],
+     [
+      "Auszahlung in bar",
+      "nicht möglich"
+     ],
+     [
+      "Ersatz bei Verlust",
+      "nein"
+     ]
+    ]
+   },
+   "sections": [
+    [
+     "Guthaben online abfragen",
+     [
+      "rewe-kartenwelt.de/guthaben öffnen.",
+      "Kartennummer und PIN eingeben und den angezeigten Sicherheitscode abtippen.",
+      "Ohne PIN klappt die Online-Abfrage laut GIGA nicht. Ältere Karten haben keine PIN, dann hilft nur die Kasse im Markt."
+     ]
+    ],
+    [
+     "Einlösen im Markt",
+     [
+      "Karte oder Barcode an der Kasse vorzeigen, bevor du bezahlst.",
+      "Online-Bestellungen und der REWE Lieferservice nehmen die Karte nicht an."
+     ]
+    ],
+    [
+     "Darauf solltest du achten",
+     [
+      "Karte wie Bargeld behandeln: REWE ersetzt sie bei Verlust nicht.",
+      "Umtausch, Rückgabe und Barauszahlung sind ausgeschlossen.",
+      "REWE Bonus-Guthaben aus der App ist etwas anderes und hat eigene Fristen.",
+      "Verlangt jemand am Telefon oder per Nachricht Geschenkkarten-Codes von dir, steckt fast immer Betrug dahinter."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Kann ich die REWE Geschenkkarte online einlösen?",
+     "Nein. Sie gilt nur in den REWE Märkten, nicht im Onlineshop und nicht beim Lieferservice."
+    ],
+    [
+     "Wie lange ist eine REWE Geschenkkarte gültig?",
+     "Drei Jahre ab Aktivierung. Danach verfällt das Guthaben."
+    ],
+    [
+     "Warum funktioniert die Guthabenabfrage nicht?",
+     "Meist fehlt die PIN. Karten ohne PIN lassen sich nur an der Kasse im Markt prüfen."
+    ],
+    [
+     "Kann ich mir den Rest auszahlen lassen?",
+     "Nein, eine Barauszahlung ist nicht möglich."
+    ]
+   ],
+   "sources": [
+    [
+     "REWE: Kunden-FAQ zur Geschenkkarte (PDF)",
+     "https://eu-assets.contentstack.com/v3/assets/blt085f7ef3068b29af/blt30b42579c45e498e/69f32579d96b173ff520a6a9/Kunden-FAQs_-_REWE_GK_B2B-Portal_2.pdf"
+    ],
+    [
+     "GIGA: REWE-Guthaben abfragen",
+     "https://www.giga.de/tipp/rewe-geschenkkarte-guthaben-abfragen/"
+    ]
+   ],
+   "links": [
+    "/wissen/kaufland-geschenkkarte-guthaben/",
+    "/wissen/lidl-geschenkkarte-guthaben-pruefen/",
+    "/wissen/dm-geschenkkarte-guthaben/",
+    "/wissen/geschenkkarten-vergleich/"
+   ],
+   "figures": [],
+   "updated": "2027-01-02"
+  },
+  {
+   "slug": "kaufland-geschenkkarte-guthaben",
+   "title": "Kaufland Geschenkkarte: Guthaben prüfen und einlösen",
+   "desc": "Guthaben der Kaufland Geschenkkarte prüfen: online im Geschenkkarten-Shop oder an der Kasse. Nur in Filialen einlösbar, nicht auf kaufland.de.",
+   "lead": "Kurze Antwort: Das Guthaben einer Kaufland Geschenkkarte prüfst du im Kaufland Geschenkkarten-Shop (giftcard.kaufland.com) über die Guthabenabfrage oder an jeder Kasse. Einlösen kannst du sie nur in den Filialen in Deutschland, nicht auf kaufland.de, weil der Onlineshop ein Marktplatz ist. Wieder aufladen oder bar auszahlen lassen geht nicht.",
+   "table": {
+    "h": "Das Wichtigste auf einen Blick",
+    "cols": [
+     "Frage",
+     "Antwort"
+    ],
+    "rows": [
+     [
+      "Guthaben online prüfen",
+      "giftcard.kaufland.com"
+     ],
+     [
+      "Guthaben vor Ort prüfen",
+      "an jeder Kaufland-Kasse"
+     ],
+     [
+      "Einlösen",
+      "nur in Filialen in Deutschland"
+     ],
+     [
+      "Auf kaufland.de",
+      "nicht möglich"
+     ],
+     [
+      "Wert pro Karte",
+      "5 bis 250 €"
+     ],
+     [
+      "Wieder aufladen",
+      "nein"
+     ],
+     [
+      "Auszahlung in bar",
+      "nein, auch kleine Reste nicht"
+     ]
+    ]
+   },
+   "sections": [
+    [
+     "Online gekaufte Karte aktivieren",
+     [
+      "Im Geschenkkarten-Shop anmelden und „Meine Bestellungen“ öffnen.",
+      "Karten dort aktivieren. Vorher funktionieren sie an der Kasse nicht.",
+      "In der Filiale lassen sich online gekaufte Karten nicht aktivieren."
+     ]
+    ],
+    [
+     "Karte geht an der Kasse nicht?",
+     [
+      "Prüfen, ob sie online gekauft und noch nicht aktiviert wurde. Ist sie ein Geschenk, muss der Käufer das erledigen.",
+      "Guthaben an der Kasse abfragen lassen.",
+      "Kam eine bestellte Karte nie an, hilft der Kundenservice mit der Bestellnummer: kundenmanagement@kaufland.de."
+     ]
+    ],
+    [
+     "Gültigkeit",
+     [
+      "In der FAQ des Geschenkkarten-Shops steht keine Frist. Sieh auf der Karte oder in den Bedingungen nach und verbrauche das Guthaben lieber bald."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Kann ich die Kaufland Geschenkkarte online einlösen?",
+     "Nein. Sie gilt nur in den Filialen in Deutschland, nicht auf kaufland.de."
+    ],
+    [
+     "Wie prüfe ich das Guthaben?",
+     "Im Geschenkkarten-Shop unter giftcard.kaufland.com oder an jeder Kasse."
+    ],
+    [
+     "Kann ich die Karte wieder aufladen?",
+     "Nein, das ist nicht möglich."
+    ],
+    [
+     "Wie hoch darf der Wert sein?",
+     "Pro Karte sind 5 bis 250 € möglich."
+    ]
+   ],
+   "sources": [
+    [
+     "Kaufland Geschenkkarten-Shop: FAQ",
+     "https://giftcard.kaufland.com/en_gb/faq"
+    ]
+   ],
+   "links": [
+    "/wissen/rewe-geschenkkarte-guthaben/",
+    "/wissen/lidl-geschenkkarte-guthaben-pruefen/",
+    "/wissen/kaufland-versandkosten/",
+    "/wissen/geschenkkarten-vergleich/"
+   ],
+   "figures": [],
+   "updated": "2027-01-02"
   }
  ]
 }
