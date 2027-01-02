@@ -1294,7 +1294,9 @@
     "/wissen/amazon-geschenkkarte-guthaben-pruefen/",
     "/gutscheine/amazon/",
     "/wissen/rewe-geschenkkarte-guthaben/",
-    "/wissen/kaufland-geschenkkarte-guthaben/"
+    "/wissen/kaufland-geschenkkarte-guthaben/",
+    "/wissen/aldi-geschenkkarte-guthaben/",
+    "/wissen/edeka-gutscheinkarte-guthaben/"
    ],
    "figures": [],
    "table": {
@@ -1824,7 +1826,41 @@
     "/wissen/alternate-zahlungsarten-ratenkauf/",
     "/wissen/lieferung-zu-spaet-rechte/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "ALTERNATE Versandkosten im Überblick",
+    "cols": [
+     "Versandart",
+     "Kosten"
+    ],
+    "rows": [
+     [
+      "Paket Standard",
+      "7,99 €"
+     ],
+     [
+      "Express, am nächsten Werktag",
+      "16,98 €"
+     ],
+     [
+      "Sperrgut und Spedition",
+      "29,99 bis 49,99 €"
+     ],
+     [
+      "Übergröße",
+      "59,99 €"
+     ],
+     [
+      "Lieferung an den Aufstellort",
+      "24,99 € extra"
+     ],
+     [
+      "Selbst abholen in Linden oder Pohlheim",
+      "0 €"
+     ]
+    ]
+   },
+   "updated": "2027-01-02"
   },
   {
    "slug": "alternate-zahlungsarten-ratenkauf",
@@ -3294,7 +3330,41 @@
     "/gutscheine/mediamarkt/",
     "/wissen/mediamarkt-geschenkkarte-guthaben-pruefen/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "MediaMarkt Rückgabe im Überblick",
+    "cols": [
+     "Frage",
+     "Antwort"
+    ],
+    "rows": [
+     [
+      "Frist",
+      "30 Tage ab Erhalt"
+     ],
+     [
+      "Kosten",
+      "0 €"
+     ],
+     [
+      "Im Markt abgeben",
+      "jeder MediaMarkt oder Saturn"
+     ],
+     [
+      "Per Post",
+      "Etikett im Kundenkonto oder Retourenportal"
+     ],
+     [
+      "Große Geräte",
+      "werden abgeholt, über das Kontaktformular"
+     ],
+     [
+      "Nicht möglich",
+      "z. B. entsiegelte Software, Filme und Hygieneartikel"
+     ]
+    ]
+   },
+   "updated": "2027-01-02"
   },
   {
    "slug": "mediamarkt-umtausch-weihnachten-2026",
@@ -3782,7 +3852,33 @@
     "/wissen/thalia-versandkosten/",
     "/wissen/thalia-click-and-collect/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Thalia Rücksendung im Überblick",
+    "cols": [
+     "Weg",
+     "Kosten",
+     "Gut zu wissen"
+    ],
+    "rows": [
+     [
+      "Paket mit Thalia-Etikett",
+      "0 €",
+      "Etikett im Kundenkonto erstellen"
+     ],
+     [
+      "Paket ohne Thalia-Etikett",
+      "Porto zahlst du",
+      "bei Mängeln erstattet Thalia es"
+     ],
+     [
+      "In der Buchhandlung",
+      "0 €",
+      "Rechnung mitnehmen, kein Umtausch vor Ort"
+     ]
+    ]
+   },
+   "updated": "2027-01-02"
   },
   {
    "slug": "thalia-click-and-collect",
@@ -4610,7 +4706,38 @@
     "/gutscheine/notebooksbilliger/",
     "/wissen/technik-shops-versandkosten-vergleich/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Versandkosten im Überblick",
+    "cols": [
+     "Versandart",
+     "Bis 249 €",
+     "Über 249 €"
+    ],
+    "rows": [
+     [
+      "Standard",
+      "5,99 €",
+      "8,99 €"
+     ],
+     [
+      "DHL GoGreen",
+      "6,49 €",
+      "9,99 €"
+     ],
+     [
+      "UPS, große Pakete und Express",
+      "11,99 €",
+      "14,99 €"
+     ],
+     [
+      "Großgeräte per Spedition",
+      "35,99 €",
+      "35,99 €"
+     ]
+    ]
+   },
+   "updated": "2027-01-02"
   },
   {
    "slug": "notebooksbilliger-ruecksendung",
@@ -8121,9 +8248,45 @@
    ],
    "links": [
     "/wissen/geschenkkarten-vergleich/",
-    "/wissen/dm-ruecksendung/"
+    "/wissen/dm-ruecksendung/",
+    "/wissen/aldi-geschenkkarte-guthaben/",
+    "/wissen/edeka-gutscheinkarte-guthaben/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Das Wichtigste auf einen Blick",
+    "cols": [
+     "Frage",
+     "Antwort"
+    ],
+    "rows": [
+     [
+      "Guthaben online prüfen",
+      "dm-Geschenkkarten-Seite, mit Kartennummer und Code"
+     ],
+     [
+      "Guthaben vor Ort prüfen",
+      "im dm-Markt"
+     ],
+     [
+      "Kartennummer",
+      "8- oder 24-stellig, dazu 4-stelliger Code"
+     ],
+     [
+      "Einlösen",
+      "im Markt, auf dm.de und in der App, auch in Teilbeträgen"
+     ],
+     [
+      "dm-med",
+      "nicht möglich"
+     ],
+     [
+      "Wert (digital)",
+      "5 bis 200 €"
+     ]
+    ]
+   },
+   "updated": "2027-01-02"
   },
   {
    "slug": "douglas-gutscheinkarte-guthaben",
@@ -8425,6 +8588,14 @@
     [
      "Lidl: AGB Lidl-Geschenkkarte (Stand September 2026)",
      "https://www.lidl.de/static/assets/AGB_Lidl-Geschenkkarte_Stand-September2026-2388105.pdf"
+    ],
+    [
+     "Helaba: Nutzungsbedingungen ALDI Geschenkgutschein (Stand 05/2022)",
+     "https://www.helaba.com/media/docs/de/aldi/20201026-helaba-nutzungsbedingungen-aldi-geschenkgutschein.pdf"
+    ],
+    [
+     "A1 Bank: AGB der EDEKA Gutscheinkarte (Fassung Februar 2024)",
+     "https://www.a1.bank/wp-content/uploads/EDEKA-AGB.pdf"
     ]
    ],
    "links": [
@@ -8437,7 +8608,9 @@
     "/wissen/rossmann-geschenkkarte/",
     "/wissen/rewe-geschenkkarte-guthaben/",
     "/wissen/kaufland-geschenkkarte-guthaben/",
-    "/wissen/lidl-geschenkkarte-guthaben-pruefen/"
+    "/wissen/lidl-geschenkkarte-guthaben-pruefen/",
+    "/wissen/aldi-geschenkkarte-guthaben/",
+    "/wissen/edeka-gutscheinkarte-guthaben/"
    ],
    "figures": [],
    "table": {
@@ -8477,6 +8650,20 @@
       "nein",
       "siehe Karte",
       "250 €"
+     ],
+     [
+      "EDEKA",
+      "teilnehmende Märkte",
+      "nein",
+      "3 Jahre, dann Gebühr",
+      "100 €"
+     ],
+     [
+      "ALDI",
+      "ja, Nord und SÜD",
+      "nein",
+      "3 Jahre",
+      "150 €"
      ],
      [
       "ROSSMANN",
@@ -19856,7 +20043,8 @@
     "/wissen/lidl-ruecksendung/",
     "/wissen/rueckgabe-ohne-kassenbon/",
     "/wissen/rueckgabefrist-vergleich-shops/",
-    "/wissen/geschenke-umtauschen-rechte/"
+    "/wissen/geschenke-umtauschen-rechte/",
+    "/wissen/aldi-geschenkkarte-guthaben/"
    ]
   },
   {
@@ -22076,7 +22264,9 @@
     "/wissen/kaufland-geschenkkarte-guthaben/",
     "/wissen/lidl-geschenkkarte-guthaben-pruefen/",
     "/wissen/dm-geschenkkarte-guthaben/",
-    "/wissen/geschenkkarten-vergleich/"
+    "/wissen/geschenkkarten-vergleich/",
+    "/wissen/aldi-geschenkkarte-guthaben/",
+    "/wissen/edeka-gutscheinkarte-guthaben/"
    ],
    "figures": [],
    "updated": "2027-01-02"
@@ -22175,6 +22365,233 @@
     "/wissen/rewe-geschenkkarte-guthaben/",
     "/wissen/lidl-geschenkkarte-guthaben-pruefen/",
     "/wissen/kaufland-versandkosten/",
+    "/wissen/geschenkkarten-vergleich/",
+    "/wissen/aldi-geschenkkarte-guthaben/",
+    "/wissen/edeka-gutscheinkarte-guthaben/"
+   ],
+   "figures": [],
+   "updated": "2027-01-02"
+  },
+  {
+   "slug": "aldi-geschenkkarte-guthaben",
+   "title": "ALDI Geschenkkarte: Guthaben abfragen und einlösen",
+   "desc": "Guthaben des ALDI Geschenkgutscheins prüfen: kostenlos auf helaba.com/de/aldi. Gilt bei ALDI Nord und ALDI SÜD, 36 Monate, nicht im Onlineshop.",
+   "lead": "Kurze Antwort: Das Guthaben eines ALDI Geschenkgutscheins fragst du kostenlos unter helaba.com/de/aldi ab, denn die Karte gibt die Landesbank Helaba heraus. Sie gilt in allen Filialen von ALDI Nord und ALDI SÜD in Deutschland, aber nicht im Onlineshop. Gültig ist sie 36 Monate ab Kauf. Danach ist das Geld nicht weg: Die Helaba zahlt den Rest auf dein Konto aus.",
+   "table": {
+    "h": "Das Wichtigste auf einen Blick",
+    "cols": [
+     "Frage",
+     "Antwort"
+    ],
+    "rows": [
+     [
+      "Guthaben prüfen",
+      "helaba.com/de/aldi, kostenlos"
+     ],
+     [
+      "Einlösen",
+      "alle Filialen von ALDI Nord und ALDI SÜD"
+     ],
+     [
+      "Im Onlineshop",
+      "nicht möglich"
+     ],
+     [
+      "Gültigkeit",
+      "36 Monate ab Kauf, bis Monatsende"
+     ],
+     [
+      "Höchstwert",
+      "150 €"
+     ],
+     [
+      "Wieder aufladen",
+      "nein"
+     ],
+     [
+      "Bargeld an der Kasse",
+      "nein"
+     ],
+     [
+      "Auszahlung nach Ablauf",
+      "über die Helaba auf dein Konto"
+     ],
+     [
+      "Gebühr dafür",
+      "0 € im ersten Jahr nach Ablauf, sonst 2,50 €"
+     ]
+    ]
+   },
+   "sections": [
+    [
+     "Gutschein abgelaufen?",
+     [
+      "ALDI nimmt abgelaufene Gutscheine laut Bedingungen teilweise aus Kulanz noch an. Nachfragen lohnt sich.",
+      "Sonst bei der Helaba zurücktauschen: Du legst den Gutschein vor und bekommst das Geld überwiesen.",
+      "Am besten im ersten Jahr nach Ablauf, dann kostet es nichts. Vor Ablauf oder später als ein Jahr danach fallen 2,50 € an."
+     ]
+    ],
+    [
+     "Verloren oder gestohlen",
+     [
+      "Verlust unter helaba.com/de/aldi melden. Das Guthaben wird dann gesperrt.",
+      "Zum Entsperren brauchst du den Originalgutschein oder einen anderen Nachweis. Kassenbon deshalb aufheben.",
+      "Was bis zur Sperre ausgegeben wurde, ist weg."
+     ]
+    ],
+    [
+     "Nicht verwechseln",
+     [
+      "ALDI TALK Guthaben fürs Handy ist etwas anderes. Das fragst du in der ALDI TALK App oder mit *100# ab.",
+      "Die Angaben stammen aus den Bedingungen der Helaba mit Stand Mai 2022. Auf deiner Karte oder dem Beleg kann Neueres stehen."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Gilt ein Gutschein von ALDI Nord auch bei ALDI SÜD?",
+     "Ja, und umgekehrt. Er gilt in allen ALDI Filialen in Deutschland."
+    ],
+    [
+     "Kann ich den ALDI Gutschein online einlösen?",
+     "Nein, laut Bedingungen geht das nur in den Filialen."
+    ],
+    [
+     "Verfällt das Guthaben nach drei Jahren?",
+     "Bezahlen kannst du danach in der Regel nicht mehr. Den Rest zahlt dir die Helaba aber auf dein Konto aus."
+    ],
+    [
+     "Kann ich mir das Geld an der Kasse auszahlen lassen?",
+     "Nein, ALDI zahlt das Guthaben nicht bar aus."
+    ]
+   ],
+   "sources": [
+    [
+     "Helaba: Nutzungsbedingungen ALDI Geschenkgutschein (Stand 05/2022)",
+     "https://www.helaba.com/media/docs/de/aldi/20201026-helaba-nutzungsbedingungen-aldi-geschenkgutschein.pdf"
+    ],
+    [
+     "GIGA: ALDI Talk Guthaben abfragen",
+     "https://www.giga.de/unternehmen/aldi/tipps/aldi-talk-guthaben-aufladen-und-kontostand-abfragen/"
+    ]
+   ],
+   "links": [
+    "/wissen/edeka-gutscheinkarte-guthaben/",
+    "/wissen/lidl-geschenkkarte-guthaben-pruefen/",
+    "/wissen/rewe-geschenkkarte-guthaben/",
+    "/wissen/aldi-umtausch/",
+    "/wissen/geschenkkarten-vergleich/"
+   ],
+   "figures": [],
+   "updated": "2027-01-02"
+  },
+  {
+   "slug": "edeka-gutscheinkarte-guthaben",
+   "title": "EDEKA Gutscheinkarte: Guthaben abfragen, Gültigkeit, Gebühren",
+   "desc": "Guthaben der EDEKA Gutscheinkarte prüfen: auf A1.bank mit Kartennummer und PIN. Gültig 36 Monate, danach gehen monatlich 0,50 € ab.",
+   "lead": "Kurze Antwort: Das Guthaben einer EDEKA Gutscheinkarte prüfst du auf www.A1.bank mit Kartennummer und vierstelliger PIN oder in ausgewählten EDEKA Märkten. Die Karte gilt 36 Monate ab Aktivierung, aber nur in teilnehmenden Märkten. Wichtig: Nach den 36 Monaten zieht die Bank jeden Monat 0,50 € vom Restguthaben ab.",
+   "table": {
+    "h": "Das Wichtigste auf einen Blick",
+    "cols": [
+     "Frage",
+     "Antwort"
+    ],
+    "rows": [
+     [
+      "Guthaben online prüfen",
+      "www.A1.bank mit Kartennummer und PIN"
+     ],
+     [
+      "Guthaben vor Ort prüfen",
+      "in ausgewählten EDEKA Märkten"
+     ],
+     [
+      "Einlösen",
+      "nur in teilnehmenden Märkten"
+     ],
+     [
+      "Gültigkeit",
+      "36 Monate ab Aktivierung"
+     ],
+     [
+      "Nach Ablauf",
+      "0,50 € Gebühr pro Monat"
+     ],
+     [
+      "Wert pro Karte",
+      "1 bis 100 €"
+     ],
+     [
+      "Wieder aufladen",
+      "nein"
+     ],
+     [
+      "Bargeld im Markt",
+      "nein"
+     ],
+     [
+      "Karte sperren",
+      "0800 1800001"
+     ],
+     [
+      "Fragen zur Karte",
+      "0800 3335211, Mo–Sa 8–20 Uhr"
+     ]
+    ]
+   },
+   "sections": [
+    [
+     "Restguthaben auszahlen lassen",
+     [
+      "Das geht mit einem Rücktauschformular und Ausweis. Das Geld kommt per Überweisung, nicht bar.",
+      "Im ersten Jahr nach Ablauf kostet die Auszahlung nichts.",
+      "Vor Ablauf oder mehr als ein Jahr danach kostet sie 9,50 €. Bei kleinen Resten ist Einkaufen also besser."
+     ]
+    ],
+    [
+     "Karte verloren",
+     [
+      "Sofort die Sperrnummer 0800 1800001 anrufen und die Kartennummer nennen. Notiere sie dir deshalb gleich nach dem Kauf.",
+      "Für eine Erstattung brauchst du den Kassenbon. Sie kostet 9,50 €."
+     ]
+    ],
+    [
+     "Gut zu wissen",
+     [
+      "EDEKA Märkte gehören oft selbstständigen Kaufleuten, nicht jeder nimmt die Karte an. Vorher kurz fragen.",
+      "Manche Märkte geben eigene Gutscheine aus. Für die gelten andere Regeln.",
+      "Die Angaben stammen aus den Bedingungen der A1 Bank, Fassung Februar 2024."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Gilt die EDEKA Gutscheinkarte in jedem EDEKA?",
+     "Nein, nur in teilnehmenden Märkten in Deutschland."
+    ],
+    [
+     "Verfällt das Guthaben?",
+     "Nicht auf einen Schlag. Nach 36 Monaten gehen aber jeden Monat 0,50 € ab."
+    ],
+    [
+     "Kann ich die Karte wieder aufladen?",
+     "Nein, laut Bedingungen nicht."
+    ],
+    [
+     "Was kostet es, das Guthaben abzufragen?",
+     "Nichts, die Abfrage ist kostenlos."
+    ]
+   ],
+   "sources": [
+    [
+     "A1 Bank: AGB der EDEKA Gutscheinkarte (Fassung Februar 2024)",
+     "https://www.a1.bank/wp-content/uploads/EDEKA-AGB.pdf"
+    ]
+   ],
+   "links": [
+    "/wissen/aldi-geschenkkarte-guthaben/",
+    "/wissen/rewe-geschenkkarte-guthaben/",
+    "/wissen/kaufland-geschenkkarte-guthaben/",
     "/wissen/geschenkkarten-vergleich/"
    ],
    "figures": [],
