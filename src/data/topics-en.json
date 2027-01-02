@@ -1438,5 +1438,28 @@
     "A 300 watt device uses 2.4 kWh in 8 hours. At 35 cents per kWh that is 84 cents a day."
    ]
   ]
+ },
+ "tragbarer-monitor": {
+  "kw": "portable monitor",
+  "h": "Portable Monitor Deals",
+  "title": "Portable Monitor Deals in Germany",
+  "intro": "A portable monitor gives your laptop a second screen on the go. Many 15.6 inch models cost less than €100 in a sale.",
+  "tips": [
+   "With USB-C one cable often carries picture and power. Your laptop must support video over USB-C (DisplayPort Alt Mode).",
+   "Otherwise use HDMI. The monitor then usually needs a second cable for power.",
+   "Full HD is enough at 15.6 inches.",
+   "Below 300 nits it gets hard to read near a window.",
+   "A built-in stand is handier than a folding cover."
+  ],
+  "faq": [
+   [
+    "Does a portable monitor work with a phone?",
+    "Only if the phone outputs video over USB-C. Many Galaxy S models and iPhones from the 15 do, budget phones often do not."
+   ],
+   [
+    "Can I connect a Nintendo Switch?",
+    "Yes, most reliably through the dock and HDMI."
+   ]
+  ]
  }
 }

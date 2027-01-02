@@ -3,6 +3,63 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "philips-steam-airfryer-5000-heissluftfritteuse-schwarz-9-l-2-k-9152",
+      "asin": "B0DKKL9152",
+      "brand": "PHILIPS",
+      "cat": "kitchen",
+      "now": 179.99,
+      "was": 239,
+      "title": {
+        "de": "Philips Steam Airfryer 5000, 9 l, 2 Körbe, mit Dampf, schwarz",
+        "en": "Philips Steam Airfryer 5000, 9 l, 2 baskets, with steam, black"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 02.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 02.01.2027; reference = list price (RRP) per Amazon. Sold by Amazon."
+      },
+      "added": "2027-01-02T12:22:00+01:00",
+      "checked": "2027-01-02T12:22:00+01:00",
+      "validUntil": "2027-01-13"
+    },
+    {
+      "id": "kexin-ultra-64gb-microsdxc-karte-mit-adapter-a2-v30-u3-c10-4k-gwvf",
+      "asin": "B0HGQ8GWVF",
+      "brand": "KEXIN",
+      "cat": "computer",
+      "now": 19.94,
+      "was": 25.99,
+      "title": {
+        "de": "KEXIN Ultra microSD-Karte, 64 GB, A2, mit Adapter",
+        "en": "KEXIN Ultra microSD card, 64 GB, A2, with adapter"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 02.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch KTDISK (Marketplace).",
+        "en": "Amazon price via Amazon API on 02.01.2027; reference = list price (RRP) per Amazon. Sold by KTDISK (marketplace)."
+      },
+      "added": "2027-01-02T12:22:00+01:00",
+      "checked": "2027-01-02T12:22:00+01:00",
+      "validUntil": "2027-01-07"
+    },
+    {
+      "id": "coolhood-portable-monitor-15-6-zoll-tragbarer-monitor-ips-1080-tshy",
+      "asin": "B0CLNMTSHY",
+      "brand": "COOLHOOD",
+      "cat": "computer",
+      "now": 59.97,
+      "was": 75.99,
+      "title": {
+        "de": "COOLHOOD tragbarer Monitor, 15,6 Zoll, Full HD, IPS",
+        "en": "COOLHOOD portable monitor, 15.6 inch, Full HD, IPS"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 02.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch COOLHOOD-EU (Marketplace).",
+        "en": "Amazon price via Amazon API on 02.01.2027; reference = list price (RRP) per Amazon. Sold by COOLHOOD-EU (marketplace)."
+      },
+      "added": "2027-01-02T12:22:00+01:00",
+      "checked": "2027-01-02T12:22:00+01:00",
+      "validUntil": "2027-01-11"
+    },
+    {
       "id": "4k-smart-beamer-kogata-kurzdistanz-1-1-1-tragbar-kompatibel-mi-xch8",
       "asin": "B0HN4NXCH8",
       "brand": "KOGATA",

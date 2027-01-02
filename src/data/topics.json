@@ -3326,5 +3326,34 @@
     "Ein Gerät mit 300 Watt braucht in 8 Stunden 2,4 Kilowattstunden. Bei 35 Cent pro Kilowattstunde sind das 84 Cent am Tag."
    ]
   ]
+ },
+ {
+  "slug": "tragbarer-monitor",
+  "kw": "tragbarer Monitor",
+  "h": "Tragbare Monitore im Angebot",
+  "re": "tragbarer? Monitor|Portable Monitor",
+  "group": "computer",
+  "intro": "Ein tragbarer Monitor gibt deinem Laptop unterwegs einen zweiten Bildschirm. Viele Modelle mit 15,6 Zoll kosten im Angebot unter 100 €. Hier siehst du, welche gerade günstiger sind.",
+  "tips": [
+   "Mit USB-C reicht oft ein einziges Kabel für Bild und Strom. Dein Laptop muss dafür ein Bild über USB-C ausgeben können. Das steht in seinen technischen Daten als DisplayPort oder DP Alt Mode.",
+   "Ohne passendes USB-C nimmst du HDMI. Dann braucht der Monitor meist ein zweites Kabel für Strom.",
+   "Full HD reicht bei 15,6 Zoll völlig aus. Mehr Auflösung kostet Akku.",
+   "Achte auf die Helligkeit. Unter 300 Nits wird es am Fenster oder draußen schwer.",
+   "Ein fester Ständer ist praktischer als eine Faltklappe, die leicht umkippt."
+  ],
+  "faq": [
+   [
+    "Funktioniert ein tragbarer Monitor mit dem Handy?",
+    "Nur, wenn dein Handy ein Bild über USB-C ausgibt. Viele Samsung-Galaxy-S-Modelle und iPhones ab dem 15 können das, günstige Handys oft nicht."
+   ],
+   [
+    "Kann ich die Nintendo Switch anschließen?",
+    "Ja, am sichersten über das Dock und HDMI. Direkt per USB-C klappt es nur mit manchen Monitoren."
+   ],
+   [
+    "Wie viel Akku kostet ein zweiter Bildschirm?",
+    "Ein Modell mit 15,6 Zoll braucht grob 8 bis 15 Watt. Hängt es nur am Laptop, ist dessen Akku deutlich schneller leer."
+   ]
+  ]
  }
 ]
