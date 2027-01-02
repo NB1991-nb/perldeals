@@ -3,6 +3,44 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "llivekit-5-5l-heissluftfritteuse-fuer-24-personen-warmhaltefun-4llc",
+      "asin": "B0GTLQ4LLC",
+      "brand": "LLIVEKIT",
+      "cat": "kitchen",
+      "now": 39.99,
+      "was": 59.99,
+      "title": {
+        "de": "LLIVEKIT Heißluftfritteuse, 5,5 l, 8-in-1",
+        "en": "LLIVEKIT air fryer, 5.5 l, 8-in-1"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 02.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch Eugad (Marketplace).",
+        "en": "Amazon price via Amazon API on 02.01.2027; reference = list price (RRP) per Amazon. Sold by Eugad (marketplace)."
+      },
+      "added": "2027-01-02T14:22:00+01:00",
+      "checked": "2027-01-02T14:22:00+01:00",
+      "validUntil": "2027-01-11"
+    },
+    {
+      "id": "six-x4000-1t-m-2-ssd-pcie-gen3x4-nvme-ssd-interne-solid-state-y5pj",
+      "asin": "B0FGPTY5PJ",
+      "brand": "SIX",
+      "cat": "computer",
+      "now": 129.99,
+      "was": 169.99,
+      "title": {
+        "de": "SIX X4000 M.2-SSD, 1 TB, PCIe Gen3",
+        "en": "SIX X4000 M.2 SSD, 1 TB, PCIe Gen3"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 02.01.2027; Vergleichspreis = UVP laut Amazon. Verkauf durch SIX Memory (Marketplace).",
+        "en": "Amazon price via Amazon API on 02.01.2027; reference = list price (RRP) per Amazon. Sold by SIX Memory (marketplace)."
+      },
+      "added": "2027-01-02T14:22:00+01:00",
+      "checked": "2027-01-02T14:22:00+01:00",
+      "validUntil": "2027-01-10"
+    },
+    {
       "id": "easine-v10-saugroboter-ohne-wischfunktion-5-000-pa-staubsauger-mb1g",
       "asin": "B0HCZFMB1G",
       "brand": "EASINE",

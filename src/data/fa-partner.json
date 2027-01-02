@@ -5616,6 +5616,261 @@
     "mietkaution-hoehe-ratenzahlung"
    ],
    "updated": "2027-01-02"
+  },
+  {
+   "slug": "fonds-super-markt-depot",
+   "provKey": "fonds-super-markt",
+   "name": "FondsSuperMarkt",
+   "kat": "Depot",
+   "vergleich": [
+    "brokerageaccounts"
+   ],
+   "title": "FondsSuperMarkt: Fonds ohne Ausgabeaufschlag, für wen lohnt es sich?",
+   "desc": "FondsSuperMarkt vermittelt Fonds ohne Ausgabeaufschlag. Depotgebühren je Bank, der Haken bei ETFs und für wen sich der Wechsel lohnt. Stand Januar 2027.",
+   "lead": "FondsSuperMarkt ist ein Vermittler. Du kaufst dort die meisten aktiv gemanagten Fonds ohne Ausgabeaufschlag, das Depot liegt bei einer Partnerbank. Bei 5.000 € und 5 % Aufschlag sparst du damit 250 € gegenüber dem vollen Preis. Für ETFs gibt es meist günstigere Depots.",
+   "facts": [
+    [
+     "Ausgabeaufschlag",
+     "entfällt bei den meisten Fonds"
+    ],
+    [
+     "FNZ Bank",
+     "Depot kostenlos ab 1.500 € in aktiven Fonds, sonst 26 bis 56 € im Jahr"
+    ],
+    [
+     "Fondsdepot Bank",
+     "Depot kostenlos ab 1.500 € in aktiven Fonds, sonst 50 € im Jahr"
+    ],
+    [
+     "FFB",
+     "Depot kostenlos ab 6.000 € in aktiven Fonds, sonst 25 bis 45 € im Jahr"
+    ],
+    [
+     "comdirect",
+     "Depot kostenlos, Kauf ab 17,50 €"
+    ],
+    [
+     "Fondskauf bei der FNZ Bank",
+     "0 €"
+    ],
+    [
+     "ETF-Kauf bei der FNZ Bank",
+     "0,2 % vom Betrag"
+    ],
+    [
+     "Zählen ETFs für das kostenlose Depot?",
+     "nein"
+    ],
+    [
+     "Beratung",
+     "keine, das Angebot ist für Selbstentscheider"
+    ]
+   ],
+   "pros": [
+    "Kein Ausgabeaufschlag bei vielen tausend Fonds",
+    "Auch für Sparpläne",
+    "Mehrere Banken zur Auswahl",
+    "Vorhandenes Depot bleibt oft, nur der Vermittler wechselt"
+   ],
+   "cons": [
+    "ETFs zählen nicht für das kostenlose Depot",
+    "Bei ETFs fallen Gebühren an, die andere Depots nicht haben",
+    "Laufende Kosten der Fonds bleiben gleich hoch",
+    "Keine Beratung"
+   ],
+   "sections": [
+    [
+     "Was ist der Ausgabeaufschlag?",
+     [
+      "Das ist eine Gebühr beim Kauf eines Fonds, oft bis zu 5 %. Von 5.000 € gehen dann rund 250 € ab, bevor das Geld angelegt ist. Diese Gebühr fällt hier bei den meisten Fonds weg.",
+      "Weiter zahlen musst du die laufenden Kosten des Fonds. Aktive Fonds liegen oft bei 1,5 % im Jahr und mehr. Ein Teil davon geht als Provision an den Vermittler."
+     ]
+    ],
+    [
+     "Für wen lohnt es sich?",
+     [
+      "Für alle, die schon aktive Fonds bei einer Filialbank haben oder gezielt kaufen wollen. Der Wechsel spart Aufschlag und oft auch die Depotgebühr.",
+      "Willst du nur einen günstigen ETF-Sparplan, nimm lieber ein normales Online-Depot. Dort sind ETF-Sparpläne häufig kostenlos."
+     ]
+    ],
+    [
+     "So läuft der Wechsel",
+     [
+      "1. Im Depotvergleich eine Bank aussuchen, die zu deinem Betrag passt.",
+      "2. Hast du schon ein Depot bei dieser Bank, reicht oft ein Vermittlerwechsel. Die Fonds bleiben, wo sie sind.",
+      "3. Sonst neues Depot eröffnen und die Fonds übertragen lassen. Der Übertrag ist in Deutschland kostenlos."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Ist FondsSuperMarkt eine Bank?",
+     "Nein, ein Vermittler. Die Fonds liegen in deinem Depot bei der Partnerbank."
+    ],
+    [
+     "Was kostet das Depot?",
+     "Das hängt von der Bank ab. Bei der FNZ Bank ist es ab 1.500 € in aktiven Fonds kostenlos."
+    ],
+    [
+     "Lohnt sich das für ETFs?",
+     "Meist nicht. ETFs zählen nicht für das kostenlose Depot, und beim Kauf fallen Gebühren an."
+    ],
+    [
+     "Kann ich Geld verlieren?",
+     "Ja. Fonds schwanken im Wert. Lege nur Geld an, das du mehrere Jahre nicht brauchst."
+    ]
+   ],
+   "ctas": [
+    [
+     "Konditionen bei FondsSuperMarkt ansehen",
+     "https://www.financeads.net/tc.php?t=90757C113829544T"
+    ]
+   ],
+   "sources": [
+    [
+     "FondsSuperMarkt: Depotvergleich (Abruf 02.01.2027)",
+     "https://www.fonds-super-markt.de/depotvergleich/"
+    ],
+    [
+     "FondsSuperMarkt: Häufige Fragen",
+     "https://www.fonds-super-markt.de/faq/"
+    ],
+    [
+     "FondsSuperMarkt: Vermittlerwechsel",
+     "https://www.fonds-super-markt.de/vermittlerwechsel/"
+    ]
+   ],
+   "ratgeber": [
+    "etf-sparplan-fuer-einsteiger",
+    "sparerpauschbetrag-freistellungsauftrag"
+   ],
+   "updated": "2027-01-02"
+  },
+  {
+   "slug": "mypos-kartenterminal",
+   "provKey": "mypos",
+   "name": "myPOS Kartenterminal",
+   "kat": "Kartenterminal",
+   "vergleich": [
+    "businessaccounts"
+   ],
+   "title": "myPOS Kartenterminal: Kosten, Gebühren und welcher Tarif sich lohnt",
+   "desc": "myPOS im Check: Gerät ab 69 € netto, 1,29 % pro Kartenzahlung ohne Grundgebühr. Ab welchem Umsatz sich Plus und Pro rechnen und wo der Haken liegt.",
+   "lead": "Mit myPOS nehmen kleine Betriebe Kartenzahlungen an, ohne Vertragslaufzeit. Im Tarif ohne Grundgebühr kosten normale Kartenzahlungen 1,29 %. Bei 1.000 € Umsatz im Monat sind das 12,90 €. Das günstigste Gerät kostet 69 € ohne Mehrwertsteuer, nimmt die Girocard laut Anbieter aber noch nicht an.",
+   "facts": [
+    [
+     "Tarif One",
+     "0 € im Monat, 1,29 % pro Zahlung"
+    ],
+    [
+     "Tarif Plus",
+     "19 € im Monat, 0,89 % pro Zahlung"
+    ],
+    [
+     "Tarif Pro",
+     "39 € im Monat, 0,79 % pro Zahlung"
+    ],
+    [
+     "Firmenkarten und American Express",
+     "2,69 % (One), 2,49 % (Plus und Pro)"
+    ],
+    [
+     "myPOS Flex",
+     "69 € ohne MwSt., noch ohne Girocard"
+    ],
+    [
+     "myPOS Ultra GC",
+     "179 € ohne MwSt."
+    ],
+    [
+     "Geldeingang",
+     "sofort auf dem myPOS-Konto"
+    ],
+    [
+     "Überweisung auf dein Bankkonto",
+     "1 € (One), 15 frei im Monat (Plus), 50 frei (Pro)"
+    ],
+    [
+     "Vertragslaufzeit",
+     "keine, monatlich kündbar"
+    ]
+   ],
+   "pros": [
+    "Keine Laufzeit und keine Grundgebühr im kleinsten Tarif",
+    "Geld ist sofort auf dem myPOS-Konto",
+    "Günstiger Satz bei viel Umsatz",
+    "Rabatt auf ein Gerät in den Tarifen Plus und Pro"
+   ],
+   "cons": [
+    "Das günstigste Gerät nimmt noch keine Girocard an",
+    "Firmenkarten sind deutlich teurer",
+    "Überweisungen auf dein normales Konto kosten im Tarif One 1 €",
+    "15 € Gebühr bei einer Rückbuchung"
+   ],
+   "sections": [
+    [
+     "Welcher Tarif lohnt sich?",
+     [
+      "Plus rechnet sich ab etwa 4.750 € Kartenumsatz im Monat. Darunter ist One günstiger. Pro lohnt sich gegenüber Plus erst ab rund 20.000 € im Monat.",
+      "Gerechnet ist das nur mit normalen Karten von Privatkunden. Zahlen viele mit Firmenkarten, verschiebt sich die Grenze."
+     ]
+    ],
+    [
+     "Girocard: Darauf musst du achten",
+     [
+      "Viele Kunden in Deutschland zahlen mit der Girocard. Das günstige Flex kann das laut Anbieter noch nicht. Brauchst du Girocard, nimm das teurere Ultra GC oder frag vor dem Kauf nach."
+     ]
+    ],
+    [
+     "So sparst du Gebühren",
+     [
+      "Lass das Geld auf dem myPOS-Konto auflaufen und überweise nur einmal in der Woche oder im Monat. Jede Überweisung kostet im Tarif One 1 €.",
+      "Prüfe nach drei Monaten deinen Umsatz. Die Tarife kannst du monatlich wechseln."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Was kostet myPOS im Monat?",
+     "Im Tarif One nichts. Plus kostet 19 €, Pro 39 € im Monat."
+    ],
+    [
+     "Wie lange bin ich gebunden?",
+     "Gar nicht. Es gibt laut Anbieter keine Laufzeit und keine Kündigungsfrist."
+    ],
+    [
+     "Nimmt myPOS die Girocard an?",
+     "Das Ultra GC ja, das günstige Flex laut Anbieter noch nicht (Stand Dezember 2026)."
+    ],
+    [
+     "Wann ist das Geld da?",
+     "Sofort auf dem myPOS-Konto. Von dort überweist du es auf dein Bankkonto."
+    ]
+   ],
+   "ctas": [
+    [
+     "Geräte und Tarife bei myPOS ansehen",
+     "https://www.financeads.net/tc.php?t=90757C5297123269T"
+    ]
+   ],
+   "sources": [
+    [
+     "Vivid: myPOS und SumUp im Vergleich (Anbieterangaben vom 1. und 3. Dezember 2026)",
+     "https://vivid.money/de-de/blog/mypos-vs-sumup/"
+    ],
+    [
+     "SumUp: Vergleich mit myPOS (Abruf 02.01.2027)",
+     "https://www.sumup.com/de-de/compare/sumup-vs-mypos/"
+    ],
+    [
+     "myPOS: Gebühren",
+     "https://mypos.com/de-de/pricing-and-fees/fees"
+    ]
+   ],
+   "ratgeber": [
+    "kreditkarte-oder-debitkarte"
+   ],
+   "updated": "2027-01-02"
   }
  ]
 }
