@@ -3,6 +3,44 @@
   "amazonTag": "boeketv-21",
   "deals": [
     {
+      "id": "easine-v10-saugroboter-ohne-wischfunktion-5-000-pa-staubsauger-mb1g",
+      "asin": "B0HCZFMB1G",
+      "brand": "EASINE",
+      "cat": "home",
+      "now": 119,
+      "was": 189,
+      "title": {
+        "de": "EASINE V10 Saugroboter ohne Wischfunktion, 5.000 Pa",
+        "en": "EASINE V10 robot vacuum without mop, 5,000 Pa"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 02.01.2027; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Easine Life (Marketplace).",
+        "en": "Amazon price via Amazon API on 02.01.2027; reference = was-price per Amazon. Sold by Easine Life (marketplace)."
+      },
+      "added": "2027-01-02T13:22:00+01:00",
+      "checked": "2027-01-02T13:22:00+01:00",
+      "validUntil": "2027-01-07"
+    },
+    {
+      "id": "kenwood-multi-tasker-kuechenmaschine-mit-standmixer-aufsatz-fo-w8wv",
+      "asin": "B0GP1DW8WV",
+      "brand": "Kenwood",
+      "cat": "kitchen",
+      "now": 149,
+      "was": 188.47,
+      "title": {
+        "de": "Kenwood Multi Tasker Küchenmaschine mit Standmixer-Aufsatz",
+        "en": "Kenwood Multi Tasker kitchen machine with blender attachment"
+      },
+      "note": {
+        "de": "Amazon-Preis laut Amazon-API am 02.01.2027; Vergleichspreis = Statt-Preis laut Amazon. Verkauf durch Amazon.",
+        "en": "Amazon price via Amazon API on 02.01.2027; reference = was-price per Amazon. Sold by Amazon."
+      },
+      "added": "2027-01-02T13:22:00+01:00",
+      "checked": "2027-01-02T13:22:00+01:00",
+      "validUntil": "2027-01-07"
+    },
+    {
       "id": "philips-steam-airfryer-5000-heissluftfritteuse-schwarz-9-l-2-k-9152",
       "asin": "B0DKKL9152",
       "brand": "PHILIPS",
