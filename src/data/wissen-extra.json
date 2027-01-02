@@ -1006,7 +1006,7 @@
   },
   {
    "slug": "amazon-prime-kuendigen",
-   "title": "Amazon Prime kündigen 2026: So geht's in 2 Minuten (Web & App)",
+   "title": "Amazon Prime kündigen: So geht's in 2 Minuten (Web & App)",
    "desc": "Amazon Prime kündigen am PC oder in der App: Schritt für Schritt, wann die Kündigung wirkt und wann es Geld zurück gibt.",
    "lead": "Kurze Antwort: Am PC über „Mein Konto“ → „Meine Prime-Mitgliedschaft“ → „Aktualisieren und kündigen“ → „Mitgliedschaft beenden“, dann die Kündigung bestätigen. In der App über das Profil-Symbol → Konto → Prime → „Mitgliedschaft verwalten“. Prime läuft bis zum Ende des bezahlten Zeitraums weiter, das genaue Datum zeigt Amazon bei der Bestätigung an. Geld zurück gibt es laut GIGA nur, wenn du Prime-Vorteile im aktuellen Zeitraum noch gar nicht genutzt hast – eine anteilige Erstattung für ungenutzte Monate gibt es nicht.",
    "sections": [
@@ -1079,7 +1079,41 @@
     "/gutscheine/amazon/",
     "/black-friday/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Prime kündigen auf einen Blick",
+    "cols": [
+     "Frage",
+     "Antwort"
+    ],
+    "rows": [
+     [
+      "Am PC",
+      "Mein Konto → Meine Prime-Mitgliedschaft → Aktualisieren und kündigen"
+     ],
+     [
+      "In der App",
+      "Profil → Konto → Prime → Mitgliedschaft verwalten"
+     ],
+     [
+      "Prime läuft noch",
+      "bis zum Ende des bezahlten Zeitraums"
+     ],
+     [
+      "Geld zurück",
+      "nur ohne genutzte Vorteile"
+     ],
+     [
+      "Im Probemonat",
+      "automatische Verlängerung ausschalten"
+     ],
+     [
+      "Dein Amazon-Konto",
+      "bleibt bestehen"
+     ]
+    ]
+   },
+   "updated": "2027-01-02"
   },
   {
    "slug": "amazon-retoure-wo-abgeben",
@@ -1156,7 +1190,33 @@
     "/wissen/amazon-retourenkauf-lohnt-sich/",
     "/gutscheine/amazon/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Die Rückgabewege im Vergleich",
+    "cols": [
+     "Weg",
+     "Karton nötig",
+     "Drucker nötig"
+    ],
+    "rows": [
+     [
+      "QR-Code in der Annahmestelle",
+      "ja",
+      "nein"
+     ],
+     [
+      "Retoure unverpackt bei DHL (ausgewählte Artikel)",
+      "nein",
+      "nein"
+     ],
+     [
+      "PDF-Etikett",
+      "ja",
+      "ja"
+     ]
+    ]
+   },
+   "updated": "2027-01-02"
   },
   {
    "slug": "amazon-geschenkkarte-guthaben-pruefen",
@@ -5541,7 +5601,37 @@
     "/gutscheine/kaufland/",
     "/wissen/kaufland-geschenkkarte-guthaben/"
    ],
-   "figures": []
+   "figures": [],
+   "table": {
+    "h": "Das Wichtigste auf einen Blick",
+    "cols": [
+     "Frage",
+     "Antwort"
+    ],
+    "rows": [
+     [
+      "Versandkosten",
+      "legt jeder Verkäufer selbst fest"
+     ],
+     [
+      "Wo stehen sie?",
+      "unter dem Preis und in der Bestellübersicht"
+     ],
+     [
+      "Expressversand",
+      "gibt es nicht"
+     ],
+     [
+      "Packstation oder Paketshop",
+      "bei ausgewählten Artikeln"
+     ],
+     [
+      "Große Geräte",
+      "bis zur Bordsteinkante, nach Termin"
+     ]
+    ]
+   },
+   "updated": "2027-01-02"
   },
   {
    "slug": "altgeraet-ruecknahme-online-kauf",
